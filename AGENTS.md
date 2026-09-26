@@ -4,7 +4,7 @@ Instruções canônicas para agentes que trabalham neste repositório.
 
 ## Escopo e operação
 
-Quando o usuário indicar `wikistandards`, trabalhe diretamente em `/home/lucas/wikistandards`. Não procure clones, espelhos ou cópias no Vault, salvo pedido explícito. Preserve alterações locais e mantenha as mudanças focadas no pedido atual.
+Quando o usuário indicar `wikistandards`, use diretamente a raiz deste repositório. Não procure clones, espelhos ou cópias fora dele, salvo pedido explícito. Preserve alterações locais e mantenha as mudanças focadas no pedido atual.
 
 ## Projeto
 

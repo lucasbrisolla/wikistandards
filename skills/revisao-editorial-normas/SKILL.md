@@ -5,11 +5,11 @@ description: Revisar editorialmente normas em Markdown no repositório `wikistan
 
 # Revisao Editorial Normas
 
-Use esta skill para trabalho editorial recorrente no repositório `/home/lucas/wikistandards`.
+Use esta skill para trabalho editorial recorrente na raiz deste repositório.
 
 ## Fluxo obrigatório
 
-1. Trabalhar no repositório correto: `/home/lucas/wikistandards`.
+1. Trabalhar na raiz deste repositório.
 2. Não redescobrir o projeto nem procurar outra pasta-base se o usuário já indicou `wikistandards`.
 3. Não usar clones ou cópias no Vault, como `3. Arquivos/Wiki Standards`, salvo pedido explícito do usuário.
 4. Verificar no início se já existe servidor local ativo em `http://127.0.0.1:3000`.
@@ -50,9 +50,9 @@ Use esta skill para trabalho editorial recorrente no repositório `/home/lucas/w
 
 ## Modelos de referência
 
-- Usar `/home/lucas/wikistandards/normas/CPCs/CPC_51.md` como principal referência de estrutura limpa e padrão visual atual.
-- Usar `/home/lucas/wikistandards/normas/ICPCs/ICPC_22.md` como referência de `ICPC` concluído com boa hierarquia, listas e apêndices.
-- Usar `/home/lucas/wikistandards/normas/ICPCs/ICPC_23.md` como referência de `ICPC` curto já concluído.
+- Usar `normas/CPCs/CPC_51.md` como principal referência de estrutura limpa e padrão visual atual.
+- Usar `normas/ICPCs/ICPC_22.md` como referência de `ICPC` concluído com boa hierarquia, listas e apêndices.
+- Usar `normas/ICPCs/ICPC_23.md` como referência de `ICPC` curto já concluído.
 - Quando houver conflito entre modelo e PDF, seguir o PDF.
 
 ## Listas e alíneas

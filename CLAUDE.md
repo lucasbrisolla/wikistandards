@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Siga `/home/lucas/wikistandards/AGENTS.md` como instrução canônica deste repositório.
+Siga o `AGENTS.md` na raiz deste repositório como instrução canônica.
 
 Não replique regras locais aqui.
 Use este arquivo apenas como roteamento para o `AGENTS.md`.
