@@ -1,6 +1,8 @@
 # Lista-Mestra do Escopo Editorial
 
-Levantamento dos arquivos Markdown do repositório `wikistandards` que entram no escopo editorial ou servem de apoio ao trabalho.
+Controle operacional da formatação editorial dos arquivos Markdown do repositório `wikistandards`.
+
+O marcador `[x]` indica arquivo formatado conforme o padrão editorial adotado; `[ ]` indica arquivo pendente. Este é o único controle de progresso por arquivo. O [`CONTROLE-EDITORIAL.md`](CONTROLE-EDITORIAL.md) registra o padrão, o resumo por família e o planejamento, sem repetir esses status.
 
 As contagens abaixo são estimativas obtidas com `wc -w` sobre os arquivos Markdown atuais. Elas servem para dimensionamento do esforço, não para medição jurídica ou editorial exata.
 
@@ -15,12 +17,16 @@ As contagens abaixo são estimativas obtidas com `wc -w` sobre os arquivos Markd
 - [x] `normas/CPCs/CPC_05.md` — `5.945` palavras
 - [x] `normas/CPCs/CPC_06.md` — `18.691` palavras
 - [x] `normas/CPCs/CPC_07.md` — `4.543` palavras
+- [ ] `normas/CPCs/CPC_08.md` — `6.461` palavras
 - [ ] `normas/CPCs/CPC_09.md` — `11.702` palavras
 - [ ] `normas/CPCs/CPC_10.md` — `19.996` palavras
 - [ ] `normas/CPCs/CPC_11.md` — `18.742` palavras
 - [ ] `normas/CPCs/CPC_12.md` — `10.900` palavras
+- [ ] `normas/CPCs/CPC_13.md` — `5.898` palavras
+- [ ] `normas/CPCs/CPC_14.md` — `24.853` palavras
 - [ ] `normas/CPCs/CPC_15.md` — `37.660` palavras
 - [x] `normas/CPCs/CPC_16.md` — `5.117` palavras
+- [ ] `normas/CPCs/CPC_17.md` — `5.545` palavras
 - [x] `normas/CPCs/CPC_18.md` — `6.172` palavras
 - [ ] `normas/CPCs/CPC_19.md` — `16.860` palavras
 - [x] `normas/CPCs/CPC_20.md` — `2.401` palavras
@@ -33,12 +39,14 @@ As contagens abaixo são estimativas obtidas com `wc -w` sobre os arquivos Markd
 - [x] `normas/CPCs/CPC_27.md` — `9.630` palavras
 - [ ] `normas/CPCs/CPC_28.md` — `12.895` palavras
 - [x] `normas/CPCs/CPC_29.md` — `7.328` palavras
+- [ ] `normas/CPCs/CPC_30.md` — `10.293` palavras
 - [ ] `normas/CPCs/CPC_31.md` — `10.906` palavras
 - [ ] `normas/CPCs/CPC_32.md` — `30.711` palavras
 - [ ] `normas/CPCs/CPC_33.md` — `20.876` palavras
 - [x] `normas/CPCs/CPC_35.md` — `3.587` palavras
 - [ ] `normas/CPCs/CPC_36.md` — `24.438` palavras
 - [ ] `normas/CPCs/CPC_37.md` — `30.440` palavras
+- [ ] `normas/CPCs/CPC_38.md` — `52.512` palavras
 - [ ] `normas/CPCs/CPC_39.md` — `19.578` palavras
 - [ ] `normas/CPCs/CPC_40.md` — `28.004` palavras
 - [ ] `normas/CPCs/CPC_41.md` — `24.311` palavras
@@ -58,10 +66,16 @@ As contagens abaixo são estimativas obtidas com `wc -w` sobre os arquivos Markd
 ## Normas ICPC
 
 - [x] `normas/ICPCs/ICPC_01.md` — `9.395` palavras
+- [ ] `normas/ICPCs/ICPC_02.md` — `2.397` palavras
+- [ ] `normas/ICPCs/ICPC_03.md` — `6.687` palavras
+- [ ] `normas/ICPCs/ICPC_04.md` — `1.401` palavras
+- [ ] `normas/ICPCs/ICPC_05.md` — `1.489` palavras
+- [ ] `normas/ICPCs/ICPC_06.md` — `4.804` palavras
 - [x] `normas/ICPCs/ICPC_07.md` — `2.231` palavras
 - [x] `normas/ICPCs/ICPC_08.md` — `2.303` palavras
 - [x] `normas/ICPCs/ICPC_09.md` — `15.479` palavras
 - [x] `normas/ICPCs/ICPC_10.md` — `5.445` palavras
+- [ ] `normas/ICPCs/ICPC_11.md` — `2.876` palavras
 - [x] `normas/ICPCs/ICPC_12.md` — `3.143` palavras
 - [x] `normas/ICPCs/ICPC_13.md` — `1.710` palavras
 - [x] `normas/ICPCs/ICPC_14.md` — `3.961` palavras

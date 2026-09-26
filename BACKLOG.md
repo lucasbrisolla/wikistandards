@@ -2,13 +2,10 @@
 
 Backlog do site `Wiki Standards`, com foco na experiência de consulta, na clareza editorial e na curadoria visível do acervo publicado.
 
-Além dos ajustes de navegação e edição, este backlog também registra melhorias de operabilidade do produto: entrada canônica, inventário do repositório, diagnóstico rápido e verificações mínimas de drift.
+Além dos ajustes de navegação e edição, este backlog também registra melhorias de operabilidade do produto, como verificações de links, navegação e drift.
 
-## Base do produto
+## Operação do produto
 
-- [ ] Expandir o `README.md` para uma entrada curta com `O que é`, `Como começar`, `Project Structure`, `O que ele não é` e `Onde está o detalhe`.
-- [ ] Criar um `PRODUCT_INDEX.md` na raiz com o inventário navegável do repositório e links para as superfícies principais.
-- [ ] Criar um `HEALTH_CHECK.md` ou `STATUS.md` com cobertura por família, pilotos editoriais, lacunas e sinais de drift.
 - [ ] Definir verificações automáticas mínimas para links, navegação e páginas-chave.
 - [ ] Documentar o fluxo de atualização do índice de busca e a validação cruzada com `_sidebar.md`.
 - [ ] Estudar referências de UX como `MDN`, `LII Cornell`, `EUR-Lex` e `NIST` para padronizar status, vigência, histórico e topo editorial.
@@ -32,7 +29,6 @@ Além dos ajustes de navegação e edição, este backlog também registra melho
 
 - [ ] Padronizar o topo das normas com um modelo editorial consistente em todo o acervo.
   Referência atual: piloto aplicado no `CPC 51` com código da norma, título legível e linha curta de apoio.
-- [x] Aplicar linhas divisórias discretas abaixo do título principal (`h1`) para reforçar hierarquia visual.
 - [ ] Revisar a barra de busca no tema escuro para garantir aderência completa à paleta da página.
 - [ ] Refinar o comportamento da busca para priorizar melhor código exato, título e equivalências.
 - [ ] Criar um atalho de teclado `"/"` para focar a busca do catálogo e documentar esse fluxo.
@@ -49,7 +45,6 @@ Além dos ajustes de navegação e edição, este backlog também registra melho
 - [ ] Adicionar metadados discretos em páginas-chave, como `Família`, `IFRS correlata` e `Atualizado em`.
 - [ ] Inserir links relacionados ao fim das consultas e páginas de curadoria.
 - [ ] Revisar títulos em caixa alta nas normas mais acessadas e alinhar a hierarquia com o sumário original.
-- [x] Tornar os resultados de busca mais autoexplicativos com tipo do resultado (`Norma`, `Consulta`, `Equivalência`).
 - [ ] Tratar notices, termos de uso e notas finais com uma regra editorial consistente de legibilidade.
 - [ ] Testar um fluxo reutilizável de reconstrução editorial com apoio de `PDF` e `DOCX`.
 - [ ] Avaliar um piloto com `pdf-inspector` para classificar PDFs e gerar Markdown preliminar localmente, mantendo OCR, conferência visual e revisão humana para os casos de baixa confiabilidade.
@@ -66,4 +61,4 @@ Além dos ajustes de navegação e edição, este backlog também registra melho
 
 - O backlog do repositório publicado deve permanecer mais enxuto e voltado ao uso do site.
 - O backlog arquitetural e de expansão do acervo maior pode continuar separado no vault principal.
-- O acompanhamento de revisão norma por norma deve ficar no arquivo [`CONTROLE-EDITORIAL.md`](CONTROLE-EDITORIAL.md).
+- O acompanhamento de formatação arquivo por arquivo fica na [`LISTA-MESTRA-ESCOPO-EDITORIAL.md`](LISTA-MESTRA-ESCOPO-EDITORIAL.md); o [`CONTROLE-EDITORIAL.md`](CONTROLE-EDITORIAL.md) mantém o padrão e o planejamento por família.

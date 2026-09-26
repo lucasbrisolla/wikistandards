@@ -1,56 +1,34 @@
 # AGENTS.md
 
-Instruções canônicas para agentes que trabalhem neste repositório.
+Instruções canônicas para agentes que trabalham neste repositório.
 
-## Escopo
+## Escopo e operação
 
-- Este repositório de trabalho é `/home/lucas/wikistandards`.
-- Não use clones, espelhos ou cópias no Vault como base de trabalho, salvo pedido explícito do usuário.
-- Considere `AGENTS.md` a fonte canônica de instruções do repositório.
+Quando o usuário indicar `wikistandards`, trabalhe diretamente em `/home/lucas/wikistandards`. Não procure clones, espelhos ou cópias no Vault, salvo pedido explícito. Preserve alterações locais e mantenha as mudanças focadas no pedido atual.
 
-## Objetivo do projeto
+## Projeto
 
-- Preservar textos normativos em Markdown para consulta.
-- Organizar navegação auxiliar sem reescrever o conteúdo normativo.
-- Manter coerência entre `normas/`, `catalogo/`, `families/` e artefatos de apoio.
+- `normas/`: fonte normativa em Markdown.
+- `catalogo/` e `families/`: navegação e material auxiliar.
+- `skills/`: fluxos especializados para tarefas editoriais e de documentação.
 
-## Estrutura principal
-
-- `normas/`: textos normativos.
-- `catalogo/`: índices, mapas e equivalências.
-- `families/`: agrupamentos por família normativa.
-- `skills/`: skills locais de apoio ao fluxo editorial e de documentação.
-
-## Regras operacionais
-
-- Trabalhe diretamente neste repositório.
-- Não faça redescoberta do projeto se o usuário já tiver indicado `wikistandards`.
-- Preserve alterações locais do usuário; nunca reverta mudanças não solicitadas.
-- Siga os padrões já existentes do repositório antes de introduzir nova estrutura.
-- Mantenha mudanças focadas no pedido atual.
+Preserve o conteúdo normativo. O material auxiliar pode organizar a consulta, mas não reescreve nem substitui a fonte.
 
 ## Regras editoriais
 
-- Não reescreva texto normativo por estilo.
-- Não resuma nem altere o sentido jurídico ou técnico.
-- Em caso de conflito entre material auxiliar e a norma, priorize a fonte normativa indicada pelo fluxo da tarefa.
-- Ajustes editoriais devem se limitar ao necessário para preservar estrutura, legibilidade e fidelidade.
+- Não altere, resuma ou reescreva o sentido jurídico ou técnico do texto normativo.
+- Limite ajustes editoriais ao necessário para estrutura, legibilidade e fidelidade.
+- Em conflito entre material auxiliar e norma, priorize a fonte normativa indicada pelo fluxo da tarefa.
 
-## Sessões editoriais
+## Revisões editoriais
 
-- Em sessões de revisão editorial, não saia procurando arquivos por conta própria para decidir o que revisar.
-- Abra o arquivo Markdown alvo e os arquivos de apoio somente quando o usuário informar explicitamente os caminhos, salvo instrução contrária.
-- Se o usuário não informar o caminho do arquivo alvo ou dos apoios, peça os caminhos em vez de procurar.
-- Quando a tarefa for editorial, consulte `PROMPT-EDITORIAL-SESSAO.md`.
-- Quando a tarefa pedir revisão editorial de normas, use a skill local `skills/revisao-editorial-normas/SKILL.md`.
+Quando a tarefa for revisão editorial de normas:
 
-## Prioridade entre instruções
+- Trabalhe somente com o arquivo Markdown-alvo e os arquivos de apoio cujos caminhos o usuário informar.
+- Se faltarem os caminhos, peça-os antes de procurar arquivos.
+- Consulte `PROMPT-EDITORIAL-SESSAO.md` para o template da sessão.
+- Use `skills/revisao-editorial-normas/SKILL.md`.
 
-- Instruções diretas do usuário têm prioridade máxima.
-- Depois, siga este `AGENTS.md`.
-- Para tarefas editoriais, aplique o fluxo específico do prompt e da skill correspondente.
+## Prioridade
 
-## Arquivos relacionados
-
-- `PROMPT-EDITORIAL-SESSAO.md`: prompt curto para iniciar sessões editoriais.
-- `skills/revisao-editorial-normas/SKILL.md`: fluxo editorial detalhado para revisão de normas.
+Instruções diretas do usuário têm prioridade; depois, siga este arquivo e as instruções específicas da tarefa.
