@@ -28,6 +28,8 @@ Quando a tarefa for revisão editorial de normas:
 - Se faltarem os caminhos, peça-os antes de procurar arquivos.
 - Consulte `PROMPT-EDITORIAL-SESSAO.md` para o template da sessão.
 - Use `skills/revisao-editorial-normas/SKILL.md`.
+- Para ver o próximo arquivo pendente e o que falta nele: `node scripts/lint-normas.mjs --pending`.
+- Não edite `LISTA-MESTRA-ESCOPO-EDITORIAL.md` à mão; ela é gerada por `node scripts/gerar-lista-mestra.mjs`.
 
 ## Prioridade
 

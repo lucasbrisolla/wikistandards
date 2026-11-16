@@ -1,0 +1,29 @@
+# Arquivos locais de ambiente e credenciais
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+.vercel/
+
+# Chaves privadas e arquivos locais de credenciais
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ecdsa
+id_ed25519
+id_dsa
+credentials.json
+secrets.json
+service-account*.json
+application_default_credentials.json
+.netrc
+.pypirc
+**/.aws/credentials
+
+# Dependências de desenvolvimento (npm install)
+node_modules/

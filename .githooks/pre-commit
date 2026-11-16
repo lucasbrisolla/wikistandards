@@ -1,0 +1,3 @@
+#!/bin/sh
+# Ativar com: git config core.hooksPath .githooks   (requer: npm install)
+npm run -s check

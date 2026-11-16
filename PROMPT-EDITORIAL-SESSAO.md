@@ -2,6 +2,8 @@
 
 Use este prompt curto para iniciar novas sessões de revisão editorial no `wikistandards`.
 
+Para escolher o arquivo da sessão, rode `npm run pendente` (ou `node scripts/lint-normas.mjs --pending`): ele mostra o próximo pendente e as pendências mecânicas.
+
 ```text
 Vamos continuar o trabalho editorial na raiz deste repositório `wikistandards`.
 

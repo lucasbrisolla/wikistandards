@@ -6,10 +6,9 @@ O controle operacional, arquivo por arquivo, fica na [Lista-Mestra do Escopo Edi
 
 ## Legenda
 
-- `Não iniciado`: nenhum arquivo da família está marcado na lista-mestra.
-- `Em andamento`: parte dos arquivos da família está marcada.
-- `Concluído`: todos os arquivos da família estão marcados.
-- `Piloto`: arquivo escolhido como referência de padrão; não substitui o marcador da lista-mestra.
+- `Piloto`: arquivo escolhido como referência de padrão; não substitui o status gerado na lista-mestra.
+
+Quantidades, concluídos e situação por família (`Não iniciado`, `Em andamento`, `Concluído`) ficam no resumo gerado no topo da [Lista-Mestra](LISTA-MESTRA-ESCOPO-EDITORIAL.md#resumo-por-família). Não são repetidos aqui.
 
 ## Padrão editorial de referência
 
@@ -20,15 +19,15 @@ Usar como referência o trabalho aplicado em `CPC 51`:
 - sumários/apêndices reestruturados quando a conversão estiver corrompida
 - legibilidade priorizada sobre fidelidade visual bruta ao PDF
 
-## Resumo por família
+## Prioridade e observações por família
 
-| Família | Qtde. | Prioridade | Situação geral | Observação |
-|---|---:|---|---|---|
-| CPCs | 53 | Alta | Em andamento | `CPC 51` concluído como piloto e referência |
-| ICPCs | 23 | Média | Em andamento | Concluir os arquivos ainda pendentes |
-| NBC TA/CTA | 68 | Média | Não iniciado | Normas longas e úteis para testar TOC |
-| NBC TG/ITG/CTG/OTG | 70 | Alta | Não iniciado | Acervo grande, provável maior esforço editorial |
-| NBC TI | 1 | Baixa | Não iniciado | Caso isolado |
+| Família | Prioridade | Observação |
+|---|---|---|
+| CPCs | Alta | `CPC 51` concluído como piloto e referência |
+| ICPCs | Média | Concluir os arquivos ainda pendentes |
+| NBC TA/CTA | Média | Normas longas e úteis para testar TOC |
+| NBC TG/ITG/CTG/OTG | Alta | Acervo grande, provável maior esforço editorial |
+| NBC TI | Baixa | Caso isolado |
 
 ## Próximas ondas sugeridas
 
@@ -38,8 +37,8 @@ Usar como referência o trabalho aplicado em `CPC 51`:
 
 ## Regras de atualização
 
-- Ao formatar um arquivo, atualizar o checkbox correspondente na lista-mestra.
+- A lista-mestra é gerada (`node scripts/gerar-lista-mestra.mjs`); não editar checkboxes à mão.
+- Um arquivo conta como concluído quando está em `revisados` em `controle/revisoes.json` (conferido contra o PDF) e passa em `node scripts/lint-normas.mjs`.
+- Divergências entre Sumário e heading que vêm da própria fonte vão em `excecoes_sumario` no mesmo arquivo.
 - Ao usar uma norma como referência de padrão, registrá-la como `Piloto` neste arquivo.
-- Manter o resumo por família coerente com a lista-mestra.
-- Sempre registrar observações curtas sobre o tipo de problema encontrado:
-  exemplos: `sumário corrompido`, `listas quebradas`, `tabela ruim`, `headings achatados`
+- Registrar observações curtas sobre o tipo de problema encontrado; exemplos: `sumário corrompido`, `listas quebradas`, `tabela ruim`, `headings achatados`.

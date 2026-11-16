@@ -1,6 +1,6 @@
 ---
 name: revisao-editorial-normas
-description: Revisar editorialmente normas em Markdown no repositório `wikistandards`, com PDF como fonte de verdade e foco em headings, listas, quebras de linha, tachados confirmados visualmente e fidelidade ao texto normativo. Use quando Codex precisar editar arquivos como `normas/CPCs/*.md`, `normas/ICPCs/*.md` ou correlatos, validar leitura no site local, e atualizar a `LISTA-MESTRA-ESCOPO-EDITORIAL.md` ao concluir um arquivo.
+description: Revisar editorialmente normas em Markdown no repositório `wikistandards`, com PDF como fonte de verdade e foco em headings, listas, quebras de linha, tachados confirmados visualmente e fidelidade ao texto normativo. Use quando Codex precisar editar arquivos como `normas/CPCs/*.md`, `normas/ICPCs/*.md` ou correlatos, validar leitura no site local, e registrar o arquivo em `controle/revisoes.json` ao concluir (a lista-mestra é gerada por script).
 ---
 
 # Revisao Editorial Normas
@@ -18,7 +18,9 @@ Use esta skill para trabalho editorial recorrente na raiz deste repositório.
 7. Comparar com o PDF original como fonte principal de verdade.
 8. Usar DOCX apenas como apoio para recuperar estrutura, listas ou trechos corrompidos.
 9. Corrigir o arquivo sem alterar o sentido normativo.
-10. Ao concluir o arquivo, marcar automaticamente o item correspondente em `LISTA-MESTRA-ESCOPO-EDITORIAL.md`.
+10. Rodar `node scripts/lint-normas.mjs <arquivo>` e corrigir até não restar erro. O linter é a fonte das regras mecânicas (cabeçalho, boilerplate, alíneas, saltos de heading, sumário × headings, `<del>` não confirmado); não as reaplique de memória.
+11. Só então registrar o arquivo: adicionar o caminho em `revisados` de `controle/revisoes.json` e, se houver `<del>` confirmado no PDF, a contagem em `tachados`.
+12. Rodar `node scripts/gerar-lista-mestra.mjs`. Nunca editar `LISTA-MESTRA-ESCOPO-EDITORIAL.md` à mão.
 
 ## Regras editoriais
 
@@ -69,14 +71,15 @@ Use esta skill para trabalho editorial recorrente na raiz deste repositório.
 
 ## Arquivos de controle
 
-- Atualizar automaticamente `LISTA-MESTRA-ESCOPO-EDITORIAL.md` quando um arquivo for concluído.
+- `LISTA-MESTRA-ESCOPO-EDITORIAL.md` é gerada: `[x]` = consta em `revisados` **e** passa no lint.
+- `controle/revisoes.json` é o único arquivo de estado editado à mão: `revisados` (conferidos contra o PDF) e `tachados` (nº de `<del>` confirmados visualmente por arquivo).
 - Não atualizar `CONTROLE-EDITORIAL.md` nem `BACKLOG.md`, salvo pedido explícito.
 
 ## Checklist de saída
 
 - Confirmar que o arquivo revisado está no repositório correto.
 - Confirmar que nenhum clone paralelo ou cópia do Vault foi usado por engano.
-- Confirmar que headings e sumário ficaram coerentes.
-- Confirmar que tachados só foram marcados com validação visual.
-- Confirmar se o item da lista mestra foi marcado.
+- Confirmar que `node scripts/lint-normas.mjs <arquivo>` passa sem erros.
+- Confirmar que tachados só foram marcados com validação visual e que a contagem está em `controle/revisoes.json`.
+- Confirmar que a lista-mestra foi regenerada e o arquivo aparece como `[x]`.
 - Resumir exatamente o que foi ajustado.

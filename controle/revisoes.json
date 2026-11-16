@@ -1,0 +1,73 @@
+{
+  "_leia": "revisados: arquivos conferidos contra o PDF (a skill adiciona aqui ao concluir). tachados: nº de <del> confirmados visualmente no PDF por arquivo. excecoes_sumario: entradas do Sumário cuja redação difere do heading do corpo na própria fonte (divergência da norma, não erro de formatação).",
+  "revisados": [
+    "normas/CPCs/CPC_02.md",
+    "normas/CPCs/CPC_03.md",
+    "normas/CPCs/CPC_04.md",
+    "normas/CPCs/CPC_05.md",
+    "normas/CPCs/CPC_06.md",
+    "normas/CPCs/CPC_07.md",
+    "normas/CPCs/CPC_16.md",
+    "normas/CPCs/CPC_18.md",
+    "normas/CPCs/CPC_20.md",
+    "normas/CPCs/CPC_22.md",
+    "normas/CPCs/CPC_24.md",
+    "normas/CPCs/CPC_27.md",
+    "normas/CPCs/CPC_29.md",
+    "normas/CPCs/CPC_35.md",
+    "normas/CPCs/CPC_42.md",
+    "normas/CPCs/CPC_43.md",
+    "normas/CPCs/CPC_44.md",
+    "normas/CPCs/CPC_45.md",
+    "normas/CPCs/CPC_49.md",
+    "normas/CPCs/CPC_51.md",
+    "normas/CPCs/CPC_LIQUIDAÇAO.md",
+    "normas/ICPCs/ICPC_01.md",
+    "normas/ICPCs/ICPC_07.md",
+    "normas/ICPCs/ICPC_08.md",
+    "normas/ICPCs/ICPC_09.md",
+    "normas/ICPCs/ICPC_10.md",
+    "normas/ICPCs/ICPC_12.md",
+    "normas/ICPCs/ICPC_13.md",
+    "normas/ICPCs/ICPC_14.md",
+    "normas/ICPCs/ICPC_15.md",
+    "normas/ICPCs/ICPC_16.md",
+    "normas/ICPCs/ICPC_17.md",
+    "normas/ICPCs/ICPC_18.md",
+    "normas/ICPCs/ICPC_19.md",
+    "normas/ICPCs/ICPC_20.md",
+    "normas/ICPCs/ICPC_21.md",
+    "normas/ICPCs/ICPC_22.md",
+    "normas/ICPCs/ICPC_23.md"
+  ],
+  "tachados": {
+    "normas/CPCs/CPC_02.md": 8,
+    "normas/CPCs/CPC_03.md": 10,
+    "normas/CPCs/CPC_04.md": 33,
+    "normas/CPCs/CPC_05.md": 12,
+    "normas/CPCs/CPC_07.md": 1,
+    "normas/CPCs/CPC_16.md": 12,
+    "normas/CPCs/CPC_20.md": 7,
+    "normas/CPCs/CPC_22.md": 4,
+    "normas/CPCs/CPC_24.md": 3,
+    "normas/CPCs/CPC_27.md": 25,
+    "normas/CPCs/CPC_35.md": 36,
+    "normas/CPCs/CPC_49.md": 1,
+    "normas/ICPCs/ICPC_01.md": 13,
+    "normas/ICPCs/ICPC_07.md": 2,
+    "normas/ICPCs/ICPC_12.md": 1,
+    "normas/ICPCs/ICPC_13.md": 2,
+    "normas/ICPCs/ICPC_14.md": 1,
+    "normas/ICPCs/ICPC_16.md": 7,
+    "normas/ICPCs/ICPC_17.md": 1,
+    "normas/ICPCs/ICPC_21.md": 1
+  },
+  "excecoes_sumario": {
+    "normas/CPCs/CPC_16.md": [
+      "RECONHECIMENTO NO RESULTADO"
+    ],
+    "normas/CPCs/CPC_51.md": [
+      "Frequência de relatórios"
+    ]
+  }
+}
