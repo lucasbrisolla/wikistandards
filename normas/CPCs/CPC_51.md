@@ -183,7 +183,7 @@
 
 32. A entidade deve apresentar um período de reporte corrente e um período anterior em cada uma das suas demonstrações contábeis primárias e nas notas explicativas. Os itens B14 e B15 estabelecem requisitos relativos a informações comparativas adicionais.
 
-#### Mudança na política contábil, reapresentação retrospectiva ou reclassificação
+### Mudança na política contábil, reapresentação retrospectiva ou reclassificação
 
 33. Se a entidade alterar a apresentação, divulgação ou classificação de itens nas suas demonstrações contábeis, ela deve reclassificar valores comparativos, a menos que a reclassificação seja impraticável. Quando a entidade reclassificar valores comparativos, ela deve divulgar (inclusive no início do período anterior):
 
