@@ -75,6 +75,11 @@
       line-height: 1.65;
     }
 
+    /* códigos como "CPC 08" nas tabelas do catálogo não quebram em duas linhas */
+    .markdown-section td:first-child > a:only-child {
+      white-space: nowrap;
+    }
+
     .markdown-section table {
       font-size: 15px;
       line-height: 1.5;
@@ -164,7 +169,8 @@
     }
 
     .sidebar-nav {
-      padding: 0 18px 28px;
+      /* folga inferior: o botão fixo do menu (.sidebar-toggle) não cobre os últimos links */
+      padding: 0 18px 84px;
     }
 
     .sidebar-quick-group {
@@ -399,8 +405,9 @@
       word-break: break-word;
     }
 
+    /* absolute: rolam com a página e não cobrem o texto */
     .appearance-switcher {
-      position: fixed;
+      position: absolute;
       top: 12px;
       left: 316px;
       z-index: 1000;
@@ -450,7 +457,7 @@
     }
 
     .revoked-switcher {
-      position: fixed;
+      position: absolute;
       top: 12px;
       left: 366px;
       z-index: 1000;
@@ -635,6 +642,16 @@
       font-size: 16px;
       font-weight: 700;
       line-height: 1.2;
+    }
+
+    .catalog-search-help kbd {
+      padding: 1px 6px;
+      border: 1px solid var(--appearance-border);
+      border-radius: 5px;
+      background: var(--appearance-hover);
+      color: var(--appearance-ink);
+      font-family: inherit;
+      font-size: 0.9em;
     }
 
     .catalog-search-help {
@@ -858,6 +875,11 @@
         min-width: 0;
       }
 
+      /* itens sem subseções (sem setinha) alinham o texto com os que têm: 16px do botão + 6px de gap */
+      .page-toc-group:not(:has(.page-toc-toggle)) .page-toc-group-label {
+        margin-left: 22px;
+      }
+
       .page-toc-link {
         display: block;
         padding: 5px 0 5px 8px;
@@ -892,7 +914,8 @@
       }
 
       .page-toc-item[data-level="3"] .page-toc-link {
-        padding-left: 2.1rem;
+        /* 22px = coluna da setinha dos itens pai; filho fica mais recuado que o pai */
+        padding-left: calc(2.1rem + 22px);
         font-size: 12px;
       }
 
@@ -908,12 +931,21 @@
     }
 
     @media (max-width: 768px) {
+      /* abaixo da barra de busca (47px) e rolando junto com a página, sem cobrir o conteúdo */
       .appearance-switcher {
+        position: absolute;
+        top: 59px;
         left: 16px;
       }
 
       .revoked-switcher {
+        position: absolute;
+        top: 59px;
         left: 68px;
+      }
+
+      .markdown-section {
+        padding-top: 112px;
       }
 
       .sidebar {
@@ -1335,7 +1367,7 @@
         <div class="catalog-search-header">
           <div class="catalog-search-header-text">
             <p class="catalog-search-titleline" id="catalog-search-title">Buscar no catálogo</p>
-            <p class="catalog-search-help">Use `/` para abrir, `Esc` para fechar e `Enter` para navegar.</p>
+            <p class="catalog-search-help">Use <kbd>/</kbd> para abrir, <kbd>Esc</kbd> para fechar e <kbd>Enter</kbd> para navegar.</p>
           </div>
           <button class="catalog-search-close" id="catalog-search-close" type="button" aria-label="Fechar busca">Esc</button>
         </div>
