@@ -13,10 +13,14 @@
   --base-font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --mono-font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
   --page-shell-padding: 28px;
-  --page-content-max: 50rem;
+  --page-content-max: 56rem;
+  --page-prose-max: 39rem;
   --page-content-padding-x: 1.5rem;
   --page-toc-width: 13.5rem;
   --page-toc-gap: 32px;
+
+  /* barras de rolagem e controles nativos acompanham o tema */
+  color-scheme: light;
 
   /* cor-tema do Docsify (links, item ativo da sidebar, barra de carregamento) */
   --theme-color: #17724c;
@@ -84,6 +88,7 @@
 }
 
 body[data-theme-mode="dark"] {
+  color-scheme: dark;
   --theme-color: #ff9a85;
 
   --surface-content: #151b18;
@@ -154,7 +159,6 @@ textarea,
 body {
   background: var(--surface-content);
 }
-
 code,
 pre,
 kbd {
@@ -163,6 +167,14 @@ kbd {
 
 .content {
   background: var(--surface-content);
+}
+
+/* áreas com rolagem própria: barra fina, na cor das linhas de controle */
+.page-toc-content,
+.sidebar-quick-list,
+.catalog-search-results {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-input) transparent;
 }
 
 /* foco visível e consistente em todo o site; dentro de contêineres com overflow o anel vai para dentro */
@@ -226,7 +238,7 @@ input:focus-visible,
   padding-left: var(--page-content-padding-x);
   padding-right: var(--page-content-padding-x);
   color: var(--md-text);
-  font-size: 1.03rem;
+  font-size: 1.0625rem;
   line-height: 1.65;
 }
 
@@ -236,6 +248,59 @@ input:focus-visible,
 .markdown-section h4,
 .markdown-section strong {
   color: var(--md-heading);
+}
+
+/* Coluna de leitura: o texto corrido fica numa coluna estreita (cerca de 80 caracteres por linha) e
+   centralizada; tabelas e blocos de código usam a largura toda do contêiner, que é maior. */
+.markdown-section > p,
+.markdown-section > ul,
+.markdown-section > ol,
+.markdown-section > blockquote,
+.markdown-section > h1,
+.markdown-section > h2,
+.markdown-section > h3,
+.markdown-section > h4,
+.markdown-section > h5,
+.markdown-section > h6,
+.markdown-section > hr,
+.markdown-section > .standard-header {
+  max-width: var(--page-prose-max);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* o Docsify fixa a entrelinha em rem; sem unidade ela acompanha o tamanho da fonte */
+.markdown-section p,
+.markdown-section ul,
+.markdown-section ol {
+  line-height: 1.6;
+}
+
+/* Ritmo dos títulos: mais espaço antes do que depois, para o título ficar junto do texto que ele introduz */
+.markdown-section h2 {
+  margin-bottom: 0.9rem;
+}
+
+.markdown-section h3 {
+  margin: 2.2rem auto 0.7rem;
+}
+
+.markdown-section h4 {
+  margin: 1.8rem auto 0.55rem;
+}
+
+.markdown-section h5,
+.markdown-section h6 {
+  margin: 1.5rem auto 0.45rem;
+}
+
+/* Itens numerados das normas são parágrafos inteiros: precisam respirar. Alíneas curtas ficam mais juntas. */
+.markdown-section ol > li + li {
+  margin-top: 0.65em;
+}
+
+.markdown-section ul > li + li {
+  margin-top: 0.25em;
 }
 
 .markdown-section p,
@@ -1259,15 +1324,25 @@ body .sidebar-toggle:hover {
     top: 104px;
     right: var(--page-shell-padding);
     z-index: 20;
-    display: block;
+    /* o título e o interruptor de revogados ficam fixos; só a lista (.page-toc-content) rola */
+    display: flex;
+    flex-direction: column;
     width: var(--page-toc-width);
     /* termina acima do botão de voltar ao topo */
     max-height: calc(100vh - 176px);
-    overflow: auto;
+    overflow: hidden;
     box-sizing: border-box;
-    padding: 14px 22px 14px 0;
+    padding: 14px 12px 14px 0;
     background: var(--surface-toc);
     border-left: 1px solid var(--line);
+  }
+
+  .page-toc-content {
+    flex: 1 1 auto;
+    min-height: 0;
+    padding-right: 10px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
     scrollbar-gutter: stable;
   }
 
@@ -1295,6 +1370,8 @@ body .sidebar-toggle:hover {
   }
 
   .page-toc-item {
+    /* impede que a margem dos links colapse entre itens vizinhos */
+    display: flow-root;
     margin: 0;
   }
 
@@ -1348,8 +1425,16 @@ body .sidebar-toggle:hover {
   }
 
   .page-toc-link {
-    display: block;
-    padding: 5px 0 5px 8px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    /* espaço vertical em margem, não em padding: o padding fica dentro do recorte e deixaria
+       aparecer um pedaço da terceira linha sob as reticências */
+    margin: 5px 0;
+    padding: 0 0 0 8px;
     color: var(--ink-muted);
     text-decoration: none;
     line-height: 1.4;
@@ -1511,6 +1596,42 @@ body .sidebar-toggle:hover {
   .back-to-top {
     right: 16px;
     bottom: 16px;
+  }
+}
+
+/* barra lateral recolhida no desktop: a busca vira um botão redondo e o de aparência fica ao lado.
+   (no celular o Docsify usa body.close para "menu aberto", por isso o limite de largura) */
+@media (min-width: 769px) {
+  body.close .catalog-search-launcher {
+    top: 12px;
+    left: 16px;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid var(--line-control);
+    border-radius: 999px;
+    box-shadow: 0 8px 24px var(--shadow-float);
+  }
+
+  body.close .catalog-search-launcher-label,
+  body.close .catalog-search-launcher .catalog-search-shortcut {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  body.close .catalog-search-launcher-icon {
+    width: 20px;
+    height: 20px;
+    color: var(--ink);
+  }
+
+  body.close .appearance-switcher {
+    left: 68px;
   }
 }
 

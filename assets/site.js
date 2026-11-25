@@ -26,6 +26,8 @@ window.$docsify = {
   name: 'Wiki Standards',
   logo: 'assets/wiki-standards-horizontal.svg',
   auto2top: true,
+  // folga no topo ao rolar até uma âncora (item do sumário, link compartilhado): o título não cola na borda
+  topMargin: 96,
   homepage: 'home.md',
   loadSidebar: true,
   // sem isto o Docsify procura _sidebar.md em cada subpasta e recebe 404 antes de cair na raiz
@@ -78,6 +80,8 @@ function applyTheme(choice) {
     themeLink.setAttribute('href', themeUrls[resolvedTheme]);
   }
   document.body.dataset.themeMode = resolvedTheme;
+  // a barra de rolagem da própria página também segue o tema
+  document.documentElement.style.colorScheme = resolvedTheme;
   document.querySelectorAll('.sidebar h1 img, .home-logo').forEach((logo) => {
     if (logo.getAttribute('src') !== logoUrls[resolvedTheme]) {
       logo.setAttribute('src', logoUrls[resolvedTheme]);
@@ -314,6 +318,27 @@ function updatePageTocActive() {
   });
 
   syncTocGroupExpansion(activeId);
+  keepActiveTocLinkInView(links.find((link) => link.dataset.targetId === activeId));
+}
+
+// o sumário tem rolagem própria: mantém o item ativo à vista, sem rolar a página
+let lastRevealedTocId = null;
+
+function keepActiveTocLinkInView(link) {
+  const box = document.getElementById('page-toc-content');
+  if (!link || !box || box.clientHeight === 0 || link.dataset.targetId === lastRevealedTocId) {
+    return;
+  }
+  lastRevealedTocId = link.dataset.targetId;
+
+  const margem = 12;
+  const area = box.getBoundingClientRect();
+  const item = link.getBoundingClientRect();
+  if (item.top < area.top + margem) {
+    box.scrollTop -= area.top + margem - item.top;
+  } else if (item.bottom > area.bottom - margem) {
+    box.scrollTop += item.bottom - (area.bottom - margem);
+  }
 }
 
 function scheduleScrollUpdate() {
@@ -401,6 +426,7 @@ function renderPageToc() {
     link.href = `#/${routePath}?id=${group.heading.id}`;
     link.dataset.targetId = group.heading.id;
     link.textContent = group.heading.textContent.trim();
+    link.title = link.textContent;
     labelWrap.appendChild(link);
     row.appendChild(labelWrap);
     item.appendChild(row);
@@ -420,6 +446,7 @@ function renderPageToc() {
         childLink.href = `#/${routePath}?id=${heading.id}`;
         childLink.dataset.targetId = heading.id;
         childLink.textContent = heading.textContent.trim();
+        childLink.title = childLink.textContent;
 
         childItem.appendChild(childLink);
         childList.appendChild(childItem);
@@ -433,6 +460,7 @@ function renderPageToc() {
 
   content.innerHTML = '';
   content.appendChild(list);
+  lastRevealedTocId = null;
   host.hidden = false;
   document.body.classList.add('has-page-toc');
   updatePageTocActive();
