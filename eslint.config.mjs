@@ -11,6 +11,11 @@ export default [
     plugins: { html },
     languageOptions: { sourceType: 'script', globals: { ...globals.browser, Docsify: 'readonly' } },
   },
+  // Script do site (navegador; Docsify expõe window.$docsify)
+  {
+    files: ['assets/**/*.js'],
+    languageOptions: { sourceType: 'script', globals: { ...globals.browser, Docsify: 'readonly' } },
+  },
   // Scripts de manutenção (Node, ESM)
   {
     files: ['scripts/**/*.mjs', 'eslint.config.mjs'],
