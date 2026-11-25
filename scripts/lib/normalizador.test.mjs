@@ -77,6 +77,72 @@ test('a trava de segurança recusa gravar se alguma palavra mudou', () => {
   assert.doesNotThrow(() => confirmarSemMudarPalavras('a  entidade   deve', 'a entidade deve'));
 });
 
+// ---------- remoção de marcadores de imagem (ticket 06) ----------
+
+const COM_MARCADORES = ['Texto da página um.', '', '<!-- image -->', '', 'Texto da página dois.', '', '<!-- image -->', '', 'Texto da página três.'].join('\n');
+
+test('remove só os marcadores indicados, junto com a linha em branco que os segue', () => {
+  const r = normalizar(COM_MARCADORES, { removerLinhas: new Set([3]) });
+  assert.equal(r.texto, ['Texto da página um.', '', 'Texto da página dois.', '', '<!-- image -->', '', 'Texto da página três.'].join('\n'));
+  assert.deepEqual(r.alteracoes, [{ linha: 3, antes: '<!-- image -->', depois: null, tipo: 'remocao' }]);
+});
+
+test('sem a opção, os marcadores ficam onde estão', () => {
+  assert.equal(normalizar(COM_MARCADORES).texto, COM_MARCADORES);
+});
+
+test('remover todos os marcadores não deixa linhas em branco duplas', () => {
+  const r = normalizar(COM_MARCADORES, { removerLinhas: new Set([3, 7]) });
+  assert.equal(r.texto, 'Texto da página um.\n\nTexto da página dois.\n\nTexto da página três.');
+});
+
+test('marcadores consecutivos (logo + figura) saem juntos sem sobrar espaço', () => {
+  const texto = 'Antes.\n\n<!-- image -->\n\n<!-- image -->\n\nDepois.';
+  assert.equal(normalizar(texto, { removerLinhas: new Set([3, 5]) }).texto, 'Antes.\n\nDepois.');
+  assert.equal(normalizar(texto, { removerLinhas: new Set([3]) }).texto, 'Antes.\n\n<!-- image -->\n\nDepois.');
+});
+
+test('marcador logo no início do arquivo sai sem deixar linha em branco na frente', () => {
+  assert.equal(normalizar('<!-- image -->\n\n# Título\n\nTexto.', { removerLinhas: new Set([1]) }).texto, '# Título\n\nTexto.');
+});
+
+test('marcador colado ao texto (sem linhas em branco) sai sem mexer nas vizinhas', () => {
+  assert.equal(normalizar('Antes.\n<!-- image -->\nDepois.', { removerLinhas: new Set([2]) }).texto, 'Antes.\nDepois.');
+});
+
+test('recusa remover uma linha que não é marcador de imagem, e não grava nada', () => {
+  assert.throws(() => normalizar('Texto normativo.\n\n<!-- image -->', { removerLinhas: new Set([1]) }), /não é um marcador de imagem/);
+});
+
+test('a remoção de marcadores e a normalização de espaços acontecem juntas, e nenhuma palavra muda', () => {
+  const texto = 'Uma  frase   com ruído.\n\n<!-- image -->\n\nOutra  frase.';
+  const r = normalizar(texto, { removerLinhas: new Set([3]) });
+  assert.equal(r.texto, 'Uma frase com ruído.\n\nOutra frase.');
+  assert.equal(compararPalavras(texto, r.texto).iguais, true);
+  assert.deepEqual(
+    r.alteracoes.map((a) => [a.linha, a.tipo ?? 'espacos']),
+    [
+      [1, 'espacos'],
+      [3, 'remocao'],
+      [5, 'espacos'],
+    ],
+  );
+});
+
+test('corpus: remover TODOS os marcadores de imagem do acervo não muda nenhuma palavra', () => {
+  for (const arquivo of listarMarkdown(join(RAIZ, 'normas'))) {
+    const original = readFileSync(arquivo, 'utf8');
+    const linhas = original.split('\n');
+    const marcadores = new Set(linhas.flatMap((l, i) => (l.trim() === '<!-- image -->' ? [i + 1] : [])));
+    if (!marcadores.size) continue;
+
+    const { texto } = normalizar(original, { removerLinhas: marcadores });
+    assert.ok(!texto.includes('<!-- image -->'), `${arquivo}: sobrou marcador`);
+    assert.ok(compararPalavras(original, texto).iguais, `${arquivo}: mudou palavras`);
+    assert.ok(!/\n{4,}/.test(texto) || /\n{4,}/.test(original), `${arquivo}: a remoção criou linhas em branco demais`);
+  }
+});
+
 // ---------- o acervo inteiro ----------
 
 test('corpus: em TODAS as normas, a sequência de palavras fica idêntica, o número de linhas também, e é idempotente', () => {

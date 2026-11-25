@@ -178,6 +178,12 @@ test('aleatório: aplicar as diferenças a "antes" reconstrói "depois" e a simi
     refeito.push(...A.slice(cursor));
     assert.deepEqual(refeito, B, `rodada ${rodada}: A=${A.join(' ')} B=${B.join(' ')}`);
 
+    // as duas posições apontam para o trecho certo, cada uma no seu texto
+    for (const d of r.diferencas) {
+      assert.deepEqual(A.slice(d.posicaoAntes, d.posicaoAntes + d.antes.length), d.antes, `rodada ${rodada}: posicaoAntes errada`);
+      assert.deepEqual(B.slice(d.posicaoDepois, d.posicaoDepois + d.depois.length), d.depois, `rodada ${rodada}: posicaoDepois errada`);
+    }
+
     const esperada = A.length + B.length ? (2 * lcs(A, B)) / (A.length + B.length) : 1;
     assert.ok(Math.abs(r.similaridade - esperada) < 1e-9, `rodada ${rodada}: similaridade ${r.similaridade} contra ${esperada}`);
     assert.equal(r.iguais, A.join(' ') === B.join(' '));

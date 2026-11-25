@@ -28,28 +28,55 @@ function colapsarLinha(linha) {
   return indentacao + limpo + final;
 }
 
+const MARCADOR_DE_IMAGEM = '<!-- image -->';
+
 /**
  * @param {string} texto Markdown de uma norma
- * @returns {{ texto: string, alteracoes: Array<{ linha: number, antes: string, depois: string }> }}
+ * @param {{ removerLinhas?: Set<number> }} [opcoes]
+ *   removerLinhas: números de linha (a partir de 1, do texto original) de marcadores de imagem a
+ *   remover. Quem decide quais são logo e quais são figura é quem tem o PDF (ver as ferramentas
+ *   locais); o normalizador só executa, e recusa remover qualquer linha que não seja um marcador.
+ * @returns {{ texto: string, alteracoes: Array<{ linha: number, antes: string, depois: string | null, tipo?: 'remocao' }> }}
+ *   Os números de linha das alterações são sempre os do texto original.
  */
-export function normalizar(texto) {
+export function normalizar(texto, { removerLinhas = new Set() } = {}) {
   const alteracoes = [];
+  const original = texto.split('\n');
+  const saida = [];
   let emCodigo = false;
 
-  const linhas = texto.split('\n').map((linha, indice) => {
+  for (let i = 0; i < original.length; i += 1) {
+    const linha = original[i];
+    const numero = i + 1;
     const aparada = linha.trim();
+
+    if (removerLinhas.has(numero)) {
+      if (aparada !== MARCADOR_DE_IMAGEM) {
+        throw new Error(`A linha ${numero} não é um marcador de imagem ("${aparada.slice(0, 40)}"); recusei removê-la.`);
+      }
+      alteracoes.push({ linha: numero, antes: linha, depois: null, tipo: 'remocao' });
+      // some também a linha em branco que segue o marcador, para não sobrar um buraco duplo
+      const anteriorEmBranco = saida.length === 0 || saida[saida.length - 1].trim() === '';
+      if (anteriorEmBranco && original[i + 1] !== undefined && original[i + 1].trim() === '') i += 1;
+      continue;
+    }
+
     if (aparada.startsWith('```') || aparada.startsWith('~~~')) {
       emCodigo = !emCodigo;
-      return linha;
+      saida.push(linha);
+      continue;
     }
-    if (emCodigo || aparada.startsWith('|')) return linha;
+    if (emCodigo || aparada.startsWith('|')) {
+      saida.push(linha);
+      continue;
+    }
 
     const depois = colapsarLinha(linha);
-    if (depois !== linha) alteracoes.push({ linha: indice + 1, antes: linha, depois });
-    return depois;
-  });
+    if (depois !== linha) alteracoes.push({ linha: numero, antes: linha, depois });
+    saida.push(depois);
+  }
 
-  return { texto: linhas.join('\n'), alteracoes };
+  return { texto: saida.join('\n'), alteracoes };
 }
 
 /**
