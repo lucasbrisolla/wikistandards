@@ -11,7 +11,8 @@
     "lint:html": "html-validate index.html",
     "lint:js": "eslint .",
     "test": "node --test \"scripts/**/*.test.mjs\"",
-    "normalizar": "node scripts/normalizar.mjs"
+    "normalizar": "node scripts/normalizar.mjs",
+    "guardar": "node scripts/guardar-palavras.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
