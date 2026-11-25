@@ -39,7 +39,6 @@ const themeToggle = document.getElementById('appearance-toggle');
 const themeMenu = document.getElementById('appearance-menu');
 const themeOptions = [...document.querySelectorAll('[data-theme-choice]')];
 const revokedToggle = document.getElementById('revoked-toggle');
-const revokedToggleLabel = document.getElementById('revoked-toggle-label');
 const revokedToggleCount = document.getElementById('revoked-toggle-count');
 const revokedSwitcher = document.getElementById('revoked-switcher');
 const wideLayout = window.matchMedia('(min-width: 1280px)');
@@ -70,6 +69,8 @@ function activeTheme(choice) {
   return choice === 'auto' ? (systemTheme.matches ? 'dark' : 'light') : choice;
 }
 
+const themeLabels = { auto: 'Automático', light: 'Claro', dark: 'Escuro' };
+
 function applyTheme(choice) {
   const resolvedTheme = activeTheme(choice);
   // só escreve quando muda: reatribuir o mesmo href faz o navegador recarregar a folha de estilo
@@ -85,6 +86,11 @@ function applyTheme(choice) {
   themeOptions.forEach((option) => {
     option.setAttribute('aria-checked', String(option.dataset.themeChoice === choice));
   });
+  const name = `Aparência: ${themeLabels[choice]}`;
+  if (themeToggle.getAttribute('aria-label') !== name) {
+    themeToggle.setAttribute('aria-label', name);
+    themeToggle.setAttribute('title', name);
+  }
 }
 
 function closeThemeMenu({ restoreFocus = false } = {}) {
@@ -103,11 +109,11 @@ function openThemeMenu() {
   (checked || themeOptions[0]).focus();
 }
 
-// o rótulo descreve a ação que o botão fará; por isso o botão não usa aria-pressed
+// interruptor: aria-checked = "ocultar trechos revogados" ligado; o rótulo não muda
 function applyRevokedPreference(hidden) {
   document.body.dataset.hideRevoked = hidden ? 'true' : 'false';
-  if (revokedToggleLabel) {
-    revokedToggleLabel.textContent = hidden ? 'Mostrar revogado' : 'Recolher revogado';
+  if (revokedToggle) {
+    revokedToggle.setAttribute('aria-checked', String(hidden));
   }
   if (revokedToggleCount) {
     revokedToggleCount.textContent = revokedCount ? `(${revokedCount})` : '';
@@ -185,6 +191,22 @@ function setupMainLandmark() {
     main.id = 'main-content';
     main.tabIndex = -1;
   }
+}
+
+// o botão do menu lateral é criado pelo Docsify; aqui ganha nome e estado (aberto/fechado)
+// no celular o menu está aberto quando body tem "close"; no desktop, quando não tem
+const mobileLayout = window.matchMedia('(max-width: 768px)');
+
+function syncSidebarToggle() {
+  const toggle = document.querySelector('.sidebar-toggle');
+  if (!toggle) {
+    return;
+  }
+  const closed = document.body.classList.contains('close');
+  const open = mobileLayout.matches ? closed : !closed;
+  toggle.setAttribute('aria-label', 'Menu lateral');
+  toggle.setAttribute('title', open ? 'Fechar menu lateral' : 'Abrir menu lateral');
+  toggle.setAttribute('aria-expanded', String(open));
 }
 
 /* ---------- progresso de leitura e voltar ao topo ---------- */
@@ -1275,6 +1297,8 @@ if (backToTop) {
 }
 
 wideLayout.addEventListener('change', placeRevokedSwitcher);
+mobileLayout.addEventListener('change', syncSidebarToggle);
+new MutationObserver(syncSidebarToggle).observe(document.body, { attributes: true, attributeFilter: ['class'] });
 
 window.addEventListener('scroll', scheduleScrollUpdate, { passive: true });
 window.addEventListener('resize', scheduleScrollUpdate);
@@ -1283,6 +1307,7 @@ window.$docsify.plugins = (window.$docsify.plugins || []).concat((hook) => {
   hook.doneEach(() => {
     window.requestAnimationFrame(() => {
       setupMainLandmark();
+      syncSidebarToggle();
       fixSidebarActive();
       setupCpcQuickJump().catch((error) => {
         console.warn('Não foi possível montar o atalho de normas CPC.', error);
