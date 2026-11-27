@@ -11,7 +11,10 @@
     "lint:html": "html-validate index.html",
     "lint:js": "eslint .",
     "lint:site": "node scripts/lint-site.mjs",
-    "check": "npm run -s lint:html && npm run -s lint:js && npm run -s lint:site && npm run -s contraste && node scripts/lint-normas.mjs && node scripts/gerar-lista-mestra.mjs --check"
+    "test": "node --test \"scripts/**/*.test.mjs\"",
+    "normalizar": "node scripts/normalizar.mjs",
+    "guardar": "node scripts/guardar-palavras.mjs",
+    "check": "npm run -s lint:html && npm run -s lint:js && npm run -s lint:site && npm run -s contraste && npm run -s test && node scripts/lint-normas.mjs && node scripts/gerar-lista-mestra.mjs --check"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
