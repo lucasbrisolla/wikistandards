@@ -29,9 +29,51 @@ export function listarNormas() {
 }
 
 export function lerEstado() {
-  if (!existsSync(ESTADO_PATH)) return { revisados: [], tachados: {}, excecoes_sumario: {} };
-  const e = JSON.parse(readFileSync(ESTADO_PATH, 'utf8'));
-  return { revisados: e.revisados ?? [], tachados: e.tachados ?? {}, excecoes_sumario: e.excecoes_sumario ?? {} };
+  const e = existsSync(ESTADO_PATH) ? JSON.parse(readFileSync(ESTADO_PATH, 'utf8')) : {};
+  return {
+    revisados: e.revisados ?? [],
+    tachados: e.tachados ?? {},
+    excecoes_sumario: e.excecoes_sumario ?? {},
+    proveniencia: e.proveniencia ?? {},
+    divergencias_aceitas: e.divergencias_aceitas ?? {},
+  };
+}
+
+// ---------- proveniência do PDF ----------
+// Cada norma revisada registra contra qual PDF foi conferida. Quem grava é o verificador de
+// fidelidade (fora do repositório, porque precisa do PDF); aqui só se confere a forma do registro.
+//   { arquivo, sha256, conferido_em: "AAAA-MM-DD", revisao, sem_explicacao: n }   ou   "sem fonte"
+
+export const SEM_FONTE = 'sem fonte';
+
+/** Problemas de forma de um registro de proveniência (lista vazia = válido). */
+export function validarProveniencia(registro) {
+  if (registro === SEM_FONTE) return [];
+  if (!registro || typeof registro !== 'object' || Array.isArray(registro)) return [`esperado um objeto ou "${SEM_FONTE}"`];
+  const p = [];
+  if (typeof registro.arquivo !== 'string' || !registro.arquivo.endsWith('.pdf')) p.push('arquivo: caminho do PDF');
+  if (!/^[0-9a-f]{64}$/.test(registro.sha256 ?? '')) p.push('sha256: 64 dígitos hexadecimais');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(registro.conferido_em ?? '')) p.push('conferido_em: data AAAA-MM-DD');
+  if (typeof registro.revisao !== 'string' || !registro.revisao.trim()) p.push('revisao: rótulo da revisão da norma');
+  if (!Number.isInteger(registro.sem_explicacao) || registro.sem_explicacao < 0) p.push('sem_explicacao: inteiro ≥ 0');
+  return p;
+}
+
+/** Problemas de forma das divergências aceitas de uma norma: cada uma precisa de trecho e motivo. */
+export function validarAceitas(lista) {
+  if (!Array.isArray(lista)) return ['esperada uma lista'];
+  const p = [];
+  lista.forEach((a, i) => {
+    if (typeof a?.pdf !== 'string' || typeof a?.markdown !== 'string' || !(a.pdf.trim() || a.markdown.trim()))
+      p.push(`#${i + 1}: "pdf" e "markdown" (um deles pode ser vazio, não os dois)`);
+    if (typeof a?.motivo !== 'string' || !a.motivo.trim()) p.push(`#${i + 1}: falta o "motivo"`);
+  });
+  return p;
+}
+
+/** A norma está fiel ao PDF registrado? Sem fonte conta como fiel (não há contra o que conferir). */
+export function fielAoPdf(registro) {
+  return registro === SEM_FONTE || (validarProveniencia(registro).length === 0 && registro.sem_explicacao === 0);
 }
 
 export const contarPalavras = (texto) => (texto.match(/\S+/g) ?? []).length;
@@ -167,7 +209,33 @@ export function lintar(path, texto, estado) {
       msg: `${dels} <del> no arquivo, ${confirmados} confirmado(s) em controle/revisoes.json`,
     });
 
-  // 7. Restos de conversão (aviso).
+  // 7. Proveniência: norma revisada diz contra qual PDF foi conferida (o PDF em si não é exigido).
+  if ((estado.revisados ?? []).includes(path)) {
+    const registro = estado.proveniencia?.[path];
+    if (registro === undefined) {
+      p.push({
+        regra: 'proveniencia',
+        nivel: 'erro',
+        msg: 'revisada sem proveniência do PDF em controle/revisoes.json (grave com o verificador de fidelidade, --registrar)',
+      });
+    } else {
+      const forma = validarProveniencia(registro);
+      if (forma.length) p.push({ regra: 'proveniencia', nivel: 'erro', msg: `proveniência inválida: ${forma.join('; ')}` });
+      else if (!fielAoPdf(registro))
+        p.push({
+          regra: 'fidelidade',
+          nivel: 'aviso',
+          msg: `${registro.sem_explicacao} divergência(s) sem explicação contra o PDF (conferido em ${registro.conferido_em})`,
+        });
+    }
+  }
+  const aceitas = estado.divergencias_aceitas?.[path];
+  if (aceitas !== undefined) {
+    const forma = validarAceitas(aceitas);
+    if (forma.length) p.push({ regra: 'divergencias-aceitas', nivel: 'erro', msg: forma.join('; ') });
+  }
+
+  // 8. Restos de conversão (aviso).
   const imgs = linhas.filter((l) => /<!--\s*image\s*-->/.test(l)).length;
   if (imgs) p.push({ regra: 'img-placeholder', nivel: 'aviso', msg: `${imgs} marcador(es) "<!-- image -->"` });
   if (/\n{4,}/.test(texto)) p.push({ regra: 'linhas-vazias', nivel: 'aviso', msg: '3+ linhas em branco seguidas' });
@@ -183,13 +251,16 @@ export function analisarTudo() {
     const problemas = lintar(n.path, texto, estado);
     const erros = problemas.filter((x) => x.nivel === 'erro');
     const revisado = revisados.has(n.path);
+    const fiel = fielAoPdf(estado.proveniencia[n.path]);
     return {
       ...n,
       palavras: contarPalavras(texto),
       problemas,
       erros,
       revisado,
-      concluido: revisado && erros.length === 0,
+      fiel,
+      // concluída = conferida contra o PDF, sem erro de lint e sem divergência sem explicação
+      concluido: revisado && erros.length === 0 && fiel,
     };
   });
 }

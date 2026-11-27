@@ -26,7 +26,13 @@ if (args.includes('--pending')) {
     process.exit(0);
   }
   console.log(`Próximo pendente: ${prox.path} (${prox.palavras.toLocaleString('pt-BR')} palavras)`);
-  console.log(prox.revisado ? 'Marcado como revisado, mas regrediu no lint:' : 'Ainda não revisado contra o PDF. Pendências mecânicas:');
+  console.log(
+    !prox.revisado
+      ? 'Ainda não revisado contra o PDF. Pendências mecânicas:'
+      : prox.erros.length
+        ? 'Marcado como revisado, mas regrediu no lint:'
+        : 'Revisado, mas com divergência sem explicação contra o PDF (verificar-fidelidade, em wikistandards-tools):',
+  );
   console.log(prox.problemas.length ? prox.problemas.map(fmt).join('\n') : '  (nenhuma — falta só a revisão contra o PDF)');
   process.exit(0);
 }
@@ -47,9 +53,10 @@ for (const t of lista) {
   if (t.erros.length && (alvos.length || t.revisado)) falhou++;
 }
 const regress = todos.filter((t) => t.revisado && t.erros.length).length;
+const divergentes = todos.filter((t) => t.revisado && !t.erros.length && !t.fiel).length;
 console.log(
   alvos.length
     ? `\n${lista.length} arquivo(s) verificado(s); ${falhou} com erro.`
-    : `\n${todos.filter((t) => t.concluido).length}/${todos.length} concluídos; ${regress} revisado(s) com regressão.`,
+    : `\n${todos.filter((t) => t.concluido).length}/${todos.length} concluídos; ${regress} revisado(s) com regressão; ${divergentes} revisado(s) divergente(s) do PDF.`,
 );
 process.exit(falhou ? 1 : 0);

@@ -17,12 +17,13 @@ let md = `# Lista-Mestra do Escopo Editorial
 
 Controle operacional da formatação editorial dos arquivos Markdown do repositório \`wikistandards\`.
 
-Um item é \`[x]\` quando as duas condições valem:
+Um item é \`[x]\` quando as três condições valem:
 
 1. o arquivo consta em \`revisados\` em [\`controle/revisoes.json\`](controle/revisoes.json), ou seja, foi conferido contra o PDF;
-2. o arquivo passa em todas as regras de erro de \`scripts/lint-normas.mjs\`.
+2. o arquivo passa em todas as regras de erro de \`scripts/lint-normas.mjs\` (inclusive ter a proveniência do PDF registrada);
+3. a última conferência contra o PDF não deixou divergência sem explicação (\`sem_explicacao: 0\` em \`proveniencia\`), ou a norma não tem PDF (\`"sem fonte"\`).
 
-Itens \`[ ]\` mostram o que falta: \`não revisado\`, \`regrediu\` (revisado, mas falha no lint) e as regras que falham.
+Itens \`[ ]\` mostram o que falta: \`não revisado\`, \`regrediu\` (revisado, mas falha no lint), \`divergente do PDF\` (revisado, mas com divergência sem explicação) e as regras que falham.
 O [\`CONTROLE-EDITORIAL.md\`](CONTROLE-EDITORIAL.md) registra o padrão e o planejamento.
 
 As contagens de palavras são estimativas (palavras separadas por espaço) e servem para dimensionar esforço.
@@ -46,8 +47,13 @@ for (const f of FAMILIAS) {
     let linha = `- [${t.concluido ? 'x' : ' '}] \`${t.path}\` — \`${formatarMilhar(t.palavras)}\` palavras`;
     if (!t.concluido) {
       const regras = [...new Set(t.erros.map((e) => e.regra))];
-      const estado = t.revisado ? 'regrediu' : 'não revisado';
-      linha += ` — ${estado}${regras.length ? `: ${regras.join(', ')}` : ''}`;
+      if (t.revisado && !regras.length) {
+        const aviso = t.problemas.find((p) => p.regra === 'fidelidade');
+        linha += ` — divergente do PDF${aviso ? `: ${aviso.msg}` : ''}`;
+      } else {
+        const estado = t.revisado ? 'regrediu' : 'não revisado';
+        linha += ` — ${estado}${regras.length ? `: ${regras.join(', ')}` : ''}`;
+      }
     }
     md += linha + '\n';
   }
