@@ -38,7 +38,7 @@ O **acento coral** marca estado e posição (item ativo, indicador de "revogado"
 ## Layout
 
 - Sidebar de 300px; conteúdo centralizado; sumário da página à direita a partir de 1280px.
-- Duas larguras: o texto corrido (parágrafos, listas, títulos, citações) usa a coluna estreita de `39rem`; o contêiner, de `56rem`, é maior e dá espaço a **tabelas e blocos de código**, que passam da coluna de texto. Tabelas de 11 a 12 colunas (algumas normas) ainda rolam na horizontal.
+- Duas larguras: o texto corrido (parágrafos, listas, títulos, citações) e as **tabelas** usam a coluna estreita de `39rem`, com as bordas alinhadas; tabela mais larga que a coluna rola na horizontal (as de 11 a 12 colunas de algumas normas). O contêiner, de `56rem`, é maior e dá espaço a **blocos de código**. Cabeçalho de tabela alinhado à esquerda, como as células.
 - Pontos de quebra: `1280px` (sumário aparece), `1120px` (cartões em 2 colunas), `768px` (sidebar vira menu, controles descem), `640px` (busca em tela cheia).
 - Cantos: cartões `18px`, modal `22px`, campos `12px`, botões redondos `999px`.
 - Controles flutuantes (aparência, menu ☰, voltar ao topo, busca recolhida) compartilham o mesmo acabamento: fundo `--surface-raised`, borda `--line-control`, sombra `--shadow-float`.

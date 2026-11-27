@@ -4,7 +4,7 @@
  */
 
 const originalFetch = window.fetch.bind(window);
-const cacheBuster = '20260520';
+const cacheBuster = '20261127';
 
 // Docsify busca os arquivos dinamicamente; forçar no-store e versionamento
 // evita que home, sidebar e catálogo fiquem presos em cache antigo.
@@ -140,6 +140,17 @@ function enhanceRevokedSections() {
     node.parentNode.insertBefore(wrapper, node);
     wrapper.appendChild(placeholder);
     wrapper.appendChild(node);
+  });
+}
+
+// células curtas ("11 - 14", "15A", "R$ 1.000") não quebram em duas linhas; as longas seguem
+// quebrando, então nenhuma tabela fica mais larga por causa disso
+const SHORT_CELL_MAX = 12;
+
+function markShortTableCells() {
+  document.querySelectorAll('.markdown-section td, .markdown-section th').forEach((cell) => {
+    const text = cell.textContent.trim();
+    cell.classList.toggle('short-cell', text.length > 0 && text.length <= SHORT_CELL_MAX);
   });
 }
 
@@ -1341,6 +1352,7 @@ window.$docsify.plugins = (window.$docsify.plugins || []).concat((hook) => {
         console.warn('Não foi possível montar o atalho de normas CPC.', error);
       });
       enhanceRevokedSections();
+      markShortTableCells();
       renderPageToc();
       placeRevokedSwitcher();
       updateScrollUi();

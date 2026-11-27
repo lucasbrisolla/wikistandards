@@ -250,8 +250,9 @@ input:focus-visible,
   color: var(--md-heading);
 }
 
-/* Coluna de leitura: o texto corrido fica numa coluna estreita (cerca de 80 caracteres por linha) e
-   centralizada; tabelas e blocos de código usam a largura toda do contêiner, que é maior. */
+/* Coluna de leitura: o texto corrido e as tabelas ficam numa coluna estreita (cerca de 80 caracteres
+   por linha) e centralizada, com as bordas alinhadas; tabela mais larga que a coluna rola na
+   horizontal. Blocos de código usam a largura toda do contêiner, que é maior. */
 .markdown-section > p,
 .markdown-section > ul,
 .markdown-section > ol,
@@ -263,7 +264,8 @@ input:focus-visible,
 .markdown-section > h5,
 .markdown-section > h6,
 .markdown-section > hr,
-.markdown-section > .standard-header {
+.markdown-section > .standard-header,
+.markdown-section > table {
   max-width: var(--page-prose-max);
   margin-right: auto;
   margin-left: auto;
@@ -362,10 +364,18 @@ input:focus-visible,
   color: var(--table-ink);
 }
 
+/* marcada pelo site.js: célula de até 12 caracteres (intervalo de itens, valor) não quebra */
+.markdown-section .short-cell {
+  white-space: nowrap;
+}
+
+/* cabeçalho alinhado como as células (o navegador centraliza <th>); alinhamento pedido no Markdown
+   (`:---:`) vem em atributo e continua valendo */
 .markdown-section th {
   background-color: var(--table-head-bg);
   color: var(--table-head-ink);
   font-weight: 600;
+  text-align: left;
 }
 
 .markdown-section .task-list-item {
