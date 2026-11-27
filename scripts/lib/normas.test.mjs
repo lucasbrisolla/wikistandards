@@ -127,3 +127,10 @@ test('item numerado colado numa linha tachada é aviso; com linha em branco, ou 
   assert.ok(!regras(lintar(NORMA, `${TEXTO}\n<del>1. Antigo.</del>\n1. Novo.\n`, estado({ proveniencia: { [NORMA]: REGISTRO } }))).includes('tachado-colado'));
   assert.ok(!regras(lintar(NORMA, `${TEXTO}\n<del>- (a) antigo.</del>\n- (a) novo.\n`, estado({ proveniencia: { [NORMA]: REGISTRO } }))).includes('tachado-colado'));
 });
+
+test('parágrafo tachado colado logo depois de item de lista também é tachado-colado', () => {
+  const colado = `${TEXTO}\n- (c) subvenções governamentais.\n<del>2. Este Pronunciamento não é aplicável em:</del>\n`;
+  assert.ok(regras(lintar(NORMA, colado, estado({ proveniencia: { [NORMA]: REGISTRO }, tachados: { [NORMA]: 1 } })), 'aviso').includes('tachado-colado'));
+  const separado = colado.replace('.\n<del>', '.\n\n<del>');
+  assert.ok(!regras(lintar(NORMA, separado, estado({ proveniencia: { [NORMA]: REGISTRO }, tachados: { [NORMA]: 1 } }))).includes('tachado-colado'));
+});
