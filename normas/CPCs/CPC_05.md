@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 05 (R1) · Divulgação sobre Partes Relacionadas</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · <strong>IAS 24</strong></p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IAS 24</strong> (IASB – BV2010)</p>
 </div>
 
 | Sumário                                           | Item    |
@@ -235,6 +235,8 @@ Nos exemplos, as referências a demonstrações contábeis devem ser entendidas 
 
 EI1. O ente estatal G controla direta ou indiretamente as entidades 1 e 2 e as entidades A, B, C e D. A pessoa X é membro do pessoal chave da administração da entidade 1.
 
+![Diagrama do exemplo 1: o ente estatal G controla a entidade 1 e a entidade 2; a entidade 1 controla as entidades A e B; a entidade 2 controla as entidades C e D; a pessoa X está ligada à entidade 1 (pessoal chave da administração).](../../assets/cpc-05-ei1-diagrama.png)
+
 EI2. Para as demonstrações contábeis da entidade A, a isenção do item 25 deve ser aplicada a:
 
 - (a) transações com o ente estatal G; e
@@ -268,6 +270,8 @@ A companhia ainda se beneficia das garantias do ente estatal G em empréstimos b
 
 EI4. A entidade controladora detém o controle das entidades A, B e C e exerce influência significativa sobre as entidades 1 e 2. A controlada C exerce influência significativa sobre a coligada 3.
 
+![Diagrama do exemplo 2, como aparece no PDF (cortado no pé da página, sob a nota de rodapé 2): a controladora controla as controladas A e B e tem as coligadas 1 e 2; abaixo da controlada B o PDF corta o desenho (a controlada C e a coligada 3, descritas no item EI4, não aparecem).](../../assets/cpc-05-ei4-diagrama.png)
+
 EI5. Para fins das demonstrações contábeis separadas e individuais, as controladas A, B e C e as coligadas 1, 2 e 3 são consideradas partes relacionadas [item 9(b)(i) e (ii)].
 
 EI6. Para fins das demonstrações contábeis da controlada A, a controladora, as controladas B e C e as coligadas 1, 2 e 3 são consideradas partes relacionadas. Para fins das demonstrações contábeis separadas e individuais da controlada B, a controladora, as controladas A e C e as coligadas 1, 2 e 3 são consideradas partes relacionadas. Para fins das demonstrações contábeis da controlada C, a controladora, as controladas A e B e as coligadas 1, 2 e 3 são consideradas partes relacionadas [item 9(b)(i) e (ii)].
@@ -279,6 +283,8 @@ EI8. Para fins das demonstrações contábeis consolidadas da controladora, as c
 ### Exemplo 3 - Pessoal chave da administração
 
 EI9. A pessoa X detém 100% de investimento na entidade A e é membro do pessoal chave da administração da entidade C. A entidade B detém 100% de investimento na entidade C.
+
+![Diagrama do exemplo 3: a pessoa X controla a entidade A e liga-se à entidade C (linha tracejada, pessoal chave da administração); a entidade B controla a entidade C.](../../assets/cpc-05-ei9-diagrama.png)
 
 EI10. Para fins das demonstrações contábeis da entidade C, a entidade A é parte relacionada com a entidade C em função de a pessoa X controlar a entidade A e ser membro do pessoal chave da administração da entidade C [item 9(b)(vi)-(a)(iii)].
 
@@ -296,6 +302,8 @@ EI15. Para fins das demonstrações contábeis consolidadas da entidade B, a ent
 
 EI16. A pessoa X tem investimento na entidade A e na entidade B.
 
+![Diagrama do exemplo 4: a pessoa X tem investimento na entidade A e na entidade B.](../../assets/cpc-05-ei16-diagrama.png)
+
 EI17. Para fins das demonstrações contábeis da entidade A, se a pessoa X controlar, de modo pleno ou em conjunto, a entidade A, a entidade B é considerada parte relacionada da entidade A quando X controlar, de modo pleno ou em conjunto, ou exercer influência significativa sobre a entidade B [item 9(b)(vi)-(a)(i) e item 9(b)(vii)-(a)(i)].
 
 EI18. Para fins das demonstrações contábeis da entidade B, se a pessoa X controlar, de modo pleno ou em conjunto, a entidade A, a entidade A é considerada parte relacionada da entidade B quando X controlar, de modo pleno ou em conjunto, ou exercer influência significativa sobre a entidade B [item 9(b)(vi)-(a)(i) e item 9(b)(vi)-(a)(ii)].
@@ -306,6 +314,8 @@ EI19. Se a pessoa X exercer influência significativa sobre ambas as entidades A
 
 EI20. A pessoa X é sócia de Y. A pessoa X tem investimento na entidade A e a pessoa Y tem investimento na entidade B.
 
+![Diagrama do exemplo 5: a pessoa X e a pessoa Y ligadas entre si (linha tracejada); a pessoa X tem investimento na entidade A e a pessoa Y na entidade B.](../../assets/cpc-05-ei20-diagrama.png)
+
 EI21. Para fins das demonstrações contábeis da entidade A, se a pessoa X controlar, de modo pleno ou em conjunto, a entidade A, a entidade B é considerada parte relacionada com a entidade A quando a pessoa Y controlar, de modo pleno ou em conjunto, ou exercer influência significativa sobre a entidade B [item 9(b)(vi)-(a)(i) e item 9(b)(vii)-(a)(i)].
 
 EI22. Para fins das demonstrações contábeis da entidade B, se a pessoa X controlar, de modo pleno ou em conjunto, a entidade A, a entidade A é considerada parte relacionada com a entidade B, quando a pessoa Y controlar, de modo pleno ou em conjunto, ou exercer influência significativa sobre a entidade B [item 9(b)(vi)-(a)(i) e item 9(b)(vi)-(a)(ii)].
@@ -315,6 +325,8 @@ EI23. Se a pessoa X exercer influência significativa sobre a entidade A e a pes
 ### Exemplo 6 - Entidade que exerça controle compartilhado (venturer)
 
 EI24. A entidade A controla de modo conjunto a entidade B e, simultaneamente, exerce influência significativa e controla de modo conjunto a entidade C.
+
+![Diagrama do exemplo 6: a entidade A ligada às entidades B e C.](../../assets/cpc-05-ei24-diagrama.png)
 
 EI25. Para fins das demonstrações contábeis da entidade B, a entidade C é considerada parte relacionada com a entidade B [item 9(b)(iii) e (iv)].
 

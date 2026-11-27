@@ -106,14 +106,14 @@
       "sha256": "43f141c460b1ff4e183d40eac0d078b29df6a643d1ba41964be4722cb9c562e1",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_05(R1)",
-      "sem_explicacao": 16
+      "sem_explicacao": 12
     },
     "normas/CPCs/CPC_06.md": {
       "arquivo": "CPCs/CPC 06.pdf",
       "sha256": "ecbb32461fc09034dfab902226816851723cac6e7066a1e46210d4e321c1f25a",
       "conferido_em": "2026-11-27",
       "revisao": "CPC06(R2)_rev 23",
-      "sem_explicacao": 17
+      "sem_explicacao": 14
     },
     "normas/CPCs/CPC_07.md": {
       "arquivo": "CPCs/CPC 07.pdf",
