@@ -273,9 +273,18 @@ export function lintar(path, texto, estado) {
 
   // 8b. Item numerado colado numa linha tachada: o Markdown só deixa lista numerada interromper um
   //     parágrafo se começar em 1, então "4. …" logo depois de "<del>…</del>" vira continuação dela.
-  const colados = linhas.map((l, i) => (i > 0 && /^<del>.*<\/del>/.test(linhas[i - 1]) && /^\d+[A-Z]?\. /.test(l) && !/^1\. /.test(l) ? i + 1 : 0)).filter(Boolean);
+  const colados = linhas
+    .map((l, i) => {
+      if (i === 0) return 0;
+      // item numerado logo depois de linha tachada
+      if (/^<del>.*<\/del>/.test(linhas[i - 1]) && /^\d+[A-Z]?\. /.test(l) && !/^1\. /.test(l)) return i + 1;
+      // parágrafo tachado logo depois de item de lista: vira continuação do item
+      if (/^- /.test(linhas[i - 1]) && /^<del>\d/.test(l)) return i + 1;
+      return 0;
+    })
+    .filter(Boolean);
   if (colados.length)
-    p.push({ regra: 'tachado-colado', nivel: 'aviso', msg: `${colados.length} item(ns) numerado(s) colado(s) numa linha tachada; separe com uma linha em branco`, linha: colados[0] });
+    p.push({ regra: 'tachado-colado', nivel: 'aviso', msg: `${colados.length} linha(s) tachada(s) colada(s) a um item vizinho; separe com uma linha em branco`, linha: colados[0] });
 
   // 9. Alínea seguinte emendada na anterior: "- (a) …; e (b) …".
   const emendadas = linhas.map((l, i) => (alineaEmendada(l) ? i + 1 : 0)).filter(Boolean);

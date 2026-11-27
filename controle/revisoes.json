@@ -54,6 +54,7 @@
     "normas/CPCs/CPC_22.md": 4,
     "normas/CPCs/CPC_24.md": 3,
     "normas/CPCs/CPC_27.md": 25,
+    "normas/CPCs/CPC_29.md": 61,
     "normas/CPCs/CPC_35.md": 36,
     "normas/CPCs/CPC_49.md": 1,
     "normas/ICPCs/ICPC_01.md": 13,
@@ -177,7 +178,7 @@
       "sha256": "df3f67522469d210eec8c5580487b5d985576fc058b5c8c00f76563466de20af",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_29_Rev_19",
-      "sem_explicacao": 79
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_35.md": {
       "arquivo": "CPCs/CPC 35.pdf",
@@ -427,6 +428,13 @@
         "pdf": "CPC_27_rev 22",
         "markdown": "",
         "motivo": "rodapé da p.1 (\"CPC_27_rev 22\"), que só essa página traz; não é texto da norma"
+      }
+    ],
+    "normas/CPCs/CPC_29.md": [
+      {
+        "pdf": "2",
+        "markdown": "",
+        "motivo": "número da p.2, que a extração lê no meio da tabela antiga do item 4 (lida coluna por coluna)"
       }
     ],
     "normas/CPCs/CPC_35.md": [
