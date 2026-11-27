@@ -170,7 +170,7 @@
 - (a) a  natureza,  a  extensão  e  os  efeitos  financeiros  de  suas  participações  em  negócios  em conjunto e em coligadas, incluindo a natureza e os efeitos de sua relação contratual com os demais investidores que têm o controle conjunto, ou influência significativa, sobre os negócios em conjunto e sobre coligadas (ver itens 21 e 22); e
 - (b) a natureza dos riscos associados as suas participações em empreendimentos controlados em conjunto ( joint ventures ) e em coligadas e as mudanças nesses riscos (ver item 23).
 
-### Natureza, extensão e efeitos financeiros das participações de entidade em negócios em conjunto e em coligadas
+### Natureza, extensão e efeitos financeiros das participações da entidade em negócios em conjunto e em coligadas
 
 21. A entidade deve divulgar:
 - (a) para cada negócio em conjunto e coligada que seja material para a entidade que reporta a informação:

@@ -43,7 +43,7 @@
     "normas/ICPCs/ICPC_23.md"
   ],
   "tachados": {
-    "normas/CPCs/CPC_02.md": 8,
+    "normas/CPCs/CPC_02.md": 10,
     "normas/CPCs/CPC_03.md": 10,
     "normas/CPCs/CPC_04.md": 33,
     "normas/CPCs/CPC_05.md": 12,
@@ -85,7 +85,7 @@
       "sha256": "7beebab551d2225d375a288f58cc5cd56105f654d74428109e1dc48a0310d1a1",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_02(R2)_rev_27",
-      "sem_explicacao": 7
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_03.md": {
       "arquivo": "CPCs/CPC 03.pdf",
@@ -169,7 +169,7 @@
       "sha256": "0fa0400a65a27efaf66f38229d78fafa38a3078e0a5a299d2032a0b12dbbe3e2",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_27_Rev_22",
-      "sem_explicacao": 1
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_29.md": {
       "arquivo": "CPCs/CPC 29.pdf",
@@ -211,7 +211,7 @@
       "sha256": "4d954f2c320c85d912d49b7cfe6e1037260a924c58efd95141dd07291cbb42cd",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_45_rev 12",
-      "sem_explicacao": 1
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_49.md": {
       "arquivo": "CPCs/CPC 49.pdf",
@@ -263,6 +263,28 @@
         "pdf": "Reconheciment o",
         "markdown": "Reconhecimento",
         "motivo": "o PDF quebra \"Reconhecimento\" dentro da célula das Tabelas 6.1 e 6.2 (correção aprovada em 2026-11-27)"
+      }
+    ],
+    "normas/CPCs/CPC_02.md": [
+      {
+        "pdf": "contabilizados",
+        "markdown": "contabilizadas",
+        "motivo": "\"as seguintes baixas parciais devem ser contabilizados\": erro de concordância no PDF (p.17); decisão do usuário em 2026-11-27: o Markdown mantém a correção"
+      },
+      {
+        "pdf": "c",
+        "markdown": "",
+        "motivo": "o PDF numera as alíneas do item 9 como (c) e (d), sem (a) e (b) antes (p.5); decisão do usuário em 2026-11-27: o Markdown mantém a correção (a)/(b)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a",
+        "motivo": "alínea (a) do item 9, que o PDF numera (c) (p.5); decisão do usuário em 2026-11-27: o Markdown mantém a correção"
+      },
+      {
+        "pdf": "d",
+        "markdown": "b",
+        "motivo": "alínea (b) do item 9, que o PDF numera (d) (p.5); decisão do usuário em 2026-11-27: o Markdown mantém a correção"
       }
     ],
     "normas/CPCs/CPC_07.md": [
