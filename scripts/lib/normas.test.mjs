@@ -134,3 +134,32 @@ test('parágrafo tachado colado logo depois de item de lista também é tachado-
   const separado = colado.replace('.\n<del>', '.\n\n<del>');
   assert.ok(!regras(lintar(NORMA, separado, estado({ proveniencia: { [NORMA]: REGISTRO }, tachados: { [NORMA]: 1 } }))).includes('tachado-colado'));
 });
+
+// ---------- tabelas: número truncado e célula repetida (avisos) ----------
+import { celulasRepetidas, numerosTruncados } from './normas.mjs';
+
+test('número de milhar truncado numa tabela com milhares é apontado', () => {
+  const t = ['| Empréstimos | 1.040 | 250 | 1.49 |', '|---|---|---|---|', '| Dívida | **1.040** | (90) | **2.3** |', '| Outro | 1.320 | (5.4) | $ 91.65 |'];
+  assert.deepEqual(numerosTruncados(t).map((x) => x.valor), ['1.49', '2.3', '(5.4)', '$ 91.65']);
+});
+
+test('sem milhar na tabela (ex.: números de item no sumário), nada é apontado', () => {
+  assert.deepEqual(numerosTruncados(['| Introdução | 1.1 |', '|---|---|', '| Objetivo | 1.12 |']), []);
+  assert.deepEqual(numerosTruncados(['texto 1.32 fora de tabela', '| a | 1.320 |']), []);
+});
+
+test('célula mesclada repetida em 3+ colunas é apontada; 2 colunas iguais ou separador, não', () => {
+  const t = ['| Balanço | Balanço | Balanço |', '|---|---|---|', '| a | a | b |', '| x | x |'];
+  assert.deepEqual(celulasRepetidas(t), [1]);
+});
+
+test('lint: os dois são aviso', () => {
+  const texto = `${TEXTO}\n| A | A | A |\n|---|---|---|\n| b | 1.000 | 1.4 |\n`;
+  const p = lintar(NORMA, texto, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  assert.deepEqual(regras(p, 'erro'), []);
+  assert.deepEqual(regras(p, 'aviso').sort(), ['celula-repetida', 'numero-truncado']);
+});
+
+test('linha de "$" (ou traços) em cada coluna não é célula repetida', () => {
+  assert.deepEqual(celulasRepetidas(['| | $ | $ | $ |', '| - | - | - | - |']), []);
+});
