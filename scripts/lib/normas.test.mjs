@@ -1,0 +1,72 @@
+// Proveniência do PDF e critério de "concluída" (o repositório exige o registro, não o PDF).
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { fielAoPdf, lintar, SEM_FONTE, validarAceitas, validarProveniencia } from './normas.mjs';
+
+const NORMA = 'normas/CPCs/CPC_99.md';
+const TEXTO = '<div class="standard-header">\n  <h1 class="standard-title">CPC 99 · Teste</h1>\n  <p class="standard-summary">Pronunciamento</p>\n</div>\n\n1. Texto.\n';
+const REGISTRO = {
+  arquivo: 'CPCs/CPC 99.pdf',
+  sha256: 'a'.repeat(64),
+  conferido_em: '2026-11-27',
+  revisao: 'CPC_99',
+  sem_explicacao: 0,
+};
+const estado = (extra = {}) => ({ revisados: [NORMA], tachados: {}, excecoes_sumario: {}, proveniencia: {}, divergencias_aceitas: {}, ...extra });
+const regras = (problemas, nivel) => problemas.filter((p) => !nivel || p.nivel === nivel).map((p) => p.regra);
+
+test('registro completo e "sem fonte" são válidos', () => {
+  assert.deepEqual(validarProveniencia(REGISTRO), []);
+  assert.deepEqual(validarProveniencia(SEM_FONTE), []);
+});
+
+test('registro incompleto ou malformado é inválido, com o campo que falta', () => {
+  assert.match(validarProveniencia({ ...REGISTRO, sha256: 'abc' }).join(), /sha256/);
+  assert.match(validarProveniencia({ ...REGISTRO, conferido_em: '27/11/2026' }).join(), /conferido_em/);
+  assert.match(validarProveniencia({ ...REGISTRO, sem_explicacao: -1 }).join(), /sem_explicacao/);
+  assert.match(validarProveniencia({ ...REGISTRO, revisao: ' ' }).join(), /revisao/);
+  assert.match(validarProveniencia({ ...REGISTRO, arquivo: 'CPC 99.docx' }).join(), /arquivo/);
+  assert.equal(validarProveniencia('sem pdf').length, 1);
+  assert.equal(validarProveniencia(null).length, 1);
+});
+
+test('fiel ao PDF: zero sem explicação ou sem fonte; com divergência ou sem registro, não', () => {
+  assert.equal(fielAoPdf(REGISTRO), true);
+  assert.equal(fielAoPdf(SEM_FONTE), true);
+  assert.equal(fielAoPdf({ ...REGISTRO, sem_explicacao: 3 }), false);
+  assert.equal(fielAoPdf(undefined), false);
+  assert.equal(fielAoPdf({ ...REGISTRO, sha256: 'x' }), false);
+});
+
+test('lint: norma revisada sem proveniência é erro, e a mensagem diz como registrar', () => {
+  const erro = lintar(NORMA, TEXTO, estado()).find((p) => p.regra === 'proveniencia');
+  assert.equal(erro?.nivel, 'erro');
+  assert.match(erro.msg, /sem proveniência.*--registrar/);
+});
+
+test('lint: norma NÃO revisada sem proveniência não é cobrada', () => {
+  assert.ok(!regras(lintar(NORMA, TEXTO, estado({ revisados: [] }))).includes('proveniencia'));
+});
+
+test('lint: proveniência válida passa; malformada é erro', () => {
+  assert.deepEqual(lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: REGISTRO } })), []);
+  assert.deepEqual(lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: SEM_FONTE } })), []);
+  assert.ok(regras(lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: { ...REGISTRO, sha256: '' } } })), 'erro').includes('proveniencia'));
+});
+
+test('lint: divergência sem explicação é aviso (não quebra o check), com a contagem', () => {
+  const p = lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: { ...REGISTRO, sem_explicacao: 4 } } }));
+  assert.deepEqual(regras(p, 'erro'), []);
+  const aviso = p.find((x) => x.regra === 'fidelidade');
+  assert.equal(aviso.nivel, 'aviso');
+  assert.match(aviso.msg, /^4 divergência/);
+});
+
+test('divergências aceitas precisam de trecho e motivo', () => {
+  assert.deepEqual(validarAceitas([{ pdf: 'a b', markdown: '', motivo: 'bloco removido' }]), []);
+  assert.match(validarAceitas([{ pdf: 'a', markdown: 'b', motivo: '' }]).join(), /motivo/);
+  assert.match(validarAceitas([{ pdf: '', markdown: '', motivo: 'x' }]).join(), /pdf/);
+  assert.equal(validarAceitas('x').length, 1);
+  const p = lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: REGISTRO }, divergencias_aceitas: { [NORMA]: [{ pdf: 'a' }] } }));
+  assert.ok(regras(p, 'erro').includes('divergencias-aceitas'));
+});
