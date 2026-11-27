@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 22 · Informações por Segmento</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · IFRS 8</p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IFRS 8</strong></p>
 </div>
 
 | Sumário                                              | Item    |
@@ -226,7 +226,7 @@ A3. A seguinte tabela ilustra um formato sugerido para a divulgação de informa
 | Receita entre segmentos      | -                   | -                    | 3.000      | 1.500        | -          | -                 | 4.500    |
 | Receita de juros                                               | 450   | 800   | 1.000 | 1.500  | -      | -     | 3.750  |
 | Despesa de juros                                               | 350   | 600   | 700   | 1.100  | -      | -     | 2.750  |
-| Receita de juros líquida b                                     | -     | -     | -     | -      | 1.000  | -     | 1.000  |
+| Receita de juros líquida<sup>b</sup>                                     | -     | -     | -     | -      | 1.000  | -     | 1.000  |
 | Depreciação e amortização                                      | 200   | 100   | 50    | 1.500  | 1.100  | -     | 2.950  |
 | Resultado do segmento reportável                               | 200   | 70    | 900   | 2.300  | 500    | 100   | 4.070  |
 | Outros itens não-caixa significativos                          |       |       |       |        |        |       |        |
@@ -286,7 +286,7 @@ O item de conciliação para ajustar os gastos com ativos é o valor incorrido p
 
 A5. Os itens a seguir ilustram as informações geográficas exigidas pelo item 33. (Visto que os segmentos reportáveis da Companhia Diversificada estão baseados em diferenças em produtos e serviços, não é exigida nenhuma divulgação adicional de informações de receita sobre produtos e serviços - item 32.)
 
-| Informações geográficas   | Receitas a | Ativos não circulantes |
+| Informações geográficas   | Receitas<sup>a</sup> | Ativos não circulantes |
 |---------------------------|------------|------------------------|
 | Estados Unidos            | 19.000     | 11.000                 |
 | Canadá                    | 4.200      | -                      |
@@ -308,3 +308,5 @@ As receitas de um cliente dos segmentos de software e eletrônica da Companhia D
 A7. O seguinte diagrama ilustra como aplicar as principais disposições para identificar segmentos reportáveis conforme definido no Pronunciamento CPC 22. O diagrama é um suplemento visual ao Pronunciamento. Ele não deve ser interpretado como uma alteração ou adição a quaisquer requisitos do Pronunciamento, nem deve ser considerado como um substituto dos requisitos.
 
 #### Diagrama para identificação de segmentos reportáveis
+
+![Diagrama para identificação de segmentos reportáveis. Identificar segmentos operacionais com base no sistema de informações gerenciais (itens 5 a 10). Alguns segmentos operacionais cumprem todos os critérios de agregação? (item 12) Se sim, agregar segmento, se desejado. Alguns segmentos operacionais atingem os parâmetros quantitativos? (item 13) Se sim, esses são os segmentos informáveis a serem divulgados. Se não: alguns segmentos operacionais remanescentes cumprem a maioria dos critérios de agregação? Se sim, agregar segmentos, se desejado. Se não: os segmentos informáveis identificados contabilizam 75% da receita da entidade? (item 15) Se não, informar segmento adicional se a receita externa de todos os segmentos for menor que 75% da receita da entidade (item 15). Se sim, agregar segmentos remanescentes na categoria "todos os outros segmentos" (item 16).](../../assets/cpc-22-a7-diagrama.png)
