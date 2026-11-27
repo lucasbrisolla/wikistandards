@@ -142,6 +142,53 @@ export function paragrafosCortados(linhas) {
   return achados;
 }
 
+const SEPARADOR_DE_TABELA = /^\|[-| :]+\|$/;
+const celulasDe = (linha) => linha.split('|').slice(1, -1).map((c) => c.trim().replace(/^\*\*(.*)\*\*$/, '$1'));
+/** Blocos de linhas seguidas de tabela Markdown ("| … |"), como pares [início, fim). */
+function blocosDeTabela(linhas) {
+  const blocos = [];
+  for (let i = 0; i < linhas.length; ) {
+    if (!linhas[i].startsWith('|')) {
+      i++;
+      continue;
+    }
+    let j = i;
+    while (j < linhas.length && linhas[j].startsWith('|')) j++;
+    blocos.push([i, j]);
+    i = j;
+  }
+  return blocos;
+}
+
+/**
+ * Número de milhar truncado pela extração ("1.320" lido como 1.32): célula com "1.32", "(5.4)", "$ 91.65"
+ * numa tabela que tem outros valores com milhar. Devolve [{ linha, valor }].
+ */
+export function numerosTruncados(linhas) {
+  const achados = [];
+  const truncado = /^\(?\$?\s?\d{1,3}\.\d{1,2}\)?$/;
+  for (const [a, b] of blocosDeTabela(linhas)) {
+    if (!linhas.slice(a, b).some((l) => /\b\d{1,3}\.\d{3}\b/.test(l))) continue;
+    for (let i = a; i < b; i++) {
+      if (SEPARADOR_DE_TABELA.test(linhas[i])) continue;
+      for (const c of celulasDe(linhas[i])) if (truncado.test(c)) achados.push({ linha: i + 1, valor: c });
+    }
+  }
+  return achados;
+}
+
+/** Linhas de tabela com o mesmo texto em 3 ou mais colunas (célula mesclada do PDF repetida pela extração). */
+export function celulasRepetidas(linhas) {
+  return linhas
+    .map((l, i) => {
+      if (!l.startsWith('|')) return 0;
+      // só célula com letra ou número: uma linha de "$" em cada coluna é legítima
+      const cheias = celulasDe(l).filter((c) => /[\p{L}\d]/u.test(c));
+      return cheias.length >= 3 && new Set(cheias).size === 1 ? i + 1 : 0;
+    })
+    .filter(Boolean);
+}
+
 /** "- (a) …; e (b) …": a alínea seguinte (letra seguinte) emendada dentro da linha da anterior. */
 export function alineaEmendada(linha) {
   const m = /^- \(([a-y])\) /.exec(linha);
@@ -290,6 +337,19 @@ export function lintar(path, texto, estado) {
   const emendadas = linhas.map((l, i) => (alineaEmendada(l) ? i + 1 : 0)).filter(Boolean);
   if (emendadas.length)
     p.push({ regra: 'alinea-emendada', nivel: 'aviso', msg: `${emendadas.length} alínea(s) emendada(s) na anterior (ex.: "- (a) …; e (b) …")`, linha: emendadas[0] });
+
+  // 9b. Tabelas: número de milhar truncado ("1.32" por 1.320) e célula mesclada repetida em cada coluna.
+  const truncados = numerosTruncados(linhas);
+  if (truncados.length)
+    p.push({
+      regra: 'numero-truncado',
+      nivel: 'aviso',
+      msg: `${truncados.length} número(s) de tabela com cara de milhar truncado (ex.: "${truncados[0].valor}"); confira no PDF`,
+      linha: truncados[0].linha,
+    });
+  const repetidas = celulasRepetidas(linhas);
+  if (repetidas.length)
+    p.push({ regra: 'celula-repetida', nivel: 'aviso', msg: `${repetidas.length} linha(s) de tabela com o mesmo texto em 3+ colunas (célula mesclada do PDF)`, linha: repetidas[0] });
 
   // 10. Restos de conversão (aviso).
   const imgs = linhas.filter((l) => /<!--\s*image\s*-->/.test(l)).length;
