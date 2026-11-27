@@ -1,8 +1,7 @@
-# CPC 04 (R1) - Ativo Intangível
-
-Pronunciamento Técnico CPC
-
-Correlação às Normas Internacionais de Contabilidade - IAS 38 (IASB - BV2010)
+<div class="standard-header">
+  <h1 class="standard-title">CPC 04 (R1) · Ativo Intangível</h1>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IAS 38</strong> (IASB – BV2010)</p>
+</div>
 
 | Sumário                                                                               | Item    |
 |---------------------------------------------------------------------------------------|---------|
@@ -123,7 +122,7 @@ Desenvolvimento é a aplicação dos resultados da pesquisa ou de outros conheci
 
 Valor específico para a entidade é o valor presente dos fluxos de caixa que uma entidade espera (i) obter com o uso contínuo de um ativo e com a alienação ao final da sua vida útil ou (ii) incorrer para a liquidação de um passivo.
 
-1 A  definição  de  ativo  neste  Pronunciamento  não  foi  revisada  após  a  revisão  da  definição  de  ativo  no  CPC  00  Estrutura Conceitual para Relatório Financeiro.
+<sup>1</sup> A  definição  de  ativo  neste  Pronunciamento  não  foi  revisada  após  a  revisão  da  definição  de  ativo  no  CPC  00  Estrutura Conceitual para Relatório Financeiro.
 
 <del>Valor justo de um ativo é o valor pelo qual um ativo pode ser negociado entre partes interessadas, conhecedoras do negócio e independentes entre si, com ausência de fatores que pressionem para a liquidação da transação ou que caracterizem uma transação compulsória.</del>
 
@@ -399,11 +398,11 @@ Ao  final  de  20X6,  o  custo  do  processo  de  produção  é  de  $  2.100  
 
 ## Mensuração após reconhecimento
 
-72. A  Estrutura  Conceitual  para  a  Elaboração  e  Apresentação  das  Demonstrações  Contábeis que consta do Pronunciamento Conceitual Básico do CPC prevê que a entidade pode, em determinadas  circunstâncias,  optar  pelo  método  de  custo  ou  pelo  método  de  reavaliação para  a  sua  política  contábil.  Quando  a  opção  pelo  método  de  reavaliação  não  estiver restringida  por  lei  ou  norma  legal  regularmente  estabelecida 2 ,  a  entidade  deve  optar  em reconhecer  um  ativo  intangível  pelo  método  de  custo  (item  74)  ou  pelo  método  de reavaliação (item 75). Caso um ativo intangível seja contabilizado com base no método de reavaliação,  todos  os  ativos  restantes  da  sua  classe  devem  ser  registrados  utilizando  o mesmo método, exceto quando não existir mercado ativo para tais itens.
+72. A  Estrutura  Conceitual  para  a  Elaboração  e  Apresentação  das  Demonstrações  Contábeis que consta do Pronunciamento Conceitual Básico do CPC prevê que a entidade pode, em determinadas  circunstâncias,  optar  pelo  método  de  custo  ou  pelo  método  de  reavaliação para  a  sua  política  contábil.  Quando  a  opção  pelo  método  de  reavaliação  não  estiver restringida  por  lei  ou  norma  legal  regularmente  estabelecida<sup>2</sup>,  a  entidade  deve  optar  em reconhecer  um  ativo  intangível  pelo  método  de  custo  (item  74)  ou  pelo  método  de reavaliação (item 75). Caso um ativo intangível seja contabilizado com base no método de reavaliação,  todos  os  ativos  restantes  da  sua  classe  devem  ser  registrados  utilizando  o mesmo método, exceto quando não existir mercado ativo para tais itens.
 
 73. Uma classe de ativos  intangíveis  é  um  grupo  de  ativos  com  natureza  e  uso  semelhante, dentro das operações da entidade. Os itens de uma classe de ativos intangíveis devem ser reavaliados  simultaneamente  para  evitar  a  reavaliação  de  apenas  alguns  ativos  e  a apresentação de valores de outros ativos nas demonstrações contábeis, representando uma mistura de custos e valores em datas diferentes.
 
-2 Na data da aprovação deste Pronunciamento, a reavaliação de bens tangíveis ou intangíveis não é permitida devido às disposições contidas na Lei nº. 11.638/07, que alterou a Lei nº. 6.404/76, com vigência a partir de 1º de janeiro de 2008.
+<sup>2</sup> Na data da aprovação deste Pronunciamento, a reavaliação de bens tangíveis ou intangíveis não é permitida devido às disposições contidas na Lei nº. 11.638/07, que alterou a Lei nº. 6.404/76, com vigência a partir de 1º de janeiro de 2008.
 
 ### Método de custo
 
@@ -411,9 +410,9 @@ Ao  final  de  20X6,  o  custo  do  processo  de  produção  é  de  $  2.100  
 
 ### Método de reavaliação
 
-<del>75. Após o seu reconhecimento inicial, se permitido legalmente 1, um ativo intangível pode ser apresentado pelo seu valor reavaliado, correspondente ao seu valor justo à data da reavaliação. Para efeitos de reavaliação nos termos do presente Pronunciamento, o valor justo deve ser apurado em relação a um mercado ativo. A reavaliação deve ser realizada regularmente para que, na data do balanço, o valor contábil do ativo não apresente divergências relevantes em relação ao seu valor justo.</del>
+<del>75. Após o seu reconhecimento inicial, se permitido legalmente<sup>1</sup>, um ativo intangível pode ser apresentado pelo seu valor reavaliado, correspondente ao seu valor justo à data da reavaliação. Para efeitos de reavaliação nos termos do presente Pronunciamento, o valor justo deve ser apurado em relação a um mercado ativo. A reavaliação deve ser realizada regularmente para que, na data do balanço, o valor contábil do ativo não apresente divergências relevantes em relação ao seu valor justo.</del>
 
-75. Após o seu reconhecimento inicial, se permitido legalmente 1, um ativo intangível pode ser apresentado pelo seu valor reavaliado, correspondente ao seu valor justo à data da reavaliação. Para efeitos de reavaliação nos termos do presente Pronunciamento Técnico, o valor justo deve ser mensurado em relação a um mercado ativo. A reavaliação deve ser realizada regularmente para que, na data do balanço, o valor contábil do ativo não apresente divergências relevantes em relação ao seu valor justo. (Alterado pela Revisão CPC 03)
+75. Após o seu reconhecimento inicial, se permitido legalmente<sup>1</sup>, um ativo intangível pode ser apresentado pelo seu valor reavaliado, correspondente ao seu valor justo à data da reavaliação. Para efeitos de reavaliação nos termos do presente Pronunciamento Técnico, o valor justo deve ser mensurado em relação a um mercado ativo. A reavaliação deve ser realizada regularmente para que, na data do balanço, o valor contábil do ativo não apresente divergências relevantes em relação ao seu valor justo. (Alterado pela Revisão CPC 03)
 
 76. O método de reavaliação não permite:
 - (a) a  reavaliação  de  ativos  intangíveis  que  não  tenham  sido  previamente  reconhecidos como ativos; nem
@@ -626,7 +625,7 @@ As  classes  acima  mencionadas  devem  ser  separadas  (agregadas)  em  classes
 
 ### Ativo intangível mensurado após o reconhecimento utilizando o método de reavaliação
 
-2 Na data da aprovação deste Pronunciamento, a reavaliação de bens tangíveis ou intangíveis não é permitida devido às disposições contidas na Lei nº. 11.638/07, que alterou a Lei nº. 6.404/76, com vigência a partir de 1º de janeiro de 2008.
+<sup>2</sup> Na data da aprovação deste Pronunciamento, a reavaliação de bens tangíveis ou intangíveis não é permitida devido às disposições contidas na Lei nº. 11.638/07, que alterou a Lei nº. 6.404/76, com vigência a partir de 1º de janeiro de 2008.
 
 124.  Caso  os  ativos  intangíveis  sejam  contabilizados  a  valores  reavaliados,  a  entidade  deve divulgar o seguinte:
 - (a) por classe de ativos intangíveis:
