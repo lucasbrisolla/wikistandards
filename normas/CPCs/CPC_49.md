@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 49 · Contabilização e Relatório Contábil de Planos de Benefícios de Aposentadoria</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · <strong>IAS 26</strong></p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IAS 26</strong></p>
 </div>
 
 | Sumário                                                            | Item    |
@@ -59,9 +59,9 @@ Valor presente atuarial do benefício de aposentadoria prometido é o valor pres
 
 Benefício adquirido é o benefício cujos direitos, de acordo com as condições do plano de benefícios de aposentadoria, não dependem da permanência no emprego.
 
-9. Alguns planos de benefícios de aposentadoria possuem patrocinadores diferentes dos empregadores. Este pronunciamento também deve ser aplicado às demonstrações contábeis desses planos.
+9. Alguns planos de benefícios de aposentadoria possuem patrocinadores diferentes dos empregadores<sup>1</sup>. Este pronunciamento também deve ser aplicado às demonstrações contábeis desses planos.
 
-**Nota 1:** No Brasil, é regulamentada a possibilidade de patrocinador instituidor que não seja o empregador.
+<sup>1</sup> No Brasil, é regulamentada a possibilidade de patrocinador instituidor que não seja o empregador.
 
 10. A maioria dos planos de benefícios de aposentadoria é baseada em contratos formais. Alguns planos são informais, mas adquirem um nível de obrigação como resultado das práticas estabelecidas pelos empregadores. Embora alguns planos permitam que os empregadores limitem suas obrigações previstas nos planos, é normalmente difícil para o empregador cancelar o plano, se os empregados tiverem de ser retidos. A mesma base contábil e de apresentação de informações deve ser aplicada tanto ao plano informal quanto ao plano formal.
 
@@ -103,11 +103,11 @@ Se a avaliação atuarial não tiver sido elaborada na data das demonstrações 
 
 19. As demonstrações contábeis devem explicar o relacionamento entre o valor presente atuarial dos benefícios de aposentadoria prometidos e os ativos líquidos disponíveis para benefícios e a política para o custeio dos benefícios prometidos.
 
-20. No plano de benefício definido, o pagamento de benefícios de aposentadoria prometidos depende da posição financeira do plano e da capacidade dos contribuidores em fazerem futuras contribuições ao plano, assim como do desempenho dos investimentos e da eficiência operacional do plano.
+20. No plano de benefício definido, o pagamento de benefícios de aposentadoria prometidos depende da posição financeira do plano e da capacidade dos contribuintes de fazer contribuições futuras ao plano, bem como o desempenho do investimento e a eficiência operacional do plano.
 
-21. O plano de benefício definido necessita de assessoria periódica de atuário para avaliar a condição financeira do plano, rever as premissas e recomendar os níveis futuros de contribuição.
+21. O plano de benefício definido precisa da recomendação/avaliação periódica de atuário para analisar a condição financeira do plano, revisar as premissas e recomendar níveis de contribuição futura.
 
-22. O objetivo da apresentação de informações por plano de benefício definido é fornecer, periodicamente, informações sobre os recursos financeiros e as atividades do plano, que sejam úteis para avaliar as relações entre o acúmulo de recursos e os benefícios do plano ao longo do tempo. Esse objetivo é geralmente obtido pelo fornecimento de demonstrações contábeis, incluindo o seguinte:
+22. O objetivo da apresentação de informações por plano de benefício definido é fornecer, periodicamente, informações sobre os recursos financeiros e as atividades do plano, que sejam úteis na avaliação dos relacionamentos entre o acúmulo de recursos e os benefícios do plano ao longo do tempo. Esse objetivo é geralmente obtido pelo fornecimento de demonstrações contábeis, incluindo o seguinte:
 
 - (a) descrição das atividades significativas do período e o efeito de quaisquer mudanças relativas ao plano e sua associação e termos e condições;
 - (b) demonstrações que informem sobre as transações e a performance do investimento para o período e a posição financeira do plano no final do período;
