@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 44 · Demonstrações Combinadas</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC</p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico</p>
 </div>
 
 | Sumário                                                                      | Item    |

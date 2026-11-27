@@ -111,7 +111,7 @@ function linhasSemCodigo(texto) {
 }
 
 function extrairSumario(linhas) {
-  const ini = linhas.findIndex((l) => /^\|\s*Sum[aá]rio\s*\|/i.test(l));
+  const ini = linhas.findIndex((l) => /^\|\s*(Sum[aá]rio|[ÍI]ndice)\s*\|/i.test(l)); // o PDF usa um ou outro
   if (ini < 0) return null;
   const entradas = [];
   for (let i = ini + 1; i < linhas.length && linhas[i].startsWith('|'); i++) {

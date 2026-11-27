@@ -108,3 +108,12 @@ test('lint: as duas regras são aviso, nunca erro', () => {
   assert.deepEqual(regras(p, 'erro'), []);
   assert.deepEqual(regras(p, 'aviso').sort(), ['alinea-emendada', 'paragrafo-cortado']);
 });
+
+test('a tabela de sumário pode se chamar "Índice" (como no PDF): entrada sem título é erro', () => {
+  const comIndice = `${TEXTO}\n| Índice | Item |\n|---|---|\n| OBJETIVO | 1 |\n| ALCANCE | 2 |\n\n## Objetivo\n\n1. Texto.\n`;
+  const p = lintar(NORMA, comIndice, estado({ revisados: [] }));
+  const erro = p.find((x) => x.regra === 'sumario-sem-heading');
+  assert.ok(erro, 'ALCANCE não tem título');
+  assert.match(erro.msg, /ALCANCE/);
+  assert.ok(!lintar(NORMA, `${comIndice}\n## Alcance\n\n2. Texto.\n`, estado({ revisados: [] })).some((x) => x.regra === 'sumario-sem-heading'));
+});
