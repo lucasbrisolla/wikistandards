@@ -93,7 +93,7 @@
       "sha256": "0aa75f14f80cf45e0c9de00e1d5e52f52e368c0d73ffa41ea9d67e37d277571c",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_03(R2)_Rev_24",
-      "sem_explicacao": 50
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_04.md": {
       "arquivo": "CPCs/CPC 04.pdf",
@@ -286,6 +286,28 @@
         "pdf": "d",
         "markdown": "b",
         "motivo": "alínea (b) do item 9, que o PDF numera (d) (p.5); decisão do usuário em 2026-11-27: o Markdown mantém a correção"
+      }
+    ],
+    "normas/CPCs/CPC_03.md": [
+      {
+        "pdf": "compomentes",
+        "markdown": "componentes",
+        "motivo": "erro de digitação no PDF (p.2); o Markdown está correto"
+      },
+      {
+        "pdf": "Revisão",
+        "markdown": "",
+        "motivo": "o PDF repete a palavra (\"Incluído pela Revisão Revisão de Pronunciamentos Técnicos nº 24\"); o Markdown está correto (p.12)"
+      },
+      {
+        "pdf": "Revisão",
+        "markdown": "",
+        "motivo": "o PDF repete a palavra (\"Incluído pela Revisão Revisão de Pronunciamentos Técnicos nº 24\"); o Markdown está correto (p.15)"
+      },
+      {
+        "pdf": "Revisão",
+        "markdown": "",
+        "motivo": "o PDF repete a palavra (\"Incluído pela Revisão Revisão de Pronunciamentos Técnicos nº 24\"); o Markdown está correto (p.15)"
       }
     ],
     "normas/CPCs/CPC_04.md": [
