@@ -23,8 +23,6 @@ Correlação às Normas Internacionais de Contabilidade - IAS 21 (BV2010)
 | Reconhecimento de variação cambial                                                   | 27 - 34  |
 | Alteração na moeda funcional                                                         | 35 - 37  |
 
-<!-- image -->
-
 | USO DE MOEDA DE APRESENTAÇÃO DIFERENTE DA MOEDA FUNCIONAL | 38 - 49 |
 |-----------------------------------------------------------|---------|
 | Conversão para a moeda de apresentação                    | 38 - 43 |
@@ -48,8 +46,6 @@ Correlação às Normas Internacionais de Contabilidade - IAS 21 (BV2010)
 - (a) na contabilização de transações e saldos em moeda estrangeira, exceto para aquelas transações com derivativos e saldos dentro do alcance do CPC 48 - Instrumentos Financeiros; (Alterada pela Revisão CPC 12)
 <del>- (b) na conversão de resultados e posição financeira de operações no exterior que são incluídos nas demonstrações contábeis de uma entidade por meio de Consolidação, Consolidação Proporcional ou pela aplicação do Método de Equivalência Patrimonial; e</del>
 - (b) na conversão de resultados e posição financeira de operações no exterior que são incluídas nas demonstrações contábeis da entidade por meio de consolidação ou pela aplicação do método da equivalência patrimonial; e (Alterada pela Revisão CPC 03)
-
-<!-- image -->
 
 - (c) na  conversão  de  resultados  e  posição  financeira  de  uma  entidade  para  uma  moeda  de apresentação.
 <del>4. O Pronunciamento Técnico CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração e a Orientação OCPC 03 - Instrumentos Financeiros: Reconhecimento, Mensuração e Evidenciação são aplicáveis a muitos derivativos em moeda estrangeira e, por via de consequência, tais instrumentos derivativos estão fora do alcance deste Pronunciamento Técnico. Entretanto, aqueles derivativos em moeda estrangeira que estão fora do alcance do Pronunciamento Técnico CPC 38 e da Orientação OCPC 03 (exemplo: alguns derivativos em moeda estrangeira embutidos em outros contratos) estão dentro do alcance deste Pronunciamento Técnico. Adicionalmente, este Pronunciamento Técnico é aplicado quando a entidade converte saldos relativos a derivativos de sua moeda funcional para a moeda de apresentação.</del>
@@ -97,10 +93,6 @@ Taxa de câmbio à vista é a taxa de câmbio normalmente utilizada para liquida
 
 #### Conversível (itens A2 a A10)
 
-<!-- image -->
-
-<!-- image -->
-
 - 8A. A entidade avalia se uma moeda é conversível em outra moeda:
 - (a) em uma data de mensuração; e
 - (b) para uma finalidade especificada. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
@@ -119,8 +111,6 @@ Taxa de câmbio à vista é a taxa de câmbio normalmente utilizada para liquida
 11. Os seguintes fatores adicionais devem ser considerados na determinação da moeda funcional de  entidade  no  exterior,  e  também  devem  sê-los  para  avaliar  se  a  moeda  funcional  dessa entidade no exterior é a mesma daquela utilizada pela entidade que reporta a informação (no caso em tela, a entidade que reporta a informação é aquela que possui uma entidade no exterior por meio de controlada, filial, sucursal, agência, coligada ou empreendimento controlado em conjunto):
 - (a) se as atividades da entidade no exterior são executadas como extensão da entidade que reporta a informação e, não, nos moldes em que lhe é conferido um grau significativo de autonomia. Um exemplo para ilustrar a primeira figura é quando a entidade no exterior somente vende bens que são importados da entidade que reporta a informação e remete
 
-<!-- image -->
-
 para esta o resultado obtido. Um exemplo para ilustrar a segunda figura é quando a entidade no exterior acumula caixa e outros itens monetários, incorre em despesas, gera receita e angaria empréstimos, tudo substancialmente em sua moeda local;
 
 - (b) se as transações com a entidade que reporta a informação ocorrem em uma proporção alta ou baixa das atividades da entidade no exterior;
@@ -134,8 +124,6 @@ para esta o resultado obtido. Um exemplo para ilustrar a segunda figura é quand
 
 15. A entidade pode possuir item monetário caracterizado como recebível junto a uma entidade no exterior ou como contas a pagar à mesma. Um item para o qual sua liquidação não é provável de ocorrer, tampouco está planejada para um futuro previsível é, substancialmente, parte do investimento  líquido  da  entidade  nessa  entidade  no  exterior,  e  deve  receber  o  tratamento contábil previsto nos itens 32 e 33 deste Pronunciamento Técnico. Referidos itens monetários podem contemplar contas a receber de longo prazo e empréstimos de longo prazo. Eles não contemplam contas a receber e contas a pagar relacionados a operações comerciais normais.
 
-<!-- image -->
-
 - 15A.  A entidade que possui item monetário a receber de entidade no exterior ou item monetário a pagar para entidade no exterior, conforme descrito no item 15, pode ser qualquer controlada do grupo econômico. Por exemplo, uma entidade possui duas controladas: 'A' e 'B'. A controlada 'B' é uma entidade no exterior. A controlada 'A' concede um empréstimo à controlada 'B'. O empréstimo que a controlada 'A' tem a receber da controlada 'B' será considerado parte do investimento líquido da controladora na control ada 'B' se a sua liquidação não for provável de ocorrer,  tampouco  estiver  planejada  para  um  futuro  previsível.  Do  mesmo  modo  esse entendimento valeria se a controlada 'A' fosse por completo uma entidade no exterior.
 
 ### Item monetário
@@ -147,8 +135,6 @@ para esta o resultado obtido. Um exemplo para ilustrar a segunda figura é quand
 
 17. Na elaboração das demonstrações contábeis, cada entidade -seja ela uma entidade única, uma entidade  com  operações  no  exterior  (como  uma  controladora)  ou  uma  entidade  no  exterior (como uma controlada ou filial) -deve determinar sua moeda funcional com base nos itens 9 a
 
-<!-- image -->
-
 14.  A  entidade  deve  converter  os  itens  expressos  em  moeda  estrangeira  para  sua  moeda funcional e deve reportar os efeitos de tal conversão em consonância com os itens 20 a 37 e 50.
 18. Muitas  entidades  que  reportam  a  informação  são  compostas  de  um  número  de  entidades individuais  (exemplo:  um  grupo  econômico  é  formado  pela  controladora  e  uma  ou  mais controladas).  Vários  tipos  de  entidades,  sejam  elas  membros  de  grupo  econômico,  ou  não, podem ter  investimentos  em  coligadas  ou  empreendimentos  controlados  em  conjunto.  Elas podem ter também filiais, agências, sucursais ou dependências. É necessário que os resultados e a posição financeira de cada entidade individual incluída na entidade que reporta a informação sejam  convertidos  para  a  moeda  segundo  a  qual  essa  entidade  que  reporta  a  informação apresenta  suas  demonstrações  contábeis.  Este  Pronunciamento  permite  que  a  moeda  de apresentação  da  entidade  que  reporta  a  informação  seja  qualquer  moeda  (ou  moedas).  Os resultados  e  a  posição  financeira  de  qualquer  entidade  individual  incluída  na  entidade  que reporta  a  informação,  cuja  moeda  funcional  difira  da  moeda  de  apresentação,  devem  ser convertidos em consonância com os itens 38 a 50.
 18. Muitas  entidades  que  reportam  a  informação  são  compostas  de  um  número  de  entidades individuais  (exemplo:  grupo  econômico  é  formado  pela  controladora  e  uma  ou  mais controladas).  Vários  tipos  de  entidades,  sejam  elas  membros  de  grupo  econômico,  ou  não, podem ter investimentos em coligadas ou negócios em conjunto. Elas podem ter também filiais, agências, sucursais ou dependências. É necessário que os resultados e a posição financeira de cada entidade individual incluída na entidade que reporta a informação sejam convertidos para a moeda segundo a qual essa entidade que reporta a informação apresenta suas demonstrações contábeis. Este Pronunciamento Técnico permite que a moeda de apresentação da entidade que reporta a informação seja qualquer moeda (ou moedas). Os resultados e a posição financeira de qualquer  entidade  individual  incluída  na  entidade  que  reporta  a  informação,  cuja  moeda funcional difira da moeda de apresentação, devem ser convertidos em consonância com os itens 38 a 50. (Alterado pela Revisão CPC 03)
@@ -157,8 +143,6 @@ para esta o resultado obtido. Um exemplo para ilustrar a segunda figura é quand
 ## ESTIMATIVA  DA  TAXA  DE  CÂMBIO  À  VISTA  QUANDO  UMA  MOEDA  NÃO  É CONVERSÍVEL (ITENS A11 A A17)
 
 - 19A. A entidade deverá estimar a taxa de câmbio à vista na data de mensuração quando uma moeda não for conversível em outra moeda (conforme descrito nos itens 8, 8A -8B e A2 -A10) nessa data. O objetivo de uma entidade ao estimar a taxa de câmbio à vista é refletir a taxa à qual uma transação de câmbio regular ocorreria na data de mensuração entre participantes do mercado sob condições econômicas prevalecentes. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
-
-<!-- image -->
 
 ## APRESENTAÇÃO DE TRANSAÇÃO EM MOEDA ESTRANGEIRA NA MOEDA FUNCIONAL
 
@@ -180,8 +164,6 @@ para esta o resultado obtido. Um exemplo para ilustrar a segunda figura é quand
 - (c) os itens não monetários que são mensurados pelo valor justo em moeda estrangeira devem ser convertidos, usando-se as taxas de câmbio vigentes nas datas em que o valor justo tiver sido mensurado. (Alterada pela Revisão CPC 03)
 24. O  valor  contábil  de  item  deve  ser  determinado  em  conjunto  com  outros  Pronunciamentos Técnicos  pertinentes.  Por  exemplo,  terrenos,  plantas  industriais,  máquinas  e  equipamentos podem ser mensurados pelo valor justo ou pelo custo histórico como base de valor, de acordo com o Pronunciamento Técnico CPC 27 -Ativo Imobilizado. Independentemente de o valor contábil ser determinado com base no custo histórico ou com base no valor justo, se o valor
 
-<!-- image -->
-
 - contábil é determinado em moeda estrangeira, ele deve ser convertido para a moeda funcional de acordo com este Pronunciamento Técnico.
 25. O  valor  contábil  de  alguns  itens  deve  ser  determinado  pela  comparação  de  dois  ou  mais montantes. Por exemplo, o valor contábil dos estoques deve ser determinado pelo custo ou pelo valor líquido de realização, dos dois o menor, conforme o Pronunciamento Técnico CPC 16 -Estoques. Da mesma forma, conforme o Pronunciamento Técnico CPC 01 -Redução ao Valor Recuperável de Ativos, o valor contábil do ativo, para o qual há indicação de redução de valor, é  o  menor  valor  entre  o  seu  valor  contábil,  antes  de  se  considerarem  possíveis  perdas  por desvalorização,  e  o  seu  valor  recuperável.  Quando  esse  ativo  for  item  não  monetário  e  for mensurado em moeda estrangeira, o valor contábil é determinado comparando-se:
 - (a) o custo ou o valor contábil, conforme apropriado, convertido à taxa de câmbio vigente na data em que o valor for determinado (exemplo: a taxa na data da transação para um item mensurado em termos de custo histórico como base de valor); e
@@ -196,8 +178,6 @@ O efeito  dessa  comparação  pode  ensejar  o  reconhecimento  de  perda  por 
 
 27. Conforme ressaltado nos itens 3(a) e 5, o Pronunciamento Técnico CPC 38 -Instrumentos Financeiros:  Reconhecimento  e  Mensuração  e  a  Orientação  OCPC  03 -Instrumentos Financeiros: Reconhecimento, Mensuração e Evidenciação devem ser aplicados à contabilidade de  operações  de hedge para  itens  em  moeda  estrangeira.  Na  aplicação  da  contabilidade  de operações de hedge , a entidade é requerida a tratar contabilmente algumas variações cambiais diferentemente  do  tratamento  previsto  por  este  Pronunciamento  Técnico  para  as  variações cambiais.  Por  exemplo,  o  Pronunciamento  Técnico  CPC  38 -Instrumentos  Financeiros: Reconhecimento  e  Mensuração  e  a  Orientação  OCPC  03 -Instrumentos  Financeiros: Reconhecimento, Mensuração e Evidenciação requerem que as variações cambiais advindas de item monetário, qualificado como instrumento de hedge em operação de hedge de  fluxo de caixa, sejam inicialmente reconhecidas em conta específica de outros resultados abrangentes
 
-<!-- image -->
-
 27. Conforme ressaltado nos itens 3(a) e 5, o CPC 48 deve ser aplicado à contabilidade de operações de hedge para  itens  em  moeda  estrangeira.  Na  aplicação  da  contabilidade  de  operações  de hedge , a entidade é requerida a tratar, contabilmente, algumas variações cambiais diferentemente do tratamento previsto por este pronunciamento para as variações cambiais. Por exemplo, o CPC 48 requer que as variações cambiais advindas de item monetário, qualificado como  instrumento  de hedge em  operação  de hedge de  fluxo  de  caixa,  sejam  inicialmente reconhecidas  em  conta  específica  de  outros  resultados  abrangentes  (dentro  do  patrimônio líquido), na extensão da eficácia da operação de hedge . (Alterado pela Revisão CPC 12)
 28. As variações cambiais advindas da liquidação de itens monetários ou da conversão de itens monetários por taxas diferentes daquelas pelas quais foram convertidos quando da mensuração inicial, durante o período ou em demonstrações contábeis anteriores, devem ser reconhecidas na demonstração do resultado no período em que surgirem, com exceção daquelas descritas no item 32.
 29. Quando itens monetários são originados de transações em moeda estrangeira e há mudança na taxa de câmbio entre a data da transação e a data da liquidação, surge uma variação cambial. Quando a transação é liquidada dentro do mesmo período contábil em que foi originada, toda a variação cambial deve ser reconhecida nesse mesmo período. Entretanto, quando a transação é liquidada em período contábil subsequente, a variação cambial reconhecida em cada período, até  a  data  de  liquidação,  deve  ser  determinada  pela  mudança  nas  taxas  de  câmbio  ocorrida durante cada período.
@@ -205,15 +185,11 @@ O efeito  dessa  comparação  pode  ensejar  o  reconhecimento  de  perda  por 
 31. Outros  Pronunciamentos  Técnicos  do  CPC  requerem  que  alguns  ganhos  ou  perdas  sejam reconhecidos em  conta específica de outros resultados abrangentes. Por exemplo, o Pronunciamento  Técnico  CPC  27 -Ativo  Imobilizado  requer  que  alguns  ganhos  e  perdas advindos da reavaliação do imobilizado, quando tal procedimento for permitido por lei, sejam reconhecidos em conta específica de outros resultados abrangentes (diretamente no Patrimônio Líquido). Quando referido ativo reavaliado é mensurado em moeda estrangeira, o item 23(c) deste Pronunciamento Técnico requer que o montante reavaliado seja convertido, utilizando-se a taxa de câmbio vigente na data em que o valor reavaliado for determinado, originando uma variação cambial que também deve ser reconhecida em conta específica de outros resultados abrangentes.
 32. As variações cambiais advindas de itens monetários que fazem parte do investimento líquido em  entidade  no  exterior  da  entidade  que  reporta  a  informação  (ver  item  15)  devem  ser
 
-<!-- image -->
-
 reconhecidas no resultado nas demonstrações contábeis separadas da entidade que reporta a informação  ou  nas  demonstrações  contábeis  individuais  da  entidade  no  exterior,  conforme apropriado. Nas demonstrações contábeis que incluem a entidade no exterior e a entidade que reporta a informação (por exemplo: demonstrações contábeis individuais com avaliação das investidas por equivalência patrimonial, ou demonstrações contábeis consolidadas quando a entidade  no  exterior  é  uma  controlada),  tais  variações  cambiais  devem  ser  reconhecidas, inicialmente, em outros resultados abrangentes em conta específica do patrimônio líquido, e devem ser transferidas do patrimônio líquido para a demonstração do resultado quando da baixa do investimento líquido, de acordo com o item 48.
 
 33. Quando  um  item  monetário  faz  parte  do  investimento  líquido  em  entidade  no  exterior  da entidade que reporta a informação e está expresso na moeda funcional da entidade que reporta a informação, surge uma variação cambial nas demonstrações contábeis individuais da entidade no exterior, de acordo com o item 28. Se esse item está expresso na moeda funcional da entidade no  exterior,  surge  uma  variação  cambial  nas  demonstrações  contábeis  separadas  e  nas individuais da entidade que reporta a informação, de acordo com o item 28. Se esse item está expresso em moeda que não é nem a moeda funcional da entidade que reporta a informação tampouco  a  moeda  funcional  da  entidade  no  exterior,  surge  uma  variação  cambial  nas demonstrações  separadas  e  nas  individuais  da  entidade  que  reporta  a  informação  e  nas demonstrações contábeis individuais da entidade no exterior, de acordo com o item 28. Tais diferenças  cambiais  devem  ser  reconhecidas  em  outros  resultados  abrangentes  em  conta específica  do  patrimônio  líquido  nas  demonstrações  contábeis  que  incluem  a  entidade  no exterior e a entidade que reporta a informação (exemplo: demonstrações contábeis nas quais a entidade no exterior é consolidada de modo pleno, é proporcionalmente consolidada ou é tratada contabilmente pelo método de equivalência patrimonial).
 33. Quando  um  item  monetário  faz  parte  do  investimento  líquido  em  entidade  no  exterior  da entidade que reporta a informação e está expresso na moeda funcional da entidade que reporta a informação, surge uma variação cambial nas demonstrações contábeis individuais da entidade no exterior, de acordo com o item 28. Se esse item está expresso na moeda funcional da entidade no  exterior,  surge  uma  variação  cambial  nas  demonstrações  contábeis  separadas  e  nas individuais da entidade que reporta a informação, de acordo com o item 28. Se esse item está expresso em moeda que não é a moeda funcional da entidade que reporta a informação, nem tampouco  a  moeda  funcional  da  entidade  no  exterior,  surge  uma  variação  cambial  nas demonstrações  separadas  e  nas  individuais  da  entidade  que  reporta  a  informação  e  nas demonstrações contábeis individuais da entidade no exterior, de acordo com o item 28. Tais diferenças  cambiais  devem  ser  reconhecidas  em  outros  resultados  abrangentes  em  conta específica  do  patrimônio  líquido  nas  demonstrações  contábeis  que  incluem  a  entidade  no exterior e a entidade que reporta a informação (exemplo: demonstrações contábeis nas quais a entidade no exterior  é  consolidada ou é tratada  contabilmente pelo método da equivalência patrimonial). (Alterado pela Revisão CPC 03)
 34. Quando  a  entidade  mantém  seus  registros  contábeis  em  moeda  diferente  da  sua  moeda funcional, no momento da elaboração de suas demonstrações contábeis, todos os montantes devem  ser  convertidos  para  a  moeda  funcional,  de  acordo  com  os  itens  20  a  26.  Esse procedimento gera os mesmos montantes na moeda funcional que teriam ocorrido caso os itens
-
-<!-- image -->
 
 tivessem sido registrados inicialmente na moeda funcional. Por exemplo, itens monetários são convertidos para a moeda funcional, utilizando-se a taxa de câmbio de fechamento; e itens não monetários que são mensurados com base no custo histórico devem ser convertidos, utilizandose a taxa de câmbio da data da transação que resultou em seu reconhecimento.
 
@@ -231,8 +207,6 @@ tivessem sido registrados inicialmente na moeda funcional. Por exemplo, itens mo
 39. Os  resultados  e  a  posição  financeira  da  entidade,  cuja  moeda  funcional  não  é  moeda  de economia  hiperinflacionária,  devem  ser  convertidos  para  moeda  de  apresentação  diferente, adotando-se os seguintes procedimentos:
 - (a) ativos e passivos para cada balanço patrimonial apresentado (incluindo os balanços comparativos) devem ser convertidos, utilizando-se a taxa de câmbio de fechamento na data do respectivo balanço;
 
-<!-- image -->
-
 - (b) receitas e despesas para cada demonstração do resultado abrangente ou demonstração do resultado apresentada (incluindo as demonstrações comparativas) devem ser convertidas pelas taxas de câmbio vigentes nas datas de ocorrência das transações; e
 - (c) todas  as  variações  cambiais  resultantes  devem  ser  reconhecidas  em  outros  resultados abrangentes.
 40. Por razões práticas, uma taxa que se aproxime das taxas de câmbio vigentes nas datas das transações, por exemplo, a taxa média para o período, pode ser normalmente utilizada para converter itens de receita e despesa. Entretanto, se as taxas de câmbio flutuarem significativamente, o uso da taxa de câmbio média para o período é inapropriado.
@@ -247,8 +221,6 @@ Essas variações cambiais não devem ser reconhecidas na demonstração do resu
 - (b) quando os montantes forem convertidos para a moeda de economia não hiperinflacionária, os montantes comparativos devem ser aqueles que seriam apresentados como montantes do ano corrente nas demonstrações contábeis do ano anterior (isto é, não ajustados para mudanças subsequentes no nível de preços ou mudanças subsequentes nas taxas de câmbio).
 43. Quando a moeda funcional da entidade for moeda de economia hiperinflacionária, a entidade deve reelaborar suas demonstrações contábeis nos moldes do Pronunciamento Técnico CPC 42 -Contabilidade  e  Evidenciação  em  Economia  Altamente  Inflacionária  (ou  pelo  método  da correção integral enquanto não emitido esse Pronunciamento) antes de aplicar o método de conversão definido no item 42, exceto para os montantes comparativos que são convertidos para moeda de economia não hiperinflacionária (ver item 42(b)). Quando a economia deixar de
 
-<!-- image -->
-
 ser  considerada  hiperinflacionária  e  a  entidade  não  mais  proceder  à  reelaboração  de  suas demonstrações contábeis nos moldes do Pronunciamento Técnico CPC 42, ela deve considerar como custos históricos, para fins de conversão para a moeda de apresentação, os montantes em moeda de capacidade aquisitiva constante na data em que a entidade deixa de reapresentar suas demonstrações contábeis.
 
 ### Conversão de entidade no exterior
@@ -258,15 +230,11 @@ ser  considerada  hiperinflacionária  e  a  entidade  não  mais  proceder  à 
 45. A incorporação de resultados e a posição financeira da entidade no exterior àqueles da entidade que  reporta  a  informação  seguem  os  procedimentos  usuais  de  consolidação,  tais  como  a eliminação  de  saldos  e  transações  intragrupo  de  controlada  (ver  Pronunciamentos  Técnicos CPC  18 -Investimento  em  Coligada  e  em  Controlada,  CPC  19 -Investimento  em Empreendimento  Controlado  em  Conjunto  ( Joint  Venture ),  CPC  35 -Demonstrações Separadas  e  CPC  36 -Demonstrações  Consolidadas).  Entretanto,  um  ativo  (ou  passivo) monetário intragrupo, seja ele de curto ou longo prazo, não pode ser eliminado contra o passivo (ou  o  ativo)  intragrupo  correspondente,  sem  que  sejam  apresentados  os  resultados  das flutuações  da  moeda  nas  demonstrações  contábeis  consolidadas.  Isso  ocorre  porque  o  item monetário  representa  um  compromisso  de  converter  uma  dada  moeda  em  outra  e  expõe  a entidade que reporta a informação a ganhos e perdas derivados das flutuações da moeda. Dessa forma, nas demonstrações contábeis consolidadas da entidade que reporta a informação, tal variação  cambial  deve  ser  reconhecida  na  demonstração  do  resultado  ou,  se  resultante  das circunstâncias descritas no item 32, deve ser reconhecida em outros resultados abrangentes em conta específica do patrimônio líquido até a baixa da entidade no exterior.
 45. A incorporação de resultados e da posição financeira da entidade no exterior àqueles da entidade que reporta a informação devem seguir os procedimentos usuais de consolidação, tais como a eliminação de saldos e transações intragrupo de controlada (ver Pronunciamento Técnico CPC 36 -Demonstrações Consolidadas). Entretanto, um ativo (ou passivo) monetário intragrupo, seja ele de curto ou longo prazo, não pode ser eliminado contra o passivo (ou o ativo) intragrupo correspondente,  sem  que  sejam  apresentados  os  resultados  das  flutuações  da  moeda  nas demonstrações  contábeis  consolidadas.  Isso  ocorre  porque  o  item  monetário  representa  um compromisso  de  converter  uma  dada  moeda  em  outra  e  expõe  a  entidade  que  reporta  a informação  a  ganhos  e  perdas  derivados  das  flutuações  da  moeda.  Dessa  forma,  nas
 
-<!-- image -->
-
 demonstrações  contábeis  consolidadas  da  entidade  que  reporta  a  informação,  tal  variação cambial deve ser reconhecida na demonstração do resultado ou, se resultante das circunstâncias descritas no item 32, deve ser reconhecida em outros resultados abrangentes em conta específica do patrimônio líquido at é a baixa da entidade no exterior. (Alterado pela Revisão CPC 03)
 
 46. Quando as demonstrações contábeis da entidade no exterior são levantadas em data diferente da  data  em  que  são  levantadas  as  demonstrações  contábeis  da  entidade  que  reporta  a informação,  a  entidade  no  exterior  deve  normalmente  elaborar  demonstrações  adicionais referentes à mesma data das demonstrações contábeis da entidade que reporta a informação. Quando isso não for feito, os Pronunciamentos Técnicos CPC 35 -Demonstrações Separadas e CPC 36 -Demonstrações Consolidadas permitem a utilização de data diferente, contanto que a  diferença não seja maior do que dois meses e que ajustes sejam feitos para os efeitos de quaisquer transações significativas ou outros eventos que possam ocorrer entre as diferentes datas. Nesse caso, ativos e passivos da entidade no exterior devem ser convertidos pela taxa de câmbio em vigor na data de encerramento do período de reporte da entidade no exterior. Os ajustes  devem  ser  feitos  para  mudanças  significativas  nas  taxas  cambiais  até  a  data  de encerramento do período de reporte da entidade que reporta a informação, em consonância com os Pronunciamentos Técnicos CPC 35 -Demonstrações Separadas e CPC 36 -Demonstrações Consolidadas. A mesma abordagem deve ser adotada ao se aplicar o método de equivalência patrimonial para coligadas, controladas e empreendimentos controlados em conjunto e ao se aplicar consolidação proporcional a empreendimentos controlados em conjunto, nos moldes requeridos  pelos  Pronunciamentos  Técnicos  CPC  18 -Investimento  em  Coligada  e  em Controlada  e  CPC  19 -Investimento  em  Empreendimento  Controlado  em  Conjunto  ( Joint Venture ).
 46. Quando as demonstrações contábeis da entidade no exterior são levantadas em data diferente da  data  em  que  são  levantadas  as  demonstrações  contábeis  da  entidade  que  reporta  a informação,  a  entidade  no  exterior  deve  normalmente  elaborar  demonstrações  adicionais referentes à mesma data das demonstrações contábeis da entidade que reporta a informação. Quando isso não for feito, o Pronunciamento Técnico CPC 36 -Demonstrações Consolidadas permite a utilização de data diferente, contanto que a diferença não seja maior do que dois meses e  que  ajustes  sejam  feitos  para  os  efeitos  de  quaisquer  transações  significativas  ou  outros eventos que possam ocorrer entre as diferentes datas. Nesse caso, ativos e passivos da entidade no exterior devem ser convertidos pela taxa de câmbio em vigor na data de encerramento do período  de  reporte  da  entidade  no  exterior.  Os  ajustes  devem  ser  feitos  para  mudanças significativas nas taxas cambiais até a data de encerramento do período de reporte da entidade que  reporta  a  informação,  em  consonância  com  os  Pronunciamento  Técnico  CPC  36 -Demonstrações Consolidadas. A mesma abordagem deve ser adotada ao se aplicar o método da equivalência  patrimonial  para  coligadas,  controladas  e  empreendimentos  controlados  em conjunto  nos  moldes  requeridos  pelo  Pronunciamento  Técnico  CPC  18 -Investimento  em Coligada, em Controlada e em Empreendimento Controlado em Conjunto. (Alterado pela Revisão CPC 03)
 47. Qualquer ágio por expectativa de rentabilidade  futura  ( goodwill )  originado  da  aquisição  de entidade no exterior e quaisquer ajustes de valor justo nos valores contábeis de ativos e passivos
-
-<!-- image -->
 
 originados da aquisição dessa entidade no exterior devem ser tratados como ativos e passivos da entidade no exterior. Desse modo, eles devem ser expressos na moeda funcional da entidade no exterior e devem ser convertidos pela taxa de câmbio de fechamento, de acordo com os itens 39 e 42.
 
@@ -283,8 +251,6 @@ originados da aquisição dessa entidade no exterior devem ser tratados como ati
 - (c) eliminada. (Alterado pela Revisão CPC 03)
 - 48B. Na baixa de controlada que contenha entidade no exterior, o montante acumulado de variações cambiais relacionadas a essa entidade, que tenha sido atribuído à participação de não controladores, deve ser desreconhecido, sem, contudo, ser transferido para a demonstração do resultado.
 - 48C. Na baixa parcial de controlada que contenha entidade no exterior, a entidade deve realocar o montante acumulado de variações cambiais reconhecido no patrimônio líquido às participações de não controladores nessa entidade no exterior, na proporção da participação destes. Em qualquer outra baixa parcial de entidade no exterior, a entidade deve transferir para a demonstração do resultado tão somente a participação proporcional baixada sobre o montante
-
-<!-- image -->
 
 acumulado de variações cambiais reconhecido em outros resultados abrangentes.
 
@@ -304,8 +270,6 @@ acumulado de variações cambiais reconhecido em outros resultados abrangentes.
 - (b) variações cambiais líquidas reconhecidas em outros resultados abrangentes e registradas em conta específica do patrimônio líquido, e a conciliação do montante de tais variações cambiais, no início e no final do período.
 53. Quando  a  moeda  de  apresentação  das  demonstrações  contábeis  for  diferente  da  moeda funcional, esse fato deve ser relatado juntamente com a divulgação da moeda funcional e da razão para a utilização de moeda de apresentação diferente.
 54. Quando houver  alteração  na  moeda  funcional  da  entidade  que  reporta  a  informação  ou  de
-
-<!-- image -->
 
 - entidade no exterior significativa, esse fato e a razão para a alteração na moeda funcional devem ser divulgados.
 55. Quando a entidade apresentar suas demonstrações contábeis em moeda que é diferente da sua moeda funcional, ela só deve mencionar que essas demonstrações estão em conformidade com as práticas contábeis adotadas no Brasil se elas estiverem de acordo com todas as exigências de cada  Pronunciamento  Técnico,  Orientação  e  Interpretação  do  CPC  aplicáveis,  incluindo  o método de conversão definido nos itens 39 e 42.
@@ -334,10 +298,6 @@ acumulado de variações cambiais reconhecido em outros resultados abrangentes.
 - 60M  Ao aplicar a Revisão de Pronunciamentos Técnicos nº 27, a entidade não deverá reapresentar informações comparativas. Em vez disso:
 - (a) quando a entidade apresenta transações em moeda estrangeira em sua moeda funcional e, na data da aplicação inicial, conclui que sua moeda funcional não é conversível em moeda estrangeira  ou,  se  aplicável,  conclui  que  a  moeda  estrangeira  não  é  conversível  em  sua moeda funcional, a entidade deverá, na data da aplicação inicial:
 
-<!-- image -->
-
-<!-- image -->
-
 - (i) converter  os  itens  monetários  em  moeda  estrangeira  afetados  e  os  itens  não monetários mensurados ao valor justo em moeda estrangeira, utilizando a taxa de câmbio à vista estimada naquela data; e
 - (ii) reconhecer qualquer efeito da aplicação inicial das alterações como um ajuste no saldo inicial de lucros acumulados. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
 - (b) quando a entidade utiliza uma moeda de apresentação diferente de sua moeda funcional, ou converte os resultados e a posição financeira de uma operação no exterior e, na data da aplicação inicial, conclui que sua moeda funcional (ou a moeda funcional da operação no exterior) não é conversível em sua moeda de apresentação ou, se aplicável, conclui que sua moeda de apresentação não é conversível em sua moeda funcional (ou na moeda funcional da operação no exterior), a entidade deverá, na data da aplicação inicial:
@@ -358,11 +318,9 @@ acumulado de variações cambiais reconhecido em outros resultados abrangentes.
 
 - A1 O objetivo do diagrama a seguir é ajudar as entidades a avaliarem se uma moeda é conversível e estimar a taxa de câmbio à vista quando uma moeda não for conversível.
 
+![Fluxograma de conversibilidade (item A1). Etapa I, avaliar se uma moeda é conversível: a moeda é conversível em outra moeda na data de mensuração para a finalidade específica (ver itens 8, 8A, 8B e A2 a A10)? Se sim, aplicar os requisitos aplicáveis pelo CPC 02. Se não, Etapa II, estimar a taxa de câmbio à vista quando uma moeda não é conversível: na data de mensuração, estimar a taxa de câmbio à vista que atenda ao objetivo do item 19A usando (a) uma taxa de câmbio observável sem ajuste (ver itens A11 a A16) ou (b) outra técnica de estimativa (ver item A17).](../../assets/cpc-02-a1-fluxograma.png)
+
 #### Etapa I: Avaliar se uma moeda é conversível (itens 8, 8A e 8B)
-
-<!-- image -->
-
-<!-- image -->
 
 - A2 Os itens A3 a A10 estabelecem a orientação de aplicação para ajudar uma entidade a avaliar se uma moeda é conversível em outra moeda. Uma entidade pode determinar que uma moeda não é conversível em outra moeda, mesmo que essa outra moeda possa ser conversível na outra direção. Por exemplo, uma entidade pode determinar que a moeda PC não é conversível na moeda LC, mesmo que a moeda LC seja conversível na moeda PC.
 
@@ -375,8 +333,6 @@ acumulado de variações cambiais reconhecido em outros resultados abrangentes.
 - A4 Ao avaliar se uma moeda é conversível em outra moeda, uma entidade deverá considerar a sua capacidade de obter a outra moeda, e não a sua intenção ou decisão de fazê-lo. Sujeito aos demais  requisitos  nos  itens  A2  a  A10,  uma  moeda  é  conversível  em  outra  moeda  se  uma entidade for capaz de obter a outra moeda -direta ou indiretamente -mesmo que pretenda ou decida  por  não  fazer.  Por  exemplo,  sujeito  aos  demais  requisitos  nos  itens  A2  a  A10, independentemente de a entidade pretender ou decidir obter PC, a moeda LC é conversível na moeda PC se uma entidade for capaz de converter LC por PC, ou converter LC por outra moeda (FC) e então converter FC por PC.
 
 #### Mercados ou mecanismos de câmbio
-
-<!-- image -->
 
 - A5 Ao avaliar se uma moeda é conversível em outra moeda, uma entidade deverá considerar apenas mercados ou mecanismos de câmbio nos quais uma transação para converter a moeda por outra moeda criaria direitos e obrigações exequíveis. A exequibilidade é uma questão de direito. Se uma transação de câmbio em um mercado ou mecanismo de câmbio cria direitos e obrigações exequíveis depende dos fatos e das circunstâncias.
 
@@ -394,8 +350,6 @@ acumulado de variações cambiais reconhecido em outros resultados abrangentes.
 - (b) pelo recebimento de um retorno financeiro da operação no exterior da entidade; ou
 - (c) pela recuperação do investimento pela entidade ou pelos proprietários da entidade, tal como através da alienação do investimento.
 - A9 Uma entidade deverá avaliar se uma moeda é conversível em outra moeda separadamente para cada  finalidade  especificada  no  item  A7.  Por  exemplo,  uma  entidade  deverá  avaliar  a conversibilidade para fins de apresentação de transações em moeda estrangeira em sua moeda
-
-<!-- image -->
 
 funcional  (ver  item  A7(a))  separadamente  da  conversibilidade  para  fins  de  conversão  dos resultados e da posição financeira de uma operação no exterior (ver item A7(c)).
 
@@ -418,8 +372,6 @@ funcional  (ver  item  A7(a))  separadamente  da  conversibilidade  para  fins  
 - A13  Uma moeda que não for conversível em outra moeda para uma finalidade pode ser conversível nessa moeda para outra finalidade. Por exemplo, uma entidade pode conseguir obter uma moeda para importar bens específicos, mas não para pagar dividendos. Nessas situações, a entidade pode concluir que uma taxa de câmbio observável para outra finalidade cumpre o objetivo do item 19A. Se a taxa cumprir o objetivo do item 19A, uma entidade pode utilizar essa taxa como a taxa de câmbio à vista estimada.
 - A14  Ao avaliar se essa taxa de câmbio observável cumpre o objetivo do item 19A, uma entidade deverá considerar, entre outros fatores:
 
-<!-- image -->
-
 - (a) se existem várias taxas de câmbio observáveis -a existência de mais de uma taxa de câmbio observável pode indicar que as taxas de câmbio são definidas para incentivar ou impedir que as  entidades  obtenham  a  outra  moeda  para  fins  específicos.  Essas  taxas  de  câmbio observáveis podem incluir um 'incentivo' ou uma 'penalidade' e, portanto, podem não refletir as condições econômicas prevalecentes.
 - (b) a finalidade para a qual a moeda é conversível -se uma entidade for capaz de obter a outra moeda apenas para fins limitados (tais como importar fornecimentos de emergência), a taxa de câmbio observável pode não refletir as condições econômicas prevalecentes.
 - (c) a  natureza  da  taxa  de  câmbio -uma  taxa  de  câmbio  observável  flutuante  tem  mais probabilidade de refletir as condições econômicas prevalecentes do que uma taxa de câmbio fixada por intervenções regulares das autoridades competentes.
@@ -439,8 +391,6 @@ funcional  (ver  item  A7(a))  separadamente  da  conversibilidade  para  fins  
 #### Divulgação quando uma moeda não é conversível
 
 - A18. A entidade deverá considerar quanto detalhe é necessário para cumprir o objetivo de divulgação
-
-<!-- image -->
 
 do item 57A. A entidade deverá divulgar as informações especificadas nos itens A19 e A20 e quaisquer informações adicionais necessárias para cumprir o objetivo de divulgação do item 57A.
 
