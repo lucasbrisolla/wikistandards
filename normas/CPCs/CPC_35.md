@@ -1,8 +1,7 @@
-# CPC 35 (R2) - Demonstrações Separadas
-
-Pronunciamento Técnico CPC
-
-Correlação às Normas Internacionais de Contabilidade - IAS 27 (IASB - BV 2012)
+<div class="standard-header">
+  <h1 class="standard-title">CPC 35 (R2) · Demonstrações Separadas</h1>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IAS 27</strong> (IASB - BV 2012)</p>
+</div>
 
 | Sumário | Item |
 |---------|------|

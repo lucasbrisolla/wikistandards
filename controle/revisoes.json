@@ -134,7 +134,7 @@
       "sha256": "b78bd34da5010237dd15a2f5c3477d26aa8c7c0edeb80907fd1c0053d121bde6",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_16(R1)_Rev_13",
-      "sem_explicacao": 4
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_18.md": {
       "arquivo": "CPCs/CPC 18.pdf",
@@ -162,7 +162,7 @@
       "sha256": "002601961b02de0be4f5f1e093178f0478950e00b89e09abc0e82a2fef057692",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_24",
-      "sem_explicacao": 4
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_27.md": {
       "arquivo": "CPCs/CPC 27.pdf",
@@ -183,7 +183,7 @@
       "sha256": "0da12f6a5a548b4953849320cb2a462084087865ea21c7e0f59625febe4d5b62",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 35",
-      "sem_explicacao": 4
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_42.md": {
       "arquivo": "CPCs/CPC 42.pdf",
@@ -263,6 +263,18 @@
         "pdf": "Reconheciment o",
         "markdown": "Reconhecimento",
         "motivo": "o PDF quebra \"Reconhecimento\" dentro da célula das Tabelas 6.1 e 6.2 (correção aprovada em 2026-11-27)"
+      }
+    ],
+    "normas/CPCs/CPC_35.md": [
+      {
+        "pdf": "requeridopelo",
+        "markdown": "requerido pelo",
+        "motivo": "o PDF não tem o espaço (erro de digitação da fonte, p.3); o Markdown está correto"
+      },
+      {
+        "pdf": "comparálos",
+        "markdown": "compará-los",
+        "motivo": "\"compará-los\" é quebrado com hífen no fim da linha do PDF (p.6) e a extração junta as partes"
       }
     ]
   }

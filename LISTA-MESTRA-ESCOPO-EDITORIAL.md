@@ -19,12 +19,12 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 
 | Família | Qtde. | Concluídos | Situação |
 |---|---:|---:|---|
-| CPCs | 53 | 4 | Em andamento |
+| CPCs | 53 | 7 | Em andamento |
 | ICPCs | 23 | 17 | Em andamento |
 | NBC TA/CTA | 68 | 0 | Não iniciado |
 | NBC TG/ITG/CTG/OTG | 70 | 0 | Não iniciado |
 | NBC TI | 1 | 0 | Não iniciado |
-| **Total** | **215** | **21** | |
+| **Total** | **215** | **24** | |
 
 ## Normas CPC
 
@@ -44,7 +44,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_13.md` — `5.810` palavras
 - [ ] `normas/CPCs/CPC_14.md` — `24.853` palavras — não revisado: cabecalho, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_15.md` — `37.660` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
-- [ ] `normas/CPCs/CPC_16.md` — `4.784` palavras — divergente do PDF: 4 divergência(s) sem explicação contra o PDF (conferido em 2026-11-27)
+- [x] `normas/CPCs/CPC_16.md` — `4.796` palavras
 - [ ] `normas/CPCs/CPC_17.md` — `5.545` palavras — não revisado: cabecalho, alinea-quebrada
 - [ ] `normas/CPCs/CPC_18.md` — `6.123` palavras — divergente do PDF: 5 divergência(s) sem explicação contra o PDF (conferido em 2026-11-27)
 - [ ] `normas/CPCs/CPC_19.md` — `16.860` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
@@ -52,7 +52,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [ ] `normas/CPCs/CPC_21.md` — `11.169` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_22.md` — `5.857` palavras — divergente do PDF: 14 divergência(s) sem explicação contra o PDF (conferido em 2026-11-27)
 - [ ] `normas/CPCs/CPC_23.md` — `6.300` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
-- [ ] `normas/CPCs/CPC_24.md` — `2.720` palavras — divergente do PDF: 4 divergência(s) sem explicação contra o PDF (conferido em 2026-11-27)
+- [x] `normas/CPCs/CPC_24.md` — `2.731` palavras
 - [ ] `normas/CPCs/CPC_25.md` — `12.157` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_26.md` — `23.950` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_27.md` — `9.260` palavras — divergente do PDF: 6 divergência(s) sem explicação contra o PDF (conferido em 2026-11-27)
@@ -62,7 +62,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [ ] `normas/CPCs/CPC_31.md` — `10.906` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_32.md` — `30.711` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_33.md` — `20.876` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
-- [ ] `normas/CPCs/CPC_35.md` — `3.587` palavras — divergente do PDF: 4 divergência(s) sem explicação contra o PDF (conferido em 2026-11-27)
+- [x] `normas/CPCs/CPC_35.md` — `3.596` palavras
 - [ ] `normas/CPCs/CPC_36.md` — `24.438` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada
 - [ ] `normas/CPCs/CPC_37.md` — `30.440` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_38.md` — `52.512` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading
