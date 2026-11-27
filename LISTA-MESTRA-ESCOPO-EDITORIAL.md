@@ -19,12 +19,12 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 
 | Família | Qtde. | Concluídos | Situação |
 |---|---:|---:|---|
-| CPCs | 53 | 18 | Em andamento |
+| CPCs | 53 | 19 | Em andamento |
 | ICPCs | 23 | 17 | Em andamento |
 | NBC TA/CTA | 68 | 0 | Não iniciado |
 | NBC TG/ITG/CTG/OTG | 70 | 0 | Não iniciado |
 | NBC TI | 1 | 0 | Não iniciado |
-| **Total** | **215** | **35** | |
+| **Total** | **215** | **36** | |
 
 ## Normas CPC
 
@@ -76,7 +76,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [ ] `normas/CPCs/CPC_46.md` — `31.163` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada
 - [ ] `normas/CPCs/CPC_47.md` — `25.711` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada
 - [ ] `normas/CPCs/CPC_48.md` — `77.351` palavras — não revisado: cabecalho, boilerplate
-- [ ] `normas/CPCs/CPC_49.md` — `3.845` palavras — divergente do PDF: 21 divergência(s) sem explicação contra o PDF (conferido em 2026-11-27)
+- [x] `normas/CPCs/CPC_49.md` — `3.854` palavras
 - [ ] `normas/CPCs/CPC_50.md` — `40.427` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_51.md` — `28.325` palavras — divergente do PDF: 231 divergência(s) sem explicação contra o PDF (conferido em 2026-11-27)
 - [ ] `normas/CPCs/CPC_LIQUIDAÇAO.md` — `8.691` palavras — divergente do PDF: 115 divergência(s) sem explicação contra o PDF (conferido em 2026-11-27)

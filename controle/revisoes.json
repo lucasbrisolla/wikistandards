@@ -219,7 +219,7 @@
       "sha256": "52027889bf701d41bace84617cdf10098bfd68ab19ef192929b471d2ffc197f8",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_49_Rev_20",
-      "sem_explicacao": 21
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_51.md": {
       "arquivo": "CPCs/CPC 51.pdf",
@@ -424,6 +424,18 @@
         "pdf": "matériasprimas",
         "markdown": "matérias-primas",
         "motivo": "\"matérias-primas\" é quebrado com hífen no fim da linha do PDF (p.3) e a extração junta as partes"
+      }
+    ],
+    "normas/CPCs/CPC_49.md": [
+      {
+        "pdf": "exempregados",
+        "markdown": "ex-empregados",
+        "motivo": "\"ex-empregados\" é quebrado com hífen no fim da linha do PDF (p.3) e a extração junta as partes"
+      },
+      {
+        "pdf": "decontabilidade",
+        "markdown": "de contabilidade",
+        "motivo": "o PDF não tem o espaço (p.9); o Markdown está correto"
       }
     ]
   }
