@@ -2,7 +2,7 @@
 
 <div class="standard-header">
   <h1 class="standard-title">CPC 51 · Apresentação e divulgação nas demonstrações contábeis</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · IFRS 18</p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IFRS 18</strong></p>
 </div>
 
 | Sumário                                                                                      |   Item |
