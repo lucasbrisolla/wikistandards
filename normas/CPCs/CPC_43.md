@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 43 (R1) · Adoção Inicial dos Pronunciamentos Técnicos CPC 15 a 41</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · <strong>IFRS 1</strong></p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IFRS 1</strong></p>
 </div>
 
 | Sumário       | Item       |

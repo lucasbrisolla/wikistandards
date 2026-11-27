@@ -169,7 +169,7 @@
       "sha256": "0fa0400a65a27efaf66f38229d78fafa38a3078e0a5a299d2032a0b12dbbe3e2",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_27_Rev_22",
-      "sem_explicacao": 6
+      "sem_explicacao": 1
     },
     "normas/CPCs/CPC_29.md": {
       "arquivo": "CPCs/CPC 29.pdf",
@@ -190,14 +190,14 @@
       "sha256": "d54f40446f6966259372ca2700f94379212af0d93c7e171fcd2bf7adad35b30e",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 42",
-      "sem_explicacao": 7
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_43.md": {
       "arquivo": "CPCs/CPC 43.pdf",
       "sha256": "e092f34223e2bf556d07bd35dda7b3f90360f541fc05b58f6a0f8d6e285b4a19",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_43(R1)",
-      "sem_explicacao": 6
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_44.md": {
       "arquivo": "CPCs/CPC 44.pdf",
@@ -211,7 +211,7 @@
       "sha256": "4d954f2c320c85d912d49b7cfe6e1037260a924c58efd95141dd07291cbb42cd",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_45_rev 12",
-      "sem_explicacao": 6
+      "sem_explicacao": 1
     },
     "normas/CPCs/CPC_49.md": {
       "arquivo": "CPCs/CPC 49.pdf",
@@ -289,6 +289,13 @@
         "motivo": "\"as controladas [...] são mensurados\": erro de concordância no PDF (p.5); o Markdown mantém a correção, decidida pelo usuário em 2026-11-27"
       }
     ],
+    "normas/CPCs/CPC_27.md": [
+      {
+        "pdf": "CPC_27_rev 22",
+        "markdown": "",
+        "motivo": "rodapé da p.1 (\"CPC_27_rev 22\"), que só essa página traz; não é texto da norma"
+      }
+    ],
     "normas/CPCs/CPC_35.md": [
       {
         "pdf": "requeridopelo",
@@ -299,6 +306,13 @@
         "pdf": "comparálos",
         "markdown": "compará-los",
         "motivo": "\"compará-los\" é quebrado com hífen no fim da linha do PDF (p.6) e a extração junta as partes"
+      }
+    ],
+    "normas/CPCs/CPC_42.md": [
+      {
+        "pdf": "matériasprimas",
+        "markdown": "matérias-primas",
+        "motivo": "\"matérias-primas\" é quebrado com hífen no fim da linha do PDF (p.3) e a extração junta as partes"
       }
     ]
   }

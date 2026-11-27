@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 45 · Divulgação de Participações em Outras Entidades</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · IFRS 12</p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IFRS 12</strong> (IASB – BV 2012)</p>
 </div>
 
 | Sumário                                                                                                                    | Item      |
@@ -134,9 +134,7 @@
 15. Se, durante o período de reporte, a controladora ou quaisquer de suas controladas tiver, sem ter  a  obrigação  contratual  de  fazê-lo,  fornecido  suporte  financeiro  ou  outro  a  uma  entidade estruturada consolidada (por exemplo, adquirindo ativos da entidade estruturada ou instrumentos emitidos por ela), a entidade deve divulgar:
 - (a) o tipo e o valor do suporte fornecido, incluindo situações nas quais a controladora ou suas controladas tenham auxiliado a entidade estruturada na obtenção de suporte financeiro; e
 - (b) as razões para o fornecimento do suporte.
-16. Se, durante o período de reporte, a controladora ou quaisquer de suas controladas tiver, sem ter  a  obrigação  contratual  de  fazê-lo,  fornecido  suporte  financeiro  ou  outro  a  uma  entidade
-
-- estruturada anteriormente não consolidada e esse fornecimento de suporte tiver resultado no controle da entidade estruturada pela entidade, a entidade deve divulgar uma explicação dos fatores relevantes para chegar a essa decisão.
+16. Se, durante o período de reporte, a controladora ou quaisquer de suas controladas tiver, sem ter  a  obrigação  contratual  de  fazê-lo,  fornecido  suporte  financeiro  ou  outro  a  uma  entidade estruturada anteriormente não consolidada e esse fornecimento de suporte tiver resultado no controle da entidade estruturada pela entidade, a entidade deve divulgar uma explicação dos fatores relevantes para chegar a essa decisão.
 17. A entidade deve divulgar quaisquer intenções atuais de fornecer suporte financeiro, ou outro tipo  de  suporte,  a  uma  entidade  estruturada  consolidada,  incluindo  intenções  de  auxiliar  a entidade estruturada a obter suporte financeiro.
 
 ### Mudança na participação societária de controladora em controlada que não resultam na perda de controle
@@ -158,9 +156,7 @@
 - (c) a  proporção  da  participação  societária  detida  pela  entidade  de  investimento  e,  se diferente, a proporção de direitos de voto detidos. (Incluído pela Revisão CPC 04)
 19C.  Se  a  entidade  de  investimento  for  a  controladora  de  outra  entidade  de  investimento,  a controladora deve fornecer também  as divulgações contidas em 19B(a) a (c) para investimentos  que  sejam  controlados  por  sua  controlada  qualificada  como  entidade  de investimento. A divulgação pode ser fornecida pela inclusão, nas demonstrações contábeis da controladora,  das  demonstrações  contábeis  da  controlada  (ou  controladas)  que  contêm  as informações acima. (Incluído pela Revisão CPC 04)
 19D. A entidade de investimento deve divulgar:
-- (a) a natureza e a extensão de quaisquer restrições significativas (por exemplo, resultantes de acordos de empréstimo, requisitos regulatórios ou acordos contratuais) sobre a capacidade de controlada não consolidada de transferir recursos à entidade de
-
-- investimento  na  forma  de  dividendos  em  dinheiro  ou  de  pagar  empréstimos  ou adiantamentos feitos à controlada não consolidada pela entidade de investimento; e
+- (a) a natureza e a extensão de quaisquer restrições significativas (por exemplo, resultantes de acordos de empréstimo, requisitos regulatórios ou acordos contratuais) sobre a capacidade de controlada não consolidada de transferir recursos à entidade de investimento  na  forma  de  dividendos  em  dinheiro  ou  de  pagar  empréstimos  ou adiantamentos feitos à controlada não consolidada pela entidade de investimento; e
 - (b)  quaisquer  compromissos  ou  intenções  atuais  de  fornecer  suporte  financeiro  ou  outro  a uma  controlada  não  consolidada,  incluindo  compromissos  ou  intenções  de  auxiliar  a controlada na obtenção de suporte financeiro. (Incluído pela Revisão CPC 04)
 19E.  Se, durante o período das demonstrações contábeis, a entidade de investimento ou quaisquer de  suas  controladas  tiver,  sem  ter  a  obrigação  contratual  de  fazê-lo,  fornecido  suporte financeiro  ou  outro  tipo  de  suporte  a  uma  controlada  não  consolidada  (por  exemplo, adquirindo ativos da controlada ou instrumentos emitidos por ela ou auxiliando-a na obtenção de suporte financeiro), a entidade deve divulgar:
 - (a) o tipo e o valor do suporte fornecido a cada controlada não consolidada; e

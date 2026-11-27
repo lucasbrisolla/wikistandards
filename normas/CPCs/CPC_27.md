@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 27 · Ativo Imobilizado</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · <strong>IAS 16</strong></p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IAS 16</strong></p>
 </div>
 
 | Sumário                                    | Item    |
