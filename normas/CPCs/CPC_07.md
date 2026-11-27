@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 07 (R1) · Subvenção e Assistência Governamentais</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · <strong>IAS 20</strong></p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IAS 20</strong> (BV2010)</p>
 </div>
 
 | Sumário                                                                                                  | Item      |

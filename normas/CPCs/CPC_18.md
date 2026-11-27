@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 18 (R3) · Investimento em Coligada e em Empreendimento Controlado em Conjunto</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · <strong>IAS 28</strong></p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IAS 28</strong></p>
 </div>
 
 | Sumário                                    | Item     |
