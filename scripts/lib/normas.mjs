@@ -271,6 +271,12 @@ export function lintar(path, texto, estado) {
       linha: cortados[0],
     });
 
+  // 8b. Item numerado colado numa linha tachada: o Markdown só deixa lista numerada interromper um
+  //     parágrafo se começar em 1, então "4. …" logo depois de "<del>…</del>" vira continuação dela.
+  const colados = linhas.map((l, i) => (i > 0 && /^<del>.*<\/del>/.test(linhas[i - 1]) && /^\d+[A-Z]?\. /.test(l) && !/^1\. /.test(l) ? i + 1 : 0)).filter(Boolean);
+  if (colados.length)
+    p.push({ regra: 'tachado-colado', nivel: 'aviso', msg: `${colados.length} item(ns) numerado(s) colado(s) numa linha tachada; separe com uma linha em branco`, linha: colados[0] });
+
   // 9. Alínea seguinte emendada na anterior: "- (a) …; e (b) …".
   const emendadas = linhas.map((l, i) => (alineaEmendada(l) ? i + 1 : 0)).filter(Boolean);
   if (emendadas.length)

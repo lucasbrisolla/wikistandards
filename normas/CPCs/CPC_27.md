@@ -379,7 +379,7 @@ O valor do ajuste da depreciação acumulada faz parte do aumento ou da diminui�
 - (b) o valor dos gastos reconhecidos no valor contábil de um item do ativo imobilizado durante a sua construção;
 - <del>(c) o valor dos compromissos contratuais advindos da aquisição de ativos imobilizados; e</del>
 - (c) o valor dos compromissos contratuais advindos da aquisição de ativos imobilizados. (Alterada pela Revisão CPC 19)
-- <del>(d) se não for divulgada separadamente no corpo da demonstração do resultado, o valor das indenizações de terceiros por itens do ativo imobilizado que tenham sido desvalorizados, perdidos ou abandonados, incluído no resultado.</del> (Eliminada pela Revisão CPC 19)
+- <del>(d) se não for divulgada separadamente no corpo da demonstração do resultado, o valor das indenizações de terceiros por itens do ativo imobilizado que tenham sido desvalorizados, perdidos ou abandonados, incluído no resultado.</del> (Eliminado) (Eliminada pela Revisão CPC 19)
 
 74A. Se não for apresentado separadamente na demonstração do resultado abrangente, as demonstrações contábeis também devem divulgar: (Incluído pela Revisão CPC 19)
 

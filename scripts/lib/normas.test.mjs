@@ -117,3 +117,13 @@ test('a tabela de sumário pode se chamar "Índice" (como no PDF): entrada sem t
   assert.match(erro.msg, /ALCANCE/);
   assert.ok(!lintar(NORMA, `${comIndice}\n## Alcance\n\n2. Texto.\n`, estado({ revisados: [] })).some((x) => x.regra === 'sumario-sem-heading'));
 });
+
+test('item numerado colado numa linha tachada é aviso; com linha em branco, ou item 1 ou alínea, não', () => {
+  const colado = `${TEXTO}\n<del>4. Texto antigo.</del>\n4. Texto novo.\n`;
+  const p = lintar(NORMA, colado, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  assert.deepEqual(regras(p, 'aviso'), ['tachado-colado']);
+  const separado = `${TEXTO}\n<del>4. Texto antigo.</del>\n\n4. Texto novo.\n`;
+  assert.ok(!regras(lintar(NORMA, separado, estado({ proveniencia: { [NORMA]: REGISTRO } }))).includes('tachado-colado'));
+  assert.ok(!regras(lintar(NORMA, `${TEXTO}\n<del>1. Antigo.</del>\n1. Novo.\n`, estado({ proveniencia: { [NORMA]: REGISTRO } }))).includes('tachado-colado'));
+  assert.ok(!regras(lintar(NORMA, `${TEXTO}\n<del>- (a) antigo.</del>\n- (a) novo.\n`, estado({ proveniencia: { [NORMA]: REGISTRO } }))).includes('tachado-colado'));
+});
