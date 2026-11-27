@@ -1,9 +1,11 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 06 (R2) · Arrendamentos</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · <strong>IFRS 16</strong></p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico</p>
 </div>
 
 > A Revisão CPC 14 alterou o título do `CPC 06 (R2)`.
+>
+> Correlação às Normas Internacionais de Contabilidade – **IFRS 16**
 
 | Sumário                              | Item     |
 |--------------------------------------|----------|
@@ -80,9 +82,7 @@
 
 #### Arrendatário
 
-13. Para o contrato que contém um componente de arrendamento e um ou mais componentes adicionais  de  arrendamento  ou  de  não  arrendamento,  o  arrendatário  deve  alocar  a contraprestação  no  contrato  a  cada  componente  de  arrendamento  com  base  no  preço
-
-individual  relativo  do  componente  de  arrendamento  e  no  preço  individual  agregado  dos componentes de não arrendamento.
+13. Para o contrato que contém um componente de arrendamento e um ou mais componentes adicionais  de  arrendamento  ou  de  não  arrendamento,  o  arrendatário  deve  alocar  a contraprestação  no  contrato  a  cada  componente  de  arrendamento  com  base  no  preço individual  relativo  do  componente  de  arrendamento  e  no  preço  individual  agregado  dos componentes de não arrendamento.
 
 14. O preço individual relativo de componentes de arrendamento e de não arrendamento deve ser  determinado com base no preço que o arrendador, ou fornecedor similar, cobraria da entidade  por  esse  componente,  ou  componente  similar,  separadamente.  Se  o  preço individual  observável  não  estiver  imediatamente  disponível,  o  arrendatário  deve  estimar  o preço individual, maximizando o uso de informações observáveis.
 15. Como expediente prático, o arrendatário pode escolher, por classe de ativo subjacente, não separar componentes de não arrendamento de componentes de arrendamento e, em vez disso,  contabilizar  cada  componente  de  arrendamento  e  quaisquer  componentes  de  não arrendamento associados como um único componente de arrendamento. O arrendatário não deve aplicar esse expediente prático a derivativos embutidos que atendem aos critérios no item 4.3.3 do CPC 48 - Instrumentos Financeiros.
@@ -158,9 +158,7 @@ individual  relativo  do  componente  de  arrendamento  e  no  preço  individua
 ###### Outros modelos de mensuração
 
 34. Se  o  arrendatário  aplicar  o  método  de  valor  justo  no  CPC  28  -  Propriedade  para Investimento à sua propriedade para investimento, o arrendatário também deve aplicar esse método de valor justo aos ativos de direito de uso que atendem à definição de propriedade para investimento no CPC 28.
-35. Se ativos de direito de uso referem-se à classe do ativo imobilizado à qual o arrendatário aplica o método de reavaliação no CPC 27, se permitido por lei, o arrendatário pode decidir
-
-aplicar esse método de reavaliação a todos os ativos de direito de uso, que se referem a essa classe do imobilizado.
+35. Se ativos de direito de uso referem-se à classe do ativo imobilizado à qual o arrendatário aplica o método de reavaliação no CPC 27, se permitido por lei, o arrendatário pode decidir aplicar esse método de reavaliação a todos os ativos de direito de uso, que se referem a essa classe do imobilizado.
 
 ##### Mensuração subsequente do passivo de arrendamento
 
@@ -198,7 +196,7 @@ aplicar esse método de reavaliação a todos os ativos de direito de uso, que s
 46. Para  a  modificação  do  arrendamento  que  não  seja  contabilizada  como  arrendamento separado, o arrendatário deve contabilizar a remensuração do passivo de arrendamento:
 - (a) reduzindo o valor contábil do ativo de direito de uso para refletir a rescisão parcial ou total do arrendamento para modificações do arrendamento que reduzam o alcance do arrendamento. O arrendatário deve reconhecer no resultado qualquer ganho ou perda referente à rescisão parcial ou total do arrendamento;
 - (b) realizando  o  ajuste  correspondente  ao  ativo  de  direito  de  uso  para  todas  as  outras modificações do arrendamento.
-11. 46A.  Como  expediente  prático,  o  arrendatário  pode  optar  por  não  avaliar  se  um  Benefício Relacionado à Covid-19 Concedido para Arrendatário em Contrato de Arrendamento, que atenda  aos  requisitos  do  item  46B,  é  uma  modificação  do  contrato  de  arrendamento.  O arrendatário  que  fizer  essa  opção  deve  contabilizar  qualquer  mudança  no  pagamento  do arrendamento resultante do benefício concedido no contrato de arrendamento da mesma forma que contabilizaria a mudança aplicando esta Norma se a mudança não fosse uma modificação do contrato de arrendamento. (Incluído pela Revisão CPC 16)
+- 46A.  Como  expediente  prático,  o  arrendatário  pode  optar  por  não  avaliar  se  um  Benefício Relacionado à Covid-19 Concedido para Arrendatário em Contrato de Arrendamento, que atenda  aos  requisitos  do  item  46B,  é  uma  modificação  do  contrato  de  arrendamento.  O arrendatário  que  fizer  essa  opção  deve  contabilizar  qualquer  mudança  no  pagamento  do arrendamento resultante do benefício concedido no contrato de arrendamento da mesma forma que contabilizaria a mudança aplicando esta Norma se a mudança não fosse uma modificação do contrato de arrendamento. (Incluído pela Revisão CPC 16)
 
 - 46B. O expediente prático do item 46A aplica-se apenas aos Benefícios Concedidos em Contrato de  Arrendamento  que  ocorram  como  consequência  direta  da  pandemia  da  Covid-19  e somente se todas as seguintes condições forem satisfeitas:
 - (a) a alteração nos pagamentos do arrendamento resulta em uma contraprestação revista para o arrendamento que é substancialmente igual ou inferior à contraprestação para o arrendamento imediatamente anterior à alteração;
@@ -402,9 +400,7 @@ aplicar esse método de reavaliação a todos os ativos de direito de uso, que s
 ## Exceção  temporária  decorrente  da  Reforma  da  Taxa  de  Juros  de  Referência (Incluído  pela Revisão CPC 17)
 
 104.  Um locatário deve aplicar os itens 105 e 106 a todas as modificações do arrendamento que mudam a base para determinar os pagamentos futuros do arrendamento como resultado da reforma da taxa de juros de referência (ver os itens 5.4.6 e 5.4.8 do CPC 48). Estes itens aplicam-se apenas a tais modificações de arrendamento. Para este efeito, o termo 'reforma da taxa de juros de referência' refere-se à reforma em todo o mercado da taxa de juros de referência, conforme descrito no item 6.8.2 do CPC 48. (Incluído pela Revisão CPC 17)
-105.  Como  um  expediente  prático,  o  locatário  deve  aplicar  o  item  42  para  reconhecer  uma modificação  do  arrendamento  exigida  pela  reforma  da  taxa  de  juros  de  referência. Esse
-
-expediente prático aplica-se apenas a tais modificações. Para este efeito, uma modificação no arrendamento é exigida pela reforma da taxa de juros de referência se, e somente se, ambas as seguintes condições forem atendidas: (Incluído pela Revisão CPC 17)
+105.  Como  um  expediente  prático,  o  locatário  deve  aplicar  o  item  42  para  reconhecer  uma modificação  do  arrendamento  exigida  pela  reforma  da  taxa  de  juros  de  referência. Esse expediente prático aplica-se apenas a tais modificações. Para este efeito, uma modificação no arrendamento é exigida pela reforma da taxa de juros de referência se, e somente se, ambas as seguintes condições forem atendidas: (Incluído pela Revisão CPC 17)
 
 - (a)   a modificação é necessária como consequência direta da reforma da taxa de juros de referência; e.(Incluído pela Revisão CPC 17)
 - (b)   a  nova  base  para  determinar  os  pagamentos  do  arrendamento  é  economicamente equivalente  à  base  anterior  (ou  seja,  a  base  imediatamente  anterior  à  modificação). (Incluído pela Revisão CPC 17)
@@ -563,9 +559,7 @@ Este apêndice é parte integrante do pronunciamento. Ele descreve a aplicação
 - B22.  Ao avaliar o direito de obter, substancialmente, todos os benefícios econômicos de uso do ativo, a entidade deve considerar os benefícios econômicos que resultam do uso do ativo dentro  do  alcance  definido  do  direito  do  consumidor  de  usar  o  ativo  (ver  item  B30).  Por exemplo:
 - (a)  se o contrato limita o uso do veículo automotor somente em território específico durante o  período  de  uso,  a  entidade  deve  considerar  somente  os  benefícios  econômicos  do uso do veículo automotor dentro desse território e, não, além dele;
 - (b) se  o  contrato  especifica  que  o  cliente  pode  dirigir  o  veículo  automotor  somente  até determinada distância durante o período de uso, a entidade deve considerar somente os  benefícios  econômicos  do  uso  do  veículo  automotor  para  a  distância  permitida  e, não, além dela.
-- B23.  Se o contrato exige que o cliente pague ao fornecedor, ou à outra parte, parcela dos fluxos de  caixa  resultantes  do  uso  do  ativo  como  contraprestação,  esses  fluxos  de  caixa  pagos como contraprestação devem ser considerados como sendo parte dos benefícios econômicos que o cliente obtém do uso do ativo. Por exemplo, se o cliente é obrigado a pagar  ao  fornecedor  uma  porcentagem  das  vendas  pelo  uso  do  espaço  de  varejo  como contraprestação por esse uso, essa obrigação não impede que o cliente tenha o direito de obter, substancialmente, todos os benefícios econômicos do uso do espaço de varejo. Isso
-
-porque os fluxos de caixa resultantes dessas vendas devem ser considerados como sendo benefícios econômicos que o cliente obtém pelo uso do espaço de varejo, parte dos quais ele então paga ao fornecedor como contraprestação pelo direito de uso desse espaço.
+- B23.  Se o contrato exige que o cliente pague ao fornecedor, ou à outra parte, parcela dos fluxos de  caixa  resultantes  do  uso  do  ativo  como  contraprestação,  esses  fluxos  de  caixa  pagos como contraprestação devem ser considerados como sendo parte dos benefícios econômicos que o cliente obtém do uso do ativo. Por exemplo, se o cliente é obrigado a pagar  ao  fornecedor  uma  porcentagem  das  vendas  pelo  uso  do  espaço  de  varejo  como contraprestação por esse uso, essa obrigação não impede que o cliente tenha o direito de obter, substancialmente, todos os benefícios econômicos do uso do espaço de varejo. Isso porque os fluxos de caixa resultantes dessas vendas devem ser considerados como sendo benefícios econômicos que o cliente obtém pelo uso do espaço de varejo, parte dos quais ele então paga ao fornecedor como contraprestação pelo direito de uso desse espaço.
 
 #### Direito de direcionar o uso
 
@@ -618,9 +612,7 @@ porque os fluxos de caixa resultantes dessas vendas devem ser considerados como 
 - (c) custos referentes à rescisão do arrendamento, tais como custos de negociação, custos de  realocação,  custos  de  identificação  de  outro  ativo  subjacente  apropriado  para  as necessidades do arrendatário, custos de integrar novo ativo às operações do arrendatário,  ou  multas  rescisórias  e  custos  similares,  incluindo  custos  associados  à devolução  do  ativo  subjacente  em  condição  especificada  contratualmente  ou  para  o local especificado contratualmente;
 - (d)  a importância desse ativo subjacente para as operações do arrendatário, considerando, por  exemplo,  se  o  ativo  subjacente  é  um  ativo  especializado,  a  localização  do  ativo subjacente e a disponibilidade de alternativas adequadas; e
 - (e)  condicionalidade associada ao exercício da opção (ou seja, quando a opção puder ser exercida somente se uma ou mais condições forem atendidas) e a probabilidade de que essas condições existam.
-- B38.  A opção de prorrogar ou rescindir o arrendamento pode ser combinada com uma ou mais características  contratuais  (por  exemplo,  garantia  de  valor  residual),  de  modo  que  o arrendatário garante ao arrendador o retorno de caixa fixo ou mínimo que é, substancialmente, o mesmo, independentemente de a opção ser exercida. Nesses casos, e não  obstante  a  orientação  sobre  pagamentos  fixos  na  essência  no  item  B42,  a  entidade
-
-deve assumir que o arrendatário está razoavelmente certo de exercer a opção de prorrogar o arrendamento ou de não de exercer a opção de rescindir o arrendamento.
+- B38.  A opção de prorrogar ou rescindir o arrendamento pode ser combinada com uma ou mais características  contratuais  (por  exemplo,  garantia  de  valor  residual),  de  modo  que  o arrendatário garante ao arrendador o retorno de caixa fixo ou mínimo que é, substancialmente, o mesmo, independentemente de a opção ser exercida. Nesses casos, e não  obstante  a  orientação  sobre  pagamentos  fixos  na  essência  no  item  B42,  a  entidade deve assumir que o arrendatário está razoavelmente certo de exercer a opção de prorrogar o arrendamento ou de não de exercer a opção de rescindir o arrendamento.
 
 - B39.  Quanto mais curto for o prazo não cancelável do arrendamento, maior a probabilidade de o arrendatário  exercer  a  opção  de  prorrogar  o  arrendamento  e  de  não  exercer  a  opção  de rescindi-lo.  Isso  porque  os  custos  associados  à  obtenção  de  ativo  de  substituição  têm  a probabilidade de serem proporcionalmente mais elevados quanto mais curto for o prazo não cancelável.
 - B40.  As  práticas  passadas  do  arrendatário  referentes  ao  período  durante  o  qual  utilizou normalmente  tipos  específicos  de  ativos  (sejam  arrendados  ou  próprios),  e  seus  motivos econômicos para fazê-lo, podem fornecer informações úteis ao avaliar se o arrendatário está razoavelmente  certo  de  exercer,  ou  não,  a  opção.  Por  exemplo,  se  o  arrendatário normalmente utiliza tipos específicos de ativos por determinado período de tempo ou se o arrendatário  tem  a  prática  de  frequentemente  exercer  opções  sobre  arrendamentos  de determinados  tipos  de  ativos  subjacentes,  o  arrendatário  deve  considerar  os  motivos econômicos para essa prática passada ao avaliar se está razoavelmente certo de exercer a opção sobre os arrendamentos desses ativos.
@@ -635,9 +627,7 @@ deve assumir que o arrendatário está razoavelmente certo de exercer a opção 
 - B42.  Os  pagamentos de arrendamentos incluem quaisquer pagamentos fixos em essência. Os pagamentos fixos em essência são pagamentos que podem, na forma, conter variação, mas que, em essência, são inevitáveis. Os pagamentos fixos em essência existem, por exemplo, se:
 - (a)  os pagamentos estiverem estruturados como pagamentos variáveis de arrendamento, mas  não  existe  variação  autêntica  nesses  pagamentos.  Esses  pagamentos  contêm cláusulas variáveis que não possuem essência econômica real. Exemplos desses tipos de pagamentos incluem:
 - (i) pagamentos que devem ser efetuados somente se for provado que o ativo é capaz de  operar  durante  o  arrendamento,  ou  somente  se  ocorrer  evento  que  não  tem possibilidade verdadeira de não ocorrer; ou
-- (ii) pagamentos  que  são  inicialmente  estruturados  como  pagamentos  variáveis  de arrendamento vinculados ao uso do ativo subjacente, mas para o qual a variação será  resolvida  em  algum  momento  após  a  data  de  início  de  modo  que  os pagamentos  se  tornem  fixos  pelo  restante  do  prazo  do  arrendamento.  Esses
-
-pagamentos  tornam-se  pagamentos  fixos  em  essência,  quando  a  variação  for resolvida;
+- (ii) pagamentos  que  são  inicialmente  estruturados  como  pagamentos  variáveis  de arrendamento vinculados ao uso do ativo subjacente, mas para o qual a variação será  resolvida  em  algum  momento  após  a  data  de  início  de  modo  que  os pagamentos  se  tornem  fixos  pelo  restante  do  prazo  do  arrendamento.  Esses pagamentos  tornam-se  pagamentos  fixos  em  essência,  quando  a  variação  for resolvida;
 
 - (b)  há  mais  de  um  conjunto  de  pagamentos  que  o  arrendatário  poderia  efetuar,  mas somente um desses conjuntos de pagamentos é realista. Nesse caso, a entidade deve considerar o  conjunto  de  pagamentos  realista  como  sendo  os  pagamentos  do arrendamento;
 - (c) há mais de um conjunto de pagamentos realista que o arrendatário poderia efetuar, mas deve efetuar pelo menos um desses conjuntos de pagamentos. Nesse caso, a entidade deve  considerar  o  conjunto  de  pagamentos  que  agrega  o  menor  valor  (em  base descontada) como sendo os pagamentos do arrendamento.
@@ -681,9 +671,7 @@ pagamentos  tornam-se  pagamentos  fixos  em  essência,  quando  a  variação 
 - (b)  a magnitude da exposição do arrendatário ao risco de valor residual;
 - (c) a natureza de ativos subjacentes para os quais essas garantias são fornecidas; e
 - (d) outros efeitos operacionais e financeiros dessas garantias.
-- B52.  As  informações  adicionais  referentes  a  transações  de  venda  e  retroarrendamento  que, dependendo  das  circunstâncias,  podem  ser  necessárias  para  satisfazer  ao  objetivo  de
-
-divulgação  definido  no  item  51,  podem  incluir  informações  que  ajudem  os  usuários  das demonstrações contábeis a avaliar, por exemplo:
+- B52.  As  informações  adicionais  referentes  a  transações  de  venda  e  retroarrendamento  que, dependendo  das  circunstâncias,  podem  ser  necessárias  para  satisfazer  ao  objetivo  de divulgação  definido  no  item  51,  podem  incluir  informações  que  ajudem  os  usuários  das demonstrações contábeis a avaliar, por exemplo:
 
 - (a)  os  motivos  do  arrendatário  para  transações  de  venda  e  retroarrendamento  e  a prevalência dessas transações;
 - (b)  os  principais  termos  e  condições  de  transações  de  venda  e  retroarrendamento individuais;
@@ -761,9 +749,7 @@ Este apêndice é parte integrante do pronunciamento e tem a mesma importância 
 
 #### Arrendamento anteriormente classificado como arrendamento financeiro
 
-- C11.  Se o arrendatário escolher aplicar este pronunciamento, de acordo com o item C5(b), para arrendamentos que foram classificados como arrendamento financeiro, utilizando o CPC 06 (IAS 17), o valor contábil do ativo de direito de uso e do passivo de arrendamento na data da
-
-aplicação  inicial  deve  ser  o  valor  contábil  do  ativo  de  arrendamento  e  do  passivo  de arrendamento imediatamente antes dessa data mensurado, utilizando o CPC 06 (IAS 17). Para esses arrendamentos,  o arrendatário  deve  contabilizar  o  ativo  de  direito  de  uso  e  o passivo  de  arrendamento,  utilizando  este  pronunciamento  a  partir  da  data  da  aplicação inicial.
+- C11.  Se o arrendatário escolher aplicar este pronunciamento, de acordo com o item C5(b), para arrendamentos que foram classificados como arrendamento financeiro, utilizando o CPC 06 (IAS 17), o valor contábil do ativo de direito de uso e do passivo de arrendamento na data da aplicação  inicial  deve  ser  o  valor  contábil  do  ativo  de  arrendamento  e  do  passivo  de arrendamento imediatamente antes dessa data mensurado, utilizando o CPC 06 (IAS 17). Para esses arrendamentos,  o arrendatário  deve  contabilizar  o  ativo  de  direito  de  uso  e  o passivo  de  arrendamento,  utilizando  este  pronunciamento  a  partir  da  data  da  aplicação inicial.
 
 #### Divulgação
 
