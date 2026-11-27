@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 20 (R1) · Custos de Empréstimos</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · <strong>IAS 23</strong></p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IAS 23</strong> (IASB – BV 2011)</p>
 </div>
 
 | Sumário                                                                      | Item    |
