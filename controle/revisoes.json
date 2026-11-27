@@ -92,21 +92,21 @@
       "sha256": "0aa75f14f80cf45e0c9de00e1d5e52f52e368c0d73ffa41ea9d67e37d277571c",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_03(R2)_Rev_24",
-      "sem_explicacao": 71
+      "sem_explicacao": 50
     },
     "normas/CPCs/CPC_04.md": {
       "arquivo": "CPCs/CPC 04.pdf",
       "sha256": "28a8ae024050b630483f9ad182168ffd1abf1825df2450ff48f008f168896c54",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_04(R1)_rev_21",
-      "sem_explicacao": 17
+      "sem_explicacao": 15
     },
     "normas/CPCs/CPC_05.md": {
       "arquivo": "CPCs/CPC 05.pdf",
       "sha256": "43f141c460b1ff4e183d40eac0d078b29df6a643d1ba41964be4722cb9c562e1",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_05(R1)",
-      "sem_explicacao": 17
+      "sem_explicacao": 16
     },
     "normas/CPCs/CPC_06.md": {
       "arquivo": "CPCs/CPC 06.pdf",
@@ -134,42 +134,42 @@
       "sha256": "b78bd34da5010237dd15a2f5c3477d26aa8c7c0edeb80907fd1c0053d121bde6",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_16(R1)_Rev_13",
-      "sem_explicacao": 5
+      "sem_explicacao": 4
     },
     "normas/CPCs/CPC_18.md": {
       "arquivo": "CPCs/CPC 18.pdf",
       "sha256": "fdc0f3dbb89b21549490aeffe4cadd3a5b2af9bcd3ac0771c6b793b42107adc7",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 18(R3)",
-      "sem_explicacao": 6
+      "sem_explicacao": 5
     },
     "normas/CPCs/CPC_20.md": {
       "arquivo": "CPCs/CPC 20.pdf",
       "sha256": "d418c5f42ec4d8a6e24bd6a031438dd87772f2851af878344c31c00e392aebf5",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_20(R1)_Rev_22",
-      "sem_explicacao": 4
+      "sem_explicacao": 3
     },
     "normas/CPCs/CPC_22.md": {
       "arquivo": "CPCs/CPC 22.pdf",
       "sha256": "78ce8873ddafddd98f7afdb1370b7151af13f352ed29f9e1660043ec360838bc",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_22",
-      "sem_explicacao": 17
+      "sem_explicacao": 14
     },
     "normas/CPCs/CPC_24.md": {
       "arquivo": "CPCs/CPC 24.pdf",
       "sha256": "002601961b02de0be4f5f1e093178f0478950e00b89e09abc0e82a2fef057692",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_24",
-      "sem_explicacao": 5
+      "sem_explicacao": 4
     },
     "normas/CPCs/CPC_27.md": {
       "arquivo": "CPCs/CPC 27.pdf",
       "sha256": "0fa0400a65a27efaf66f38229d78fafa38a3078e0a5a299d2032a0b12dbbe3e2",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_27_Rev_22",
-      "sem_explicacao": 7
+      "sem_explicacao": 6
     },
     "normas/CPCs/CPC_29.md": {
       "arquivo": "CPCs/CPC 29.pdf",
@@ -183,28 +183,28 @@
       "sha256": "0da12f6a5a548b4953849320cb2a462084087865ea21c7e0f59625febe4d5b62",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 35",
-      "sem_explicacao": 5
+      "sem_explicacao": 4
     },
     "normas/CPCs/CPC_42.md": {
       "arquivo": "CPCs/CPC 42.pdf",
       "sha256": "d54f40446f6966259372ca2700f94379212af0d93c7e171fcd2bf7adad35b30e",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 42",
-      "sem_explicacao": 8
+      "sem_explicacao": 7
     },
     "normas/CPCs/CPC_43.md": {
       "arquivo": "CPCs/CPC 43.pdf",
       "sha256": "e092f34223e2bf556d07bd35dda7b3f90360f541fc05b58f6a0f8d6e285b4a19",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_43(R1)",
-      "sem_explicacao": 8
+      "sem_explicacao": 6
     },
     "normas/CPCs/CPC_44.md": {
       "arquivo": "CPCs/CPC 44.pdf",
       "sha256": "27ee9e48f9f5a72f83eb5fabe54ccc8b9357a1f1690095052c276c74084f0e2d",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_44",
-      "sem_explicacao": 3
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_45.md": {
       "arquivo": "CPCs/CPC 45.pdf",
@@ -225,14 +225,14 @@
       "sha256": "8cced7e11b5ae6e02e0a97f4c56251a9867207299f5eb3f55af7e0156f4c4484",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 51",
-      "sem_explicacao": 259
+      "sem_explicacao": 231
     },
     "normas/CPCs/CPC_LIQUIDAÇAO.md": {
       "arquivo": "CPCs/CPC LIQUIDAÇAO.pdf",
       "sha256": "0811843851d50f7f48e3573c79f46de161cc840812e0c6f75b264668f5a67640",
       "conferido_em": "2026-11-27",
       "revisao": "CPC LIQUIDAÇAO",
-      "sem_explicacao": 173
+      "sem_explicacao": 115
     },
     "normas/ICPCs/ICPC_01.md": "sem fonte",
     "normas/ICPCs/ICPC_07.md": "sem fonte",

@@ -3,7 +3,7 @@
   <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico</p>
 </div>
 
-| Sumário                                                                      | Item    |
+| Índice                                                                       | Item    |
 |------------------------------------------------------------------------------|---------|
 | OBJETIVO E ALCANCE                                                           | 1       |
 | DEFINIÇÕES, FORMA E CONTEÚDO DAS DEMONSTRAÇÕES COMBINADAS                   | 2 - 12  |
