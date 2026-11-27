@@ -1,85 +1,40 @@
 ---
 name: revisao-editorial-normas
-description: Revisar editorialmente normas em Markdown no repositório `wikistandards`, com PDF como fonte de verdade e foco em headings, listas, quebras de linha, tachados confirmados visualmente e fidelidade ao texto normativo. Use quando Codex precisar editar arquivos como `normas/CPCs/*.md`, `normas/ICPCs/*.md` ou correlatos, validar leitura no site local, e registrar o arquivo em `controle/revisoes.json` ao concluir (a lista-mestra é gerada por script).
+description: Revisão editorial de uma norma em Markdown do `wikistandards` (`normas/**/*.md`) contra o PDF original. Use ao revisar, estruturar ou concluir uma norma (CPC, ICPC, NBC), ou ao registrar a conferência dela em `controle/revisoes.json`.
 ---
 
-# Revisao Editorial Normas
+# Revisão editorial de normas
 
-Use esta skill para trabalho editorial recorrente na raiz deste repositório.
+O PDF é a fonte de verdade. A revisão mexe na **estrutura** (cabeçalho, títulos, listas, tabelas, figuras, notas, quebras) e deixa as **palavras** como estão: cada palavra do texto normativo que precisar mudar entra numa lista e só muda com aprovação do usuário.
 
-## Fluxo obrigatório
+Trabalhe na raiz deste repositório, numa branch. As técnicas de cada tipo de defeito estão em [`referencia.md`](referencia.md); consulte a seção do defeito que for corrigir.
 
-1. Trabalhar na raiz deste repositório.
-2. Não redescobrir o projeto nem procurar outra pasta-base se o usuário já indicou `wikistandards`.
-3. Não usar clones ou cópias no Vault, como `3. Arquivos/Wiki Standards`, salvo pedido explícito do usuário.
-4. Verificar no início se já existe servidor local ativo em `http://127.0.0.1:3000`.
-5. Se não existir e a tarefa for editorial, subir o preview local antes de validar leitura.
-6. Ler o Markdown atual do arquivo alvo.
-7. Comparar com o PDF original como fonte principal de verdade.
-8. Usar DOCX apenas como apoio para recuperar estrutura, listas ou trechos corrompidos.
-9. Corrigir o arquivo sem alterar o sentido normativo.
-10. Rodar `node scripts/lint-normas.mjs <arquivo>` e corrigir até não restar erro. O linter é a fonte das regras mecânicas (cabeçalho, boilerplate, alíneas, saltos de heading, sumário × headings, `<del>` não confirmado); não as reaplique de memória.
-11. Só então registrar o arquivo: adicionar o caminho em `revisados` de `controle/revisoes.json` e, se houver `<del>` confirmado no PDF, a contagem em `tachados`.
-12. Rodar `node scripts/gerar-lista-mestra.mjs`. Nunca editar `LISTA-MESTRA-ESCOPO-EDITORIAL.md` à mão.
+## Duas situações
 
-## Regras editoriais
+- **Com as ferramentas do mantenedor** (existe `../wikistandards-tools`): você tem o verificador contra o PDF, o classificador de marcadores e as fotos. Siga todos os passos.
+- **Sem elas**: siga os passos 1, 2, 4, 5, 6 e 9, conferindo o PDF à vista. No fim, deixe a norma fora de `revisados` e diga ao usuário que ela está pronta para a conferência do mantenedor; é ele quem registra e conclui.
 
-- Não reescrever frases por estilo.
-- Não resumir conteúdo normativo.
-- Não “melhorar” redação jurídica ou técnica.
-- Remover os blocos iniciais de `Termos de uso` e `Notice`, salvo instrução explícita em contrário.
-- Preservar texto tachado com `<del>...</del>` somente quando o tachado puder ser confirmado visualmente no PDF.
-- Não inferir tachado apenas pelo texto extraído.
-- Ajustar apenas:
-  - headings
-  - listas e alíneas
-  - quebras de linha ruins
-  - espaçamentos corrompidos
-  - tabelas ou blocos quebrados pela conversão
-  - estrutura editorial para leitura no Docsify
+## Passos
 
-## Hierarquia padrão
-
-- Usar o sumário do documento como referência principal de hierarquia.
-- Converter entradas principais em maiúsculas para `##`.
-- Converter subtítulos subordinados em minúsculas para `###`.
-- Descer além disso só quando o documento mostrar subdivisão real.
-- Reservar `#` para o título principal da norma quando o padrão do repositório não usar `standard-header`.
-- Quando o arquivo já seguir o padrão visual novo do repositório, preferir:
-  - bloco `<div class="standard-header">`
-  - `<h1 class="standard-title">`
-  - `<p class="standard-summary">`
-
-## Modelos de referência
-
-- Usar `normas/CPCs/CPC_51.md` como principal referência de estrutura limpa e padrão visual atual.
-- Usar `normas/ICPCs/ICPC_22.md` como referência de `ICPC` concluído com boa hierarquia, listas e apêndices.
-- Usar `normas/ICPCs/ICPC_23.md` como referência de `ICPC` curto já concluído.
-- Quando houver conflito entre modelo e PDF, seguir o PDF.
-
-## Listas e alíneas
-
-- Preferir `- (a)`, `- (b)` etc. para alíneas quando isso melhorar a leitura no Docsify.
-- Para subalíneas, usar `- (i)`, `- (ii)` etc.
-- Corrigir listas numeradas corrompidas pela conversão, como `3. (a)` ou `6. (b)`, quando na verdade forem alíneas do item anterior.
-
-## Tachados
-
-- Sempre confirmar visualmente no PDF antes de aplicar `<del>`.
-- Se necessário, converter o PDF em imagem para inspeção visual.
-- Se não houver confirmação visual, manter o texto sem tachado e registrar a dúvida ao usuário.
+1. **Diagnóstico.** `node scripts/lint-normas.mjs <norma.md>`. Anote erros e avisos. Pronto quando você sabe cada regra que falha e em que linha.
+2. **PDF.** Use o caminho que o usuário informar; com as ferramentas, o verificador acha o PDF pela convenção dele. Pronto quando o PDF certo está aberto (confira título e revisão no rodapé).
+3. **Mapa contra o PDF** (com ferramentas). Em `../wikistandards-tools`:
+   - `node verificar-fidelidade.mjs <norma.md>`: divergências por página, com reparos seguros sugeridos;
+   - `node limpar-marcadores.mjs <norma.md>`: cada `<!-- image -->` classificado em logo ou figura.
+   Pronto quando cada divergência sem explicação tem um destino: defeito de estrutura (passo 4), correção de palavra (passo 5) ou diferença aceitável (passo 7).
+4. **Estrutura.** Corrija os defeitos de estrutura com as técnicas de [`referencia.md`](referencia.md). Prefira um script com uma trava por trecho (o texto esperado tem de estar lá) a edições soltas. Pronto quando o lint não tem erro e não sobra aviso de `paragrafo-cortado`, `alinea-emendada` ou `img-placeholder`.
+5. **Palavras.** Mostre ao usuário a lista de correções de palavra (palavra partida, palavra perdida, linha perdida do sumário), cada uma com o trecho do PDF. Aplique só as aprovadas, conferindo quantas ocorrências espera achar. Pronto quando toda correção aplicada foi aprovada.
+6. **Guarda.** `node scripts/guardar-palavras.mjs` compara com o último commit. Pronto quando toda mudança que ele aponta é uma correção aprovada ou um trecho que mudou de lugar de propósito.
+7. **Divergências aceitas** (com ferramentas). Rode o verificador de novo. O que sobrar e for legítimo (título reordenado no cabeçalho, texto de figura que virou imagem, palavra que o próprio PDF quebra) vai em `divergencias_aceitas` de `controle/revisoes.json`, com o trecho de cada lado e o motivo. Pronto quando o verificador mostra `Sem explicação: 0` e nenhuma aceita sem uso.
+8. **Registro** (com ferramentas). Acrescente a norma a `revisados` (e os `<del>` confirmados no PDF em `tachados`) e grave a proveniência: `node verificar-fidelidade.mjs <norma.md> --registrar`. Pronto quando o registro diz `0 sem explicação`.
+9. **Conferência final.** `node scripts/gerar-lista-mestra.mjs`, `npm run check` e a leitura no site (servidor: skill `docsify`; com ferramentas, `npm run foto -- <rota> "trecho"` em `../wikistandards-tools`). Pronto quando o `check` passa, a norma aparece como `[x]` (com ferramentas) e os trechos editados foram vistos no site.
 
 ## Arquivos de controle
 
-- `LISTA-MESTRA-ESCOPO-EDITORIAL.md` é gerada: `[x]` = consta em `revisados` **e** passa no lint.
-- `controle/revisoes.json` é o único arquivo de estado editado à mão: `revisados` (conferidos contra o PDF) e `tachados` (nº de `<del>` confirmados visualmente por arquivo).
-- Não atualizar `CONTROLE-EDITORIAL.md` nem `BACKLOG.md`, salvo pedido explícito.
+- `controle/revisoes.json` é o único arquivo de estado editado à mão: `revisados`, `tachados`, `excecoes_sumario`, `divergencias_aceitas`. A `proveniencia` é gravada pelo verificador.
+- `LISTA-MESTRA-ESCOPO-EDITORIAL.md` é gerada pelo script: rode-o depois de mudar o estado.
+- `CONTROLE-EDITORIAL.md` e `BACKLOG.md` mudam só quando o usuário pedir.
 
-## Checklist de saída
+## Modelos
 
-- Confirmar que o arquivo revisado está no repositório correto.
-- Confirmar que nenhum clone paralelo ou cópia do Vault foi usado por engano.
-- Confirmar que `node scripts/lint-normas.mjs <arquivo>` passa sem erros.
-- Confirmar que tachados só foram marcados com validação visual e que a contagem está em `controle/revisoes.json`.
-- Confirmar que a lista-mestra foi regenerada e o arquivo aparece como `[x]`.
-- Resumir exatamente o que foi ajustado.
+`normas/CPCs/CPC_00.md` (capítulos, tabelas com células mescladas, figura, notas de rodapé), `normas/CPCs/CPC_13.md` (norma curta) e `normas/CPCs/CPC_51.md` (cabeçalho). Em conflito entre modelo e PDF, vale o PDF.

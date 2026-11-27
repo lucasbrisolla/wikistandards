@@ -4,9 +4,11 @@
 //   node scripts/lint-normas.mjs <caminho.md>... lint dos arquivos indicados (exit 1 se houver erro)
 //   node scripts/lint-normas.mjs --pending       próximo arquivo pendente e o que falta nele
 //   node scripts/lint-normas.mjs --summary       resumo por família
+//   opção --erros: mostra só os erros (os avisos ficam de fora); é como o `npm run check` roda
 import { analisarTudo, FAMILIAS } from './lib/normas.mjs';
 
 const args = process.argv.slice(2);
+const soErros = args.includes('--erros');
 const todos = analisarTudo();
 const fmt = (p) => `  ${p.nivel === 'erro' ? '✗' : '!'} ${p.regra}${p.linha ? `:${p.linha}` : ''} — ${p.msg}`;
 
@@ -46,7 +48,8 @@ if (alvos.length && lista.length === 0) {
 
 let falhou = 0;
 for (const t of lista) {
-  const relevante = alvos.length ? t.problemas : t.revisado ? t.problemas : [];
+  const mostrar = soErros ? t.erros : t.problemas;
+  const relevante = alvos.length || t.revisado ? mostrar : [];
   if (!relevante.length) continue;
   console.log(`${t.path}${t.revisado ? '' : ' (não revisado)'}`);
   console.log(relevante.map(fmt).join('\n'));
