@@ -1,6 +1,6 @@
 <div class="standard-header">
  <h1 class="standard-title">CPC 03 (R2) · Demonstração dos fluxos de caixa</h1>
- <p class="standard-summary">Pronunciamento Técnico CPC · IAS 7</p>
+ <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IAS 7</strong> (IASB – BV2010)</p>
 </div>
 
 | Sumário | Item |
@@ -308,7 +308,7 @@ Os efeitos dos fluxos de caixa decorrentes da perda de controle não devem ser d
 ## Data de vigência e transição (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)
 
 62. A Revisão de Pronunciamentos Técnicos nº 24, aprovada pelo CPC em 1º de dezembro de 2023, adicionou os itens 44F a 44H ao Pronunciamento Técnico CPC 03 (R2) – Demonstração dos Fluxos de Caixa. A entidade deve aplicar estas alterações para o período anual de reporte iniciado em, ou após, 1º de janeiro de 2024. (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)
-63. Ao aplicar a Revisão de Pronunciamentos Técnicos nº 24 ao Pronunciamento Técnico CPC 03 (R2) – Demonstração dos Fluxos de Caixa, a entidade não precisa divulgar:
+63. Ao aplicar a Revisão de Pronunciamentos Técnicos nº 24 ao Pronunciamento Técnico CPC 03 (R2) – Demonstrações do Fluxo de Caixa, a entidade não precisa divulgar:
 - (a) informações comparativas para quaisquer períodos de relatório apresentados antes do início do período de relatório anual em que a entidade aplicou essas alterações pela primeira vez.
 - (b) as informações requeridas pelo item 44H(b) (i) e (ii) no início do período de relatório anual em que a entidade aplicou essas alterações pela primeira vez; e
 - (c) as informações requeridas pelos itens 44F a 44H para qualquer período intermediário apresentado dentro do período de relatório anual em que a entidade aplicou essas alterações pela primeira vez. (Incluído pela Revisão Revisão de Pronunciamentos Técnicos nº 24)
@@ -323,6 +323,15 @@ Estes exemplos ilustrativos acompanham, mas não são parte integrante do Pronun
 2. As informações extraídas da demonstração do resultado e do balanço patrimonial são fornecidas para mostrar como se chegou à elaboração da demonstração dos fluxos de caixa pelo método direto e pelo método indireto. Nem a demonstração do resultado tampouco o balanço patrimonial são apresentados em conformidade com os requisitos de divulgação e apresentação das demonstrações contábeis.
 3. As seguintes informações adicionais são também relevantes para a elaboração da demonstração dos fluxos de caixa:
 - Todas as ações da controlada foram adquiridas por $ 590. Os valores justos dos ativos adquiridos e dos passivos assumidos foram os que seguem:
+
+| Estoques                                                   | $ 100   |
+|------------------------------------------------------------|---------|
+| Contas a receber                                           | $ 100   |
+| Caixa                                                      | $ 40    |
+| Ativo imobilizado (terrenos, fábricas, equipamentos, etc.) | $ 650   |
+| Contas a pagar                                             | $ 100   |
+| Dívida de longo prazo                                      | $ 200   |
+
 - $ 250 foram obtidos mediante emissão de ações e outros $ 250 por meio de empréstimo a longo prazo.
 - A despesa de juros foi de $ 400, dos quais $ 170 foram pagos durante o período. Além disso, $ 100 relativos à despesa de juros do período anterior foram pagos durante o período.
 - Foram pagos dividendos de $ 1.200.
@@ -332,14 +341,6 @@ Estes exemplos ilustrativos acompanham, mas não são parte integrante do Pronun
 - Contas a receber no final de 20X2 incluíam juros a receber de $ 100.
 - Foram recebidos juros de $ 200 e dividendos (líquidos de imposto na fonte de $ 100) de $ 200.
 - Foram pagos durante o período $ 90 de arrendamento.
-
-| Estoques                                                   | $ 100   |
-|------------------------------------------------------------|---------|
-| Contas a receber                                           | $ 100   |
-| Caixa                                                      | $ 40    |
-| Ativo imobilizado (terrenos, fábricas, equipamentos, etc.) | $ 650   |
-| Contas a pagar                                             | $ 100   |
-| Dívida de longo prazo                                      | $ 200   |
 
 #### Demonstração consolidada do resultado para o período findo em 20X2 (a)
 
@@ -360,28 +361,28 @@ Estes exemplos ilustrativos acompanham, mas não são parte integrante do Pronun
 
 #### Balanço patrimonial consolidado em 31 de dezembro de 20X2
 
-|                               |         | 20X2    | 20X1    |
-|-------------------------------|---------|---------|---------|
-| Ativos                        |         |         |         |
-| Caixa e equivalentes de caixa |         | 230     | 160     |
-| Contas a receber              |         | 1.900   | 1.200   |
-| Estoques                      |         | 1.000   | 1.950   |
-| Investimentos                 |         | 2.500   | 2.500   |
-| Ativo imobilizado ao custo    | 3.730   |         |         |
-| Depreciação acumulada         | (1.450) |         |         |
-| Ativo imobilizado líquido     |         | 2.280   | 850     |
-| Total do ativo                |         | $ 7.910 | $ 6.660 |
-| Passivos                      |         |         |         |
-| Contas a pagar                |         | 250     | 1.890   |
-| Juros a pagar                 |         | 230     | 100     |
-| Provisão para IR e CSLL       |         | 400     | 1.000   |
-| Dívida a longo prazo          |         | 2.300   | 1.040   |
-| Total do passivo              |         | 3.180   | 4.030   |
-| Patrimônio Líquido            |         |         |         |
-| Capital social                |         | 1.500   | 1.250   |
-| Lucros acumulados             |         | 3.230   | 1.380   |
-| Total do patrimônio líquido   |         | 4.730   | 2.630   |
-| Total do passivo e PL         |         | $ 7.910 | $ 6.660 |
+|                               |         | 20X2    |         | 20X1    |
+|-------------------------------|---------|---------|---------|---------|
+| Ativos                        |         |         |         |         |
+| Caixa e equivalentes de caixa |         | 230     |         | 160     |
+| Contas a receber              |         | 1.900   |         | 1.200   |
+| Estoques                      |         | 1.000   |         | 1.950   |
+| Investimentos                 |         | 2.500   |         | 2.500   |
+| Ativo imobilizado ao custo    | 3.730   |         | 1.910   |         |
+| Depreciação acumulada         | (1.450) |         | (1.060) |         |
+| Ativo imobilizado líquido     |         | 2.280   |         | 850     |
+| Total do ativo                |         | $ 7.910 |         | $ 6.660 |
+| Passivos                      |         |         |         |         |
+| Contas a pagar                |         | 250     |         | 1.890   |
+| Juros a pagar                 |         | 230     |         | 100     |
+| Provisão para IR e CSLL       |         | 400     |         | 1.000   |
+| Dívida a longo prazo          |         | 2.300   |         | 1.040   |
+| Total do passivo              |         | 3.180   |         | 4.030   |
+| Patrimônio Líquido            |         |         |         |         |
+| Capital social                |         | 1.500   |         | 1.250   |
+| Lucros acumulados             |         | 3.230   |         | 1.380   |
+| Total do patrimônio líquido   |         | 4.730   |         | 2.630   |
+| Total do passivo e PL         |         | $ 7.910 |         | $ 6.660 |
 
 #### Demonstração dos fluxos de caixa pelo método direto (item 18a)
 
@@ -451,6 +452,8 @@ Estes exemplos ilustrativos acompanham, mas não são parte integrante do Pronun
 | **Caixa e equivalentes de caixa no início do período (Nota C)** | **$ 120** |
 | **Caixa e equivalentes de caixa no fim do período (Nota C)** | **$ 230** |
 
+(a) Esse valor também poderia ser apresentado no fluxo de caixa das atividades operacionais.
+
 #### Notas explicativas sobre a demonstração dos fluxos de caixa (métodos direto e indireto)
 
 ##### A. Obtenção do controle de investida
@@ -495,7 +498,7 @@ O Grupo tem linhas de crédito disponíveis para utilização no valor de $ 2.00
 | Atividades operacionais | 1.520 | (140) | 1.380 |
 | Atividades de investimento | (640) | 160 | (480) |
 | Atividades de financiamento | (570) | (220) | (790) |
-| Aumento líquido de caixa e equivalentes de caixa | $ 310 | $ (200) | $ 110 |
+| | $ 310 | $ (200) | $ 110 |
 
 ##### Apresentação alternativa (método indireto)
 
@@ -508,12 +511,13 @@ Como alternativa, na demonstração dos fluxos de caixa pelo método indireto, o
 
 ##### E. Conciliação de passivos resultantes de atividades de financiamento (Incluído pela Revisão CPC 10)
 
-|                            | 20X1   | Fluxo de caixa   | Alterações em não caixa   | Alterações em não caixa   |   20X2 |
-|----------------------------|--------|------------------|---------------------------|---------------------------|--------|
-|                            |        |                  | Aquisição                 | Novos arrendamentos       |        |
-| Empréstimos de longo prazo | 1.040  | 250              | 200                       | -                         |   1.49 |
-| Obrigações de arrendamento | -      | (90)             | -                         | 900                       | 810    |
-| Dívida de longo prazo      | 1.040  | 160              | 200                       | 900                       |   2.3  |
+<table>
+<tr><th></th><th>20X1</th><th>Fluxo de caixa</th><th colspan="2">Alterações em não caixa</th><th>20X2</th></tr>
+<tr><th></th><th></th><th></th><th>Aquisição</th><th>Novos arrendamentos</th><th></th></tr>
+<tr><td>Empréstimos de longo prazo</td><td>1.040</td><td>250</td><td>200</td><td>–</td><td>1.490</td></tr>
+<tr><td>Obrigações de arrendamento</td><td>–</td><td>(90)</td><td>–</td><td>900</td><td>810</td></tr>
+<tr><td><strong>Dívida de longo prazo</strong></td><td><strong>1.040</strong></td><td><strong>160</strong></td><td><strong>200</strong></td><td><strong>900</strong></td><td><strong>2.300</strong></td></tr>
+</table>
 
 ### B. Demonstração dos fluxos de caixa para instituição financeira
 
@@ -568,13 +572,15 @@ Como alternativa, na demonstração dos fluxos de caixa pelo método indireto, o
 
 2. O exemplo mostra apenas os valores do período corrente. Os valores correspondentes do período anterior devem ser apresentados, de acordo com o CPC 26 - Apresentação das Demonstrações Contábeis.
 
-| Passivos de financiamento | 20X1 | Fluxo de caixa | Aquisição | Movimento de taxa de câmbio | Alteração no valor justo | 20X2 |
-|---|---:|---:|---:|---:|---:|---:|
-| Empréstimos de longo prazo | 22.000 | (1.000) | — | — | — | 21.000 |
-| Empréstimos de curto prazo | 10.000 | (500) | — | 200 | — | 9.700 |
-| Obrigações de arrendamento | 4.000 | (800) | 300 | — | — | 3.500 |
-| Ativos mantidos para proteção de empréstimos de longo prazo | (675) | 150 | — | — | (25) | (550) |
-| Total de passivos de atividades de financiamento | 35.325 | (2.150) | 300 | 200 | (25) | 33.650 |
+<table>
+<tr><th></th><th>20X1</th><th>Fluxo de caixa</th><th colspan="3">Alterações de não caixa</th><th>20X2</th></tr>
+<tr><th></th><th></th><th></th><th>Aquisição</th><th>Movimento de taxa de câmbio</th><th>Alteração no valor justo</th><th></th></tr>
+<tr><td>Empréstimos de longo prazo</td><td>22.000</td><td>(1.000)</td><td>–</td><td>–</td><td>–</td><td>21.000</td></tr>
+<tr><td>Empréstimos de curto prazo</td><td>10.000</td><td>(500)</td><td>–</td><td>200</td><td>–</td><td>9.700</td></tr>
+<tr><td>Obrigações de arrendamento</td><td>4.000</td><td>(800)</td><td>300</td><td>–</td><td>–</td><td>3.500</td></tr>
+<tr><td>Ativos mantidos para proteção de empréstimos de longo prazo</td><td>(675)</td><td>150</td><td>–</td><td>–</td><td>(25)</td><td>(550)</td></tr>
+<tr><td><strong>Total de passivos de atividades de financiamento</strong></td><td><strong>35.325</strong></td><td><strong>(2.150)</strong></td><td><strong>300</strong></td><td><strong>200</strong></td><td><strong>(25)</strong></td><td><strong>33.650</strong></td></tr>
+</table>
 
 ## NOTA EXPLICATIVA AO PRONUNCIAMENTO
 
