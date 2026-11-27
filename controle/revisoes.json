@@ -99,7 +99,7 @@
       "sha256": "28a8ae024050b630483f9ad182168ffd1abf1825df2450ff48f008f168896c54",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_04(R1)_rev_21",
-      "sem_explicacao": 10
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_05.md": {
       "arquivo": "CPCs/CPC 05.pdf",
@@ -155,7 +155,7 @@
       "sha256": "78ce8873ddafddd98f7afdb1370b7151af13f352ed29f9e1660043ec360838bc",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_22",
-      "sem_explicacao": 7
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_24.md": {
       "arquivo": "CPCs/CPC 24.pdf",
@@ -287,6 +287,13 @@
         "motivo": "alínea (b) do item 9, que o PDF numera (d) (p.5); decisão do usuário em 2026-11-27: o Markdown mantém a correção"
       }
     ],
+    "normas/CPCs/CPC_04.md": [
+      {
+        "pdf": "Fase/Natureza do gasto Tratamento contábil",
+        "markdown": "",
+        "motivo": "o PDF repete o cabeçalho da tabela de exemplos no alto da p.38; no Markdown a tabela é uma só"
+      }
+    ],
     "normas/CPCs/CPC_07.md": [
       {
         "pdf": "comentálas",
@@ -309,6 +316,18 @@
         "pdf": "mensurados",
         "markdown": "mensuradas",
         "motivo": "\"as controladas [...] são mensurados\": erro de concordância no PDF (p.5); o Markdown mantém a correção, decidida pelo usuário em 2026-11-27"
+      }
+    ],
+    "normas/CPCs/CPC_22.md": [
+      {
+        "pdf": "poder",
+        "markdown": "pode",
+        "motivo": "\"um único gestor poder ser\": erro de digitação no PDF (p.3); decisão do usuário em 2026-11-27: o Markdown mantém \"pode\""
+      },
+      {
+        "pdf": "identificar segmentos operacionais com base no sistema de informações gerenciais itens 5 a 10 alguns segmentos operacionais cumprem todos os critérios de agregação item 12 agregar segmento sim se desejado não alguns segmentos operacionais atingem os parâmetros quantitativos item 13 sim não sim agregar segmentos se desejado alguns segmentos operacionais remanescentes cumprem a maioria dos critérios de agregação item 14 não os segmentos informáveis identificados contabilizam 75 % da receita da entidade item 15 sim não informar segmento adicional se a receita externa de todos os segmentos for menor que 75 % da receita da entidade item 15 esses são os segmentos informáveis a serem divulgados agregar segmentos remanescentes na categoria todos os outros segmentos item 16",
+        "markdown": "",
+        "motivo": "texto do fluxograma do item A7 (p.17), figura vetorial que agora é imagem (assets/cpc-22-a7-diagrama.png) com texto alternativo"
       }
     ],
     "normas/CPCs/CPC_27.md": [

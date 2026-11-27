@@ -235,6 +235,9 @@ A3. A seguinte tabela ilustra um formato sugerido para a divulgação de informa
 | Desembolsos por ativos não circulantes por segmento reportável | 300   | 700   | 500   | 800    | 600    | -     | 2.900  |
 | Passivos por segmento reportável                               | 1.050 | 3.000 | 1.800 | 8.000  | 30.000 | -     | 43.850 |
 
+- (a) Receitas de segmentos abaixo dos parâmetros mínimos quantitativos são atribuíveis a quatro segmentos operacionais. Esses segmentos incluem uma pequena propriedade para investimento, um negócio de equipamentos para aluguel, um serviço de consultoria de software e uma operação de leasing. Nenhum desses segmentos jamais atingiu quaisquer dos parâmetros mínimos quantitativos para a determinação dos segmentos reportáveis.
+- (b) O segmento financeiro tem nos juros a maioria de suas receitas. A gestão recai primariamente sobre a receita líquida de juros, não nos valores da receita bruta e da despesa quando da administração desse segmento. Portanto, como permitido pelo item 23, somente os valores líquidos estão sendo divulgados.
+
 ### Conciliações de receitas, lucro ou prejuízo, ativos e passivos do segmento reportável
 
 A4. Os itens a seguir ilustram as conciliações de receitas, lucro ou prejuízo, ativos e passivos do segmento reportável com os valores correspondentes da entidade - itens 28(a)-(d). Também é exigida a apresentação de conciliações para qualquer outra informação significativa divulgada - item 28(e). Presume-se que as demonstrações contábeis da entidade não incluam operações descontinuadas. Conforme discutido no item A2, a entidade reconhece e mede despesa de complementação de aposentadoria de seus segmentos reportáveis com base nos pagamentos em dinheiro ao fundo de pensão e não aloca determinados itens aos seus segmentos reportáveis.
@@ -288,6 +291,7 @@ A5. Os itens a seguir ilustram as informações geográficas exigidas pelo item 
 
 | Informações geográficas   | Receitas<sup>a</sup> | Ativos não circulantes |
 |---------------------------|------------|------------------------|
+|                           | $          | $                      |
 | Estados Unidos            | 19.000     | 11.000                 |
 | Canadá                    | 4.200      | -                      |
 | China                     | 3.400      | 6.500                  |
