@@ -31,6 +31,10 @@ Quando a tarefa for revisão editorial de normas:
 - Para ver o próximo arquivo pendente e o que falta nele: `node scripts/lint-normas.mjs --pending`.
 - Não edite `LISTA-MESTRA-ESCOPO-EDITORIAL.md` à mão; ela é gerada por `node scripts/gerar-lista-mestra.mjs`.
 
+## Validação
+
+Como validar e quando cada comando roda: [`CONTRIBUTING.md`](CONTRIBUTING.md). O trabalho está concluído quando `npm run check` passa.
+
 ## Prioridade
 
 Instruções diretas do usuário têm prioridade; depois, siga este arquivo e as instruções específicas da tarefa.

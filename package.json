@@ -7,14 +7,15 @@
     "pendente": "node scripts/lint-normas.mjs --pending",
     "resumo": "node scripts/lint-normas.mjs --summary",
     "lista": "node scripts/gerar-lista-mestra.mjs",
-    "check": "npm run -s lint:html && npm run -s lint:js && node scripts/lint-normas.mjs && node scripts/gerar-lista-mestra.mjs --check",
+    "contraste": "node scripts/verificar-contraste.mjs",
     "lint:html": "html-validate index.html",
-    "lint:js": "eslint ."
+    "lint:js": "eslint .",
+    "lint:site": "node scripts/lint-site.mjs",
+    "check": "npm run -s lint:html && npm run -s lint:js && npm run -s lint:site && npm run -s contraste && node scripts/lint-normas.mjs && node scripts/gerar-lista-mestra.mjs --check"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.15.0",
-    "eslint-plugin-html": "^8.2.1",
     "globals": "^17.14.0",
     "html-validate": "^11.21.1"
   }
