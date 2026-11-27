@@ -70,3 +70,41 @@ test('divergências aceitas precisam de trecho e motivo', () => {
   const p = lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: REGISTRO }, divergencias_aceitas: { [NORMA]: [{ pdf: 'a' }] } }));
   assert.ok(regras(p, 'erro').includes('divergencias-aceitas'));
 });
+
+// ---------- parágrafo cortado e alínea emendada (avisos) ----------
+import { alineaEmendada, paragrafosCortados } from './normas.mjs';
+
+test('parágrafo partido pela quebra de página é apontado, com a linha', () => {
+  const md = ['- 1.1 O objetivo forma a base. O conceito de entidade que', '', 'reporta, elementos e mensuração decorrem do objetivo.'];
+  assert.deepEqual(paragrafosCortados(md), [1]);
+});
+
+test('partido com notas de rodapé ou marcador de imagem no meio também é apontado', () => {
+  const md = ['Informações', '', '<sup>5</sup> Ao longo da Estrutura Conceitual.', '', 'financeiras com valor preditivo.'];
+  assert.deepEqual(paragrafosCortados(md), [1]);
+  assert.deepEqual(paragrafosCortados(['passou a abranger', '', '<!-- image -->', '', 'inclusive os bens.']), [1]);
+});
+
+test('não é parágrafo cortado: frase terminada, título, tabela, alínea nova ou continuação em maiúscula', () => {
+  assert.deepEqual(paragrafosCortados(['Fim da frase.', '', 'começo em minúscula']), []);
+  assert.deepEqual(paragrafosCortados(['## Título sem ponto', '', 'texto']), []);
+  assert.deepEqual(paragrafosCortados(['| a | b |', '', 'texto']), []);
+  assert.deepEqual(paragrafosCortados(['- (a) primeira alínea; e', '', '- (b) segunda alínea.']), []);
+  assert.deepEqual(paragrafosCortados(['texto sem ponto', '', 'Outro parágrafo.']), []);
+});
+
+test('alínea seguinte emendada na anterior é apontada; enumeração no meio da frase, não', () => {
+  assert.equal(alineaEmendada('- (a) ativos e passivos; e (b) receitas e despesas para o período.'), true);
+  assert.equal(alineaEmendada('- (b) uma coisa; ou (c) outra.'), true);
+  assert.equal(alineaEmendada('18. É permitido desde que: (i) as condições; e (ii) a documentação.'), false);
+  assert.equal(alineaEmendada('18. A entidade deve: (a) reconhecer o ativo; e (b) mensurá-lo.'), false, 'enumeração em prosa, com letra seguinte');
+  assert.equal(alineaEmendada('- (a) ativos; e (c) receitas.'), false, 'só a letra seguinte');
+  assert.equal(alineaEmendada('- (a) ativos e passivos; e'), false);
+});
+
+test('lint: as duas regras são aviso, nunca erro', () => {
+  const texto = `${TEXTO}\n- (a) ativos; e (b) receitas.\n\nconceito de entidade que\n\nreporta.\n`;
+  const p = lintar(NORMA, texto, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  assert.deepEqual(regras(p, 'erro'), []);
+  assert.deepEqual(regras(p, 'aviso').sort(), ['alinea-emendada', 'paragrafo-cortado']);
+});

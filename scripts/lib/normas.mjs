@@ -125,6 +125,31 @@ function extrairSumario(linhas) {
   return entradas;
 }
 
+const SEM_PONTO_FINAL = (l) => l.trim() !== '' && !/[.:;!?)>|*"'”’\]]$/.test(l.trim()) && !/^(#|\||<(?!sup>)|```)/.test(l);
+// continua em minúscula; alínea nova ("- (b) …") começa com parêntese e por isso não conta
+const CONTINUACAO = (l) => /^(- )?[a-zà-ú]/.test(l);
+const ENTREMEIO = (l) => l === '' || l.startsWith('<sup>') || /^<!--\s*image\s*-->$/.test(l.trim());
+
+/** Linhas (a partir de 1) onde um parágrafo foi partido pela quebra de página. */
+export function paragrafosCortados(linhas) {
+  const achados = [];
+  for (let i = 0; i < linhas.length; i++) {
+    if (!SEM_PONTO_FINAL(linhas[i]) || linhas[i + 1] !== '') continue;
+    let j = i + 1;
+    while (j < linhas.length && ENTREMEIO(linhas[j])) j++;
+    if (j < linhas.length && CONTINUACAO(linhas[j])) achados.push(i + 1);
+  }
+  return achados;
+}
+
+/** "- (a) …; e (b) …": a alínea seguinte (letra seguinte) emendada dentro da linha da anterior. */
+export function alineaEmendada(linha) {
+  const m = /^- \(([a-y])\) /.exec(linha);
+  if (!m) return false;
+  const seguinte = String.fromCharCode(m[1].charCodeAt(0) + 1);
+  return new RegExp(`;\\s+(e|ou)\\s+\\(${seguinte}\\)\\s`).test(linha);
+}
+
 /**
  * Regras mecânicas. Cada problema: { regra, nivel: 'erro'|'aviso', msg, linha? }.
  * Só `erro` impede a norma de contar como concluída.
@@ -235,7 +260,23 @@ export function lintar(path, texto, estado) {
     if (forma.length) p.push({ regra: 'divergencias-aceitas', nivel: 'erro', msg: forma.join('; ') });
   }
 
-  // 8. Restos de conversão (aviso).
+  // 8. Quebra de página do PDF que partiu um parágrafo: linha sem pontuação final, linha em branco
+  //    (às vezes notas de rodapé ou um marcador de imagem no meio) e a continuação em minúscula.
+  const cortados = paragrafosCortados(linhas);
+  if (cortados.length)
+    p.push({
+      regra: 'paragrafo-cortado',
+      nivel: 'aviso',
+      msg: `${cortados.length} parágrafo(s) partido(s) pela quebra de página (texto continua em minúscula no parágrafo seguinte)`,
+      linha: cortados[0],
+    });
+
+  // 9. Alínea seguinte emendada na anterior: "- (a) …; e (b) …".
+  const emendadas = linhas.map((l, i) => (alineaEmendada(l) ? i + 1 : 0)).filter(Boolean);
+  if (emendadas.length)
+    p.push({ regra: 'alinea-emendada', nivel: 'aviso', msg: `${emendadas.length} alínea(s) emendada(s) na anterior (ex.: "- (a) …; e (b) …")`, linha: emendadas[0] });
+
+  // 10. Restos de conversão (aviso).
   const imgs = linhas.filter((l) => /<!--\s*image\s*-->/.test(l)).length;
   if (imgs) p.push({ regra: 'img-placeholder', nivel: 'aviso', msg: `${imgs} marcador(es) "<!-- image -->"` });
   if (/\n{4,}/.test(texto)) p.push({ regra: 'linhas-vazias', nivel: 'aviso', msg: '3+ linhas em branco seguidas' });
