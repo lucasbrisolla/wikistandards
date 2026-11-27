@@ -141,7 +141,7 @@
       "sha256": "fdc0f3dbb89b21549490aeffe4cadd3a5b2af9bcd3ac0771c6b793b42107adc7",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 18(R3)",
-      "sem_explicacao": 3
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_20.md": {
       "arquivo": "CPCs/CPC 20.pdf",
@@ -270,6 +270,23 @@
         "pdf": "comentálas",
         "markdown": "comentá-las",
         "motivo": "\"comentá-las\" é quebrado com hífen no fim da linha do PDF (p.11) e a extração junta as partes"
+      }
+    ],
+    "normas/CPCs/CPC_18.md": [
+      {
+        "pdf": "a",
+        "markdown": "o",
+        "motivo": "\"em consonância com a Pronunciamento\": erro de concordância no PDF (p.5); o Markdown mantém a correção, decidida pelo usuário em 2026-11-27"
+      },
+      {
+        "pdf": "classificada",
+        "markdown": "classificado",
+        "motivo": "\"o investimento [...] deve ser classificada\": erro de concordância no PDF (p.5); o Markdown mantém a correção, decidida pelo usuário em 2026-11-27"
+      },
+      {
+        "pdf": "mensurados",
+        "markdown": "mensuradas",
+        "motivo": "\"as controladas [...] são mensurados\": erro de concordância no PDF (p.5); o Markdown mantém a correção, decidida pelo usuário em 2026-11-27"
       }
     ],
     "normas/CPCs/CPC_35.md": [
