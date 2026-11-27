@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 42 · Contabilidade em Economia Hiperinflacionária</h1>
-  <p class="standard-summary">Pronunciamento Técnico CPC · <strong>IAS 29</strong></p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IAS 29</strong></p>
 </div>
 
 | Sumário                                                 | Item    |
@@ -72,6 +72,8 @@
 
 16. Os registros detalhados das datas de aquisição de itens de imobilizado podem não estar disponíveis ou sujeitos à estimativa. Nessas raras circunstâncias, pode ser necessário, no primeiro período de aplicação deste Pronunciamento, utilizar uma avaliação profissional independente do valor dos itens como base para sua atualização monetária.
 
+² Comumente são utilizados índices gerais de preços ao consumidor.
+
 17. O Índice Geral de Preços pode não estar disponível para os períodos para os quais a atualização do imobilizado é exigida por este Pronunciamento. Nessas circunstâncias, pode ser necessário utilizar uma estimativa baseada, por exemplo, na variação na taxa de câmbio entre a moeda funcional e uma moeda estrangeira relativamente estável.
 
 18. Alguns itens não monetários devem ser reconhecidos aos valores correntes nas datas que não sejam a data de aquisição ou a data do balanço patrimonial, por exemplo, imobilizado que foi reavaliado em alguma data anterior, quando este procedimento é permitido legalmente³. Nesses casos, os valores contábeis devem ser atualizados desde a data da reavaliação.
@@ -89,8 +91,6 @@
 24. No início do primeiro período de aplicação deste Pronunciamento, os componentes do patrimônio líquido, exceto os lucros acumulados e qualquer reserva de reavaliação, devem ser atualizados monetariamente pela aplicação do Índice Geral de Preços, desde as datas em que os componentes foram contribuídos ou, de outro modo, surgiram. Qualquer reserva de reavaliação que tenha surgido em períodos anteriores é eliminada. Os lucros acumulados atualizados monetariamente são derivados de todos os outros valores no balanço patrimonial atualizados monetariamente.
 
 25. No final do primeiro período e em períodos subsequentes, todos os componentes do patrimônio líquido devem ser atualizados monetariamente pela aplicação do Índice Geral de Preços, desde o início do período ou da data de contribuição, se posterior. As mutações do patrimônio líquido durante o período devem ser divulgadas de acordo com o CPC 26.
-
-² Comumente são utilizados índices gerais de preços ao consumidor.
 
 ³ Veja-se a nota de rodapé n.º 1.
 
