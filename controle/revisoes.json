@@ -47,6 +47,7 @@
     "normas/CPCs/CPC_03.md": 10,
     "normas/CPCs/CPC_04.md": 33,
     "normas/CPCs/CPC_05.md": 12,
+    "normas/CPCs/CPC_06.md": 1,
     "normas/CPCs/CPC_07.md": 1,
     "normas/CPCs/CPC_16.md": 12,
     "normas/CPCs/CPC_20.md": 7,
@@ -106,14 +107,14 @@
       "sha256": "43f141c460b1ff4e183d40eac0d078b29df6a643d1ba41964be4722cb9c562e1",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_05(R1)",
-      "sem_explicacao": 12
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_06.md": {
       "arquivo": "CPCs/CPC 06.pdf",
       "sha256": "ecbb32461fc09034dfab902226816851723cac6e7066a1e46210d4e321c1f25a",
       "conferido_em": "2026-11-27",
       "revisao": "CPC06(R2)_rev 23",
-      "sem_explicacao": 14
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_07.md": {
       "arquivo": "CPCs/CPC 07.pdf",
@@ -292,6 +293,75 @@
         "pdf": "Fase/Natureza do gasto Tratamento contábil",
         "markdown": "",
         "motivo": "o PDF repete o cabeçalho da tabela de exemplos no alto da p.38; no Markdown a tabela é uma só"
+      }
+    ],
+    "normas/CPCs/CPC_05.md": [
+      {
+        "pdf": "ente estatal g pessoa x entidade 1 entidade a entidade 2 entidade c entidade b entidade d",
+        "markdown": "",
+        "motivo": "texto de diagrama dos exemplos ilustrativos, figura vetorial que agora é imagem (assets/cpc-05-ei*-diagrama.png) com texto alternativo (p.11)"
+      },
+      {
+        "pdf": "pessoa x entidade b entidade a entidade c",
+        "markdown": "",
+        "motivo": "texto de diagrama dos exemplos ilustrativos, figura vetorial que agora é imagem (assets/cpc-05-ei*-diagrama.png) com texto alternativo (p.13)"
+      },
+      {
+        "pdf": "pessoa x entidade a entidade b",
+        "markdown": "",
+        "motivo": "texto de diagrama dos exemplos ilustrativos, figura vetorial que agora é imagem (assets/cpc-05-ei*-diagrama.png) com texto alternativo (p.14)"
+      },
+      {
+        "pdf": "pessoa x pessoa y entidade a entidade b",
+        "markdown": "",
+        "motivo": "texto de diagrama dos exemplos ilustrativos, figura vetorial que agora é imagem (assets/cpc-05-ei*-diagrama.png) com texto alternativo (p.15)"
+      },
+      {
+        "pdf": "entidade a entidade b entidade c",
+        "markdown": "",
+        "motivo": "texto de diagrama dos exemplos ilustrativos, figura vetorial que agora é imagem (assets/cpc-05-ei*-diagrama.png) com texto alternativo (p.15)"
+      },
+      {
+        "pdf": "como",
+        "markdown": "com o",
+        "motivo": "\"parte relacionada como grupo econômico\" (EI15, p.14): erro de digitação no PDF; decisão do usuário em 2026-11-27: o Markdown mantém a correção \"com o\""
+      },
+      {
+        "pdf": "comentálas",
+        "markdown": "comentá-las",
+        "motivo": "\"comentá-las\" é quebrado com hífen no fim da linha do PDF (p.16) e a extração junta as partes"
+      },
+      {
+        "pdf": "EI 27",
+        "markdown": "EI27",
+        "motivo": "o PDF escreve \"EI 27\" com espaço na NE3 (p.16); o rótulo dos itens é EI27, sem espaço"
+      },
+      {
+        "pdf": "controladora 2 se a entidade que reporta a informação concluir que essa transação constitui uma assistência governamental ela deve levar em consideração as exigências de divulgação previstas no pronunciamento técnico cpc 07 subvenção e assistência governamentais coligada 1 controlada a 12 controlada b coligada 2",
+        "markdown": "",
+        "motivo": "diagrama do EI4 (p.12) com a nota de rodapé 2 impressa sobre ele, figura vetorial que agora é imagem (assets/cpc-05-ei4-diagrama.png)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2 se a entidade que reporta a informação concluir que essa transação constitui uma assistência governamental ela deve levar em consideração as exigências de divulgação previstas no pronunciamento técnico cpc 07 subvenção e assistência governamentais",
+        "motivo": "nota de rodapé 2, que o PDF imprime sobre o diagrama do EI4 (p.12); aqui vem logo depois do parágrafo que a chama"
+      }
+    ],
+    "normas/CPCs/CPC_06.md": [
+      {
+        "pdf": "60",
+        "markdown": "60A",
+        "motivo": "índice do PDF diz \"ARRENDATÁRIO 22 – 60\", mas a linha \"Divulgação 51 – 60A\" logo abaixo vai até 60A; decisão do usuário em 2026-11-27: o Markdown mantém a correção"
+      },
+      {
+        "pdf": "46",
+        "markdown": "46B",
+        "motivo": "índice do PDF diz \"Mensuração 23 – 46\", mas a linha \"Mensuração subsequente 29 – 46B\" vai até 46B; decisão do usuário em 2026-11-27: o Markdown mantém a correção"
+      },
+      {
+        "pdf": "contém arrendamento não existe ativo identificado considere os itens b13 a b20 sim o cliente tem o direito de obter substancialmente todos os benefícios econômicos do uso do ativo durante todo o período de uso considere os itens b21 a b23 não sim cliente o cliente o fornecedor ou nenhuma das partes têm o direito de direcionar como e para qual finalidade o ativo é usado durante todo o período de uso considere os itens b25 a b30 fornecedor ninguém a forma como e para qual finalidade o ativo será usado é predeterminada sim o cliente tem o direito de operar o ativo durante todo o período de uso sem o fornecedor ter o direito de alterar essas instruções operacionais considere o item b24 b i não o cliente projetou o ativo de modo que predetermina como e para qual finalidade o ativo será usado durante todo o período de uso considere o item b24 b ii não sim o contrato contém arrendamento o contrato não",
+        "markdown": "",
+        "motivo": "texto do fluxograma do item B31 (p.25), que já é imagem (assets/cpc-06-b31-fluxograma.png)"
       }
     ],
     "normas/CPCs/CPC_07.md": [

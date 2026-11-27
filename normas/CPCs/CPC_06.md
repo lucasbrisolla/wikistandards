@@ -3,6 +3,8 @@
   <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico</p>
 </div>
 
+> <del>Operações de Arrendamento Mercantil</del>
+>
 > A Revisão CPC 14 alterou o título do `CPC 06 (R2)`.
 >
 > Correlação às Normas Internacionais de Contabilidade – **IFRS 16**
@@ -257,7 +259,7 @@
 
 ## Arrendador
 
-### Classificação de arrendamento (itens 61 a 66)
+### Classificação de arrendamento (itens B53 a B58)
 
 61. O arrendador deve classificar cada um de seus arrendamentos como arrendamento operacional ou arrendamento financeiro.
 62. O arrendamento é classificado como arrendamento financeiro se transferir substancialmente  todos  os  riscos  e  benefícios  inerentes  à  propriedade  do  ativo subjacente.  O  arrendamento  é  classificado  como  arrendamento  operacional  se  não transferir substancialmente todos os riscos e benefícios inerentes à propriedade do ativo subjacente.

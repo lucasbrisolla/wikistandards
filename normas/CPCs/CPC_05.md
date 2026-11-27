@@ -174,10 +174,10 @@ Os termos "controle", "entidade de investimento", "controle conjunto" e "influê
 - (f) transferências mediante acordos de licença;
 - (g) transferências de natureza financeira (incluindo empréstimos e contribuições para capital em dinheiro ou equivalente);
 - (h) fornecimento de garantias, avais ou fianças;
-- (i) assunção de compromissos para fazer alguma coisa para o caso de um evento particular ocorrer ou não no futuro, incluindo contratos a executar (reconhecidos ou não); e
+- (i) assunção de compromissos para fazer alguma coisa para o caso de um evento particular ocorrer ou não no futuro, incluindo contratos a executar<sup>1</sup> (reconhecidos ou não); e
 - (j) liquidação de passivos em nome da entidade ou pela entidade em nome de parte relacionada.
 
-**Nota 1:** O Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes define contratos a executar como sendo contratos por meio dos quais nenhuma parte cumpriu qualquer das suas obrigações ou ambas as partes só tenham parcialmente cumprido as suas obrigações em igual extensão.
+<sup>1</sup> O Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes define contratos a executar como sendo contratos por meio dos quais nenhuma parte cumpriu qualquer das suas obrigações ou ambas as partes só tenham parcialmente cumprido as suas obrigações em igual extensão.
 
 22. A participação de controladora ou controlada em plano de benefícios definidos que compartilha riscos entre entidades de grupo econômico é considerada uma transação entre partes relacionadas (ver item 34B do Pronunciamento Técnico CPC 33 - Benefícios a Empregados).
 
@@ -254,7 +254,9 @@ Em 15 de janeiro de 20X1, a entidade A, companhia prestadora de serviços públi
 
 **Exemplo de divulgação para transações individualmente significativas realizadas em decorrência do tamanho da transação**
 
-No exercício encerrado em dezembro de 20X1, o ente estatal G concedeu à entidade A, companhia prestadora de serviços públicos de caráter essencial, da qual o ente estatal G detém indiretamente 75% das ações, um empréstimo equivalente a 50% das suas necessidades de capitalização (funding), a ser pago em prestações trimestrais ao longo dos próximos 5 anos. Os juros cobrados pelo empréstimo foram de 3% a.a., o que é comparável com o custo que a entidade A iria incorrer normalmente em empréstimos bancários. Ver as notas Y e Z (às demonstrações contábeis) para atendimento de outros pronunciamentos técnicos do CPC relevantes.
+No exercício encerrado em dezembro de 20X1, o ente estatal G concedeu à entidade A, companhia prestadora de serviços públicos de caráter essencial, da qual o ente estatal G detém indiretamente 75% das ações, um empréstimo equivalente a 50% das suas necessidades de capitalização (funding), a ser pago em prestações trimestrais ao longo dos próximos 5 anos. Os juros cobrados pelo empréstimo foram de 3% a.a., o que é comparável com o custo que a entidade A iria incorrer normalmente em empréstimos bancários<sup>2</sup>. Ver as notas Y e Z (às demonstrações contábeis) para atendimento de outros pronunciamentos técnicos do CPC relevantes.
+
+<sup>2</sup> Se a entidade que reporta a informação concluir que essa transação constitui uma assistência governamental, ela deve levar em consideração as exigências de divulgação previstas no Pronunciamento Técnico CPC 07 - Subvenção e Assistência Governamentais.
 
 ### Exemplo de divulgação de transações coletivamente significativas
 
