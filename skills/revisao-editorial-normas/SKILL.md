@@ -20,12 +20,14 @@ Trabalhe na raiz deste repositório, numa branch. As técnicas de cada tipo de d
 2. **PDF.** Use o caminho que o usuário informar; com as ferramentas, o verificador acha o PDF pela convenção dele. Pronto quando o PDF certo está aberto (confira título e revisão no rodapé).
 3. **Mapa contra o PDF** (com ferramentas). Em `../wikistandards-tools`:
    - `node verificar-fidelidade.mjs <norma.md>`: divergências por página, com reparos seguros sugeridos;
-   - `node limpar-marcadores.mjs <norma.md>`: cada `<!-- image -->` classificado em logo ou figura.
+   - `node limpar-marcadores.mjs <norma.md>`: cada `<!-- image -->` classificado em logo ou figura;
+   - `node cabecalho.mjs <norma.md>`: o resumo do `standard-header` montado pela p.1 do PDF (`--gravar` troca o resumo; o código do título é só conferido);
+   - `node historico.mjs <norma.md>`: cada versão da norma no git medida contra o PDF. O Markdown veio do Docling e depois passou por uma revisão automática que às vezes tirou texto; se a versão atual estiver abaixo da primeira em similaridade ou em palavras, parta da primeira.
    Pronto quando cada divergência sem explicação tem um destino: defeito de estrutura (passo 4), correção de palavra (passo 5) ou diferença aceitável (passo 7).
 4. **Estrutura.** Comece pelo normalizador, que tira espaços duplicados e os logos indicados sem mudar palavra: `node scripts/normalizar.mjs <norma.md>` mostra o diff, `--gravar` grava. Depois corrija os defeitos de estrutura com as técnicas de [`referencia.md`](referencia.md). Prefira um script com uma trava por trecho (o texto esperado tem de estar lá) a edições soltas. Pronto quando o lint não tem erro e não sobra aviso de `paragrafo-cortado`, `alinea-emendada` ou `img-placeholder`.
 5. **Palavras.** Mostre ao usuário a lista de correções de palavra (palavra partida, palavra perdida, linha perdida do sumário), cada uma com o trecho do PDF. Aplique só as aprovadas, conferindo quantas ocorrências espera achar. Pronto quando toda correção aplicada foi aprovada.
 6. **Guarda.** `node scripts/guardar-palavras.mjs` compara com o último commit. Pronto quando toda mudança que ele aponta é uma correção aprovada ou um trecho que mudou de lugar de propósito.
-7. **Divergências aceitas** (com ferramentas). Rode o verificador de novo. O que sobrar e for legítimo (título reordenado no cabeçalho, texto de figura que virou imagem, palavra que o próprio PDF quebra) vai em `divergencias_aceitas` de `controle/revisoes.json`, com o trecho de cada lado e o motivo. Pronto quando o verificador mostra `Sem explicação: 0` e nenhuma aceita sem uso.
+7. **Divergências aceitas** (com ferramentas). Rode o verificador de novo. O que sobrar e for legítimo (título reordenado no cabeçalho, texto de figura que virou imagem, palavra que o próprio PDF quebra) vai em `divergencias_aceitas` de `controle/revisoes.json`, com o trecho de cada lado e o motivo: `node aceitar.mjs <norma.md> --pagina N --motivo "…"` mostra as aceitas com o texto exato que o verificador vê, e `--gravar` grava. Pronto quando o verificador mostra `Sem explicação: 0` e nenhuma aceita sem uso.
 8. **Registro** (com ferramentas). Acrescente a norma a `revisados` (e os `<del>` confirmados no PDF em `tachados`) e grave a proveniência: `node verificar-fidelidade.mjs <norma.md> --registrar`. Pronto quando o registro diz `0 sem explicação`.
 9. **Conferência final.** `node scripts/gerar-lista-mestra.mjs`, `npm run check` e a leitura no site (servidor: skill `docsify`; com ferramentas, `npm run foto -- <rota> "trecho"` em `../wikistandards-tools`). Pronto quando o `check` passa, a norma aparece como `[x]` (com ferramentas) e os trechos editados foram vistos no site.
 
@@ -37,4 +39,4 @@ Trabalhe na raiz deste repositório, numa branch. As técnicas de cada tipo de d
 
 ## Modelos
 
-`normas/CPCs/CPC_00.md` (capítulos, tabelas com células mescladas, figura, notas de rodapé), `normas/CPCs/CPC_13.md` (norma curta) e `normas/CPCs/CPC_51.md` (cabeçalho). Em conflito entre modelo e PDF, vale o PDF.
+`normas/CPCs/CPC_00.md` (capítulos, tabelas com células mescladas, figura, notas de rodapé), `normas/CPCs/CPC_13.md` (norma curta) e `normas/CPCs/CPC_16.md` (cabeçalho). Em conflito entre modelo e PDF, vale o PDF.
