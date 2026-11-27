@@ -92,7 +92,7 @@
       "sha256": "0aa75f14f80cf45e0c9de00e1d5e52f52e368c0d73ffa41ea9d67e37d277571c",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_03(R2)_Rev_24",
-      "sem_explicacao": 72
+      "sem_explicacao": 71
     },
     "normas/CPCs/CPC_04.md": {
       "arquivo": "CPCs/CPC 04.pdf",
@@ -106,14 +106,14 @@
       "sha256": "43f141c460b1ff4e183d40eac0d078b29df6a643d1ba41964be4722cb9c562e1",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_05(R1)",
-      "sem_explicacao": 18
+      "sem_explicacao": 17
     },
     "normas/CPCs/CPC_06.md": {
       "arquivo": "CPCs/CPC 06.pdf",
       "sha256": "ecbb32461fc09034dfab902226816851723cac6e7066a1e46210d4e321c1f25a",
       "conferido_em": "2026-11-27",
       "revisao": "CPC06(R2)_rev 23",
-      "sem_explicacao": 18
+      "sem_explicacao": 17
     },
     "normas/CPCs/CPC_07.md": {
       "arquivo": "CPCs/CPC 07.pdf",
@@ -155,7 +155,7 @@
       "sha256": "78ce8873ddafddd98f7afdb1370b7151af13f352ed29f9e1660043ec360838bc",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_22",
-      "sem_explicacao": 21
+      "sem_explicacao": 17
     },
     "normas/CPCs/CPC_24.md": {
       "arquivo": "CPCs/CPC 24.pdf",
@@ -176,7 +176,7 @@
       "sha256": "df3f67522469d210eec8c5580487b5d985576fc058b5c8c00f76563466de20af",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_29_Rev_19",
-      "sem_explicacao": 81
+      "sem_explicacao": 79
     },
     "normas/CPCs/CPC_35.md": {
       "arquivo": "CPCs/CPC 35.pdf",
@@ -218,7 +218,7 @@
       "sha256": "52027889bf701d41bace84617cdf10098bfd68ab19ef192929b471d2ffc197f8",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_49_Rev_20",
-      "sem_explicacao": 22
+      "sem_explicacao": 21
     },
     "normas/CPCs/CPC_51.md": {
       "arquivo": "CPCs/CPC 51.pdf",
@@ -232,7 +232,7 @@
       "sha256": "0811843851d50f7f48e3573c79f46de161cc840812e0c6f75b264668f5a67640",
       "conferido_em": "2026-11-27",
       "revisao": "CPC LIQUIDAÇAO",
-      "sem_explicacao": 177
+      "sem_explicacao": 173
     },
     "normas/ICPCs/ICPC_01.md": "sem fonte",
     "normas/ICPCs/ICPC_07.md": "sem fonte",
