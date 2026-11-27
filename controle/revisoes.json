@@ -1,6 +1,7 @@
 {
   "_leia": "revisados: arquivos conferidos contra o PDF (a skill adiciona aqui ao concluir). tachados: nº de <del> confirmados visualmente no PDF por arquivo. excecoes_sumario: entradas do Sumário cuja redação difere do heading do corpo na própria fonte (divergência da norma, não erro de formatação). proveniencia: contra qual PDF cada revisada foi conferida (arquivo, sha256, data, revisão, nº de divergências sem explicação) ou \"sem fonte\"; gravada pelo verificador de fidelidade com --registrar, não à mão. divergencias_aceitas: diferenças de palavra entre PDF e Markdown que uma pessoa aceitou, com o trecho de cada lado e o motivo; o verificador as conta como explicadas.",
   "revisados": [
+    "normas/CPCs/CPC_00.md",
     "normas/CPCs/CPC_02.md",
     "normas/CPCs/CPC_03.md",
     "normas/CPCs/CPC_04.md",
@@ -72,6 +73,13 @@
     ]
   },
   "proveniencia": {
+    "normas/CPCs/CPC_00.md": {
+      "arquivo": "CPCs/CPC 00.pdf",
+      "sha256": "acb69b58ab30db63f39550bb4d1d95de2275eb70fb82f9a333de9512333c920d",
+      "conferido_em": "2026-11-27",
+      "revisao": "CPC 00",
+      "sem_explicacao": 0
+    },
     "normas/CPCs/CPC_02.md": {
       "arquivo": "CPCs/CPC 02.pdf",
       "sha256": "7beebab551d2225d375a288f58cc5cd56105f654d74428109e1dc48a0310d1a1",
@@ -84,14 +92,14 @@
       "sha256": "0aa75f14f80cf45e0c9de00e1d5e52f52e368c0d73ffa41ea9d67e37d277571c",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_03(R2)_Rev_24",
-      "sem_explicacao": 153
+      "sem_explicacao": 72
     },
     "normas/CPCs/CPC_04.md": {
       "arquivo": "CPCs/CPC 04.pdf",
       "sha256": "28a8ae024050b630483f9ad182168ffd1abf1825df2450ff48f008f168896c54",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_04(R1)_rev_21",
-      "sem_explicacao": 30
+      "sem_explicacao": 17
     },
     "normas/CPCs/CPC_05.md": {
       "arquivo": "CPCs/CPC 05.pdf",
@@ -105,7 +113,7 @@
       "sha256": "ecbb32461fc09034dfab902226816851723cac6e7066a1e46210d4e321c1f25a",
       "conferido_em": "2026-11-27",
       "revisao": "CPC06(R2)_rev 23",
-      "sem_explicacao": 22
+      "sem_explicacao": 18
     },
     "normas/CPCs/CPC_07.md": {
       "arquivo": "CPCs/CPC 07.pdf",
@@ -133,21 +141,21 @@
       "sha256": "fdc0f3dbb89b21549490aeffe4cadd3a5b2af9bcd3ac0771c6b793b42107adc7",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 18(R3)",
-      "sem_explicacao": 8
+      "sem_explicacao": 6
     },
     "normas/CPCs/CPC_20.md": {
       "arquivo": "CPCs/CPC 20.pdf",
       "sha256": "d418c5f42ec4d8a6e24bd6a031438dd87772f2851af878344c31c00e392aebf5",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_20(R1)_Rev_22",
-      "sem_explicacao": 8
+      "sem_explicacao": 4
     },
     "normas/CPCs/CPC_22.md": {
       "arquivo": "CPCs/CPC 22.pdf",
       "sha256": "78ce8873ddafddd98f7afdb1370b7151af13f352ed29f9e1660043ec360838bc",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_22",
-      "sem_explicacao": 27
+      "sem_explicacao": 21
     },
     "normas/CPCs/CPC_24.md": {
       "arquivo": "CPCs/CPC 24.pdf",
@@ -161,14 +169,14 @@
       "sha256": "0fa0400a65a27efaf66f38229d78fafa38a3078e0a5a299d2032a0b12dbbe3e2",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_27_Rev_22",
-      "sem_explicacao": 9
+      "sem_explicacao": 7
     },
     "normas/CPCs/CPC_29.md": {
       "arquivo": "CPCs/CPC 29.pdf",
       "sha256": "df3f67522469d210eec8c5580487b5d985576fc058b5c8c00f76563466de20af",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_29_Rev_19",
-      "sem_explicacao": 90
+      "sem_explicacao": 81
     },
     "normas/CPCs/CPC_35.md": {
       "arquivo": "CPCs/CPC 35.pdf",
@@ -182,7 +190,7 @@
       "sha256": "d54f40446f6966259372ca2700f94379212af0d93c7e171fcd2bf7adad35b30e",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 42",
-      "sem_explicacao": 12
+      "sem_explicacao": 8
     },
     "normas/CPCs/CPC_43.md": {
       "arquivo": "CPCs/CPC 43.pdf",
@@ -196,14 +204,14 @@
       "sha256": "27ee9e48f9f5a72f83eb5fabe54ccc8b9357a1f1690095052c276c74084f0e2d",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_44",
-      "sem_explicacao": 5
+      "sem_explicacao": 3
     },
     "normas/CPCs/CPC_45.md": {
       "arquivo": "CPCs/CPC 45.pdf",
       "sha256": "4d954f2c320c85d912d49b7cfe6e1037260a924c58efd95141dd07291cbb42cd",
       "conferido_em": "2026-11-27",
       "revisao": "CPC_45_rev 12",
-      "sem_explicacao": 8
+      "sem_explicacao": 6
     },
     "normas/CPCs/CPC_49.md": {
       "arquivo": "CPCs/CPC 49.pdf",
@@ -217,14 +225,14 @@
       "sha256": "8cced7e11b5ae6e02e0a97f4c56251a9867207299f5eb3f55af7e0156f4c4484",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 51",
-      "sem_explicacao": 294
+      "sem_explicacao": 259
     },
     "normas/CPCs/CPC_LIQUIDAÇAO.md": {
       "arquivo": "CPCs/CPC LIQUIDAÇAO.pdf",
       "sha256": "0811843851d50f7f48e3573c79f46de161cc840812e0c6f75b264668f5a67640",
       "conferido_em": "2026-11-27",
       "revisao": "CPC LIQUIDAÇAO",
-      "sem_explicacao": 227
+      "sem_explicacao": 177
     },
     "normas/ICPCs/ICPC_01.md": "sem fonte",
     "normas/ICPCs/ICPC_07.md": "sem fonte",
@@ -245,26 +253,16 @@
     "normas/ICPCs/ICPC_23.md": "sem fonte"
   },
   "divergencias_aceitas": {
-    "normas/CPCs/CPC_13.md": [
+    "normas/CPCs/CPC_00.md": [
       {
-        "pdf": "COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS PRONUNCIAMENTO TÉCNICO",
+        "pdf": "balanço patrimonial no início do período de relatório ativos menos passivos é igual ao patrimônio líquido demonstrações do resultado e do resultado abrangente financeiro receitas menos despesas mutações do patrimônio líquido contribuições de detentores de direitos sobre o patrimônio menos distribuições aos detentores de direitos sobre o patrimônio balanço patrimonial no final do período de relatório ativos menos passivos é igual ao patrimônio líquido",
         "markdown": "",
-        "motivo": "o título do PDF (\"Comitê de Pronunciamentos Contábeis / Pronunciamento Técnico CPC 13\") foi reordenado no standard-header"
+        "motivo": "texto do Diagrama 5.1 (p.30), figura vetorial que agora é imagem (assets/cpc-00-diagrama-5-1.png) com texto alternativo"
       },
       {
-        "pdf": "",
-        "markdown": "Comitê de Pronunciamentos Contábeis Pronunciamento Técnico",
-        "motivo": "o título do PDF (\"Comitê de Pronunciamentos Contábeis / Pronunciamento Técnico CPC 13\") foi reordenado no standard-header"
-      },
-      {
-        "pdf": "Divulgação",
-        "markdown": "",
-        "motivo": "no PDF, \"Divulgação\" aparece depois dos números da linha anterior do índice (leitura das colunas); a linha do índice está igual"
-      },
-      {
-        "pdf": "",
-        "markdown": "Divulgação",
-        "motivo": "no PDF, \"Divulgação\" aparece depois dos números da linha anterior do índice (leitura das colunas); a linha do índice está igual"
+        "pdf": "Reconheciment o",
+        "markdown": "Reconhecimento",
+        "motivo": "o PDF quebra \"Reconhecimento\" dentro da célula das Tabelas 6.1 e 6.2 (correção aprovada em 2026-11-27)"
       }
     ]
   }
