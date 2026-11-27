@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 06 (R2) · Arrendamentos</h1>
-  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico</p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IFRS 16</strong></p>
 </div>
 
 > <del>Operações de Arrendamento Mercantil</del>

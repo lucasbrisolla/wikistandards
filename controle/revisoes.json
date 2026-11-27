@@ -227,7 +227,7 @@
       "sha256": "8cced7e11b5ae6e02e0a97f4c56251a9867207299f5eb3f55af7e0156f4c4484",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 51",
-      "sem_explicacao": 231
+      "sem_explicacao": 228
     },
     "normas/CPCs/CPC_LIQUIDAÇAO.md": {
       "arquivo": "CPCs/CPC LIQUIDAÇAO.pdf",
@@ -385,6 +385,11 @@
         "pdf": "contém arrendamento não existe ativo identificado considere os itens b13 a b20 sim o cliente tem o direito de obter substancialmente todos os benefícios econômicos do uso do ativo durante todo o período de uso considere os itens b21 a b23 não sim cliente o cliente o fornecedor ou nenhuma das partes têm o direito de direcionar como e para qual finalidade o ativo é usado durante todo o período de uso considere os itens b25 a b30 fornecedor ninguém a forma como e para qual finalidade o ativo será usado é predeterminada sim o cliente tem o direito de operar o ativo durante todo o período de uso sem o fornecedor ter o direito de alterar essas instruções operacionais considere o item b24 b i não o cliente projetou o ativo de modo que predetermina como e para qual finalidade o ativo será usado durante todo o período de uso considere o item b24 b ii não sim o contrato contém arrendamento o contrato não",
         "markdown": "",
         "motivo": "texto do fluxograma do item B31 (p.25), que já é imagem (assets/cpc-06-b31-fluxograma.png)"
+      },
+      {
+        "pdf": "cpc 06 r2",
+        "markdown": "correlação às normas internacionais de contabilidade ifrs 16",
+        "motivo": "cabeçalho reordenado: no PDF a Correlação vem depois do título (p.1)"
       }
     ],
     "normas/CPCs/CPC_07.md": [

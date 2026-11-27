@@ -1,6 +1,6 @@
 <div class="standard-header">
   <h1 class="standard-title">CPC 00 (R2) · Estrutura Conceitual para Relatório Financeiro</h1>
-  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade - Conceptual Framework</p>
+  <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – Conceptual Framework</p>
 </div>
 
 | Sumário                                                                                                                                   | Item          |
