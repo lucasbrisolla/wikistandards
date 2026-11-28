@@ -12,6 +12,7 @@
     "normas/CPCs/CPC_08.md",
     "normas/CPCs/CPC_09.md",
     "normas/CPCs/CPC_10.md",
+    "normas/CPCs/CPC_11.md",
     "normas/CPCs/CPC_13.md",
     "normas/CPCs/CPC_16.md",
     "normas/CPCs/CPC_18.md",
@@ -55,6 +56,7 @@
     "normas/CPCs/CPC_06.md": 3,
     "normas/CPCs/CPC_07.md": 2,
     "normas/CPCs/CPC_10.md": 12,
+    "normas/CPCs/CPC_11.md": 44,
     "normas/CPCs/CPC_16.md": 12,
     "normas/CPCs/CPC_20.md": 7,
     "normas/CPCs/CPC_22.md": 4,
@@ -169,6 +171,13 @@
       "sha256": "10fc84b8edec0ae1953b39b0cb58b1f550ea06534f3c7f33f6443e11f49206c3",
       "conferido_em": "2026-11-28",
       "revisao": "CPC_10(R1)_rev 14",
+      "sem_explicacao": 0
+    },
+    "normas/CPCs/CPC_11.md": {
+      "arquivo": "CPCs/CPC 11.pdf",
+      "sha256": "d4bf05006027f7c098557587149c50698bb969a5e32db57928790e076a28f221",
+      "conferido_em": "2026-11-28",
+      "revisao": "CPC_11_Rev_20",
       "sem_explicacao": 0
     },
     "normas/CPCs/CPC_13.md": {
