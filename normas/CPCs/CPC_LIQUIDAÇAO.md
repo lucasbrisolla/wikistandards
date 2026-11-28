@@ -42,13 +42,9 @@ Dentro desse contexto, o presente Pronunciamento apresenta critérios de reconhe
 
 Sendo assim, a declaração de conformidade a este Pronunciamento deixa claro para os usuários da informação que as demonstrações contábeis não estão sendo elaboradas com base nas normas para entidades em continuidade, mas sim com bases distintas de reconhecimento e mensuração, aplicáveis exclusivamente para entidades em liquidação.
 
-O conceito de que as diretrizes contábeis aplicáveis às entidades em continuidade não devem ser aplicadas àquelas entidades em liquidação está presente no mais utilizado livro de Teoria da Contabilidade.
+O conceito de que as diretrizes contábeis aplicáveis às entidades em continuidade não devem ser aplicadas àquelas entidades em liquidação está presente no mais utilizado livro de Teoria da Contabilidade<sup>1</sup>.
 
-1 Hendriksen, E. S. Van Breda, M. F. Teoria da Contabilidade. São Paulo: Atlas, 1999.
-
-No Brasil, o principal autor de Teoria da Contabilidade também segue a mesma linha. O FASB não dá direito de escolha, mas obriga as entidades em liquidação a seguirem norma específica, com bases contábeis distintas daquelas aplicadas às entidades em continuidade. Por fim, a própria CVM referendou a Estrutura Conceitual Básica do IBRACON, a qual esteve em vigência de 1986 até o momento da adoção das normas internacionais no Brasil, onde também estava inserido o conceito de que os procedimentos de contabilidade das entidades em liquidação devem ser distintos daquelas em continuidade.
-
-2 Iudícibus, S. Teoria da Contabilidade. 11ª ed. São Paulo: Atlas, 2015.
+No Brasil, o principal autor de Teoria da Contabilidade<sup>2</sup> também segue a mesma linha. O FASB não dá direito de escolha, mas obriga as entidades em liquidação a seguirem norma específica, com bases contábeis distintas daquelas aplicadas às entidades em continuidade. Por fim, a própria CVM referendou a Estrutura Conceitual Básica do IBRACON, a qual esteve em vigência de 1986 até o momento da adoção das normas internacionais no Brasil, onde também estava inserido o conceito de que os procedimentos de contabilidade das entidades em liquidação devem ser distintos daquelas em continuidade.
 
 Dessa forma, o presente Pronunciamento está baseado na norma específica emitida pelo FASB e complementada por itens que constam das normas IFRS/CPCs de forma a procurar alcançar uma desejada uniformidade em relação às Entidades em Liquidação.
 
@@ -65,6 +61,11 @@ Outrossim, em linha com a Estrutura Conceitual e o CPC 26, o Pronunciamento mant
 2. Este Pronunciamento deve ser adotado por toda entidade em liquidação, seja liquidação voluntária, liquidação por entidade reguladora, liquidação extrajudicial, liquidação judicial, autofalência, falência, insolvência civil e qualquer outra forma de liquidação que lei ou regulamento venha a definir, independentemente de qual norma estava sendo seguida pela entidade antes de entrar em processo de liquidação. Caso alguma transação ou evento econômico não conte com orientação específica neste Pronunciamento quanto ao tratamento contábil a ser adotado, a orientação deve ser obtida nas normas contábeis aplicáveis à empresa em continuidade operacional.
 3. Este Pronunciamento não se aplica à entidade em processo de recuperação judicial ou extrajudicial que deve continuar a elaborar a escrituração contábil conforme as Normas a que se sujeitava antes do início da recuperação e deve ainda atender às exigências da regulamentação específica sobre o processo em que se encontra.
 4. Este Pronunciamento não se aplica em sua integralidade à entidade submetida a órgão regulador próprio que tenha critérios e procedimentos específicos para essa situação.
+
+<sup>1</sup> Hendriksen, E. S. Van Breda, M. F. Teoria da Contabilidade. São Paulo: Atlas, 1999.
+
+<sup>2</sup> Iudícibus, S. Teoria da Contabilidade. 11ª ed. São Paulo: Atlas, 2015.
+
 5. Este Pronunciamento não se aplica às entidades cuja liquidação esteja prevista em seus documentos constitutivos. Para essas entidades, mesmo que já esteja ocorrendo o processo de liquidação, os Pronunciamentos contábeis aplicáveis às entidades em continuidade devem ser adotados para a elaboração de suas demonstrações contábeis até a cessação das atividades e ingresso em processo efetivo de liquidação.
 6. A entidade deve elaborar e divulgar suas demonstrações contábeis conforme este Pronunciamento, a partir do momento que iniciar o processo de liquidação, independentemente do período de reporte a que esteja submetida mensal ou anualmente, de acordo com a especificidade da entidade.
 
@@ -171,8 +172,8 @@ A.1. A escrituração pode ser executada conforme as normas vigentes para utiliz
 | 01/05/X0                | Saldo inicial                           | -                          |         | -                          |         | -                         |         | -                                      |         | 0,00          |
 | 01/05/X0                | Venda de lote de terras em Município X  | -                          |         | 10.000,00                  | C       | 10.000,00                 | D       | -                                      |         | 0,00          |
 | 01/05/X0                | Pagamento de despesas de manutenção     | 500,00                     | D       | -                          |         | 500,00                    | C       | -                                      |         | 0,00          |
-| 31/5/X0                 | Reconhecimento de despesa de manutenção | 50,00                      | D       | -                          |         | -                         | -       | 50,00                                  | C       | 0,00          |
-| Total do mês de maio/X0 | Total do mês de maio/X0                 | 550,00                     | D       | 10.000,00                  | C       | 9.500,00                  | D       | 50,00                                  | C       | 0,00          |
+| 31/5/X0 | Reconhecimento de despesa de manutenção | 50,00 | D | - |  | - | - | 50,00 | C |  |
+| Total do mês de maio/X0 |  | 550,00 | D | 10.000,00 | C | 9.500,00 | D | 50,00 | C | 0,00 |
 
 #### Onde
 
@@ -321,14 +322,14 @@ A.7. Ao término do primeiro período da liquidação, os seguintes modelos de d
 |                         | DAL Abertura | X1        |
 |-------------------------|--------------|-----------|
 | Realização de Ativos    | 0            | 451.650   |
-| Venda de Serviços       | 0            | 2.500     |
+| Venda de Serviços |  | 2.500 |
 | Venda Estoque           | 0            | 32.000    |
 | Venda Veículos          | 0            | 50.000    |
 | Venda Imóveis           | 0            | 350.000   |
 | Venda Marca             | 0            | 8.000     |
 | Rec Contas a Rec        | 0            | 19.000    |
 | Novos Depósitos         | 0            | (10.000)  |
-| Rendimentos Financeiros | 0            | 150       |
+| Rendimentos Financeiros |  | 150 |
 | Aplicações Financeiras  | 0            | 0         |
 | Pagamento de Passivos   | 0            | (450.000) |
 | Pagto Rec. Antecipadas  | 0            | (12.000)  |
@@ -467,56 +468,55 @@ A.12. O fato de não ser apresentado modelo de Demonstração das Mutações dos
 
 A.13. A Demonstração dos Fluxos de Caixa para entidades em falência poderá seguir o modelo geral para entidades que não estejam em falência ou o seguinte modelo:
 
-| Descrição da movimentação NE                                                                                                                |   X1 | X2        | X3        | Total     |           |
-|---------------------------------------------------------------------------------------------------------------------------------------------|------|-----------|-----------|-----------|-----------|
-| 1. Saldo inicial das contas judiciais (em R$)                                                                                               |      |           | 1.397.400 | 1.709.950 |           |
-| 2. Entradas (em R$)                                                                                                                         |      | 1.523.400 | 416.050   | 904.330   | 2.843.780 |
-| Vendas de ativos                                                                                                                            |  1   | 1.510.000 | 400.000   | 886.000   | 2.796.000 |
-| Valores provenientes de vendas de imóveis (arrematações)                                                                                    |  1.1 | 1.500.000 | 400.000   | 880.000   | 2.780.000 |
-| Vendas de bens móveis                                                                                                                       |  1.2 | 10.000    | -         | 6.000     | 16.000    |
-| Entradas por recebimento de clientes                                                                                                        |  2   | 5.000     | 6.000     | 8.000     | 19.000    |
-| Rendimentos financeiros                                                                                                                     |  3   | 1.100     | 1.550     | 2.030     | 4.680     |
-| Rendimentos das contas judiciais                                                                                                            |  3.1 | 1.000     | 1.500     | 2.000     | 4.500     |
-| Outros rendimentos financeiros                                                                                                              |  3.2 | 100       | 50        | 30        | 180       |
-| Outras entradas                                                                                                                             |  4   | 7.000     | 8.000     | 8.000     | 23.000    |
-| Recebimentos de valores oriundos de execuções judiciais                                                                                     |  4.1 | 3.000     | 3.000     | 2.000     | 8.000     |
-| Recebimentos de devedores por acordos ou execuções                                                                                          |  4.2 | 4.000     | 5.000     | 6.000     | 15.000    |
-| Entradas não identificadas                                                                                                                  |  5   | 300       | 500       | 300       | 1.100     |
-| Entradas diversas a identificar                                                                                                             |  5.1 | 300       | 500       | 300       | 1.100     |
-| 3. Saídas (em R$)                                                                                                                           |      | 126.000   | 103.500   | 239.000   | 468.500   |
-| Créditos Extraconcursais                                                                                                                    |  6   | 76.000    | 23.500    | 105.000   | 204.500   |
-| Art. 84 - I - A - Despesas essenciais da Massa (art. 150)                                                                                   |  6.1 | 5.000     | 6.000     | 6.000     | 17.000    |
-| Art. 84 - I - A - Saldo de salários vencidos nos últimos 3 meses (art. 151)                                                                 |  6.2 | 30.000    | 1.000     | -         | 31.000    |
-| Art. 84 - I - B - Financiamentos concedidos na Recuperação Judicial                                                                         |  6.3 | 30.000    | 1.000     | 1.000     | 32.000    |
-| Art. 84 - I - C - Restituições (artigo 86)                                                                                                  |  6.4 | 1.000     | 1.000     | 1.000     | 3.000     |
-| Art. 84 - I - D - Remunerações ao Administrador Judicial e auxiliares                                                                       |  6.5 | 1.000     | 1.000     | 1.000     | 3.000     |
-| Art. 84 - I - D - Reembolsos ao Comitê de Credores                                                                                          |  6.6 | 1.000     | 1.000     | 1.000     | 3.000     |
-| Art. 84 - I - D - Créditos derivados da legislação do trabalho após a falência                                                              |  6.7 | 1.000     | 1.000     | 1.000     | 3.000     |
-| Art. 84 - I - E - Obrigações resultantes de atos jurídicos válidos nos termos do art. 67 ou após a decretação da falência.                  |  6.8 | 1.000     | 1.000     | 1.000     | 3.000     |
-| Art. 84 - II - Quantias Fornecidas à Massa Falida pelos Credores                                                                            |  6.9 | 1.000     | 1.000     | 1.000     | 3.000     |
-| Art. 84 - III - Despesas com arrecadação, administração, realização do ativo, distribuição do seu produto e custas do processo de falência. |  6.1 | 1.000     | 1.000     | 1.000     | 3.000     |
-
-| Art. 84 - IV - Custas judiciais relativas às ações e às execuções em que a massa falida tenha sido vencida.   |   6.11 | 1.000     | 1.000     | 1.000      | 3.000      |
-|---------------------------------------------------------------------------------------------------------------|--------|-----------|-----------|------------|------------|
-| Art. 84 - V - Créditos Tributários - Fatos Geradores após a Decretação Falência                               |        |           |           |            |            |
-| Tributos Federais                                                                                             |   6.12 | 1.000     | 2.500     | 30.000     | 33.500     |
-| Tributos Estaduais                                                                                            |   6.13 | 1.000     | 2.500     | 30.000     | 33.500     |
-| Tributos Municipais                                                                                           |   6.14 | 1.000     | 2.500     | 30.000     | 33.500     |
-| Créditos Concursais                                                                                           |   7    | 50.000    | 80.000    | 134.000    | 264.000    |
-| Art. 83 - I - Trabalhistas                                                                                    |   7.1  | 50.000    | 50.000    | 50.000     | 150.000    |
-| Art. 83 - II - Garantia Real                                                                                  |   7.2  | -         | -         | -          | -          |
-| Art. 83 - III - Tributários - União Federal                                                                   |   7.3  | -         | 30.000    | -          | 30.000     |
-| Art. 83 - III - Tributários - Estaduais                                                                       |   7.4  | 15.000    | 15.000    |            |            |
-| Art. 83 - III - Tributários - Municipais                                                                      |   7.5  | 10.000    | 10.000    |            |            |
-| Art. 83 - VI - Quirografários                                                                                 |   7.6  | 4.000     | 4.000     |            |            |
-| Art. 83 - VII - Multas e penas                                                                                |   7.7  | 5.000     | 5.000     |            |            |
-| Art. 83 - VIII - Subordinados                                                                                 |   7.8  | 50.000    | 50.000    |            |            |
-| Art. 83 - IX - os juros vencidos após a decretação da falência                                                |   7.9  |           |           |            |            |
-| 4. Movimentações por unificações de contas (em R$)                                                            |   8    |           |           |            |            |
-| Unificações verificadas nos extratos Entradas por unificações                                                 |   8.1  | 10.000    | 50.000    | 1.000.000  | 1.060.000  |
-| Saídas por unificações                                                                                        |        | -10.000   | -50.000   | -1.000.000 | -1.060.000 |
-| 5. Variação líquida de caixa (2 - 3 + 4)                                                                      |   9    | 1.397.400 | 312.550   | 665.330    | 2.375.280  |
-| 6. Saldo final (1 + 5)                                                                                        |  10    | 1.397.400 | 1.709.950 | 2.375.280  | 2.375.280  |
+| Descrição da movimentação | NE | X1 | X2 | X3 | Total |
+|---|---|---|---|---|---|
+| 1. Saldo inicial das contas judiciais (em R$) |  |  | 1.397.400 | 1.709.950 |  |
+| 2. Entradas (em R$) |  | 1.523.400 | 416.050 | 904.330 | 2.843.780 |
+| Vendas de ativos | 1 | 1.510.000 | 400.000 | 886.000 | 2.796.000 |
+| Valores provenientes de vendas de imóveis (arrematações) | 1.1 | 1.500.000 | 400.000 | 880.000 | 2.780.000 |
+| Vendas de bens móveis | 1.2 | 10.000 | - | 6.000 | 16.000 |
+| Entradas por recebimento de clientes | 2 | 5.000 | 6.000 | 8.000 | 19.000 |
+| Rendimentos financeiros | 3 | 1.100 | 1.550 | 2.030 | 4.680 |
+| Rendimentos das contas judiciais | 3.1 | 1.000 | 1.500 | 2.000 | 4.500 |
+| Outros rendimentos financeiros | 3.2 | 100 | 50 | 30 | 180 |
+| Outras entradas | 4 | 7.000 | 8.000 | 8.000 | 23.000 |
+| Recebimentos de valores oriundos de execuções judiciais | 4.1 | 3.000 | 3.000 | 2.000 | 8.000 |
+| Recebimentos de devedores por acordos ou execuções | 4.2 | 4.000 | 5.000 | 6.000 | 15.000 |
+| Entradas não identificadas | 5 | 300 | 500 | 300 | 1.100 |
+| Entradas diversas a identificar | 5.1 | 300 | 500 | 300 | 1.100 |
+| 3. Saídas (em R$) |  | 126.000 | 103.500 | 239.000 | 468.500 |
+| Créditos Extraconcursais | 6 | 76.000 | 23.500 | 105.000 | 204.500 |
+| Art. 84 - I - A - Despesas essenciais da Massa (art. 150) | 6.1 | 5.000 | 6.000 | 6.000 | 17.000 |
+| Art. 84 - I - A - Saldo de salários vencidos nos últimos 3 meses (art. 151) | 6.2 | 30.000 | 1.000 | - | 31.000 |
+| Art. 84 - I - B - Financiamentos concedidos na Recuperação Judicial | 6.3 | 30.000 | 1.000 | 1.000 | 32.000 |
+| Art. 84 - I - C - Restituições (artigo 86) | 6.4 | 1.000 | 1.000 | 1.000 | 3.000 |
+| Art. 84 - I - D - Remunerações ao Administrador Judicial e auxiliares | 6.5 | 1.000 | 1.000 | 1.000 | 3.000 |
+| Art. 84 - I - D - Reembolsos ao Comitê de Credores | 6.6 | 1.000 | 1.000 | 1.000 | 3.000 |
+| Art. 84 - I - D - Créditos derivados da legislação do trabalho após a falência | 6.7 | 1.000 | 1.000 | 1.000 | 3.000 |
+| Art. 84 - I - E - Obrigações resultantes de atos jurídicos válidos nos termos do art. 67 ou após a decretação da falência. | 6.8 | 1.000 | 1.000 | 1.000 | 3.000 |
+| Art. 84 - II - Quantias Fornecidas à Massa Falida pelos Credores | 6.9 | 1.000 | 1.000 | 1.000 | 3.000 |
+| Art. 84 - III - Despesas com arrecadação, administração, realização do ativo, distribuição do seu produto e custas do processo de falência. | 6.10 | 1.000 | 1.000 | 1.000 | 3.000 |
+| Art. 84 - IV - Custas judiciais relativas às ações e às execuções em que a massa falida tenha sido vencida. | 6.11 | 1.000 | 1.000 | 1.000 | 3.000 |
+| Art. 84 - V - Créditos Tributários - Fatos Geradores após a Decretação Falência |  |  |  |  |  |
+| Tributos Federais | 6.12 | 1.000 | 2.500 | 30.000 | 33.500 |
+| Tributos Estaduais | 6.13 | 1.000 | 2.500 | 30.000 | 33.500 |
+| Tributos Municipais | 6.14 | 1.000 | 2.500 | 30.000 | 33.500 |
+| Créditos Concursais | 7 | 50.000 | 80.000 | 134.000 | 264.000 |
+| Art. 83 - I - Trabalhistas | 7.1 | 50.000 | 50.000 | 50.000 | 150.000 |
+| Art. 83 - II - Garantia Real | 7.2 | - | - | - | - |
+| Art. 83 - III - Tributários - União Federal | 7.3 | - | 30.000 | - | 30.000 |
+| Art. 83 - III - Tributários - Estaduais | 7.4 | 15.000 | 15.000 |  |  |
+| Art. 83 - III - Tributários - Municipais | 7.5 | 10.000 | 10.000 |  |  |
+| Art. 83 - VI - Quirografários | 7.6 | 4.000 | 4.000 |  |  |
+| Art. 83 - VII - Multas e penas | 7.7 | 5.000 | 5.000 |  |  |
+| Art. 83 - VIII - Subordinados | 7.8 | 50.000 | 50.000 |  |  |
+| Art. 83 - IX - os juros vencidos após a decretação da falência | 7.9 |  |  |  |  |
+| 4. Movimentações por unificações de contas (em R$) | 8 |  |  |  |  |
+| Unificações verificadas nos extratos | 8.1 |  |  |  |  |
+| Entradas por unificações |  | 10.000 | 50.000 | 1.000.000 | 1.060.000 |
+| Saídas por unificações |  | -10.000 | -50.000 | -1.000.000 | -1.060.000 |
+| 5. Variação líquida de caixa (2 - 3 + 4) | 9 | 1.397.400 | 312.550 | 665.330 | 2.375.280 |
+| 6. Saldo final (1 + 5) | 10 | 1.397.400 | 1.709.950 | 2.375.280 | 2.375.280 |
 
 A.14. O modelo de Demonstração dos Fluxos de Caixa acima também não pretende ser exaustivo e apresentar todas as possibilidades de contas e suas agregações. Ajustes podem ser necessários para cada caso individual.
 
@@ -526,7 +526,7 @@ A.15. A Demonstração da Moeda de Liquidação não é obrigatória em todas as
 
 | Descrição das variáveis da liquidação                                                                                                       | 31.12.X1    |                     |                                                    |                                                    |
 |---------------------------------------------------------------------------------------------------------------------------------------------|-------------|---------------------|----------------------------------------------------|----------------------------------------------------|
-|                                                                                                                                             | Valor em R$ | Moeda de liquidação | Saldos dos ativos em R$ após liquidação do passivo | Saldos dos ativos em R$ após liquidação do passivo |
+|  | Valor em R$ | Moeda de liquidação | Saldos dos ativos em R$ após liquidação do passivo |  |
 | Ativos totais na liquidação                                                                                                                 | 9.200       |                     |                                                    |                                                    |
 | Passivos totais na liquidação                                                                                                               | 13.100      | (A)                 |                                                    | -3.900                                             |
 | Ordem de liquidação                                                                                                                         |             |                     |                                                    |                                                    |
@@ -564,32 +564,38 @@ A.16. De forma complementar e voluntária, a entidade em liquidação pode divul
 
 #### Demonstração da Mutação dos Ativos Líquidos - Complementar
 
-| ATIVOS                 | DAL Abertura   | Fluxos de Caixa   | Ajustes Não Caixa   | X1        |
-|------------------------|----------------|-------------------|---------------------|-----------|
-| Caixa e Eq. Caixa      | 12.500         | 1.650             | 0                   | 14.150    |
-| Aplicações Financeiras | 5.000          | 0                 | 200                 | 5.200     |
-| Contas a Receber       | 40.000         | (19.000)          | 89.000              | 110.000   |
-| Estoques               | 104.000        | (32.000)          | (1.500)             | 70.500    |
-| Tributos a Compensar   | 20.000         | 0                 | 0                   | 20.000    |
-| Depósitos Judiciais    | 89.000         | 10.000            | (14.000)            | 85.000    |
-| Imobilizado            | 0              |                   |                     | 0         |
-| Veículos               | 180.000        | (50.000)          | (6.000)             | 124.000   |
-| Imóveis                | 770.000        | (350.000)         | (95.000)            | 325.000   |
-| Intangível             | 0              |                   |                     | 0         |
-| Marca                  | 10.000         | (8.000)           | (2.000)             | 0         |
-| Software               | 0              | 0                 | 0                   | 0         |
-| Ativos                 | 1.230.500      | (447.350)         | (29.300)            | 753.850   |
-| PASSIVOS               |                |                   |                     |           |
-| Passivos Líquidos      |                |                   |                     |           |
-| Receitas Antecipadas   | 53.000         | 0                 | (12.000)            | 41.000    |
-| Gastos Liquidação      | 120.000        | (10.000)          | 12.000              | 122.000   |
-| Salários e Encargos    | 269.000        | (120.000)         | 12.000              | 161.000   |
-| Obrigações Tributárias | 348.000        | (89.000)          | 29.000              | 288.000   |
-| Fornecedores           | 289.000        | (85.000)          | (20.000)            | 184.000   |
-| Empréstimos            | 689.000        | (95.000)          | (63.000)            | 531.000   |
-| Provisões              |                |                   |                     |           |
-| Provisões Trabalhistas | 25.000         | (14.000)          | 14.000              | 25.000    |
-| Provisões Tributárias  | 153.000        | 0                 | 6.000               | 159.000   |
-| Provisões Cíveis       | 89.000         | (25.000)          | (12.000)            | 52.000    |
-| Passivos               | 2.035.000      | (438.000)         | (34.000)            | 1.563.000 |
-| Ativos Líquidos        | (804.500)      | (9.350)           | 4.700               | (809.150) |
+<table>
+<thead>
+<tr><th></th><th></th><th colspan="2">Variações dos Ativos e Passivos</th><th></th></tr>
+<tr><th>ATIVOS</th><th>DAL Abertura</th><th>Fluxos de Caixa</th><th>Ajustes Não Caixa</th><th>X1</th></tr>
+</thead>
+<tbody>
+<tr><td>Caixa e Eq. Caixa</td><td>12.500</td><td>1.650</td><td>0</td><td>14.150</td></tr>
+<tr><td>Aplicações Financeiras</td><td>5.000</td><td>0</td><td>200</td><td>5.200</td></tr>
+<tr><td>Contas a Receber</td><td>40.000</td><td>(19.000)</td><td>89.000</td><td>110.000</td></tr>
+<tr><td>Estoques</td><td>104.000</td><td>(32.000)</td><td>(1.500)</td><td>70.500</td></tr>
+<tr><td>Tributos a Compensar</td><td>20.000</td><td>0</td><td>0</td><td>20.000</td></tr>
+<tr><td>Depósitos Judiciais</td><td>89.000</td><td>10.000</td><td>(14.000)</td><td>85.000</td></tr>
+<tr><td>Imobilizado</td><td>0</td><td></td><td></td><td>0</td></tr>
+<tr><td>Veículos</td><td>180.000</td><td>(50.000)</td><td>(6.000)</td><td>124.000</td></tr>
+<tr><td>Imóveis</td><td>770.000</td><td>(350.000)</td><td>(95.000)</td><td>325.000</td></tr>
+<tr><td>Intangível</td><td>0</td><td></td><td></td><td>0</td></tr>
+<tr><td>Marca</td><td>10.000</td><td>(8.000)</td><td>(2.000)</td><td>0</td></tr>
+<tr><td>Software</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Ativos</td><td>1.230.500</td><td>(447.350)</td><td>(29.300)</td><td>753.850</td></tr>
+<tr><td>PASSIVOS</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Passivos Líquidos</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Receitas Antecipadas</td><td>53.000</td><td>0</td><td>(12.000)</td><td>41.000</td></tr>
+<tr><td>Gastos Liquidação</td><td>120.000</td><td>(10.000)</td><td>12.000</td><td>122.000</td></tr>
+<tr><td>Salários e Encargos</td><td>269.000</td><td>(120.000)</td><td>12.000</td><td>161.000</td></tr>
+<tr><td>Obrigações Tributárias</td><td>348.000</td><td>(89.000)</td><td>29.000</td><td>288.000</td></tr>
+<tr><td>Fornecedores</td><td>289.000</td><td>(85.000)</td><td>(20.000)</td><td>184.000</td></tr>
+<tr><td>Empréstimos</td><td>689.000</td><td>(95.000)</td><td>(63.000)</td><td>531.000</td></tr>
+<tr><td>Provisões</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Provisões Trabalhistas</td><td>25.000</td><td>(14.000)</td><td>14.000</td><td>25.000</td></tr>
+<tr><td>Provisões Tributárias</td><td>153.000</td><td>0</td><td>6.000</td><td>159.000</td></tr>
+<tr><td>Provisões Cíveis</td><td>89.000</td><td>(25.000)</td><td>(12.000)</td><td>52.000</td></tr>
+<tr><td>Passivos</td><td>2.035.000</td><td>(438.000)</td><td>(34.000)</td><td>1.563.000</td></tr>
+<tr><td>Ativos Líquidos</td><td>(804.500)</td><td>(9.350)</td><td>4.700</td><td>(809.150)</td></tr>
+</tbody>
+</table>

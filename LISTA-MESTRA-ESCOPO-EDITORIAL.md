@@ -19,12 +19,12 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 
 | Família | Qtde. | Concluídos | Situação |
 |---|---:|---:|---|
-| CPCs | 53 | 21 | Em andamento |
+| CPCs | 53 | 22 | Em andamento |
 | ICPCs | 23 | 17 | Em andamento |
 | NBC TA/CTA | 68 | 0 | Não iniciado |
 | NBC TG/ITG/CTG/OTG | 70 | 0 | Não iniciado |
 | NBC TI | 1 | 0 | Não iniciado |
-| **Total** | **215** | **38** | |
+| **Total** | **215** | **39** | |
 
 ## Normas CPC
 
@@ -79,7 +79,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_49.md` — `3.854` palavras
 - [ ] `normas/CPCs/CPC_50.md` — `40.427` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_51.md` — `28.336` palavras — divergente do PDF: 228 divergência(s) sem explicação contra o PDF (conferido em 2026-11-27)
-- [ ] `normas/CPCs/CPC_LIQUIDAÇAO.md` — `8.691` palavras — divergente do PDF: 115 divergência(s) sem explicação contra o PDF (conferido em 2026-11-27)
+- [x] `normas/CPCs/CPC_LIQUIDAÇAO.md` — `8.427` palavras
 - [ ] `normas/CPCs/CPC_PME.md` — `103.394` palavras — não revisado: cabecalho
 
 ## Normas ICPC

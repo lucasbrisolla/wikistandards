@@ -232,9 +232,9 @@
     "normas/CPCs/CPC_LIQUIDAÇAO.md": {
       "arquivo": "CPCs/CPC LIQUIDAÇAO.pdf",
       "sha256": "0811843851d50f7f48e3573c79f46de161cc840812e0c6f75b264668f5a67640",
-      "conferido_em": "2026-11-27",
+      "conferido_em": "2026-11-28",
       "revisao": "CPC LIQUIDAÇAO",
-      "sem_explicacao": 115
+      "sem_explicacao": 0
     },
     "normas/ICPCs/ICPC_01.md": "sem fonte",
     "normas/ICPCs/ICPC_07.md": "sem fonte",
@@ -471,6 +471,38 @@
         "pdf": "decontabilidade",
         "markdown": "de contabilidade",
         "motivo": "o PDF não tem o espaço (p.9); o Markdown está correto"
+      }
+    ],
+    "normas/CPCs/CPC_LIQUIDAÇAO.md": [
+      {
+        "pdf": "pago",
+        "markdown": "",
+        "motivo": "erro do PDF: \"Pagto Pago Empréstimos\"; o Markdown mantém \"Pagto Empréstimos\" (decisão do usuário em 2026-11-28) (p.16)"
+      },
+      {
+        "pdf": "referese",
+        "markdown": "refere se",
+        "motivo": "o PDF perde o hífen de \"refere-se\" na extração (p.5)"
+      },
+      {
+        "pdf": "incluindose",
+        "markdown": "incluindo se",
+        "motivo": "o PDF perde o hífen de \"incluindo-se\" na extração (p.7)"
+      },
+      {
+        "pdf": "Manutençã o",
+        "markdown": "Manutenção",
+        "motivo": "o PDF corta a palavra pela largura da coluna na tabela A.1 (p.11)"
+      },
+      {
+        "pdf": "Municípi o",
+        "markdown": "Município",
+        "motivo": "o PDF corta a palavra pela largura da coluna na tabela A.1 (p.11)"
+      },
+      {
+        "pdf": "10.000,0 0",
+        "markdown": "10.000,00",
+        "motivo": "o PDF corta a palavra pela largura da coluna na tabela A.1 (p.11)"
       }
     ]
   }
