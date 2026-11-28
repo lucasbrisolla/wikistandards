@@ -2,6 +2,7 @@
   "_leia": "revisados: arquivos conferidos contra o PDF (a skill adiciona aqui ao concluir). tachados: nº de <del> confirmados visualmente no PDF por arquivo. excecoes_sumario: entradas do Sumário cuja redação difere do heading do corpo na própria fonte (divergência da norma, não erro de formatação). proveniencia: contra qual PDF cada revisada foi conferida (arquivo, sha256, data, revisão, nº de divergências sem explicação) ou \"sem fonte\"; gravada pelo verificador de fidelidade com --registrar, não à mão. divergencias_aceitas: diferenças de palavra entre PDF e Markdown que uma pessoa aceitou, com o trecho de cada lado e o motivo; o verificador as conta como explicadas.",
   "revisados": [
     "normas/CPCs/CPC_00.md",
+    "normas/CPCs/CPC_01.md",
     "normas/CPCs/CPC_02.md",
     "normas/CPCs/CPC_03.md",
     "normas/CPCs/CPC_04.md",
@@ -43,6 +44,7 @@
     "normas/ICPCs/ICPC_23.md"
   ],
   "tachados": {
+    "normas/CPCs/CPC_01.md": 40,
     "normas/CPCs/CPC_02.md": 20,
     "normas/CPCs/CPC_03.md": 10,
     "normas/CPCs/CPC_04.md": 41,
@@ -56,6 +58,7 @@
     "normas/CPCs/CPC_27.md": 25,
     "normas/CPCs/CPC_29.md": 61,
     "normas/CPCs/CPC_35.md": 36,
+    "normas/CPCs/CPC_45.md": 4,
     "normas/CPCs/CPC_49.md": 1,
     "normas/ICPCs/ICPC_01.md": 13,
     "normas/ICPCs/ICPC_07.md": 2,
@@ -64,10 +67,13 @@
     "normas/ICPCs/ICPC_14.md": 1,
     "normas/ICPCs/ICPC_16.md": 7,
     "normas/ICPCs/ICPC_17.md": 1,
-    "normas/ICPCs/ICPC_21.md": 1,
-    "normas/CPCs/CPC_45.md": 4
+    "normas/ICPCs/ICPC_21.md": 1
   },
   "excecoes_sumario": {
+    "normas/CPCs/CPC_01.md": [
+      "DISPOSIÇÕES TRANSITÓRIAS",
+      "APÊNDICES A, B e C"
+    ],
     "normas/CPCs/CPC_16.md": [
       "RECONHECIMENTO NO RESULTADO"
     ],
@@ -81,6 +87,13 @@
       "sha256": "acb69b58ab30db63f39550bb4d1d95de2275eb70fb82f9a333de9512333c920d",
       "conferido_em": "2026-11-27",
       "revisao": "CPC 00",
+      "sem_explicacao": 0
+    },
+    "normas/CPCs/CPC_01.md": {
+      "arquivo": "CPCs/CPC 01.pdf",
+      "sha256": "0e102dd9d30251a7711ad32dfe7e78edf61fc60fff6ed1f6fcd42a2d39ad2eb1",
+      "conferido_em": "2026-11-28",
+      "revisao": "CPC_01(R1)_rev_12",
       "sem_explicacao": 0
     },
     "normas/CPCs/CPC_02.md": {
@@ -266,6 +279,18 @@
         "pdf": "Reconheciment o",
         "markdown": "Reconhecimento",
         "motivo": "o PDF quebra \"Reconhecimento\" dentro da célula das Tabelas 6.1 e 6.2 (correção aprovada em 2026-11-27)"
+      }
+    ],
+    "normas/CPCs/CPC_01.md": [
+      {
+        "pdf": "cpc 01 r1",
+        "markdown": "",
+        "motivo": "cabeçalho reordenado: o código CPC 01 (R1) está no título (p.1)"
+      },
+      {
+        "pdf": "41",
+        "markdown": "",
+        "motivo": "número da p.41 que o PDF lê no meio da tabela do item A8"
       }
     ],
     "normas/CPCs/CPC_02.md": [
