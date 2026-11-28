@@ -2,6 +2,19 @@
 
 Cada seção é um defeito que o conversor de PDF deixa, com a correção que preserva as palavras. "Palavras" aqui é a regra única de `scripts/lib/palavras.mjs`: marcação Markdown, tags HTML, imagens e espaços não contam; maiúsculas não importam; acentos importam.
 
+## Norma crua do Docling
+
+As normas que nunca passaram por revisão são a extração do Docling, com os mesmos defeitos em toda parte. Na ordem que funcionou (os passos marcados com `estruturar` têm `--passo` na ferramenta local):
+
+1. logos (`limpar-marcadores.mjs`) e blocos Termos de uso/Notice (`estruturar --passo termos`);
+2. cabeçalho padrão (resumo de `cabecalho.mjs`);
+3. sumário partido em várias tabelas (`sumario`); entrada do sumário sem título igual no corpo, por diferença do próprio PDF, vai em `excecoes_sumario`;
+4. níveis de título pelo sumário do PDF (maiúsculas `##`, minúsculas `###`, recuadas `####`); subtítulo que está como texto simples vira título; título falso (fragmento de frase, item, rótulo como "Exemplo") volta a ser texto;
+5. alíneas "3. (a)" e romanas aninhadas (`alineas`); itens "- B1." e números inventados ("6. 2A.") e itens de letra colados (`itens`);
+6. notas de rodapé: texto com `<sup>N</sup>` (`notas --notas …`) e chamada colada à palavra; parágrafos partidos, com as notas para depois (`cortados`);
+7. tachados (`conferir-tachados.mjs --gravar`, depois `estruturar --passo tachados`);
+8. tabelas que o conversor desmontou: refaça pela imagem da página (lançamentos com uma linha por conta e a data em `rowspan`; cabeçalho mesclado em `colspan`); `tabelas.mjs` mostra o que sobra na conta de cada tabela.
+
 ## Cabeçalho
 
 Use o bloco padrão:
