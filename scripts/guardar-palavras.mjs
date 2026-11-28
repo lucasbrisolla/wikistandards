@@ -40,12 +40,13 @@ function main(argv) {
   if (indicados.length) {
     arquivos = indicados.map((a) => relative(raiz, resolve(a)));
   } else {
-    const alterados = git(['diff', '--name-only', ref, '--', 'normas'], raiz);
+    // -z: nomes crus, separados por NUL (sem -z o git põe entre aspas e escapa os acentos: CPC_LIQUIDAÇAO.md)
+    const alterados = git(['diff', '-z', '--name-only', ref, '--', 'normas'], raiz);
     if (!alterados.ok) {
       console.error(`O git não conseguiu comparar com ${ref}: ${alterados.erro}`);
       return 2;
     }
-    arquivos = alterados.saida.split('\n').filter((a) => a.endsWith('.md'));
+    arquivos = alterados.saida.split('\0').filter((a) => a.endsWith('.md'));
   }
 
   if (!arquivos.length) {

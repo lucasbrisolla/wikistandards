@@ -154,6 +154,18 @@ test('CLI: remoção declarada passa; sem declarar reprova', () => {
   assert.match(declarada.stdout, /1 remoção\(ões\) declarada\(s\)/);
 });
 
+test('CLI: norma com acento no nome (CPC_LIQUIDAÇAO.md) também é conferida', () => {
+  const { raiz } = repositorio();
+  const acentuado = join(raiz, 'normas', 'CPCs', 'CPC_LIQUIDAÇAO.md');
+  writeFileSync(acentuado, ORIGINAL);
+  git(raiz, 'add', '.');
+  git(raiz, 'commit', '-q', '-m', 'acento');
+  writeFileSync(acentuado, ORIGINAL.replace('deve aplicar', 'pode aplicar'));
+  const r = rodar(raiz);
+  assert.equal(r.status, 1, r.stdout);
+  assert.match(r.stdout, /✖ .*CPC_LIQUIDAÇAO\.md: 1 mudança/);
+});
+
 test('CLI: arquivo novo, sem versão no git, é ignorado', () => {
   const { raiz } = repositorio();
   writeFileSync(join(raiz, 'normas', 'CPCs', 'CPC_100.md'), 'novo');
