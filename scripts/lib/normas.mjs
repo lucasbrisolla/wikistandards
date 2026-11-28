@@ -333,6 +333,14 @@ export function lintar(path, texto, estado) {
   if (colados.length)
     p.push({ regra: 'tachado-colado', nivel: 'aviso', msg: `${colados.length} linha(s) tachada(s) colada(s) a um item vizinho; separe com uma linha em branco`, linha: colados[0] });
 
+  // 8c. Item de letra ("B24.", "IE3.") logo abaixo de outra linha de texto: não é lista no Markdown,
+  //     então os dois viram o mesmo parágrafo (ou a continuação de uma alínea).
+  const itensColados = linhas
+    .map((l, i) => (i > 0 && /^(?:<del>)?[A-Z]{1,3}\d+[A-Z]{0,2}\. /.test(l) && linhas[i - 1].trim() && !/^(#|\||<\/?t)/.test(linhas[i - 1]) ? i + 1 : 0))
+    .filter(Boolean);
+  if (itensColados.length)
+    p.push({ regra: 'item-colado', nivel: 'aviso', msg: `${itensColados.length} item(ns) de letra ("B24.") colado(s) na linha de cima, no mesmo parágrafo; separe com uma linha em branco`, linha: itensColados[0] });
+
   // 9. Alínea seguinte emendada na anterior: "- (a) …; e (b) …".
   const emendadas = linhas.map((l, i) => (alineaEmendada(l) ? i + 1 : 0)).filter(Boolean);
   if (emendadas.length)

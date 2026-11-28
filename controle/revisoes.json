@@ -11,6 +11,7 @@
     "normas/CPCs/CPC_07.md",
     "normas/CPCs/CPC_08.md",
     "normas/CPCs/CPC_09.md",
+    "normas/CPCs/CPC_10.md",
     "normas/CPCs/CPC_13.md",
     "normas/CPCs/CPC_16.md",
     "normas/CPCs/CPC_18.md",
@@ -53,6 +54,7 @@
     "normas/CPCs/CPC_05.md": 12,
     "normas/CPCs/CPC_06.md": 3,
     "normas/CPCs/CPC_07.md": 2,
+    "normas/CPCs/CPC_10.md": 12,
     "normas/CPCs/CPC_16.md": 12,
     "normas/CPCs/CPC_20.md": 7,
     "normas/CPCs/CPC_22.md": 4,
@@ -78,6 +80,11 @@
     ],
     "normas/CPCs/CPC_09.md": [
       "ORIGEM E RAZÕES CONCEITUAIS PARA A ELABORAÇÃO E DIVULGAÇÃO DA DVA"
+    ],
+    "normas/CPCs/CPC_10.md": [
+      "APÊNDICES",
+      "A Termos utilizados neste Pronunciamento Técnico",
+      "B Guia de aplicação"
     ],
     "normas/CPCs/CPC_16.md": [
       "RECONHECIMENTO NO RESULTADO"
@@ -155,6 +162,13 @@
       "sha256": "b845c34874cafae0d16c38355d3dbe0ab27949c287599deaa037eabcb22737cd",
       "conferido_em": "2026-11-28",
       "revisao": "CPC_09R1",
+      "sem_explicacao": 0
+    },
+    "normas/CPCs/CPC_10.md": {
+      "arquivo": "CPCs/CPC 10.pdf",
+      "sha256": "10fc84b8edec0ae1953b39b0cb58b1f550ea06534f3c7f33f6443e11f49206c3",
+      "conferido_em": "2026-11-28",
+      "revisao": "CPC_10(R1)_rev 14",
       "sem_explicacao": 0
     },
     "normas/CPCs/CPC_13.md": {
@@ -471,6 +485,43 @@
         "pdf": "15https",
         "markdown": "15 https",
         "motivo": "o PDF gruda o número da nota ao endereço (15https) (p.24)"
+      }
+    ],
+    "normas/CPCs/CPC_10.md": [
+      {
+        "pdf": "",
+        "markdown": "fornecedor 4",
+        "motivo": "\"fornecedor.\" fica no topo da p.22, depois das notas 4 e 5; no Markdown a alínea (b) vem inteira e as notas depois (p.21)"
+      },
+      {
+        "pdf": "4 fornecedor",
+        "markdown": "",
+        "motivo": "\"fornecedor.\" fica no topo da p.22, depois das notas 4 e 5; no Markdown a alínea (b) vem inteira e as notas depois (p.21)"
+      },
+      {
+        "pdf": "b c d e",
+        "markdown": "",
+        "motivo": "letras das alíneas do item B18, que o PDF lê na margem, fora do lugar (p.28)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b",
+        "motivo": "letras das alíneas do item B18, que o PDF lê na margem, fora do lugar (p.28)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c",
+        "motivo": "letras das alíneas do item B18, que o PDF lê na margem, fora do lugar (p.28)"
+      },
+      {
+        "pdf": "",
+        "markdown": "d",
+        "motivo": "letras das alíneas do item B18, que o PDF lê na margem, fora do lugar (p.28)"
+      },
+      {
+        "pdf": "",
+        "markdown": "e",
+        "motivo": "letras das alíneas do item B18, que o PDF lê na margem, fora do lugar (p.28)"
       }
     ],
     "normas/CPCs/CPC_18.md": [
