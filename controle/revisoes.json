@@ -225,9 +225,9 @@
     "normas/CPCs/CPC_51.md": {
       "arquivo": "CPCs/CPC 51.pdf",
       "sha256": "8cced7e11b5ae6e02e0a97f4c56251a9867207299f5eb3f55af7e0156f4c4484",
-      "conferido_em": "2026-11-27",
+      "conferido_em": "2026-11-28",
       "revisao": "CPC 51",
-      "sem_explicacao": 228
+      "sem_explicacao": 0
     },
     "normas/CPCs/CPC_LIQUIDAÇAO.md": {
       "arquivo": "CPCs/CPC LIQUIDAÇAO.pdf",
@@ -471,6 +471,58 @@
         "pdf": "decontabilidade",
         "markdown": "de contabilidade",
         "motivo": "o PDF não tem o espaço (p.9); o Markdown está correto"
+      }
+    ],
+    "normas/CPCs/CPC_51.md": [
+      {
+        "pdf": "termos de uso",
+        "markdown": "",
+        "motivo": "título do bloco Termos de uso, removido de propósito com o bloco (p.1)"
+      },
+      {
+        "pdf": "aplicamse",
+        "markdown": "aplicam se",
+        "motivo": "o PDF gruda \"aplicam-se\" na extração (p.2)"
+      },
+      {
+        "pdf": "21na",
+        "markdown": "21 na",
+        "motivo": "o PDF gruda \"CPC 21\" e \"na\" na extração (p.56)"
+      },
+      {
+        "pdf": "resultando",
+        "markdown": "resultado",
+        "motivo": "erro do PDF: \"demonstração do resultando abrangente\"; o Markdown mantém \"resultado\" (decisão do usuário em 2026-11-28) (p.5)"
+      },
+      {
+        "pdf": "de",
+        "markdown": "",
+        "motivo": "erro do PDF: \"no final do período de anterior\" (decisão do usuário em 2026-11-28) (p.8)"
+      },
+      {
+        "pdf": "a do",
+        "markdown": "o",
+        "motivo": "erro do PDF: \"que aplica a do Pronunciamento\"; o Markdown mantém \"o\" (decisão do usuário em 2026-11-28) (p.17)"
+      },
+      {
+        "pdf": "o",
+        "markdown": "",
+        "motivo": "erro do PDF: \"12 meses após o a data\" (decisão do usuário em 2026-11-28) (p.19)"
+      },
+      {
+        "pdf": "cumprir",
+        "markdown": "cumpriu",
+        "motivo": "erro do PDF: \"ela cumprir\"; o Markdown mantém \"cumpriu\" (decisão do usuário em 2026-11-28) (p.25)"
+      },
+      {
+        "pdf": "no",
+        "markdown": "do",
+        "motivo": "erro do PDF: \"item 16 no Pronunciamento\" e \"item 31 do e o item 11A\" (decisão do usuário em 2026-11-28) (p.36)"
+      },
+      {
+        "pdf": "do",
+        "markdown": "",
+        "motivo": "erro do PDF: \"item 16 no Pronunciamento\" e \"item 31 do e o item 11A\" (decisão do usuário em 2026-11-28) (p.36)"
       }
     ],
     "normas/CPCs/CPC_LIQUIDAÇAO.md": [
