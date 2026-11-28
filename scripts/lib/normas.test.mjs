@@ -11,6 +11,7 @@ const REGISTRO = {
   conferido_em: '2026-11-27',
   revisao: 'CPC_99',
   sem_explicacao: 0,
+  tachados_a_conferir: 0,
 };
 const estado = (extra = {}) => ({ revisados: [NORMA], tachados: {}, excecoes_sumario: {}, proveniencia: {}, divergencias_aceitas: {}, ...extra });
 const regras = (problemas, nivel) => problemas.filter((p) => !nivel || p.nivel === nivel).map((p) => p.regra);
@@ -102,9 +103,9 @@ test('alínea seguinte emendada na anterior é apontada; enumeração no meio da
   assert.equal(alineaEmendada('- (a) ativos e passivos; e'), false);
 });
 
-test('lint: as duas regras são aviso, nunca erro', () => {
+test('em norma não revisada, alínea emendada e parágrafo cortado são aviso, não erro', () => {
   const texto = `${TEXTO}\n- (a) ativos; e (b) receitas.\n\nconceito de entidade que\n\nreporta.\n`;
-  const p = lintar(NORMA, texto, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  const p = lintar(NORMA, texto, estado({ revisados: [] }));
   assert.deepEqual(regras(p, 'erro'), []);
   assert.deepEqual(regras(p, 'aviso').sort(), ['alinea-emendada', 'paragrafo-cortado']);
 });
@@ -119,7 +120,7 @@ test('a tabela de sumário pode se chamar "Índice" (como no PDF): entrada sem t
 });
 
 test('item de letra ("B24.") colado na linha de cima vira o mesmo parágrafo: aviso; com linha em branco, não', () => {
-  const comRegistro = (md) => lintar(NORMA, md, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  const comRegistro = (md) => lintar(NORMA, md, estado({ revisados: [] }));
   assert.deepEqual(regras(comRegistro(`${TEXTO}\nB23. Texto.\nB24. Outro.\n`), 'aviso'), ['item-colado']);
   assert.deepEqual(regras(comRegistro(`${TEXTO}\n- (a) alínea;\nB2. Item seguinte.\n`), 'aviso'), ['item-colado']);
   assert.ok(!regras(comRegistro(`${TEXTO}\nB23. Texto.\n\nB24. Outro.\n`)).includes('item-colado'));
@@ -128,19 +129,19 @@ test('item de letra ("B24.") colado na linha de cima vira o mesmo parágrafo: av
 
 test('item numerado colado numa linha tachada é aviso; com linha em branco, ou item 1 ou alínea, não', () => {
   const colado = `${TEXTO}\n<del>4. Texto antigo.</del>\n4. Texto novo.\n`;
-  const p = lintar(NORMA, colado, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  const p = lintar(NORMA, colado, estado({ revisados: [] }));
   assert.deepEqual(regras(p, 'aviso'), ['tachado-colado']);
   const separado = `${TEXTO}\n<del>4. Texto antigo.</del>\n\n4. Texto novo.\n`;
-  assert.ok(!regras(lintar(NORMA, separado, estado({ proveniencia: { [NORMA]: REGISTRO } }))).includes('tachado-colado'));
-  assert.ok(!regras(lintar(NORMA, `${TEXTO}\n<del>1. Antigo.</del>\n1. Novo.\n`, estado({ proveniencia: { [NORMA]: REGISTRO } }))).includes('tachado-colado'));
-  assert.ok(!regras(lintar(NORMA, `${TEXTO}\n<del>- (a) antigo.</del>\n- (a) novo.\n`, estado({ proveniencia: { [NORMA]: REGISTRO } }))).includes('tachado-colado'));
+  assert.ok(!regras(lintar(NORMA, separado, estado({ revisados: [] }))).includes('tachado-colado'));
+  assert.ok(!regras(lintar(NORMA, `${TEXTO}\n<del>1. Antigo.</del>\n1. Novo.\n`, estado({ revisados: [] }))).includes('tachado-colado'));
+  assert.ok(!regras(lintar(NORMA, `${TEXTO}\n<del>- (a) antigo.</del>\n- (a) novo.\n`, estado({ revisados: [] }))).includes('tachado-colado'));
 });
 
 test('parágrafo tachado colado logo depois de item de lista também é tachado-colado', () => {
   const colado = `${TEXTO}\n- (c) subvenções governamentais.\n<del>2. Este Pronunciamento não é aplicável em:</del>\n`;
-  assert.ok(regras(lintar(NORMA, colado, estado({ proveniencia: { [NORMA]: REGISTRO }, tachados: { [NORMA]: 1 } })), 'aviso').includes('tachado-colado'));
+  assert.ok(regras(lintar(NORMA, colado, estado({ revisados: [], tachados: { [NORMA]: 1 } })), 'aviso').includes('tachado-colado'));
   const separado = colado.replace('.\n<del>', '.\n\n<del>');
-  assert.ok(!regras(lintar(NORMA, separado, estado({ proveniencia: { [NORMA]: REGISTRO }, tachados: { [NORMA]: 1 } }))).includes('tachado-colado'));
+  assert.ok(!regras(lintar(NORMA, separado, estado({ revisados: [], tachados: { [NORMA]: 1 } }))).includes('tachado-colado'));
 });
 
 // ---------- tabelas: número truncado e célula repetida (avisos) ----------
@@ -170,4 +171,26 @@ test('lint: os dois são aviso', () => {
 
 test('linha de "$" (ou traços) em cada coluna não é célula repetida', () => {
   assert.deepEqual(celulasRepetidas(['| | $ | $ | $ |', '| - | - | - | - |']), []);
+});
+
+test('proveniência sem a conferência de tachados é inválida', () => {
+  const semTachados = { ...REGISTRO };
+  delete semTachados.tachados_a_conferir;
+  assert.match(validarProveniencia(semTachados).join(), /tachados_a_conferir/);
+  assert.match(validarProveniencia({ ...REGISTRO, tachados_a_conferir: -1 }).join(), /tachados_a_conferir/);
+});
+
+test('em norma revisada, aviso de defeito vira erro; em norma não revisada continua aviso', () => {
+  const cortado = `${TEXTO}\nTexto que termina sem ponto\n\ncontinua aqui.\n`;
+  const revisada = lintar(NORMA, cortado, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  assert.deepEqual(regras(revisada, 'erro'), ['paragrafo-cortado']);
+  const crua = lintar(NORMA, cortado, estado({ revisados: [] }));
+  assert.deepEqual(regras(crua, 'aviso'), ['paragrafo-cortado']);
+});
+
+test('aviso de calibração (número truncado, célula repetida) continua aviso mesmo em norma revisada', () => {
+  const tabela = `${TEXTO}\n| a | b |\n|---|---|\n| 1.320 | 1.32 |\n`;
+  const p = lintar(NORMA, tabela, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  assert.ok(regras(p, 'aviso').includes('numero-truncado'));
+  assert.ok(!regras(p, 'erro').includes('numero-truncado'));
 });
