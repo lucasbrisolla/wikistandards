@@ -96,7 +96,7 @@ Estado refere-se ao governo no seu sentido lato, agências de governo e organiza
 
 Entidade relacionada com o Estado é a entidade que é controlada, de modo pleno ou em conjunto, ou sofre influência significativa do Estado.
 
-<del>Os termos "controle", "controle conjunto" e "influência significativa" são definidos no Pronunciamentos Técnicos CPC 36, CPC 19 e CPC 18 e são utilizados neste Pronunciamento Técnico com os significados especificados naqueles Pronunciamentos Técnicos.</del> (Incluído pela Revisão CPC 03)
+<del>Os termos "controle", "controle conjunto" e "influência significativa" são definidos no Pronunciamentos Técnicos CPC 36, CPC 19 e CPC 18 e são utilizados neste Pronunciamento Técnico com os significados especificados naqueles Pronunciamentos Técnicos. (Incluído pela Revisão CPC 03)</del>
 
 Os termos "controle", "entidade de investimento", "controle conjunto" e "influência significativa" são definidos nos Pronunciamentos Técnicos CPC 36, CPC 19 e CPC 18, respectivamente, e são utilizados neste Pronunciamento Técnico com os significados especificados naqueles Pronunciamentos Técnicos. (Alterado pela Revisão CPC 04)
 

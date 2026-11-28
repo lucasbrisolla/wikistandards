@@ -35,6 +35,12 @@ A quebra de página partiu o parágrafo: uma linha termina sem pontuação e o t
 
 `3. (a)` vira `- (a)`. O número veio do conversor; o verificador confirma que ele não existe no PDF.
 
+## Tachados (texto revogado)
+
+O PDF mantém a versão revogada riscada, logo antes da nova. No Markdown ela fica em `<del>`, nunca como texto em vigor: `- <del>(b) texto antigo;</del>` na alínea, `<del>44. texto antigo.</del>` no item (o número vai junto, para não virar item da lista), `## <del>Título antigo</del>` no título. A nota "(Alterado pela Revisão CPC N)" fica do mesmo lado que o PDF a põe: dentro do `<del>` se ela também é riscada (é a nota da versão antiga), fora se não é. Linha tachada seguida de item numerado ou de alínea leva uma linha em branco entre as duas (aviso `tachado-colado`).
+
+Cópias quase iguais (antiga e nova) enganam o olho; a conferência por ferramenta liga cada palavra à do PDF. O próprio PDF às vezes falha no risco (uma palavra sem traço no meio da alínea, o traço que para na última linha): o `<del>` vai no trecho revogado inteiro.
+
 ## Notas de rodapé
 
 Chamada no texto: `palavra<sup>1</sup>`, colada à palavra. Texto da nota: parágrafo próprio começando com `<sup>1</sup> `, na ordem do PDF, no lugar em que a página terminava (ou logo depois do parágrafo que a quebra partiu). Número de nota solto em outro lugar volta para antes da nota dele.

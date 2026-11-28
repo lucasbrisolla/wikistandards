@@ -54,7 +54,7 @@ Atualização monetária é o reconhecimento de ajuste no valor de ativo e passi
 
 Juro é a remuneração auferida ou incorrida por recurso aplicado ou captado pela entidade.
 
-Valor justo é o valor pelo qual um ativo pode ser negociado ou um passivo liquidado entre partes interessadas, conhecedoras do assunto e independentes entre si, com a ausência de fatores que pressionem para a liquidação da transação ou que caracterizem uma transação compulsória.
+<del>Valor justo é o valor pelo qual um ativo pode ser negociado ou um passivo liquidado entre partes interessadas, conhecedoras do assunto e independentes entre si, com a ausência de fatores que pressionem para a liquidação da transação ou que caracterizem uma transação compulsória.</del>
 
 Valor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração. (Alterada pela Revisão CPC 03)
 

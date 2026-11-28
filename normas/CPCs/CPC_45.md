@@ -35,7 +35,7 @@
 ## Atingindo o objetivo
 
 2. Para atingir o objetivo do item 1, a entidade deve divulgar:
-- (a) os julgamentos usados e as premissas significativas consideradas para determinar a natureza de sua participação em outra entidade ou acordo e para determinar o tipo de negócio em conjunto no qual tem participação (itens 7 a 9); e
+- <del>(a) os julgamentos usados e as premissas significativas consideradas para determinar a natureza de sua participação em outra entidade ou acordo e para determinar o tipo de negócio em conjunto no qual tem participação (itens 7 a 9); e</del>
 - (a) os julgamentos usados e as premissas significativas consideradas para determinar:
 - (i) a natureza de sua participação em outra entidade ou negócio;
 - (ii) o tipo de negócio em conjunto no qual ela possui participação (itens 7 a 9);
@@ -59,7 +59,7 @@
 
 6. Este pronunciamento não se aplica a:
 - (a) planos  de  benefícios  pós-emprego  ou  outros  planos  de  benefícios  de  longo  prazo  a empregados aos quais se aplique o CPC 33 -Benefícios a Empregados;
-- (b)  demonstrações separadas de entidade às quais se aplique o Pronunciamento Técnico CPC 35 -Demonstrações Separadas. Contudo, se a entidade tiver participações em entidades estruturadas  não  consolidadas  e  elaborar  demonstrações  separadas  como  suas  únicas demonstrações contábeis, ela deve aplicar os requisitos dos itens 24 a 31 ao elaborar essas demonstrações separadas;
+- <del>(b)  demonstrações separadas de entidade às quais se aplique o Pronunciamento Técnico CPC 35 -Demonstrações Separadas. Contudo, se a entidade tiver participações em entidades estruturadas  não  consolidadas  e  elaborar  demonstrações  separadas  como  suas  únicas demonstrações contábeis, ela deve aplicar os requisitos dos itens 24 a 31 ao elaborar essas demonstrações separadas;</del>
 - (b)  demonstrações  separadas  de  entidade  às  quais  se  aplique  o  CPC  35 -Demonstrações Separadas. Contudo:
 - (i)   se  a  entidade  tiver  participações  em  entidades  estruturadas  não  consolidadas  e elaborar  demonstrações  separadas  como  suas  únicas  demonstrações  contábeis,  ela deve  aplicar  os  requisitos  dos  itens  24  a  31  ao  elaborar  essas  demonstrações separadas;
 - (ii)  a  entidade  de  investimento  que  elaborar  demonstrações  contábeis  em  que  todas  as suas controladas são mensuradas ao valor justo por meio do resultado, de acordo com o  item  31  do  CPC  36,  deve  apresentar  as  divulgações  relativas  a  entidades  de investimento exigidas por este pronunciamento; (Alínea alterada pela Revisão CPC 08)
@@ -344,9 +344,9 @@ Nesse caso, a entidade deve divulgar em que base as informações financeiras re
 
 A entidade deve fornecer as divulgações separadamente para  empreendimentos controlados em conjunto ( joint ventures ) e coligadas.
 
-- B17.  Quando a participação da entidade em controlada, empreendimento controlado em conjunto ( joint venture ) ou em coligada (ou parcela de sua participação em empreendimento controlado em conjunto ( joint venture) ou coligada) for classificada como mantida para venda, de acordo com  o  Pronunciamento  Técnico  CPC  31 -Ativo  Não  Circulante  Mantido  para  Venda  e
+- <del>B17.  Quando a participação da entidade em controlada, empreendimento controlado em conjunto ( joint venture ) ou em coligada (ou parcela de sua participação em empreendimento controlado em conjunto ( joint venture) ou coligada) for classificada como mantida para venda, de acordo com  o  Pronunciamento  Técnico  CPC  31 -Ativo  Não  Circulante  Mantido  para  Venda  e</del>
 
-Operação  Descontinuada,  a  entidade  não  está  obrigada  a  divulgar  informações  financeiras resumidas para essa controlada, empreendimento controlado em conjunto ( joint  venture )  ou coligada de acordo com os itens B10 a B16.
+<del>Operação  Descontinuada,  a  entidade  não  está  obrigada  a  divulgar  informações  financeiras resumidas para essa controlada, empreendimento controlado em conjunto ( joint  venture )  ou coligada de acordo com os itens B10 a B16.</del>
 
 - B17.  Quando a participação da entidade em controlada, empreendimento controlado em conjunto ( joint venture ) ou em coligada (ou parcela de sua participação em empreendimento controlado em conjunto ( joint venture ) ou coligada) for classificada (ou incluída em grupo classificado para  alienação)  como  mantida  para  venda,  de  acordo  com  o  CPC  31,  a  entidade  não  está obrigada a divulgar informações financeiras resumidas para essa controlada, empreendimento controlado  em  conjunto  ( joint  venture )  ou  coligada,  de  acordo  com  os  itens  B10  a  B16. (Alterado pela Revisão CPC 12)
 
