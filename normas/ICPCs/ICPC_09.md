@@ -49,9 +49,7 @@
 - (g) pontos relativos à vigência do Pronunciamento Técnico CPC 15; e
 - (h) outros.
 
-IN4.  A revisão da ICPC 09, concluída em 2014 (R2), introduziu duas seções específicas para tratar
-
-de:
+IN4.  A revisão da ICPC 09, concluída em 2014 (R2), introduziu duas seções específicas para tratar de:
 
 - (a) perda do controle e alterações na participação em controlada (itens 70A a 70D) para destacar o tratamento contábil quando da perda do controle de uma ex-controlada nas situações  em  que  o  investimento  remanescente  ainda  está  sujeito  ao  método  da equivalência patrimonial. O principal destaque é para a previsão do Pronunciamento Técnico  CPC  36,  de  que  se  deve  primeiramente  desreconhecer  o  valor  do investimento  da  ex-controlada  no  balanço  individual e,  no  caso  do  balanço patrimonial  consolidado,  desreconhecer  os  ativos  e  passivos  da  ex-controlada;  e subsequentemente  reconhecer  o  investimento  remanescente  na  ex-controlada,  se houver,  ao  seu  valor  justo  na  data  em  que  o  controle  foi  perdido,  tanto  nas demonstrações  individuais  quanto  nas  demonstrações  consolidadas.  Importante destacar que o valor justo apurado de acordo com o Pronunciamento Técnico CPC 48,  passa  a  ser  o  novo  custo  do  investimento  para  então  se  adotar  o  método  da equivalência patrimonial previsto no Pronunciamento Técnico CPC 18, se for o caso. O item 70D trata das alterações na participação em controlada;
 - (b) método contábil  da  aquisição  nas  operações  de  combinação  de  negócios (itens 70E a 70L) para tratar de esclarecimentos sobre o método contábil de aquisição nas operações de combinação de negócios, incluindo exemplos ilustrativos.

@@ -118,6 +118,14 @@ test('a tabela de sumário pode se chamar "Índice" (como no PDF): entrada sem t
   assert.ok(!lintar(NORMA, `${comIndice}\n## Alcance\n\n2. Texto.\n`, estado({ revisados: [] })).some((x) => x.regra === 'sumario-sem-heading'));
 });
 
+test('item de letra ("B24.") colado na linha de cima vira o mesmo parágrafo: aviso; com linha em branco, não', () => {
+  const comRegistro = (md) => lintar(NORMA, md, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  assert.deepEqual(regras(comRegistro(`${TEXTO}\nB23. Texto.\nB24. Outro.\n`), 'aviso'), ['item-colado']);
+  assert.deepEqual(regras(comRegistro(`${TEXTO}\n- (a) alínea;\nB2. Item seguinte.\n`), 'aviso'), ['item-colado']);
+  assert.ok(!regras(comRegistro(`${TEXTO}\nB23. Texto.\n\nB24. Outro.\n`)).includes('item-colado'));
+  assert.ok(!regras(comRegistro(`${TEXTO}\n## Apêndice B\nB1. Texto.\n`)).includes('item-colado'), 'depois de título não cola');
+});
+
 test('item numerado colado numa linha tachada é aviso; com linha em branco, ou item 1 ou alínea, não', () => {
   const colado = `${TEXTO}\n<del>4. Texto antigo.</del>\n4. Texto novo.\n`;
   const p = lintar(NORMA, colado, estado({ proveniencia: { [NORMA]: REGISTRO } }));

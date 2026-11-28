@@ -261,7 +261,9 @@ Estes exemplos acompanham, porém não fazem parte da Interpretação Técnica I
 #### Termos do contrato
 
 EI1.  Os termos do contrato requerem que o concessionário construa uma estrada - completando a construção em dois anos - e a mantenha e a opere em determinado padrão de qualidade por oito  anos  (i.e., anos  3-10).  Os  termos  do  contrato  também  requerem  que  o  concessionário faça o recapeamento asfáltico da estrada ao final do ano 8 - a atividade de recapeamento é considerada uma atividade geradora de receita. Ao final do ano 10, o contrato terminará. O concessionário estima que os custos em que incorrerá para atender às obrigações serão os a seguir descritos:
+
 EI2.  Os termos do contrato preveem que o concedente pague ao concessionário $ 200 ao ano, nos anos 3 a 10, para disponibilizar a estrada ao público.
+
 EI3. Para a finalidade desta ilustração, presume-se que todos os fluxos de caixa ocorram no final do ano.
 
 Tabela 1.1 - Custo do contrato
@@ -275,11 +277,10 @@ Tabela 1.1 - Custo do contrato
 
 #### Receita do contrato
 
-EI4. O  concessionário  deve  reconhecer  a  receita  e  os  custos  do  contrato  de  acordo  com  os Pronunciamentos  Técnicos  CPC  17  -  Contratos  de  Construção  e  CPC  30  -  Receitas.  Os custos de cada atividade - construção, operação e recapeamento - devem ser reconhecidos como despesas por referência ao estágio de conclusão dessa atividade. A receita do contrato o valor justo do valor devido pelo concedente pela atividade assumida - deve ser reconhecida na  mesma  ocasião.  De  acordo  com  os  termos  do  contrato,  o  concessionário  é  obrigado  a recapear  a  estrada  no  final  do  ano  8.  No  ano  8,  o  concessionário  será  reembolsado  pelo concedente pelo recapeamento da estrada. A obrigação de recapear a estrada é medida em zero na balanço patrimonial e a receita e despesa não devem ser reconhecidas no resultado
-
-até que o trabalho de recapeamento seja realizado.
+EI4. O  concessionário  deve  reconhecer  a  receita  e  os  custos  do  contrato  de  acordo  com  os Pronunciamentos  Técnicos  CPC  17  -  Contratos  de  Construção  e  CPC  30  -  Receitas.  Os custos de cada atividade - construção, operação e recapeamento - devem ser reconhecidos como despesas por referência ao estágio de conclusão dessa atividade. A receita do contrato o valor justo do valor devido pelo concedente pela atividade assumida - deve ser reconhecida na  mesma  ocasião.  De  acordo  com  os  termos  do  contrato,  o  concessionário  é  obrigado  a recapear  a  estrada  no  final  do  ano  8.  No  ano  8,  o  concessionário  será  reembolsado  pelo concedente pelo recapeamento da estrada. A obrigação de recapear a estrada é medida em zero na balanço patrimonial e a receita e despesa não devem ser reconhecidas no resultado até que o trabalho de recapeamento seja realizado.
 
 EI5. A  contraprestação  total  ($  200  nos  anos  3-8)  reflete  os  valores  justos  de  cada  um  dos serviços, que são:
+
 EI6. No ano 1, por exemplo, os custos de construção de $ 500, a receita de construção de $ 525 (custo  mais  5%),  e,  portanto,  o  lucro  de  construção  de  $  25  devem  ser  reconhecidos  na demonstração do resultado.
 
 Tabela 1.2 - Valores justos da contraprestação recebida ou a receber
@@ -294,6 +295,7 @@ Tabela 1.2 - Valores justos da contraprestação recebida ou a receber
 #### Ativo financeiro
 
 EI7.  O  Pronunciamento  Técnico  CPC  38 - Instrumentos Financeiros: Reconhecimento  e Mensuração pode exigir que o concessionário mensure os valores devidos pelo concedente pelo valor justo por meio do resultado. Se o recebível é mensurado ao custo amortizado de acordo com o Pronunciamento Técnico CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração, ele deve ser mensurado inicialmente pelo valor justo e subsequentemente pelo custo amortizado, ou seja, o valor inicialmente reconhecido mais os juros cumulativos sobre esse valor, calculados utilizando o método dos juros efetivos menos as amortizações.
+
 EI8. Se os fluxos de caixa e os valores justos permanecerem os mesmos que aqueles previstos, a taxa efetiva de juros é 6,18% ao ano e o recebível reconhecido no final dos anos 1-3 será:
 
 Tabela 1.3 - Mensuração do recebível
@@ -347,9 +349,7 @@ EI10. Este exemplo trata somente de um dos diversos tipos de contratos possívei
 
 #### Termos do contrato
 
-EI11. Os  termos  do  contrato  de  serviço  exigem  que  o  concessionário  construa  uma  estrada  concluindo a construção dentro de dois anos - e a mantenha e a opere seguindo um padrão especificado durante oito anos (ou seja, anos 3-10). Os termos do contrato também exigem que  o  concessionário  faça  o  recapeamento  da  estrada  quando  o  asfalto  original  tiver  se deteriorado abaixo da condição especificada. O concessionário estima que terá de executar o
-
-recapeamento no final do ano 8. No final do ano 10, o contrato de serviço será encerrado. O concessionário estima que os custos em que incorrerá para cumprir sua obrigação serão os seguintes:
+EI11. Os  termos  do  contrato  de  serviço  exigem  que  o  concessionário  construa  uma  estrada  concluindo a construção dentro de dois anos - e a mantenha e a opere seguindo um padrão especificado durante oito anos (ou seja, anos 3-10). Os termos do contrato também exigem que  o  concessionário  faça  o  recapeamento  da  estrada  quando  o  asfalto  original  tiver  se deteriorado abaixo da condição especificada. O concessionário estima que terá de executar o recapeamento no final do ano 8. No final do ano 10, o contrato de serviço será encerrado. O concessionário estima que os custos em que incorrerá para cumprir sua obrigação serão os seguintes:
 
 Tabela 2.1 - Custos do contrato
 
@@ -361,11 +361,13 @@ Tabela 2.1 - Custos do contrato
 | Recapeamento asfáltico           | 8     | 100 |
 
 EI12. Os  termos  do  contrato  permitem  ao  concessionário  cobrar  pedágio  dos  motoristas  que utilizam  a  estrada.  O  concessionário  prevê  que  a  quantidade  de  veículos  permanecerá constante ao longo da duração do contrato e que ele receberá pedágio de $ 200 em cada um dos anos 3-10.
+
 EI13. Para a finalidade deste exemplo ilustrativo, presume-se que todos os fluxos de caixa ocorram no final do ano.
 
 #### Ativo intangível
 
 EI14. O concessionário fornece serviços de construção ao concedente em troca de ativo intangível, ou seja, o direito de cobrar pedágios dos usuários da estrada nos anos 3-10. De acordo com o Pronunciamento  Técnico  CPC  04  -  Ativo  Intangível,  o  concessionário  deve  reconhecer  o ativo intangível pelo custo, ou seja, o valor justo da contraprestação transferida para adquirir o  ativo,  que  é  o  valor  justo  da  contraprestação  recebida  ou  a  receber  pelos  serviços  de construção entregues.
+
 EI15. Durante  a  fase  de  construção  do  contrato,  o  ativo  do  concessionário  (que  representa  seu direito acumulado a ser pago por fornecer serviços de construção) deve ser classificado como ativo intangível (licença para cobrar os usuários da infraestrutura). O concessionário estima que o valor justo de sua contraprestação recebida seja equivalente aos custos de construção previstos mais a margem de 5%. Presume-se também que, de acordo com o Pronunciamento Técnico  CPC  20  -  Custos  de  Empréstimos,  o  concessionário  capitalize  os  custos  de empréstimo, estimados em 6,7%, durante a fase de construção do contrato:
 
 Tabela 2.2 - Mensuração inicial do ativo intangível
@@ -390,6 +392,7 @@ EI18. Os usuários da estrada pagam pelos serviços públicos na mesma ocasião 
 #### Obrigação de recapeamento
 
 EI19. A obrigação de recapeamento do concessionário surge como consequência da utilização da estrada  durante  a  fase  de  operação.  Ela  deve  ser  reconhecida  e  medida  de  acordo  com  o Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes, ou seja, pela melhor estimativa do gasto necessário para liquidar a obrigação presente na data do balanço do final do período.
+
 EI20. Para  a  finalidade  desta  ilustração,  presume-se  que  os  termos  da  obrigação  contratual  do concessionário sejam de tal forma que a melhor estimativa do gasto necessário para liquidar a obrigação  em  qualquer  data  seja  proporcional  à  quantidade  de  veículos  que  utilizaram  a estrada  até  essa  data  e  aumente  em  $  17  (descontado  ao  valor  corrente)  a  cada  ano.  O concessionário deve descontar a provisão ao seu valor presente de acordo com  o Pronunciamento Técnico CPC 25. O encargo a ser reconhecido em cada período do resultado é especificado a seguir:
 
 Tabela 2.3 - Obrigação de recapeamento
@@ -434,6 +437,7 @@ Tabela 2.6 - Balanço patrimonial
 | Ativos líquidos           | 25    | 50      | 24    | 4     | (10)  | (16)  | (15)  | (6)   | 30    | 78   |
 
 - (a) Dívida no início do ano adicionada dos fluxos líquidos do ano (tabela 2.4)
+
 EI22. Este exemplo trata somente de um dos diversos tipos de contratos possíveis. Sua finalidade é ilustrar o tratamento contábil de algumas características que são comumente encontradas na prática. Para tornar a ilustração mais clara possível, foi presumido que o prazo do contrato é de somente dez anos e que os recebimentos anuais do concessionário são constantes ao longo desse período. Na prática, os prazos dos contratos podem ser muito mais longos e as receitas anuais podem aumentar com o tempo. Nessas circunstâncias, as mudanças no lucro líquido de um ano para o outro podem ser maiores.
 
 ### Exemplo 3: Concedente dá ao concessionário um ativo financeiro e um ativo intangível
@@ -441,8 +445,11 @@ EI22. Este exemplo trata somente de um dos diversos tipos de contratos possívei
 #### Termos do contrato
 
 EI23. Os  termos  de  contrato  de  serviço  exigem  que  o  concessionário  construa  uma  estrada  concluindo a construção dentro de dois anos - e a opere e a mantenha seguindo um padrão especificado durante oito anos (ou seja, anos 3-10). Os termos do contrato também exigem que  o  concessionário  faça  o  recapeamento  da  estrada  quando  o  asfalto  original  tiver deteriorado abaixo da condição especificada. O  concessionário estima que terá que empreender o recapeamento no final do ano 8. No final do ano 10, o contrato será encerrado. O concessionário estima que os custos em que incorrerá para cumprir sua obrigação serão:
+
 EI24. O concessionário estima que a contraprestação em relação aos serviços de construção seja o custo mais 5%.
+
 EI25. Os  termos  do  contrato  permitem  ao  concessionário  cobrar  pedágio  dos  motoristas  que utilizam a estrada. Além disso, o concedente garante ao concessionário o valor mínimo de $ 700 e juros à taxa especificada de 6,18% para refletir a ocasião dos recebimentos de caixa. O concessionário  prevê  que  a  quantidade  de  veículos  permanecerá  constante  ao  longo  da duração do contrato e que receberá pedágios de $ 200 em cada um dos anos 3-10.
+
 EI26. Para a finalidade deste exemplo ilustrativo, presume-se que todos os fluxos de caixa ocorram no final do ano.
 
 Tabela 3.1 - Custos do contrato
@@ -456,9 +463,7 @@ Tabela 3.1 - Custos do contrato
 
 #### Dividindo o contrato
 
-EI27. O direito contratual de receber caixa do concedente pelos serviços e o direito de cobrar os
-
-usuários  pelos  serviços  públicos  devem  ser  considerados  como  dois  ativos  separados  de acordo com esta Interpretação. Portanto, nesse contrato, é necessário dividir a contraprestação  do  concessionário  em  dois  componentes  -  um  componente  de  ativo financeiro baseado no valor garantido e um ativo intangível para o restante.
+EI27. O direito contratual de receber caixa do concedente pelos serviços e o direito de cobrar os usuários  pelos  serviços  públicos  devem  ser  considerados  como  dois  ativos  separados  de acordo com esta Interpretação. Portanto, nesse contrato, é necessário dividir a contraprestação  do  concessionário  em  dois  componentes  -  um  componente  de  ativo financeiro baseado no valor garantido e um ativo intangível para o restante.
 
 Tabela 3.2 - Divisão do valor pago pelo concessionário
 
@@ -493,7 +498,9 @@ Tabela 3.3 - Mensuração do recebível
 #### Ativo intangível
 
 EI30. De acordo com o Pronunciamento Técnico CPC 04 - Ativo Intangível, o concessionário deve reconhecer o ativo intangível pelo custo, ou seja, o valor justo da contraprestação recebida ou a receber.
+
 EI31. Durante a fase de construção do contrato, o ativo do  concessionário (que representa o seu direito acumulado a ser pago por fornecer serviços de construção) deve ser classificado como direito  de  receber  uma  licença  para  cobrar  os  usuários  da  infraestrutura.  O  concessionário estima que o valor justo de sua contraprestação recebida ou a receber seja equivalente aos custos  de  construção  previstos  mais  5%.  Presume-se  também  que,  de  acordo  com  o Pronunciamento Técnico CPC 20 - Custos de Empréstimos, o concessionário capitalize os custos de empréstimo, estimados em 6,7%, durante a fase de construção:
+
 EI32. De acordo com o Pronunciamento Técnico CPC 04, o ativo intangível deve ser amortizado ao longo do período em que o concessionário espera que o ativo esteja disponível para uso, ou seja,  anos  3-10.  O  valor  amortizável  do  ativo  intangível  ($  361  incluindo  custos  de empréstimo) deve ser alocado utilizando o método da linha reta. A cota de amortização anual resultará, portanto, em $ 361 dividido por 8 anos, ou seja, $ 45 ao ano.
 
 Tabela 3.4 - Mensuração inicial do ativo intangível
@@ -511,9 +518,7 @@ EI33. O  concessionário  fornece  serviços  de  construção  ao  concedente  
 
 #### Receita de pedágio
 
-EI34. Os usuários da estrada pagam pelos serviços públicos na mesma ocasião em que os recebem, ou  seja,  quando  utilizam  a  estrada.  De  acordo  com  os  termos  deste  contrato,  os  fluxos  de
-
-caixa devem ser alocados ao ativo financeiro e ao ativo intangível proporcionalmente; assim, o concessionário deve alocar os recebimentos obtidos dos pedágios entre a amortização do ativo financeiro e a receita obtida do ativo intangível:
+EI34. Os usuários da estrada pagam pelos serviços públicos na mesma ocasião em que os recebem, ou  seja,  quando  utilizam  a  estrada.  De  acordo  com  os  termos  deste  contrato,  os  fluxos  de caixa devem ser alocados ao ativo financeiro e ao ativo intangível proporcionalmente; assim, o concessionário deve alocar os recebimentos obtidos dos pedágios entre a amortização do ativo financeiro e a receita obtida do ativo intangível:
 
 Tabela 3.5 - Alocação das receitas de pedágio
 
@@ -529,6 +534,7 @@ Tabela 3.5 - Alocação das receitas de pedágio
 #### Obrigações de recapeamento
 
 EI35. A  obrigação  de  recapeamento  por  parte  do  concessionário  surge  como  consequência  da utilização da estrada durante a fase de operação. Ela deve ser reconhecida e mensurada de acordo com o Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes, ou seja, pela melhor estimativa do gasto necessário para liquidar a obrigação presente na data do balanço do final do período.
+
 EI36. Para  a  finalidade  desta  ilustração,  presume-se  que  os  termos  da  obrigação  contratual  do concessionário sejam de tal forma que a melhor estimativa do gasto exigido para liquidar a obrigação  em  qualquer  data  seja  proporcional  à  quantidade  de  veículos  que  utilizaram  a estrada  até  essa  data  e  aumente  em  $  17  a  cada  ano.  O  concessionário  deve  descontar  a provisão ao seu valor presente de acordo com o Pronunciamento Técnico CPC 25. O encargo a ser reconhecido em cada período no resultado é:
 
 Tabela 3.6 - Obrigação de recapeamento
@@ -541,9 +547,7 @@ Tabela 3.6 - Obrigação de recapeamento
 
 #### Visão geral dos fluxos de caixa, demonstração do resultado abrangente e balanço patrimonial
 
-EI37. Para  a  finalidade  desta  ilustração,  presume-se  que  o  concessionário  financie  o  contrato
-
-totalmente  com  dívida  e  lucros  retidos.  Ele  paga  juros  de  6,7%  ao  ano  sobre  a  dívida pendente. Se os fluxos de caixa e os valores justos permanecerem os mesmos que aqueles previstos, os fluxos de caixa, demonstração do resultado abrangente e balanço patrimonial do concessionário ao longo da duração do contrato serão os seguintes:
+EI37. Para  a  finalidade  desta  ilustração,  presume-se  que  o  concessionário  financie  o  contrato totalmente  com  dívida  e  lucros  retidos.  Ele  paga  juros  de  6,7%  ao  ano  sobre  a  dívida pendente. Se os fluxos de caixa e os valores justos permanecerem os mesmos que aqueles previstos, os fluxos de caixa, demonstração do resultado abrangente e balanço patrimonial do concessionário ao longo da duração do contrato serão os seguintes:
 
 Tabela 3.7 - Fluxos de caixa
 
@@ -578,6 +582,4 @@ Tabela 3.9 - Balanço patrimonial
 | Obrigação de recapeamento | -     | -       | (12)  | (26)  | (41)  | (58)  | (78)  | -     | -     | -    |
 | Ativos líquidos           | 25    | 49      | 41    | 34    | 29    | 27    | 27    | 29    | 51    | 78   |
 
-EI38. Este exemplo trata somente de um dos diversos tipos de contratos possíveis. Sua finalidade é
-
-ilustrar o tratamento contábil de algumas características que são comumente encontradas na prática. Para tornar o exemplo ilustrativo o mais claro possível, foi presumido que o prazo do contrato  é  de  somente  dez  anos  e  que  os  recebimentos  anuais  do  concessionário  são constantes ao longo desse período. Na prática, os prazos dos contratos podem ser muito mais longos  e  as  receitas  anuais  podem  aumentar  com  o  tempo.  Nessas  circunstâncias,  as mudanças no lucro líquido de um ano para o outro podem ser maiores.
+EI38. Este exemplo trata somente de um dos diversos tipos de contratos possíveis. Sua finalidade é ilustrar o tratamento contábil de algumas características que são comumente encontradas na prática. Para tornar o exemplo ilustrativo o mais claro possível, foi presumido que o prazo do contrato  é  de  somente  dez  anos  e  que  os  recebimentos  anuais  do  concessionário  são constantes ao longo desse período. Na prática, os prazos dos contratos podem ser muito mais longos  e  as  receitas  anuais  podem  aumentar  com  o  tempo.  Nessas  circunstâncias,  as mudanças no lucro líquido de um ano para o outro podem ser maiores.
