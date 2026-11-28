@@ -202,7 +202,7 @@
 
 - 46B. O expediente prático do item 46A aplica-se apenas aos Benefícios Concedidos em Contrato de  Arrendamento  que  ocorram  como  consequência  direta  da  pandemia  da  Covid-19  e somente se todas as seguintes condições forem satisfeitas:
 - (a) a alteração nos pagamentos do arrendamento resulta em uma contraprestação revista para o arrendamento que é substancialmente igual ou inferior à contraprestação para o arrendamento imediatamente anterior à alteração;
-- (b)  qualquer  redução  nos  pagamentos  de  arrendamento  afeta  apenas  os  pagamentos originalmente devidos em ou antes de 30 de junho de 2021 (por exemplo, um benefício concedido em um arrendamento cumpriria esta condição se resultasse em pagamentos de arrendamento reduzidos em ou antes de 30 de junho de 2021 e em pagamentos de arrendamento aumentados que se estendam após 30 de junho de 2021); e
+- <del>(b)  qualquer  redução  nos  pagamentos  de  arrendamento  afeta  apenas  os  pagamentos originalmente devidos em ou antes de 30 de junho de 2021 (por exemplo, um benefício concedido em um arrendamento cumpriria esta condição se resultasse em pagamentos de arrendamento reduzidos em ou antes de 30 de junho de 2021 e em pagamentos de arrendamento aumentados que se estendam após 30 de junho de 2021); e</del>
 - (b)  qualquer  redução  nos  pagamentos  de  arrendamento  afeta  apenas  os  pagamentos originalmente devidos em ou antes de 30 de junho de 2022 (por exemplo, um benefício concedido em um arrendamento cumpriria esta condição se resultasse em pagamentos de arrendamento reduzidos em ou antes de 30 de junho de 2022 e em pagamentos de arrendamento aumentados que se estendam após 30 de junho de 2022); e (Alterado pela Revisão CPC 18)
 - (c) não há alteração substancial de outros termos e condições do contrato de arrendamento. (Incluído pela Revisão CPC 16)
 
@@ -708,7 +708,7 @@ Este apêndice é parte integrante do pronunciamento e tem a mesma importância 
 
 ### Transição
 
-- C2. Para as finalidades dos requisitos dos itens C1 a C19, a data da aplicação inicial é o início do período de relatório anual em que a entidade aplicar este pronunciamento pela primeira vez.
+- <del>C2. Para as finalidades dos requisitos dos itens C1 a C19, a data da aplicação inicial é o início do período de relatório anual em que a entidade aplicar este pronunciamento pela primeira vez.</del>
 
 - C2. Para as finalidades dos requisitos dos itens C1 a C20E, a data da aplicação inicial é o início do período de relatório anual em que a entidade aplicar este pronunciamento pela primeira vez. (Alterado pela Revisão de Pronunciamentos Técnicos n.º 23)
 

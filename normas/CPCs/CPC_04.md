@@ -72,8 +72,8 @@
 <del>- (c) arrendamentos mercantis de ativo intangível contabilizado de acordo com o CPC 06 Operações de Arrendamento Mercantil;</del> (Alterada pela Revisão CPC 13)
 - (c) arrendamentos de ativo intangível contabilizado de acordo com  o  CPC  06  Arrendamentos; (Alterada pela Revisão CPC 14)
 - (d) ativos  advindos  de  planos  de  benefícios  a  empregados  (ver  Pronunciamento  Técnico CPC 33 - Benefícios a Empregados);
-- (e) ativos financeiros, conforme definido no Pronunciamento Técnico CPC  39. O reconhecimento  e  a  mensuração  de  alguns  ativos  financeiros  são  tratados  pelos Pronunciamentos Técnicos CPC  35 -Demonstrações Separadas, CPC  36 -Demonstrações Consolidadas, CPC 18 - Investimento em Coligada e em Controlada e CPC 19 - Investimento em Empreendimento Controlado em Conjunto ( Joint Venture );
-<del>- (e) ativos financeiros, conforme definido no Pronunciamento Técnico CPC  39. O reconhecimento  e  a  mensuração  de  alguns  ativos  financeiros  são  tratados  pelos Pronunciamentos Técnicos CPC  35 -Demonstrações Separadas, CPC  36 -Demonstrações Consolidadas e CPC 18 - Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto;</del> (Alterada pela Revisão CPC 03)
+- <del>(e) ativos financeiros, conforme definido no Pronunciamento Técnico CPC  39. O reconhecimento  e  a  mensuração  de  alguns  ativos  financeiros  são  tratados  pelos Pronunciamentos Técnicos CPC  35 -Demonstrações Separadas, CPC  36 -Demonstrações Consolidadas, CPC 18 - Investimento em Coligada e em Controlada e CPC 19 - Investimento em Empreendimento Controlado em Conjunto ( Joint Venture );</del>
+- (e) ativos financeiros, conforme definido no Pronunciamento Técnico CPC  39. O reconhecimento  e  a  mensuração  de  alguns  ativos  financeiros  são  tratados  pelos Pronunciamentos Técnicos CPC  35 -Demonstrações Separadas, CPC  36 -Demonstrações Consolidadas e CPC 18 - Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto; (Alterada pela Revisão CPC 03)
 - (f) ágio  por  expectativa  de  rentabilidade  futura  ( goodwill )  adquirido  em  combinação  de negócios (ver Pronunciamento Técnico CPC 15 - Combinação de Negócios);
 - (g) custos  de  aquisição  diferidos  e  ativos  intangíveis  advindos  de  direitos  contratuais  de seguradora,  dentro  do  alcance  do  Pronunciamento  Técnico  CPC  11  -  Contratos  de Seguro.  O  Pronunciamento Técnico CPC  11  contém  exigências de divulgação específicas para referidos custos de aquisição diferidos, porém não trata dos aludidos ativos  intangíveis.  Assim  sendo,  as  exigências  de  divulgação  deste  Pronunciamento devem ser aplicadas para tais ativos intangíveis;
 
@@ -97,13 +97,13 @@
 
 <del>Mercado ativo é um mercado no qual se verificam todas as seguintes condições:</del>
 
-- (a)  os itens transacionados no mercado são homogêneos;
-- (b)  compradores  e  vendedores  dispostos  a  negociar  podem  ser  encontrados  a  qualquer momento; e
+- <del>(a)  os itens transacionados no mercado são homogêneos;</del>
+- <del>(b)  compradores  e  vendedores  dispostos  a  negociar  podem  ser  encontrados  a  qualquer momento; e</del>
 <del>- (c) os preços estão disponíveis para o público.</del> (Eliminada pela Revisão CPC 03)
 
-<del>Combinação de negócios é  uma operação ou outro evento por meio do qual a adquirente obtém  o  controle  de  um  ou  mais  negócios,  independentemente  da  forma  jurídica  da operação. (Eliminada pela Revisão CPC 03)</del>
+<del>Combinação de negócios é  uma operação ou outro evento por meio do qual a adquirente obtém  o  controle  de  um  ou  mais  negócios,  independentemente  da  forma  jurídica  da operação.</del> (Eliminada pela Revisão CPC 03)
 
-<del>Data de aquisição de uma combinação de negócios é a data em que a adquirente obtém efetivamente o controle sobre a adquirida. (Eliminada pela Revisão CPC 03)</del>
+<del>Data de aquisição de uma combinação de negócios é a data em que a adquirente obtém efetivamente o controle sobre a adquirida.</del> (Eliminada pela Revisão CPC 03)
 
 Amortização é a alocação sistemática do valor amortizável de ativo intangível ao longo da sua vida útil.
 
@@ -244,7 +244,7 @@ Este  requerimento  é  aplicável  a  custos  incorridos  inicialmente  para  a
 
 <del>39. Os preços de mercado cotados em mercado ativo oferecem uma estimativa confiável do valor justo de ativo intangível (ver também item 78). O preço de mercado adequado costuma ser o preço corrente de oferta de compra. Se não estiver disponível, o preço da operação similar mais recente pode oferecer uma base de estimativa do valor justo, desde que não tenha ocorrido nenhuma mudança econômica significativa entre a data da operação e a data em que o valor justo do ativo é estimado.</del> (Eliminado pela Revisão CPC 03)
 
-<del>40. Se não existir mercado ativo para um ativo intangível, o seu valor justo será o valor que a entidade teria  pago  por ele,  na  data  de  aquisição,  em  operação  sem  favorecimento  entre partes conhecedoras do assunto e dispostas a negociar com base na melhor informação disponível. Na apuração desse valor, a entidade deve considerar o resultado de operações recentes com ativos similares. Por exemplo, a entidade pode aplicar múltiplos que reflitam transações correntes de mercado para indicadores que ajudam a determinar a rentabilidade do  ativo  (como  receita,  lucro  operacional  ou  lucro  antes  de  participações,  impostos, depreciação e amortização). (Eliminado pela Revisão CPC 03)</del>
+<del>40. Se não existir mercado ativo para um ativo intangível, o seu valor justo será o valor que a entidade teria  pago  por ele,  na  data  de  aquisição,  em  operação  sem  favorecimento  entre partes conhecedoras do assunto e dispostas a negociar com base na melhor informação disponível. Na apuração desse valor, a entidade deve considerar o resultado de operações recentes com ativos similares. Por exemplo, a entidade pode aplicar múltiplos que reflitam transações correntes de mercado para indicadores que ajudam a determinar a rentabilidade do  ativo  (como  receita,  lucro  operacional  ou  lucro  antes  de  participações,  impostos, depreciação e amortização).</del> (Eliminado pela Revisão CPC 03)
 
 <del>41. As entidades envolvidas na compra e venda  de  ativos  intangíveis  podem  desenvolver técnicas  para  mensurar  indiretamente  os  seus  valores  justos.  Essas  técnicas  podem  ser utilizadas  para  a  mensuração  inicial  de  ativo  intangível  adquirido  em  combinação  de negócios  se  o  seu  objetivo  for  estimar  o  valor  justo  e  se  refletirem  operações  e  práticas correntes no setor a que esses ativos pertencem. Estas técnicas incluem, conforme o caso:</del>
 <del>- (a) desconto de fluxos de caixa futuros líquidos do ativo;</del>
@@ -426,9 +426,9 @@ Ao  final  de  20X6,  o  custo  do  processo  de  produção  é  de  $  2.100  
 
 79. A frequência das reavaliações depende da volatilidade do valor justo de ativos intangíveis que estão sendo reavaliados. Se o valor justo do ativo reavaliado diferir significativamente do  seu  valor  contábil,  será  necessário  realizar  outra  reavaliação.  O  valor  justo  de  alguns ativos  intangíveis  pode  variar  significativamente,  exigindo,  por  isso,  reavaliação  anual. Reavaliações frequentes são desnecessárias no caso de ativos intangíveis sem variações significativas do seu valor justo.
 
-80. Se um ativo intangível for reavaliado, a amortização acumulada na data da reavaliação deve ser:
-- (a) atualizada proporcionalmente à variação no valor contábil bruto do ativo, para que esse valor, após a reavaliação, seja igual ao valor reavaliado do ativo; ou
-- (b) eliminada contra o valor contábil bruto do ativo, atualizando-se o valor líquido pelo valor reavaliado do ativo.
+<del>80. Se um ativo intangível for reavaliado, a amortização acumulada na data da reavaliação deve ser:</del>
+- <del>(a) atualizada proporcionalmente à variação no valor contábil bruto do ativo, para que esse valor, após a reavaliação, seja igual ao valor reavaliado do ativo; ou</del>
+- <del>(b) eliminada contra o valor contábil bruto do ativo, atualizando-se o valor líquido pelo valor reavaliado do ativo.</del>
 
 80. Quando um ativo intangível for reavaliado, o valor contábil do ativo deve ser ajustado para o valor da reavaliação. Na data da reavaliação, o ativo deve ser tratado de uma das seguintes formas:
 - (a) o  valor  contábil  bruto  deve  ser  ajustado  de  forma  que  seja  consistente  com  a reavaliação  do  valor  contábil  do  ativo.  Por  exemplo,  o  valor  contábil  bruto  pode  ser ajustado  em  função  dos  dados  de  mercado  observáveis,  ou  pode  ser  ajustado proporcionalmente  à  variação  no  valor  contábil.  A  amortização  acumulada  à  data  da reavaliação deve ser ajustada para igualar a diferença entre o valor contábil bruto e o valor contábil do ativo após considerar as perdas por desvalorização acumuladas; ou
@@ -513,7 +513,7 @@ Caso esse custo seja significativo, quando comparado aos benefícios econômicos
 
 100.  Deve-se presumir que o valor residual de ativo intangível com vida útil definida é zero, a não ser que:
 - (a) haja compromisso de terceiros para comprar o ativo ao final da sua vida útil; ou
-- (b) exista mercado ativo para ele e:
+- <del>(b) exista mercado ativo para ele e:</del>
 - (b) exista mercado ativo (como definido no CPC 46) para ele e: (Alterada pela Revisão CPC 03)
   - (i) o valor residual possa ser determinado em relação a esse mercado; e
   - (ii) seja provável que esse mercado continuará a existir ao final da vida útil do ativo.
@@ -749,7 +749,7 @@ Correlação às Normas Internacionais de Contabilidade - SIC 32 (BV 2010)
 - CPC 16 - Estoques
 <del>- CPC 17 - Contratos de Construção</del> (Eliminado pela Revisão CPC 12)
 - CPC 27 - Ativo Imobilizado
-- CPC 06 - Operações de Arrendamento Mercantil
+- <del>CPC 06 - Operações de Arrendamento Mercantil</del>
 - CPC 06 - Arrendamentos (Alterado pela Revisão CPC 14)
 - CPC 01 - Redução ao Valor Recuperável de Ativos
 - CPC 04 - Ativo Intangível
@@ -778,7 +778,7 @@ Correlação às Normas Internacionais de Contabilidade - SIC 32 (BV 2010)
 
 <del>6. O Pronunciamento Técnico CPC 04 - Ativo Intangível não se aplica  a  ativos  intangíveis mantidos por uma entidade para venda no curso normal dos negócios (ver Pronunciamentos Técnicos CPC 16 - Estoques e CPC 17 - Contratos de Construção), nem a arrendamentos dentro do alcance do Pronunciamento Técnico CPC  06. Consequentemente, esta Interpretação não deve ser aplicada aos gastos com o desenvolvimento ou a operação de um sítio na internet (ou software de sítio na internet) para venda a outra entidade. Quando um  sítio  na  internet  é  arrendado  por  meio  de  arrendamento  ( leasing )  operacional,  o arrendador  deve  aplicar  esta  Interpretação.  Quando  um  sítio  na  internet  é  arrendado  nos termos de arrendamento ( leasing ) financeiro, o arrendatário deve aplicar esta Interpretação após o reconhecimento inicial do ativo arrendado.</del>
 
-6. O CPC 04 - Ativo Intangível não se aplica a ativos intangíveis mantidos pela entidade para venda no curso normal dos negócios (ver CPC 16 e CPC 47), nem a arrendamentos dentro do alcance do CPC 06. Consequentemente, esta interpretação não deve ser aplicada aos gastos com o desenvolvimento ou à operação de sítio na internet (ou software de sítio na internet) para venda a outra entidade. Quando o sítio na internet é arrendado por meio de arrendamento operacional, o arrendador deve aplicar esta interpretação. Quando o sítio na internet  é  arrendado  nos  termos  de  arrendamento  financeiro,  o  arrendatário  deve  aplicar esta interpretação após o reconhecimento inicial do ativo arrendado. (Alterado pela Revisão CPC 12)
+<del>6. O CPC 04 - Ativo Intangível não se aplica a ativos intangíveis mantidos pela entidade para venda no curso normal dos negócios (ver CPC 16 e CPC 47), nem a arrendamentos dentro do alcance do CPC 06. Consequentemente, esta interpretação não deve ser aplicada aos gastos com o desenvolvimento ou à operação de sítio na internet (ou software de sítio na internet) para venda a outra entidade. Quando o sítio na internet é arrendado por meio de arrendamento operacional, o arrendador deve aplicar esta interpretação. Quando o sítio na internet  é  arrendado  nos  termos  de  arrendamento  financeiro,  o  arrendatário  deve  aplicar esta interpretação após o reconhecimento inicial do ativo arrendado. (Alterado pela Revisão CPC 12)</del>
 
 6. O CPC 04 - Ativo Intangível não é aplicável a ativos intangíveis mantidos pela entidade para venda  no  curso  normal  dos  negócios  (ver  CPC  16  e  CPC  47),  nem  a  arrendamentos  de ativos intangíveis dentro do alcance do CPC 06. Consequentemente, esta interpretação não deve ser aplicada aos gastos com o desenvolvimento ou à operação de sítio na internet (ou software de sítio na internet) para venda a outra entidade ou que é contabilizado de acordo com o CPC 06. (Alterado pela Revisão CPC 13)
 

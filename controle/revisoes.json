@@ -43,12 +43,12 @@
     "normas/ICPCs/ICPC_23.md"
   ],
   "tachados": {
-    "normas/CPCs/CPC_02.md": 10,
+    "normas/CPCs/CPC_02.md": 20,
     "normas/CPCs/CPC_03.md": 10,
-    "normas/CPCs/CPC_04.md": 33,
+    "normas/CPCs/CPC_04.md": 41,
     "normas/CPCs/CPC_05.md": 12,
-    "normas/CPCs/CPC_06.md": 1,
-    "normas/CPCs/CPC_07.md": 1,
+    "normas/CPCs/CPC_06.md": 3,
+    "normas/CPCs/CPC_07.md": 2,
     "normas/CPCs/CPC_16.md": 12,
     "normas/CPCs/CPC_20.md": 7,
     "normas/CPCs/CPC_22.md": 4,
@@ -64,7 +64,8 @@
     "normas/ICPCs/ICPC_14.md": 1,
     "normas/ICPCs/ICPC_16.md": 7,
     "normas/ICPCs/ICPC_17.md": 1,
-    "normas/ICPCs/ICPC_21.md": 1
+    "normas/ICPCs/ICPC_21.md": 1,
+    "normas/CPCs/CPC_45.md": 4
   },
   "excecoes_sumario": {
     "normas/CPCs/CPC_16.md": [

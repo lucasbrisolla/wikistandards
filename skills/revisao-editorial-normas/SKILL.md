@@ -21,6 +21,7 @@ Trabalhe na raiz deste repositório, numa branch. As técnicas de cada tipo de d
 3. **Mapa contra o PDF** (com ferramentas). Em `../wikistandards-tools`:
    - `node verificar-fidelidade.mjs <norma.md>`: divergências por página, com reparos seguros sugeridos;
    - `node limpar-marcadores.mjs <norma.md>`: cada `<!-- image -->` classificado em logo ou figura;
+   - `node conferir-tachados.mjs <norma.md>`: o texto tachado do PDF (detectado na imagem da página) contra os `<del>`, linha a linha; `--gravar` põe `<del>` nas linhas inteiras tachadas, o resto se confere à vista;
    - `node cabecalho.mjs <norma.md>`: o resumo do `standard-header` montado pela p.1 do PDF (`--gravar` troca o resumo; o código do título é só conferido);
    - `node historico.mjs <norma.md>`: cada versão da norma no git medida contra o PDF. O Markdown veio do Docling e depois passou por uma revisão automática que às vezes tirou texto; se a versão atual estiver abaixo da primeira em similaridade ou em palavras, parta da primeira.
    Pronto quando cada divergência sem explicação tem um destino: defeito de estrutura (passo 4), correção de palavra (passo 5) ou diferença aceitável (passo 7).
@@ -28,7 +29,7 @@ Trabalhe na raiz deste repositório, numa branch. As técnicas de cada tipo de d
 5. **Palavras.** Mostre ao usuário a lista de correções de palavra (palavra partida, palavra perdida, linha perdida do sumário), cada uma com o trecho do PDF. Aplique só as aprovadas, conferindo quantas ocorrências espera achar. Pronto quando toda correção aplicada foi aprovada.
 6. **Guarda.** `node scripts/guardar-palavras.mjs` compara com o último commit. Pronto quando toda mudança que ele aponta é uma correção aprovada ou um trecho que mudou de lugar de propósito.
 7. **Divergências aceitas** (com ferramentas). Rode o verificador de novo. O que sobrar e for legítimo (título reordenado no cabeçalho, texto de figura que virou imagem, palavra que o próprio PDF quebra) vai em `divergencias_aceitas` de `controle/revisoes.json`, com o trecho de cada lado e o motivo: `node aceitar.mjs <norma.md> --pagina N --motivo "…"` mostra as aceitas com o texto exato que o verificador vê, e `--gravar` grava. Pronto quando o verificador mostra `Sem explicação: 0` e nenhuma aceita sem uso.
-8. **Registro** (com ferramentas). Acrescente a norma a `revisados` (e os `<del>` confirmados no PDF em `tachados`) e grave a proveniência: `node verificar-fidelidade.mjs <norma.md> --registrar`. Pronto quando o registro diz `0 sem explicação`.
+8. **Registro** (com ferramentas). `node conferir-tachados.mjs <norma.md>` sem nada a corrigir (o que sobrar foi visto no PDF). Acrescente a norma a `revisados` (e a contagem de `<del>` em `tachados`) e grave a proveniência: `node verificar-fidelidade.mjs <norma.md> --registrar`. Pronto quando o registro diz `0 sem explicação`.
 9. **Conferência final.** `node scripts/gerar-lista-mestra.mjs`, `npm run check` e a leitura no site (servidor: skill `docsify`; com ferramentas, `npm run foto -- <rota> "trecho"` em `../wikistandards-tools`). Pronto quando o `check` passa, a norma aparece como `[x]` (com ferramentas) e os trechos editados foram vistos no site.
 
 ## Arquivos de controle
