@@ -1,5 +1,3 @@
-<!-- image -->
-
 <div class="standard-header">
   <h1 class="standard-title">CPC 51 · Apresentação e divulgação nas demonstrações contábeis</h1>
   <p class="standard-summary">Comitê de Pronunciamentos Contábeis · Pronunciamento Técnico · Correlação às Normas Internacionais de Contabilidade – <strong>IFRS 18</strong></p>
@@ -55,19 +53,19 @@
 3. Este Pronunciamento estabelece requisitos gerais e específicos para a apresentação de informações na(s) demonstração(ões) de desempenho financeiro (demonstração do resultado e demonstração do resultado abrangente), no balanço patrimonial e na demonstração das mutações do patrimônio líquido. Este Pronunciamento também estabelece requisitos para a divulgação de informações nas notas explicativas. O Pronunciamento Técnico CPC 03 - Demonstração dos Fluxos de Caixa estabelece requisitos para a apresentação e divulgação de informações de fluxo de caixa. Contudo, os requisitos gerais para demonstrações contábeis constantes dos itens 9-43 e 113-114 aplicam-se à demonstração dos fluxos de caixa.
 4. Outros pronunciamentos, interpretações e orientações do CPC estabelecem os requisitos de reconhecimento, mensuração, apresentação e divulgação para transações específicas e outros eventos.
 
-5. Este Pronunciamento não se aplica à apresentação e divulgação de informação em demonstrações contábeis intermediárias condensadas elaboradas aplicando o Pronunciamento Técnico CPC 21 - Demonstração Intermediária. Contudo, os itens 41-45 e 117-125 aplicam-se a essas demonstrações contábeis.
+5. Este Pronunciamento não se aplica à apresentação e divulgação de informação nas demonstrações contábeis intermediárias condensadas elaboradas aplicando o Pronunciamento Técnico CPC 21 - Demonstração Intermediária. Contudo, os itens 41-45 e 117-125 aplicam-se a essas demonstrações contábeis.
 
-6. Este Pronunciamento utiliza terminologia que é adequada para entidades com fins lucrativos, incluindo entidades do setor público. Se as entidades sem fins lucrativos no setor privado ou no setor público aplicarem este Pronunciamento, poderão precisar alterar as descrições usadas para determinadas rubricas, categorias, subtotais ou totais nas demonstrações contábeis e para as próprias demonstrações contábeis.
+6. Este Pronunciamento utiliza terminologia que é adequada para entidades com fins lucrativos, incluindo as do setor público. Se as entidades sem fins lucrativos no setor privado ou no setor público aplicarem este Pronunciamento, poderão precisar alterar as descrições usadas para determinadas rubricas, categorias, subtotais ou totais nas demonstrações contábeis e para as próprias demonstrações contábeis.
 
-7. Da mesma forma, as entidades que não possuem patrimônio líquido conforme definido no Pronunciamento Técnico CPC 39 - Instrumentos Financeiros: Apresentação (por exemplo, alguns fundos mútuos) e entidades cujo capital acionário não é o patrimônio líquido podem precisar adaptar a apresentação das demonstrações contábeis sobre participações dos membros ou cotistas.
+7. Da mesma forma, as entidades que não possuem patrimônio líquido conforme definido no Pronunciamento Técnico CPC 39 - Instrumentos Financeiros: Apresentação (por exemplo, alguns fundos mútuos) e entidades cuja participação no capital não é patrimônio líquido (por exemplo, algumas entidades cooperativas) podem precisar adaptar a apresentação das demonstrações contábeis sobre participações dos membros ou cotistas.
 
-8. Muitas entidades fornecem uma análise de desempenho e resultados preparada pela administração, que é separada das demonstrações contábeis (ver item 10), e que descreve e explica as principais características do desempenho financeiro e do balanço patrimonial da entidade, bem como as principais incertezas associadas à sua operação. Tal análise está fora do alcance dos pronunciamentos, interpretações e orientações do CPC.
+8. Muitas entidades fornecem uma análise de desempenho e resultados preparada pela administração, que é separada das demonstrações contábeis (ver item 10), e que descreve e explica as principais características do desempenho financeiro e da posição financeira da entidade, bem como as principais incertezas associadas à sua operação. Tal análise está fora do alcance dos pronunciamentos, interpretações e orientações do CPC.
 
 ### Requisitos gerais para demonstrações contábeis
 
 ### Objetivo das demonstrações contábeis
 
-9. O objetivo das demonstrações contábeis é fornecer informações financeiras sobre ativos, passivos, patrimônio líquido, receitas e despesas da entidade que reporta que sejam úteis aos usuários de demonstrações contábeis na avaliação das perspectivas para futuros fluxos de entrada de caixa líquidos para a entidade e na avaliação da gestão de recursos da administração sobre os recursos econômicos da entidade.
+9. O objetivo das demonstrações contábeis é fornecer informações financeiras sobre ativos, passivos, patrimônio líquido, receitas e despesas da entidade que reporta que sejam úteis aos usuários das demonstrações contábeis na avaliação das perspectivas para futuros fluxos de entrada de caixa líquidos para a entidade e na avaliação da gestão de recursos da administração sobre os recursos econômicos da entidade.
 
 ### Um conjunto completo de demonstrações contábeis
 
@@ -82,7 +80,7 @@
 - (g) balanço patrimonial no início do período anterior, se exigido pelo item 37; e
 - (h) demonstração do valor adicionado do período, conforme Pronunciamento Técnico CPC 09 - Demonstração do Valor Adicionado (DVA), se exigido legalmente ou por algum órgão regulador ou mesmo se apresentada voluntariamente.
 
-11. As demonstrações indicadas nos itens de 10(a) a 10(d) (e a sua informação comparativa) são denominadas demonstrações contábeis primárias. A entidade pode usar títulos para as demonstrações diferentes daqueles usados neste Pronunciamento. Por exemplo, a entidade pode utilizar o título "demonstração da posição financeira" em vez de "balanço patrimonial". Além disso, embora este Pronunciamento utilize termos como "outros resultados abrangentes", "lucro ou prejuízo líquido" e "total do resultado abrangente", a entidade pode utilizar outros termos para identificar os totais, subtotais e rubricas exigidos por este Pronunciamento, desde que sejam identificados de forma a representar fidedignamente as características dos itens, conforme exigido pelo item 43. Por exemplo, a entidade pode utilizar o termo "lucro líquido" para identificar "lucro ou prejuízo líquido".
+11. As demonstrações indicadas nos itens de 10(a) a 10(d) (e a sua informação comparativa) são denominadas demonstrações contábeis primárias. A entidade pode usar títulos para as demonstrações diferentes daqueles usados neste Pronunciamento. Por exemplo, a entidade pode utilizar o título "demonstração da posição financeira" em vez de "balanço patrimonial". Além disso, embora este Pronunciamento utilize termos como "outros resultados abrangentes", "lucro ou prejuízo líquido" e "total do resultado abrangente", a entidade pode utilizar outros termos para identificar os totais, subtotais e rubricas exigidos por este Pronunciamento, desde que sejam identificados de forma a representar fidedignamente as características dos itens, conforme exigido pelo item 43. Por exemplo, a entidade pode utilizar o termo "lucro líquido" para identificar "lucro ou prejuízo líquido".<sup>i</sup>
 
 12. A entidade deve apresentar sua demonstração de desempenho financeiro como:
 
@@ -219,7 +217,7 @@
 
 ### Princípios de agregação e desagregação
 
-41. Para os fins deste Pronunciamento, um item é um ativo, passivo, instrumento de patrimônio ou reserva patrimonial, receita, despesa ou fluxo de caixa ou qualquer agregação ou desagregação desses ativos, passivos, patrimônio líquido, receitas, despesas ou fluxos de caixa. A rubrica é um item apresentado separadamente nas demonstrações contábeis primárias. Outras informações materiais sobre os itens são divulgadas nas notas explicativas. A menos que isso sobreponha os requisitos específicos de agregação ou desagregação dos pronunciamentos, interpretações e orientações do CPC, a entidade deve (ver itens de B16 a B23):
+41. Para os fins deste Pronunciamento, um item é um ativo, passivo, instrumento ou reserva patrimonial, receita, despesa ou fluxo de caixa ou qualquer agregação ou desagregação desses ativos, passivos, patrimônio líquido, receitas, despesas ou fluxos de caixa. A rubrica é um item apresentado separadamente nas demonstrações contábeis primárias. Outras informações materiais sobre os itens são divulgadas nas notas explicativas. A menos que isso sobreponha os requisitos específicos de agregação ou desagregação dos pronunciamentos, interpretações e orientações do CPC, a entidade deve (ver itens de B16 a B23):
 
 - (a) classificar e agregar ativos, passivos, patrimônio líquido, receitas, despesas ou fluxos de caixa em itens com base em características compartilhadas;
 - (b) desagregar itens com base em características que não são compartilhadas;
@@ -267,7 +265,7 @@
 - (b) concede financiamento a clientes como uma atividade de negócio principal, ela deve divulgar esse fato.
 - (c) identifica um resultado diferente da sua avaliação sobre se investe em ativos ou concede financiamento a clientes como uma atividade de negócio principal (ver item B41), ela deve divulgar:
   - (i) o fato de que o resultado da avaliação foi alterado e a data da alteração.
-  - (ii) o valor e a classificação de itens de receitas e despesas antes e depois da data da alteração no resultado da avaliação no período corrente e o valor e a classificação no período anterior dos itens em relação aos quais a classificação foi alterada devido à alteração do resultado da avaliação, a menos que seja impraticável fazê-lo. Se a entidade não divulgar as informações porque é impraticável fazê-lo, a entidade deve divulgar esse fato.
+  - (ii) o valor e classificação de itens de receitas e despesas antes e depois da data da alteração no resultado da avaliação no período corrente e o valor e classificação no período anterior dos itens em relação aos quais a classificação foi alterada devido à alteração do resultado da avaliação, a menos que seja impraticável fazê-lo. Se a entidade não divulgar as informações porque é impraticável fazê-lo, a entidade deve divulgar esse fato.
 
 #### A categoria operacional
 
@@ -282,7 +280,7 @@
 
 53. Exceto conforme exigido pelos itens de 55 a 58 para a entidade que tenha uma atividade de negócio principal especificada, a entidade deve classificar na categoria de investimento as receitas e despesas especificadas no item 54 provenientes de:
 
-- (a) investimentos em coligadas, empreendimentos em conjunto (joint ventures) e controladas não consolidadas (ver itens B43 e B44);
+- (a) investimentos em coligadas, empreendimentos controlados em conjunto (joint ventures) e controladas não consolidadas (ver itens B43 e B44);
 - (b) caixa e equivalentes de caixa; e
 - (c) outros ativos, se gerarem um retorno individualmente e em grande parte independente dos outros recursos da entidade (ver itens de B45 a B49).
 
@@ -294,7 +292,7 @@
 
 ##### Entidades com atividades de negócio principais especificadas
 
-55. Para os ativos especificados no item 53(a) (ou seja, investimentos em coligadas, empreendimentos em conjunto e controladas não consolidadas) em que a entidade investe como uma atividade de negócio principal (ver item B38), a entidade deve classificar as receitas e despesas especificadas no item 54:
+55. Para os ativos especificados no item 53(a) (ou seja, investimentos em coligadas, empreendimentos controlados em conjunto e controladas não consolidadas) em que a entidade investe como uma atividade de negócio principal (ver item B38), a entidade deve classificar as receitas e despesas especificadas no item 54:
 
 - (a) na categoria de investimento se os ativos forem contabilizados pela aplicação do método de equivalência patrimonial (ver itens B43(a) e B44(a)); ou
 - (b) na categoria operacional se os ativos não forem contabilizados pela aplicação do método de equivalência patrimonial (ver itens B43(b), B43(c), B44(b) e B44(c)).
@@ -306,9 +304,9 @@
   - (i) as receitas e despesas de caixa e equivalentes de caixa referentes à concessão de financiamento a clientes, por exemplo, caixa e equivalentes de caixa mantidos para cumprir os respectivos requisitos regulamentares - na categoria operacional.
   - (ii) as receitas e despesas de caixa e equivalentes de caixa que não estejam relacionadas à concessão de financiamento a clientes - aplicando uma escolha de política contábil para classificar as receitas e despesas especificadas no item 54 na categoria operacional ou na categoria de investimento. A escolha da política contábil será consistente com aquela praticada pela entidade para fins da respectiva política contábil para receitas e despesas de passivos no item 65(a)(ii).
 
-57. Se a entidade que aplique o item 56(b) não conseguir diferenciar entre caixa e equivalentes de caixa descritos nos itens 56(b)(i) e 56(b)(ii), ela deve aplicar a escolha de política contábil do item 56(b)(ii) para classificar receitas e despesas provenientes de todo o caixa e equivalentes de caixa na categoria operacional.
+57. Se a entidade que aplique o item 56(b) não conseguir diferenciar entre caixa e equivalentes de caixa descritos nos itens 56(b)(i) e 56(b)(ii), ela deve aplicar a escolha de política contábil do item 56(b)(ii) para classificar receitas e despesas proveniente de todo o caixa e equivalentes de caixa na categoria operacional.
 
-58. Para os ativos especificados no item 53(c) (ou seja, outros ativos, se gerarem um retorno individualmente e em grande parte independente dos outros recursos da entidade) em que a entidade investe como uma atividade de negócio principal (ver item B40), a entidade deve classificar as receitas e despesas especificadas no item 54 na categoria operacional.
+58. Para os ativos especificados no item 53(c) (ou seja, outros ativos, se gerarem um retorno individualmente e em grande parte independente dos outros recursos da entidade) que a entidade investe como uma atividade de negócio principal (ver item B40), a entidade deve classificar as receitas e despesas especificadas no item 54 na categoria operacional.
 
 #### A categoria de financiamento
 
@@ -347,7 +345,7 @@
   - (i) se as receitas e despesas estiverem especificadas no item 61 - na categoria de financiamento; ou
   - (ii) se as receitas e despesas não estiverem especificadas no item 61 - na categoria operacional.
 
-66. Se a entidade que aplique o item 65(a) não conseguir diferenciar entre os passivos descritos nos itens 65(a)(i) e 65(a)(ii), ela deve aplicar a escolha de política contábil do item 65(a)(ii) para classificar receitas e despesas provenientes de todos esses passivos na categoria operacional.
+66. Se a entidade que aplique o item 65(a) não conseguir diferenciar entre os passivos descritos nos itens 65(a)(i) e 65(a)(ii), ela deve aplicar a escolha de política contábil do item 65(a)(ii) para classificar receitas e despesas proveniente de todos esses passivos na categoria operacional.
 
 #### A categoria de tributos sobre o lucro
 
@@ -385,12 +383,12 @@
 - (a) valores exigidos por este Pronunciamento, a saber:
   - (i) receitas, apresentando separadamente as rubricas descritas em (b)(i) e (c)(i);
   - (ii) despesas operacionais, apresentando rubricas separadas conforme exigido pelos itens 78 e 82(a);
-  - (iii) parcela de lucro ou prejuízo de coligadas e empreendimentos em conjunto contabilizados pelo método de equivalência patrimonial;
+  - (iii) parcela de lucro ou prejuízo de investimentos avaliados pelo método de equivalência patrimonial;
   - (iv) despesa ou receita de tributos sobre o lucro; e
   - (v) um único valor para o total de operações descontinuadas (ver CPC 31);
 - (b) valores exigidos pelo CPC 48, a saber:
   - (i) receitas de juros calculadas utilizando o método de juros efetivos;
-  - (ii) perda por redução ao valor recuperável (incluindo reversões de perdas por redução ao valor recuperável ou ganhos na remensuração do valor recuperável) determinada de acordo com a Seção 5.5 do CPC 48;
+  - (ii) perda por redução ao valor recuperável (incluindo reversões de perdas por redução ao valor recuperável ou ganhos na remensuração do valor recuperável) determinado de acordo com a Seção 5.5 do CPC 48;
   - (iii) ganhos e perdas decorrentes do desreconhecimento de ativos financeiros mensurados pelo custo amortizado;
   - (iv) qualquer ganho ou perda resultante da diferença entre o valor justo de um ativo financeiro e o seu custo amortizado anterior na data da reclassificação da mensuração ao custo amortizado à mensuração ao valor justo por meio do resultado; e
   - (v) qualquer ganho ou perda acumulada anteriormente reconhecida em outros resultados abrangentes que seja reclassificada para lucro ou prejuízo na data de reclassificação de um ativo financeiro da mensuração ao valor justo por meio de outros resultados abrangentes à mensuração ao valor justo por meio do resultado; e
@@ -474,7 +472,7 @@
 
 90. A entidade deve apresentar na demonstração do resultado abrangente ou deve divulgar nas notas explicativas ajustes de reclassificação referentes a componentes de outros resultados abrangentes (ver itens B88 e B89).
 
-91. Outros pronunciamentos, interpretações e orientações do CPC especificam se e quando os valores previamente incluídos em outros resultados abrangentes são reclassificados para o resultado. Essas reclassificações são referidas neste Pronunciamento como ajustes de reclassificação. A entidade inclui um ajuste de reclassificação com o respectivo componente de outros resultados abrangentes no período em que o ajuste for reclassificado para o resultado. A entidade pode ter incluído esses valores em outros resultados abrangentes como ganhos não realizados no período corrente ou em períodos anteriores. A entidade deve deduzi-los de outros resultados abrangentes no período em que os ganhos realizados forem reclassificados para o resultado, para evitar incluí-los em duplicidade no resultado abrangente total.
+91. Outros pronunciamentos, interpretações e orientações do CPC especificam se e quando os valores previamente incluídos em outros resultados abrangentes são reclassificados para o resultado. Essas reclassificações são referidas neste Pronunciamento como ajustes de reclassificação. A entidade inclui um ajuste de reclassificação com o respectivo componente de outros resultados abrangentes no período que o ajuste for reclassificado para o resultado. A entidade pode ter incluído esses valores em outros resultados abrangentes como ganhos não realizados no período corrente ou em períodos anteriores. A entidade deve deduzi-los de outros resultados abrangentes no período em que os ganhos realizados forem reclassificados para o resultado, para evitar incluí-los em duplicidade no resultado abrangente total.
 
 92. A entidade que divulga ajustes de reclassificação nas notas explicativas deve apresentar na demonstração do resultado abrangente os itens de outros resultados abrangentes após quaisquer ajustes de reclassificação relacionados.
 
@@ -533,7 +531,7 @@
 - (e) o total de ativos classificados como mantidos para venda e ativos incluídos em grupos de alienação classificados como mantidos para venda, de acordo com o CPC 31;
 - (f) ativos biológicos dentro do alcance do Pronunciamento Técnico CPC 29 - Ativo Biológico e Produto Agrícola;
 - (g) investimentos contabilizados pelo método de equivalência patrimonial;
-- (h) carteiras de contratos dentro do alcance do CPC 50 que sejam ativos, desagregadas conforme requerido pelo item 78 do CPC 50;
+- (h) carteiras de contratos dentro do alcance do CPC 50 que sejam ativos, desagregados conforme requerido pelo item 78 do CPC 50;
 - (i) propriedades para investimento;
 - (j) imobilizado;
 - (k) intangível;
@@ -541,8 +539,8 @@
 - (m) contas a pagar a fornecedores e outras;
 - (n) provisões;
 - (o) passivos financeiros [excluindo os valores demonstrados em (m) e (n)];
-- (p) carteiras de contratos dentro do alcance do CPC 50 que sejam passivos, desagregadas conforme requerido pelo item 78 do CPC 50;
-- (q) passivos e ativos fiscais correntes, conforme definidos no CPC 32;
+- (p) carteiras de contratos dentro do alcance do CPC 50 que sejam passivos, desagregados conforme requerido pelo item 78 do CPC 50;
+- (q) passivos e ativos fiscais correntes, conforme definido no CPC 32;
 - (r) passivos e ativos fiscais diferidos, conforme definidos no CPC 32; e
 - (s) passivos incluídos em grupos de alienação classificados como mantidos para venda, de acordo com o CPC 31.
 
@@ -566,21 +564,21 @@
 - (c) para cada componente do patrimônio líquido, uma conciliação entre o valor contábil no início e no final do período, apresentando separadamente, no mínimo, as mudanças resultantes de:
   - (i) lucro ou prejuízo líquido;
   - (ii) outros resultados abrangentes; e
-  - (iii) transações com sócios na sua capacidade de sócios, apresentando separadamente as contribuições feitas pelos sócios e distribuições aos sócios e mudanças nas participações societárias em controladas que não resultem em perda de controle.
+  - (iii) transações com sócios na sua capacidade de sócios, apresentando separadamente as contribuições feitas pelos sócios e distribuições aos sócios e mudanças nas participações societárias em controladas que não resultam em perda de controle.
 
-108. O CPC 23 exige ajustes retrospectivos para mudanças nas políticas contábeis, na medida do praticável, exceto quando os requisitos de transição em outro pronunciamento, interpretação ou orientação do CPC exigirem de outro modo. O CPC 23 também exige que as reapresentações para corrigir erros sejam feitas retrospectivamente, na medida do praticável. Os ajustes retrospectivos e as reapresentações retrospectivas não são mutações do patrimônio líquido, mas são ajustes ao saldo de abertura dos lucros acumulados, exceto quando um pronunciamento, interpretação ou orientação do CPC exigir o ajuste retrospectivo de outro componente do patrimônio líquido. O item 107(b) exige que a entidade apresente na demonstração das mutações do patrimônio líquido o ajuste total a cada componente do patrimônio líquido resultante de mudanças nas políticas contábeis e, separadamente, de correções de erros. A entidade deve apresentar esses ajustes para cada período de reporte anterior e no início do período.
+108. O CPC 23 exige ajustes retrospectivos para mudanças nas políticas contábeis, na medida do praticável, exceto quando os requisitos de transição em outro pronunciamento, interpretação ou orientação do CPC exigir de outro modo. O CPC 23 também exige que as reapresentações para corrigir erros sejam feitas retrospectivamente, na medida do praticável. Os ajustes retrospectivos e as reapresentações retrospectivas não são mutações do patrimônio líquido, mas são ajustes ao saldo de abertura dos lucros acumulados, exceto quando um pronunciamento, interpretação ou orientação do CPC exigir o ajuste retrospectivo de outro componente do patrimônio líquido. O item 107(b) exige que a entidade apresente na demonstração das mutações do patrimônio líquido o ajuste total a cada componente do patrimônio líquido resultante de mudanças nas políticas contábeis e, separadamente, de correções de erros. A entidade deve apresentar esses ajustes para cada período de reporte anterior e no início do período.
 
 ### Informações a serem apresentadas na demonstração das mutações do patrimônio líquido ou divulgadas nas notas explicativas
 
 109. Para cada componente de patrimônio líquido, a entidade deve apresentar, na demonstração das mutações do patrimônio líquido ou deve divulgar nas notas explicativas, uma análise de outros resultados abrangentes por item (ver item 107(c)(ii)).
 
-109A. O patrimônio líquido deve apresentar o capital social, as reservas de capital, os ajustes de avaliação patrimonial, as reservas de lucros, as ações ou quotas em tesouraria, os prejuízos acumulados, se legalmente admitidos os lucros acumulados, e as demais contas exigidas pelos Pronunciamentos Técnicos emitidos pelo CPC.
-
 110. A entidade deve apresentar, na demonstração das mutações do patrimônio líquido ou deve divulgar nas notas explicativas, o valor dos dividendos reconhecidos como distribuições aos sócios durante o período de reporte e o correspondente valor de dividendos por ação.
 
 111. No item 107, os componentes do patrimônio líquido incluem, por exemplo, cada classe de patrimônio líquido contribuído, o saldo acumulado de cada classe de outros resultados abrangentes e os lucros acumulados.
 
-112. As mutações do patrimônio líquido da entidade entre o início e o final do período de reporte refletem o aumento ou a redução de seus ativos líquidos durante o período. Exceto por mudanças resultantes de transações com sócios na sua capacidade de sócios, tais como contribuições ao patrimônio líquido, reaquisições dos instrumentos patrimoniais da entidade e dividendos, e custos de transação diretamente relacionados a essas transações, a mudança geral no patrimônio líquido durante um período representa o valor total das receitas e despesas, incluindo ganhos e perdas, geradas pelas atividades da entidade durante esse período.
+111A. O patrimônio líquido deve apresentar o capital social, as reservas de capital, os ajustes de avaliação patrimonial, as reservas de lucros, as ações ou quotas em tesouraria, os prejuízos acumulados, se legalmente admitidos os lucros acumulados, e as demais contas exigidas pelos Pronunciamentos Técnicos emitidos pelo CPC e pela legislação societária.
+
+112. As mutações do patrimônio líquido da entidade entre o início e o final do período de reporte refletem o aumento ou a redução de seus ativos líquidos durante o período. Exceto por mudanças resultantes de transações com sócios na sua capacidade de sócios, tais como contribuições ao patrimônio líquido, recompra dos instrumentos patrimoniais da entidade e dividendos, e custos de transação diretamente relacionados a essas transações, a mudança geral no patrimônio líquido durante um período representa o valor total das receitas e despesas, incluindo ganhos e perdas, geradas pelas atividades da entidade durante esse período.
 
 ## Notas Explicativas
 
@@ -640,13 +638,13 @@
 - (a) descrição do aspecto do desempenho financeiro que, na visão da administração, é comunicada pela medida de desempenho definida pela administração. Esta descrição incluirá explicações sobre a razão pela qual, na visão da administração, a medida de desempenho definida pela administração fornece informações úteis sobre o desempenho financeiro da entidade;
 - (b) como a medida de desempenho definida pela administração é calculada;
 - (c) uma conciliação entre a medida de desempenho definida pela administração e o subtotal mais diretamente comparável listado no item 118 ou o total ou subtotal que deve ser especificamente apresentado ou divulgado pelos pronunciamentos, interpretações e orientações do CPC (ver itens de B136 a B140);
-- (d) o efeito dos tributos sobre o lucro, determinado pela aplicação do item B141, e o efeito sobre participações de não controladores para cada item divulgado na conciliação exigida pelo item (c); e
+- (d) o efeito dos tributos sobre o lucro, determinado pela aplicação do item B141, e o efeito sobre participações de não controladores para cada item divulgado na conciliação exigida pelo item (c).
 - (e) uma descrição da forma como a entidade aplica o item B141 para determinar o efeito dos tributos sobre o lucro exigido pelo item (d).
 
 124. Se a entidade alterar a forma como calcula uma medida de desempenho definida pela administração, acrescentar uma nova medida de desempenho definida pela administração, deixar de usar uma medida de desempenho definida pela administração anteriormente divulgada ou alterar a forma como determina os efeitos dos tributos sobre o lucro dos itens de conciliação exigidos pelo item 123(d), ela deve divulgar:
 
 - (a) explicação que permita aos usuários das demonstrações contábeis compreenderem a alteração, acréscimo ou interrupção do uso e os seus efeitos;
-- (b) as razões da alteração, acréscimo ou interrupção do uso; e
+- (b) as razões da alteração, acréscimo ou interrupção do uso.
 - (c) informações comparativas reapresentadas para refletir a alteração, acréscimo ou interrupção do uso, a menos que seja impraticável fazê-lo. A escolha pela entidade de uma medida de desempenho definida pela administração não é uma escolha de política contábil. No entanto, ao avaliar se a reapresentação das informações comparativas é impraticável, a entidade deve aplicar os requisitos dos itens de 50 a 53 do CPC 23.
 
 125. Se a entidade não divulgar as informações comparativas reapresentadas exigidas pelo item 124(c) porque é impraticável fazê-lo, ela deve divulgar esse fato.
@@ -663,21 +661,21 @@
   - (iii) como cumpre seus objetivos de gerenciamento de capital;
 - (b) dados quantitativos resumidos sobre o que gerencia como capital. Algumas entidades consideram alguns passivos financeiros, por exemplo, algumas formas de dívida subordinada, como parte do capital. Outras entidades consideram o capital como excluindo alguns componentes do patrimônio líquido, por exemplo, componentes que resultam de hedges de fluxo de caixa;
 - (c) quaisquer mudanças em (a) e (b) do período de reporte anterior;
-- (d) se, durante o período de reporte, ela cumpriu quaisquer requisitos de capital impostos externamente aos quais está sujeita; e
+- (d) se, durante o período de reporte, ela cumpriu quaisquer requisitos de capital impostos externamente aos quais está sujeita.
 - (e) quando ela não tiver cumprido tais requisitos de capital impostos externamente, as consequências desse não cumprimento.
 
 128. A entidade deve basear as divulgações da nota explicativa constante do item 127 nas informações fornecidas internamente ao pessoal-chave da administração.
 
-129. A entidade pode gerenciar o capital de diversas maneiras e estar sujeita a diversos requisitos diferentes de capital. Por exemplo, um conglomerado pode incluir entidades que empreendam atividades de seguro e atividades bancárias e essas entidades podem operar em diversas jurisdições. Quando uma divulgação total de requisitos de capital e de como o capital é gerenciado não fornecer informações úteis nem distorcer a compreensão, por um usuário de demonstrações contábeis, dos recursos de capital da entidade, a entidade deve divulgar informações separadas para cada requisito de capital ao qual estiver sujeita.
+129. A entidade pode gerenciar o capital de diversas maneiras e estar sujeita a diversos requisitos diferentes de capital. Por exemplo, um conglomerado pode incluir entidades que empreendem atividades de seguro e atividades bancárias e essas entidades podem operar em diversas jurisdições. Quando uma divulgação total de requisitos de capital e de como o capital é gerenciado não fornecer informações úteis nem distorcer a compreensão, por um usuário de demonstrações contábeis, dos recursos de capital da entidade, a entidade deve divulgar informações separadas para cada requisito de capital ao qual estiver sujeita.
 
 ### Outras divulgações
 
-130. A entidade deve apresentar no balanço patrimonial ou na demonstração das mutações do patrimônio líquido, ou deve divulgar nas notas explicativas:
+130. A entidade deve apresentar no balanço patrimonial ou demonstração das mutações do patrimônio líquido, ou deve divulgar nas notas explicativas:
 
 - (a) para cada classe de capital acionário:
   - (i) o número de ações autorizadas;
   - (ii) o número de ações emitidas e totalmente integralizadas, e emitidas, porém não totalmente integralizadas;
-  - (iii) o valor nominal por ação, ou uma declaração de que as ações não têm valor nominal;
+  - (iii) o valor nominal por ação, ou uma declaração que as ações não têm valor nominal;
   - (iv) uma conciliação do número de ações em circulação no início e no final da data do balanço;
   - (v) os direitos, preferências e restrições inerentes a essa classe, incluindo restrições sobre a distribuição de dividendos e a restituição do capital;
   - (vi) ações na entidade mantidas pela entidade ou por suas controladas ou coligadas; e
@@ -697,7 +695,7 @@ Este apêndice é parte integrante do Pronunciamento Técnico do CPC.
 
 ### agregação
 
-A soma de ativos, passivos, patrimônio líquido, receitas, despesas ou fluxos de caixa que compartilham características e são incluídos na mesma classificação.
+A soma de ativos, passivos, patrimônio líquido, receitas, despesas ou fluxos de caixa que compartilham características e são incluídas na mesma classificação.
 
 ### classificação
 
@@ -719,7 +717,7 @@ Os relatórios financeiros para fins gerais incluem, mas não estão limitados a
 
 ### demonstrações contábeis para fins gerais
 
-Uma forma específica de relatórios financeiros para fins gerais que fornece informações sobre os ativos, passivos, patrimônio líquido, receitas e despesas da entidade que reporta.
+Uma forma específica de relatórios financeiros para fins gerais que fornecem informações sobre os ativos, passivos, patrimônio líquido, receitas e despesas da entidade que reporta.
 
 ### pronunciamentos, interpretações e orientações do CPC
 
@@ -902,7 +900,7 @@ B26. Se a entidade não conseguir encontrar uma identificação mais informativa
 
 #### Compensação
 
-B27. O item 44 proíbe a entidade de compensar ativos e passivos ou receitas e despesas, a menos que seja exigido ou permitido por pronunciamento, interpretação ou orientação do CPC. Por exemplo, o Pronunciamento Técnico CPC 47 - Receita de Contrato com Cliente requer que a entidade mensure receita de contratos com clientes ao valor da contraprestação à qual a entidade espera ter direito em troca da transferência de produtos ou serviços prometidos. O valor da receita reconhecida reflete quaisquer descontos comerciais e descontos por volume que a entidade permitir. Por outro lado, a entidade pode realizar, no curso de suas atividades normais, outras transações que não geram receita, porém são incidentais às atividades principais geradoras de receita. A entidade apresentaria nas demonstrações contábeis primárias ou divulgaria nas notas explicativas os resultados dessas transações, quando esta apresentação ou divulgação refletir a essência da transação ou outro evento, compensando qualquer receita com a respectiva despesa decorrente da mesma transação. Por exemplo:
+B27. O item 44 proíbe a entidade de compensar ativos e passivos ou receitas e despesas, a menos que seja exigido ou permitido por pronunciamento, interpretação ou orientação do CPC. Por exemplo, o Pronunciamento Técnico CPC 47 - Receita de Contrato com Cliente requer que a entidade mensure receita de contratos com clientes ao valor da contraprestação à qual a entidade espera ter direito em troca da transferência de produtos ou serviços prometidos. O valor da receita reconhecida reflete quaisquer descontos comerciais e descontos por volume que a entidade permitir. Por outro lado, a entidade pode realizar, no curso de suas atividades normais, outras transações que não geram receita, porém são incidentais às atividades principais geradoras de receita. A entidade apresentaria nas demonstrações contábeis primárias ou divulgaria nas notas explicativas os resultados dessas transações, quando esta apresentação ou divulgação refletir a essência da transação ou outro evento, compensando qualquer receita com a respectiva despesa decorrentes da mesma transação. Por exemplo:
 
 - (a) a entidade apresenta nas demonstrações contábeis primárias ou divulga nas notas explicativas os ganhos e perdas na alienação de ativos não circulantes deduzindo do valor da contraprestação na alienação o valor contábil do ativo e as respectivas despesas de venda; e
 - (b) a entidade pode compensar o gasto relacionado a uma provisão que seja reconhecida de acordo com o CPC 25 e reembolsada de acordo com um acordo contratual com um terceiro (por exemplo, um contrato de garantia do fornecedor) contra o respectivo reembolso.
@@ -917,7 +915,7 @@ B29. O item 47 requer que a entidade classifique as receitas e despesas incluíd
 
 ##### Avaliação das atividades de negócio principais especificadas
 
-B30. O item 49 exige que a entidade avalie se investe em ativos ou fornece financiamento a clientes como uma atividade de negócio principal. A entidade pode ter mais de uma atividade de negócio principal. Por exemplo, a entidade que fabrica um produto e também fornece financiamento a clientes pode determinar que tanto a sua atividade de produção como a sua atividade de financiamento ao cliente são atividades de negócio principais. Para classificar receitas e despesas nas categorias operacional, de investimento e de financiamento conforme exigido por este Pronunciamento Técnico, a entidade precisa apenas determinar se uma das atividades dentre investimento em ativos e concessão de financiamento a clientes, ou ambas, são atividades de negócio principais.
+B30. O item 49 exige que a entidade avalie se investe em ativos ou fornece financiamento a clientes como uma atividade de negócio principal. A entidade pode ter mais de uma atividade de negócio principal. Por exemplo, a entidade que fabrica um produto e também fornece financiamento a clientes pode determinar que tanto a sua atividade de produção como a sua atividade de financiamento ao cliente são as atividades de negócio principais. Para classificar receitas e despesas nas categorias operacional, de investimento e de financiamento conforme exigido por este Pronunciamento Técnico, a entidade precisa apenas determinar se uma das atividades dentre investimento em ativos e concessão de financiamento a clientes, ou ambas, são atividades de negócio principais.
 
 B31. Exemplos de entidades que podem investir em ativos como uma atividade de negócio principal incluem:
 
@@ -953,7 +951,7 @@ B39. A entidade não precisa avaliar se investe como uma atividade de negócio p
 
 B40. A entidade deve avaliar se investe como uma atividade de negócio principal em outros ativos que geram um retorno individualmente e em grande parte independentemente dos outros recursos da entidade (ver item 53(c)) avaliando um ativo individual ou grupos de ativos com características compartilhadas. Ao realizar a avaliação de grupos de ativos financeiros, a entidade deve utilizar grupos de ativos financeiros que sejam consistentes com as classes de ativos financeiros identificadas pela entidade na aplicação do item 6 do Pronunciamento Técnico CPC 40 - Instrumentos Financeiros: Evidenciação.
 
-B41. A entidade deve avaliar se o investimento em ativos ou a concessão de financiamento a clientes é uma atividade de negócio principal com base nos fatos da época, de modo que uma alteração no resultado da avaliação não altera o resultado das avaliações anteriores. Consequentemente, a entidade classifica e apresenta receitas e despesas aplicando a alteração no resultado da avaliação prospectivamente a partir da data da alteração e não reclassifica os valores apresentados antes da data da alteração. A menos que seja impraticável, o item 51(c)(ii) exige que a entidade divulgue o valor e a classificação de itens de receitas e despesas antes e depois da data da alteração no resultado da avaliação no período corrente e o valor e a classificação no período anterior de itens cuja classificação foi alterada devido à alteração no resultado da avaliação.
+B41. A entidade deve avaliar se o investimento em ativos ou a concessão de financiamento a clientes é uma atividade de negócio principal com base nos fatos da época, de modo que uma alteração no resultado da avaliação não altera o resultado das avaliações anteriores. Consequentemente, a entidade classifica e apresenta receitas e despesas aplicando a alteração no resultado da avaliação prospectivamente a partir da data da alteração e não reclassifica os valores apresentados antes da data da alteração. A menos que seja impraticável, o item 51(c)(ii) exige que a entidade divulgue o valor e a classificação de itens de receitas e despesas antes e depois da data da alteração no resultado da avaliação no período corrente e o valor e classificação no período anterior de itens cuja classificação foi alterada devido à alteração no resultado da avaliação.
 
 ##### Operacional
 
@@ -1114,7 +1112,7 @@ B63. Os itens de B60 a B62 estabelecem requisitos para receitas e despesas de um
 B64. Por exemplo, a entidade classifica:
 
 - (a) na categoria operacional - ganhos e perdas na alienação de uma subsidiária consolidada, se a subsidiária incluiu ativos que geraram receitas e despesas que a entidade classificou na categoria operacional imediatamente antes da alienação. Os ganhos e perdas incluem a reclassificação de patrimônio líquido para lucro ou prejuízo líquido das diferenças cambiais exigida pelo item 48 do CPC 02;
-- (b) na categoria operacional - uma perda por redução ao valor recuperável resultante da classificação de um grupo de alienação como mantido para venda pela entidade que aplica o CPC 31, se o grupo de alienação incluiu ativos que geraram receitas e despesas que a entidade classificou na categoria operacional imediatamente antes da sua classificação como mantido para venda; e
+- (b) na categoria operacional - uma perda por redução ao valor recuperável resultante da classificação de um grupo de alienação como mantido para venda pela entidade que aplica o CPC 31, se o grupo de alienação incluiu ativos que geraram receitas e despesas que a entidade classificou na categoria operacional imediatamente antes da sua classificação como mantido para venda.
 - (c) na categoria de investimento - ganhos e perdas na alienação de uma subsidiária consolidada, se os únicos ativos da subsidiária forem: i) propriedades para investimento, nas quais a entidade que reporta o consolidado não investiu como uma atividade de negócio principal; e ii) o tributo sobre o lucro ativo correspondente. Os ganhos e perdas incluem a reclassificação de patrimônio líquido para o resultado das diferenças cambiais exigida pelo item 48 do CPC 02.
 
 ##### Classificação das diferenças cambiais e do ganho ou perda na posição monetária líquida
@@ -1126,7 +1124,7 @@ B66. Por exemplo, a entidade classifica as diferenças cambiais de:
 - (a) uma conta a receber descrita no item B48(b) denominada em uma moeda estrangeira, na mesma categoria que as receitas e despesas desse ativo - isto é, na categoria operacional; e
 - (b) um instrumento de dívida que seja um passivo descrito no item B51(a) denominado em uma moeda estrangeira, na mesma categoria que as receitas e despesas desse passivo - isto é, na categoria de financiamento (a menos que a entidade forneça financiamento a clientes como uma atividade de negócio principal e classifique as receitas e despesas do passivo na categoria operacional aplicando o item 65).
 
-B67. A entidade pode classificar em mais de uma categoria as receitas e despesas de uma transação que não envolva apenas a obtenção de financiamento. Por exemplo, a compra de serviços em uma transação denominada em uma moeda estrangeira e negociada com prazos de crédito alongados poderia dar origem a uma despesa para a compra dos serviços classificada na categoria operacional (ver item B55(a)) e despesas de juros classificadas na categoria de financiamento (ver item B54(a)). Nesses casos, observado o item B68, a entidade deve usar o seu julgamento para determinar se a diferença cambial se relaciona com o valor classificado na categoria de financiamento - e classificá-lo nessa categoria - ou se se relaciona com o valor classificado em outra categoria - e classificá-lo nessa categoria. A entidade não deve alocar entre categorias uma diferença cambial resultante de um passivo de uma transação que não envolva apenas a obtenção de financiamento. Ao fazer os seus julgamentos sobre como classificar as diferenças cambiais, a entidade não precisa classificar na mesma categoria as diferenças cambiais relativas a todos esses passivos. Contudo, a entidade deve classificar na mesma categoria as diferenças cambiais sobre passivos semelhantes.
+B67. A entidade pode classificar em mais de uma categoria as receitas e despesas de uma transação que não envolva apenas a obtenção de financiamento. Por exemplo, a compra de serviços em uma transação denominada em uma moeda estrangeira e negociada com prazos de crédito alongados poderia dar origem a uma despesa para a compra dos serviços classificados na categoria operacional (ver item B55(a)) e despesas de juros classificadas na categoria de financiamento (ver item B54(a)). Nesses casos, observado o item B68, a entidade deve usar o seu julgamento para determinar se a diferença cambial se relaciona com o valor classificado na categoria de financiamento - e classificá-lo nessa categoria - ou se se relaciona com o valor classificado em outra categoria - e classificá-lo nessa categoria. A entidade não deve alocar entre categorias uma diferença cambial resultante de um passivo de uma transação que não envolva apenas a obtenção de financiamento. Ao fazer os seus julgamentos sobre como classificar as diferenças cambiais, a entidade não precisa classificar na mesma categoria as diferenças cambiais relativas a todos esses passivos. Contudo, a entidade deve classificar na mesma categoria as diferenças cambiais sobre passivos semelhantes.
 
 B68. Se a aplicação dos requisitos dos itens B65 e B67 envolver custos ou esforços indevidos, a entidade deve classificar, então, as diferenças cambiais afetadas na categoria operacional. A entidade deve avaliar se a classificação das diferenças cambiais conforme descrito nos itens B65 e B67 envolve custos ou esforços indevidos para cada item que dá origem a diferenças cambiais. A avaliação é específica para os fatos e circunstâncias relacionados a cada item. Se os mesmos fatos e circunstâncias se referirem a vários itens, a entidade poderá aplicar a mesma avaliação a cada um dos itens.
 
@@ -1192,7 +1190,7 @@ B80. Ao determinar como utilizar as características da natureza e da função p
 
 - (a) quais rubricas fornecem as informações mais úteis sobre os principais componentes ou fatores da lucratividade da entidade. Por exemplo, para a entidade varejista, um importante componente ou fator de lucratividade pode ser o custo das vendas. A apresentação de uma rubrica de custo das vendas pode fornecer informações relevantes sobre se a receita gerada pela venda de mercadorias cobre o que, para os varejistas, são principalmente custos diretos e qual a margem. No entanto, é improvável que o custo das vendas forneça informações relevantes sobre os componentes ou fatores importantes de lucratividade se a relação entre receitas e custos for menos direta. Por exemplo, para algumas entidades de serviços, as informações sobre despesas operacionais classificadas por natureza, tais como benefícios a empregados, podem ser mais relevantes para os usuários das demonstrações contábeis porque essas despesas são os principais fatores de lucratividade;
 - (b) quais rubricas representam mais de perto a forma como o negócio é administrado e como a administração reporta internamente. Por exemplo, a entidade manufatureira administrada com base nas funções principais pode classificar as despesas por função para fins de relatório interno. Por outro lado, a entidade que tenha uma única função predominante, tal como conceder financiamento a clientes, pode determinar que as rubricas que compreendem despesas classificadas por natureza fornecem as informações mais úteis para fins de relatório interno;
-- (c) o que implica a prática padrão do setor. Se as despesas forem classificadas da mesma forma pelas entidades de um setor, os usuários das demonstrações contábeis poderão comparar mais facilmente as despesas entre entidades do mesmo setor; e
+- (c) o que implica a prática padrão do setor. Se as despesas forem classificadas da mesma forma pelas entidades de um setor, os usuários das demonstrações contábeis poderão comparar mais facilmente as despesas entre entidades do mesmo setor.
 - (d) se a alocação de despesas específicas às funções seria arbitrária na medida em que as rubricas apresentadas não forneceriam uma representação fidedigna das funções. Nesses casos, a entidade deve classificar essas despesas por natureza.
 
 B81. Em alguns casos, a entidade, considerando os fatores definidos no item B80, poderia determinar que a classificação e apresentação de algumas despesas por natureza e de outras despesas por função proporciona o resumo estruturado mais útil. Por exemplo:
@@ -1228,8 +1226,8 @@ B87. O Apêndice A define "outros resultados abrangentes". Os componentes de out
 - (e) ganhos e perdas em ativos financeiros mensurados ao valor justo por meio de outros resultados abrangentes de acordo com o item 4.1.2A do CPC 48;
 - (f) a parcela efetiva de ganhos e perdas de instrumentos de hedge em um hedge de fluxo de caixa e os ganhos e perdas em instrumentos de hedge que protegem investimentos em instrumentos patrimoniais designados ao valor justo por meio de outros resultados abrangentes de acordo com o item 5.7.5 do CPC 48 (ver Capítulo 6 do CPC 48);
 - (g) para passivos específicos designados como ao valor justo por meio do resultado, o valor da mudança no valor justo que é atribuível a mudanças no risco de crédito do passivo (ver item 5.7.7 do CPC 48);
-- (h) mudanças no valor temporal de opções quando separar o valor intrínseco e o valor temporal de um contrato de opção e designar como instrumento de hedge somente as mudanças no valor intrínseco (ver Capítulo 6 do CPC 48);
-- (i) mudanças no valor dos elementos a termo de contratos a termo ao separar o elemento a termo e o elemento à vista de um contrato a termo e designar como instrumento de hedge somente as mudanças no elemento à vista, e mudanças no valor do spread com base na moeda estrangeira de um instrumento financeiro ao excluí-lo da designação desse instrumento financeiro como instrumento de hedge (ver Capítulo 6 do CPC 48);
+- (h) mudanças no valor temporal de opções quando separar o valor intrínseco e o valor temporal de um contrato de opção e designar como o instrumento de hedge somente as mudanças no valor intrínseco (ver Capítulo 6 do CPC 48);
+- (i) mudanças no valor dos elementos a termo de contratos a termo ao separar o elemento a termo e o elemento à vista de um contrato a termo e designar como o instrumento de hedge somente as mudanças no elemento à vista, e mudanças no valor do spread com base na moeda estrangeira de um instrumento financeiro ao excluí-lo da designação desse instrumento financeiro como o instrumento de hedge (ver Capítulo 6 do CPC 48);
 - (j) receitas ou despesas financeiras de seguro de contratos emitidos dentro do alcance do CPC 50 excluídas de lucro ou prejuízo líquido quando as receitas ou despesas financeiras de seguro totais são desagregadas para incluir em lucro ou prejuízo líquido um valor determinado por uma alocação sistemática aplicando o item 88(b) do CPC 50, ou por um valor que elimina descasamentos contábeis com as receitas ou despesas financeiras decorrentes dos itens subjacentes, aplicando o item 89(b) do CPC 50; e
 - (k) receitas ou despesas financeiras de contratos de resseguro mantidos excluídas de lucro ou prejuízo líquido quando as receitas ou despesas financeiras de resseguro totais são desagregadas para incluir em lucro ou prejuízo líquido um valor determinado por uma alocação sistemática aplicando o item 88(b) do CPC 48.
 
@@ -1247,7 +1245,7 @@ B91. Para algumas entidades, tais como instituições financeiras, uma apresenta
 
 B92. Ao aplicar o item 96, permite-se que a entidade apresente alguns de seus ativos e passivos usando uma classificação circulante/não circulante e outros em ordem de liquidez, quando isso fornecer um resumo estruturado mais útil. A necessidade de uma base mista de apresentação pode surgir quando a entidade tiver diversas operações.
 
-B93. As informações sobre datas esperadas de realização de ativos e passivos são úteis ao avaliar a liquidez e a solvência da entidade. O CPC 40 exige a divulgação da análise de vencimento de ativos e passivos financeiros. Ativos financeiros incluem contas a receber de clientes e outras, e passivos financeiros incluem contas a pagar a fornecedores e outras. As informações sobre a data esperada de recuperação de ativos não monetários, tais como estoques, e a data esperada de liquidação de passivos, tais como provisões, também são úteis, independentemente de os ativos e passivos serem classificados como circulantes ou não circulantes. Por exemplo, a entidade divulga nas notas explicativas o valor dos estoques que espera recuperar após os doze meses posteriores ao período de reporte.
+B93. As informações sobre datas esperadas de realização de ativos e passivos são úteis ao avaliar a liquidez e a solvência da entidade. O CPC 40 exige a divulgação da análise de vencimento de ativos e passivos financeiros. Ativos financeiros incluem contas a receber de clientes e outras, e passivos financeiros incluem contas a pagar a fornecedores e outras. As informações sobre a data esperada de recuperação de ativos não monetários, tais como estoques, e a data esperada de liquidação de passivos, tais como provisões, também são úteis, independente de os ativos e passivos serem classificados como circulantes ou não circulantes. Por exemplo, a entidade divulga nas notas explicativas o valor dos estoques que espera recuperar após os doze meses posteriores ao período de reporte.
 
 ##### Ativo circulante
 
@@ -1276,7 +1274,7 @@ B99. O direito da entidade de diferir a liquidação de um passivo por pelo meno
 
 B100. O direito da entidade de diferir a liquidação de um passivo decorrente de um acordo de empréstimo durante pelo menos 12 meses após o período de reporte pode estar sujeito ao cumprimento, pela entidade, das condições especificadas nesse acordo de empréstimo (doravante denominado "acordos"). Para fins de aplicação do item 101(d), esses acordos:
 
-- (a) afetam a existência desse direito na data do balanço - conforme ilustrado nos itens B102 e B103 - se a entidade for obrigada a cumprir o acordo até a data do balanço. Esse acordo afeta a existência ou não do direito na data do balanço, mesmo que o cumprimento do acordo seja avaliado apenas após a data do balanço (por exemplo, um acordo baseado na posição financeira da entidade na data do balanço, mas avaliado quanto à conformidade somente após a data do balanço); e
+- (a) afetam a existência desse direito na data do balanço - conforme ilustrado nos itens B102 e B103 - se a entidade for obrigada a cumprir o acordo até a data do balanço. Esse acordo afeta a existência ou não do direito na data do balanço, mesmo que o cumprimento do acordo seja avaliado apenas após a data do balanço (por exemplo, um acordo baseado na posição financeira da entidade na data do balanço, mas avaliado quanto à conformidade somente após a data do balanço).
 - (b) não afetam a existência desse direito na data do balanço se a entidade for obrigada a cumprir o acordo apenas após a data do balanço (por exemplo, um acordo baseado na posição financeira da entidade seis meses após a data do balanço).
 
 B101. Se a entidade tem o direito, na data do balanço, de postergar a liquidação de uma obrigação por pelo menos doze meses após a data do balanço utilizando uma linha de crédito existente, ela classifica a obrigação como não circulante, mesmo se a obrigação for devida em um período menor. Se a entidade não tiver esse direito, a entidade não considera o potencial de refinanciar a obrigação e a classifica como circulante.
@@ -1296,7 +1294,7 @@ B105. Se os seguintes eventos ocorrerem entre a data do balanço e a data em que
 
 B106. Ao aplicar os itens 101, 102 e de B96 a B103, a entidade pode classificar passivos decorrentes de empréstimos como não circulantes quando o seu direito de diferir a liquidação desses passivos estiver sujeito ao cumprimento pela entidade dos covenants em até 12 meses após a data do balanço (ver item B100(b)). Nessas situações, a entidade deve divulgar informações nas notas explicativas que permitam aos usuários das demonstrações contábeis compreender o risco de que os passivos possam tornar-se exigíveis em até 12 meses após a data do balanço, incluindo:
 
-- (a) informações sobre os covenants (incluindo a sua natureza e quando a entidade é obrigada a cumpri-los) e o valor contábil dos passivos relacionados; e
+- (a) informações sobre os covenants (incluindo a sua natureza e quando a entidade é obrigada a cumpri-los) e o valor contábil dos passivos relacionados.
 - (b) fatos e circunstâncias, se houver, que indiquem que a entidade possa ter dificuldade em cumprir os covenants - por exemplo, se a entidade agiu durante ou após o período de reporte para evitar ou mitigar um possível descumprimento de covenant. Esses fatos e circunstâncias também podem incluir o fato de que a entidade não teria cumprido os covenants se eles fossem avaliados quanto ao cumprimento com base nas circunstâncias da entidade na data do balanço.
 
 ###### Liquidação (itens 101(a), 101(c) e 101(d))
@@ -1505,7 +1503,7 @@ C3. Em suas demonstrações contábeis anuais, a entidade deve divulgar, para o 
 
 C4. Se a entidade aplicar o CPC 21 na elaboração de demonstrações contábeis intermediárias condensadas no primeiro ano de aplicação deste Pronunciamento técnico, a entidade deve apresentar nas demonstrações contábeis intermediárias condensadas cada título que espera utilizar na aplicação do Pronunciamento técnico e os subtotais exigidos pelos itens de 69 a 74 deste Pronunciamento técnico, apesar dos requisitos do item 10 do CPC 21. A entidade não deve aplicar os requisitos do item 10 do CPC 21 para títulos e subtotais nas demonstrações contábeis intermediárias condensadas até que tenha emitido o seu primeiro conjunto de demonstrações contábeis anuais elaboradas de acordo com este Pronunciamento técnico.
 
-C5. Se a entidade aplicar o CPC 21 na elaboração de demonstrações contábeis intermediárias no primeiro ano de aplicação deste Pronunciamento técnico, a entidade deve divulgar, como parte das informações exigidas pelo item 16A(a) do CPC 21, conciliações para cada rubrica apresentada na demonstração do resultado dos períodos comparativos imediatamente anteriores aos períodos corrente e acumulado. As conciliações são necessárias entre:
+C5. Se a entidade aplicar o CPC 21 na elaboração de demonstrações contábeis intermediárias no primeiro ano de aplicação deste Pronunciamento técnico, a entidade deve divulgar, como parte das informações exigida pelo item 16A(a) do CPC 21, conciliações para cada rubrica apresentada na demonstração do resultado dos períodos comparativos imediatamente anteriores aos períodos corrente e acumulado. As conciliações são necessárias entre:
 
 - (a) os valores atualizados apresentados aplicando as políticas contábeis para o período comparativo e o período comparativo acumulado quando a entidade aplica este Pronunciamento técnico; e
 - (b) os valores anteriormente apresentados aplicando as políticas contábeis para o período comparativo e período comparativo acumulado quando a entidade aplicou o CPC 26.
@@ -1518,4 +1516,4 @@ C7. Na data de aplicação inicial deste Pronunciamento técnico, a entidade ele
 
 C8. Este Pronunciamento substitui o Pronunciamento Técnico CPC 26 (R1) - Apresentação das Demonstrações Contábeis, aprovado pelo Comitê de Pronunciamentos Contábeis em 13 de novembro de 2025.
 
-i. Este Pronunciamento Técnico adota a nomenclatura "balanço patrimonial" e "demonstração do resultado" para se referir às demonstrações contábeis primárias definidas no item 10, considerando o uso destes termos na legislação societária brasileira, bem como o amplo uso destes pelos usuários das demonstrações contábeis na jurisdição brasileira. Atente-se também que o termo usado na legislação societária equivalente às demonstrações contábeis é o de demonstrações financeiras. Conforme descrito no item 11 deste Pronunciamento Técnico, a utilização de termos alternativos é permitida, desde que represente fidedignamente a natureza das respectivas demonstrações primárias da entidade.
+<sup>i</sup> Este Pronunciamento Técnico adota a nomenclatura "balanço patrimonial" e "demonstração do resultado" para se referir às demonstrações contábeis primárias definidas no item 10, considerando o uso destes termos na legislação societária brasileira, bem como o amplo uso destes pelos usuários das demonstrações contábeis na jurisdição brasileira. Atente-se também que o termo usado na legislação societária equivalente às demonstrações contábeis é o de demonstrações financeiras. Conforme descrito no item 11 deste Pronunciamento Técnico, a utilização de termos alternativos é permitida, desde que represente fidedignamente a natureza das respectivas demonstrações primárias da entidade.
