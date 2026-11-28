@@ -10,6 +10,7 @@
     "normas/CPCs/CPC_06.md",
     "normas/CPCs/CPC_07.md",
     "normas/CPCs/CPC_08.md",
+    "normas/CPCs/CPC_09.md",
     "normas/CPCs/CPC_13.md",
     "normas/CPCs/CPC_16.md",
     "normas/CPCs/CPC_18.md",
@@ -74,6 +75,9 @@
     "normas/CPCs/CPC_01.md": [
       "DISPOSIÇÕES TRANSITÓRIAS",
       "APÊNDICES A, B e C"
+    ],
+    "normas/CPCs/CPC_09.md": [
+      "ORIGEM E RAZÕES CONCEITUAIS PARA A ELABORAÇÃO E DIVULGAÇÃO DA DVA"
     ],
     "normas/CPCs/CPC_16.md": [
       "RECONHECIMENTO NO RESULTADO"
@@ -144,6 +148,13 @@
       "sha256": "10e86ea8d2e658c031d0c2567b97f314eed29a0a0740812ff9b66476b7789a55",
       "conferido_em": "2026-11-28",
       "revisao": "CPC_08(R1)",
+      "sem_explicacao": 0
+    },
+    "normas/CPCs/CPC_09.md": {
+      "arquivo": "CPCs/CPC 09.pdf",
+      "sha256": "b845c34874cafae0d16c38355d3dbe0ab27949c287599deaa037eabcb22737cd",
+      "conferido_em": "2026-11-28",
+      "revisao": "CPC_09R1",
       "sem_explicacao": 0
     },
     "normas/CPCs/CPC_13.md": {
@@ -433,6 +444,35 @@
         "motivo": "\"comentá-las\" é quebrado com hífen no fim da linha do PDF (p.11) e a extração junta as partes"
       }
     ],
+    "normas/CPCs/CPC_08.md": [
+      {
+        "pdf": "8 891 n 1 161 1 tir n",
+        "markdown": "",
+        "motivo": "texto da fórmula da nota 1 (p.7), que virou imagem (assets/cpc-08-nota-1-formula.png)"
+      },
+      {
+        "pdf": "1,70 1,70 12",
+        "markdown": "1,70 1,70",
+        "motivo": "número da p.12 que o PDF lê no meio da tabela de informações da emissão"
+      }
+    ],
+    "normas/CPCs/CPC_09.md": [
+      {
+        "pdf": "13http",
+        "markdown": "13 http",
+        "motivo": "o PDF gruda o número da nota ao endereço (13http, 14http) (p.23)"
+      },
+      {
+        "pdf": "14http",
+        "markdown": "14 http",
+        "motivo": "o PDF gruda o número da nota ao endereço (13http, 14http) (p.23)"
+      },
+      {
+        "pdf": "15https",
+        "markdown": "15 https",
+        "motivo": "o PDF gruda o número da nota ao endereço (15https) (p.24)"
+      }
+    ],
     "normas/CPCs/CPC_18.md": [
       {
         "pdf": "a",
@@ -589,18 +629,6 @@
         "pdf": "10.000,0 0",
         "markdown": "10.000,00",
         "motivo": "o PDF corta a palavra pela largura da coluna na tabela A.1 (p.11)"
-      }
-    ],
-    "normas/CPCs/CPC_08.md": [
-      {
-        "pdf": "8 891 n 1 161 1 tir n",
-        "markdown": "",
-        "motivo": "texto da fórmula da nota 1 (p.7), que virou imagem (assets/cpc-08-nota-1-formula.png)"
-      },
-      {
-        "pdf": "1,70 1,70 12",
-        "markdown": "1,70 1,70",
-        "motivo": "número da p.12 que o PDF lê no meio da tabela de informações da emissão"
       }
     ]
   }
