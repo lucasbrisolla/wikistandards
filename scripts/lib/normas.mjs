@@ -56,6 +56,8 @@ export function validarProveniencia(registro) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(registro.conferido_em ?? '')) p.push('conferido_em: data AAAA-MM-DD');
   if (typeof registro.revisao !== 'string' || !registro.revisao.trim()) p.push('revisao: rótulo da revisão da norma');
   if (!Number.isInteger(registro.sem_explicacao) || registro.sem_explicacao < 0) p.push('sem_explicacao: inteiro ≥ 0');
+  if (!Number.isInteger(registro.tachados_a_conferir) || registro.tachados_a_conferir < 0)
+    p.push('tachados_a_conferir: inteiro ≥ 0 (rode conferir-tachados ao registrar)');
   return p;
 }
 
@@ -364,8 +366,13 @@ export function lintar(path, texto, estado) {
   if (imgs) p.push({ regra: 'img-placeholder', nivel: 'aviso', msg: `${imgs} marcador(es) "<!-- image -->"` });
   if (/\n{4,}/.test(texto)) p.push({ regra: 'linhas-vazias', nivel: 'aviso', msg: '3+ linhas em branco seguidas' });
 
+  // Norma revisada não pode ter defeito de estrutura conhecido: esses avisos viram erro.
+  if ((estado.revisados ?? []).includes(path)) for (const x of p) if (DEFEITOS.has(x.regra)) x.nivel = 'erro';
   return p;
 }
+
+/** Avisos que apontam defeito real (não calibração): em norma revisada, são erro. */
+export const DEFEITOS = new Set(['paragrafo-cortado', 'item-colado', 'tachado-colado', 'alinea-emendada', 'img-placeholder']);
 
 export function analisarTudo() {
   const estado = lerEstado();
