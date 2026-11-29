@@ -67,7 +67,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [ ] `normas/CPCs/CPC_37.md` — `30.745` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading, tachado-nao-confirmado
 - [ ] `normas/CPCs/CPC_38.md` — `52.512` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_39.md` — `19.578` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
-- [ ] `normas/CPCs/CPC_40.md` — `28.004` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading
+- [ ] `normas/CPCs/CPC_40.md` — `29.569` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading, tachado-nao-confirmado
 - [ ] `normas/CPCs/CPC_41.md` — `24.311` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [x] `normas/CPCs/CPC_42.md` — `2.991` palavras
 - [x] `normas/CPCs/CPC_43.md` — `2.665` palavras

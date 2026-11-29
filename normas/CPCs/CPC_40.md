@@ -118,6 +118,14 @@ acordo  com  os  itens  16A  e  16B  ou  itens  16C  e  16D  do  CPC  39  -  Ins
 5. Este  pronunciamento  deve  ser  aplicado  a  contratos  de  compra  ou  venda  de  item  não financeiro que esteja dentro do âmbito do CPC 48. (Alterado pela Revisão CPC 12)
 5. 5A.  Os requisitos de divulgação de risco de crédito, descritos nos itens 35A a 35N, aplicam-se aos direitos  que  o  CPC  47  -  Receita  de  Contrato  com  Cliente  especifica  que  devem  ser contabilizados de acordo com o CPC 48 para as finalidades de reconhecer ganhos ou perdas na  redução ao valor recuperável. Qualquer referência a ativos financeiros ou a instrumentos financeiros  nesses  itens  devem  incluir  esses  direitos,  salvo  se  especificado  de  outro  modo. (Incluído pela Revisão CPC 12)
 
+5B. O item 30A se aplica somente a contratos para adquirir energia elétrica que seja dependente da natureza e que satisfaçam aos requisitos do item 2.3A do CPC 48 e que estejam fora do escopo daquele Pronunciamento Técnico de acordo com os itens B2.7 e B2.8 do CPC 48. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+
+5C. O item 30B se aplica somente a contratos que satisfaçam os requisitos do item 2.3A do CPC 48 e que tenham sido designados para hedge de fluxo de caixa de acordo com o item 6.10.1 do CPC 48. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+
+5D. O item 30C se aplica somente a contratos que satisfaçam os requisitos do item 2.3A do CPC 48 e que tenham sido iniciados pela entidade em vistas de aquisição de energia elétrica. Esses contratos incluem aqueles que estão: (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+- (a) no escopo do CPC 48; e
+- (b) fora do escopo do CPC 48 de acordo com o item 2.4 daquele Pronunciamento Técnico, incluindo aqueles excluídos pelos itens B2.7 e B2.8 daquele Pronunciamento Técnico.
+
 ## Classes de instrumentos financeiros e níveis de divulgação
 
 6. Quando  este  Pronunciamento  exigir  divulgação  por  classe  de  instrumento  financeiro,  a entidade  deve  agrupar  instrumentos  financeiros  em  classes  apropriadas  de  acordo  com  a natureza da informação divulgada e levando em conta as características desses instrumentos financeiros.  A entidade deve fornecer informação suficiente para permitir conciliação com os itens apresentados no balanço patrimonial.
@@ -206,16 +214,22 @@ alterações  no  risco  de  crédito  do  passivo  no  resultado  (ver  item  5
 
 ## Investimento  em  instrumento  patrimonial  designado  ao  valor  justo  por  meio  de  outros resultados abrangentes
 
-- 11A.  Se  a  entidade  tiver  designado  investimentos  em  instrumentos  patrimoniais  para  serem mensurados  ao  valor  justo  por  meio  de  outros  resultados  abrangentes, conforme permitido pelo item 5.7.5 do CPC 48, ela deve divulgar:
+<del>- 11A. Se a entidade tiver designado investimentos em instrumentos patrimoniais para serem mensurados ao valor justo por meio de outros resultados abrangentes, conforme permitido pelo item 5.7.5 do CPC 48, ela deve divulgar:</del>
+- 11A. Se a entidade tiver designado investimentos em instrumentos patrimoniais para serem mensurados ao valor justo por meio de outros resultados abrangentes, conforme permitido pelo item 5.7.5 do CPC 48, ela deve divulgar para cada classe de investimento: (Alterado pela Revisão de Pronunciamentos Técnicos nº 29)
 - (a)   que investimentos em instrumentos patrimoniais foram designados para serem mensurados ao valor justo por meio de outros resultados abrangentes;
 - (b)  as razões de utilizar essa alternativa de apresentação;
-- (c)   o valor justo de cada um desses investimentos ao final do período de relatório;
+<del>- (c) o valor justo de cada um desses investimentos ao final do período de relatório;</del>
+- (c) o valor justo ao final do período de relatório; (Alterada pela Revisão de Pronunciamentos Técnicos nº 29)
 - (d)  os  dividendos  reconhecidos  durante  o  período,  apresentando  separadamente  aqueles relativos  a  investimentos  desreconhecidos  durante  o  período  de  relatório  e  aqueles relativos a investimentos mantidos ao final do período de relatório;
-- (e)   quaisquer  transferências  de  ganho  ou  perda  acumulada  dentro  do  patrimônio  líquido durante o período, incluindo as razões dessas transferências. (Incluído pela Revisão CPC 12)
+<del>- (e) quaisquer transferências de ganho ou perda acumulada dentro do patrimônio líquido durante o período, incluindo as razões dessas transferências.</del> (Incluído pela Revisão CPC 12)
+- (e) quaisquer transferências de ganho ou perda acumulada dentro do patrimônio líquido durante o período, incluindo as razões dessas transferências; (Alterada pela Revisão de Pronunciamentos Técnicos nº 29)
+- (f) o ganho ou perda na mensuração do valor justo apresentada em outros resultados abrangentes durante o período, demonstrando separadamente o ganho ou perda na mensuração do valor justo relacionado a investimentos desreconhecidos durante o período e o ganho ou perda na mensuração do valor justo relacionado a investimentos mantidos na data do balanço. (Incluída pela Revisão de Pronunciamentos Técnicos nº 29)
 - 11B.  Se a entidade tiver desreconhecido investimentos em instrumentos patrimoniais mensurados ao valor justo por meio de outros resultados abrangentes durante o período de relatório, ela deve divulgar:
 - (a)   as razões para a alienação dos investimentos;
 - (b)  o valor justo dos investimentos na data do desreconhecimento;
-- (c)   o ganho ou a perda acumulada na alienação. (Incluído pela Revisão CPC 12)
+<del>- (c) o ganho ou a perda acumulada na alienação.</del> (Incluído pela Revisão CPC 12)
+- (c) o ganho ou a perda acumulada na alienação; (Alterada pela Revisão de Pronunciamentos Técnicos nº 29)
+- (d) quaisquer transferências de ganho ou perda acumulada dentro do patrimônio líquido durante o período relacionado aos investimentos que foram desreconhecidos durante o período de reporte. (Incluída pela Revisão de Pronunciamentos Técnicos nº 29)
 
 ## Reclassificação
 
@@ -338,6 +352,15 @@ Itens de receita, despesa, ganho e perda
 - (d) receita  financeira  contabilizada  em  ativos  que  sofreram  perda  de  valor  recuperável  de acordo  com  o  item  AG93  do  CPC  38  -  Instrumentos  Financeiros:  Reconhecimento e Mensuração; e (Eliminada pela Revisão CPC 12)
 - (e) o  montante da perda no valor recuperável para cada classe de ativo financeiro. (Eliminada pela Revisão CPC 12)
 - 20A. A entidade deve divulgar a análise do ganho ou da perda reconhecida na demonstração do resultado abrangente decorrente do desreconhecimento de ativos financeiros mensurados ao custo amortizado, apresentando separadamente ganhos e perdas decorrentes do desreconhecimento  desses  ativos  financeiros.  Essa  divulgação  deve  incluir  as  razões  do desreconhecimento desses ativos financeiros. (Incluído pela Revisão CPC 12)
+
+20B. A entidade deve divulgar a informação requerida pelo item 20C por classe de ativos financeiros mensurados ao custo amortizado ou ao valor justo por meio de outros resultados abrangentes e por classe de passivos financeiros mensurados ao custo amortizado. A entidade deve avaliar o nível de detalhe a divulgar, o nível apropriado de agregação e desagregação e se os usuários das demonstrações contábeis necessitam de explicações adicionais para analisar quaisquer informações quantitativas divulgadas. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+
+20C. Para permitir a compreensão pelos usuários das demonstrações contábeis dos efeitos de termos contratuais que possam alterar o montante dos fluxos de caixa contratuais baseados na ocorrência (ou não-ocorrência) de um evento contingente que não se relacione diretamente a mudanças em riscos e custos básicos de empréstimo (como o valor do dinheiro no tempo ou risco de crédito), a entidade deve divulgar: (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+- (a) uma descrição qualitativa da natureza do evento contingente;
+- (b) informações quantitativas sobre possíveis alterações nos fluxos de caixa contratuais que poderiam resultar desses termos contratuais (por exemplo, a dispersão (range) de alterações possíveis); e
+- (c) o valor contábil bruto dos ativos financeiros e o custo amortizado dos passivos financeiros sujeitos a esses termos contratuais.
+
+20D. Por exemplo, a entidade deve divulgar a informação requerida pelo item 20C para uma classe de passivos financeiros mensurados ao custo amortizado para os quais os fluxos de caixa contratuais se alteram se a entidade alcança reduções em emissões de gases de efeito estufa. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
 
 ## Outras divulgações
 
@@ -556,6 +579,24 @@ valor  justo  utilizando  técnica  de  avaliação  (ver  itens  AG  74  a  AG7
 5. (c) informações sobre o mercado para os instrumentos financeiros;
 6. (d) informações sobre se e como a entidade pretende dispor dos instrumentos financeiros; e
 7. (e) se  o  instrumento  financeiro  cujo  valor  justo  não  puder  ser  mensurado  de  maneira confiável for desreconhecido, esse fato, seu valor contábil no momento do desreconhecimento e o montante do ganho ou perda reconhecido.
+
+## Contratos referenciados em energia elétrica dependente da natureza (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+
+30A. A entidade deve divulgar em uma única nota explicativa em suas demonstrações contábeis informações sobre contratos que cumpram com o critério estabelecido no item 5B. Especificamente, a entidade deve divulgar informações que permitam aos usuários das suas demonstrações contábeis compreender os efeitos que estes contratos possuem no montante, momento e incerteza de seus fluxos de caixa futuros e no seu desempenho financeiro. Para alcançar esses objetivos a entidade deve divulgar: (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+- (a) informações sobre aspectos contratuais que exponham a entidade a:
+  - (i) variabilidade no montante subjacente de energia elétrica (vide item 2.3A do CPC 48); e
+  - (ii) o risco de que a entidade seja requerida a adquirir energia elétrica durante um intervalo de tempo no qual a entidade não possa utilizar a energia elétrica (vide item B2.7) do CPC 48.
+- (b) informação sobre compromissos não reconhecidos que surjam destes contratos na data do balanço, incluindo:
+  - (i) fluxos de caixa futuros estimados para a aquisição de energia elétrica destes contratos. A entidade deve aplicar julgamento na identificação do número apropriado de intervalos de tempo a ser utilizado na divulgação desses fluxos de caixa futuros estimados. e
+  - (ii) informação qualitativa sobre como a entidade avalia se um contrato pode se tornar oneroso (vide Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes), incluindo as premissas que a entidade utiliza ao realizar essa avaliação.
+- (c) informações qualitativas e quantitativas sobre os efeitos no desempenho financeiro da entidade no período de reporte. A divulgação baseia-se na informação que é aplicável ao período de reporte que a entidade utilizou para avaliar se realizou a compra líquida de energia elétrica (vide item B2.8 do CPC 48). A entidade deve divulgar informações para o período de reporte sobre:
+  - (i) os custos oriundos da aquisição de energia elétrica a partir dos contratos, divulgando separadamente quanto da energia elétrica adquirida não foi utilizada quando de sua entrega;
+  - (ii) os recebimentos oriundos da revenda da energia elétrica que não fora utilizada; e
+  - (iii) os custos oriundos das compras de energia elétrica realizadas para compensar as revendas de energia elétrica não utilizada.
+
+30B. A entidade deve desagregar, para seus contratos que cumpram com os critérios estabelecidos no item 5C, a informação que divulga sobre termos e condições de instrumentos de hedge por categoria de risco. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+
+30C. Se a entidade divulga informação sobre outros contratos referenciados em energia elétrica dependente da natureza conforme descrito no item 5D (incluindo aqueles contratos descritos no item 30B) em outras notas explicativas em suas demonstrações contábeis, a entidade deve incluir referências cruzadas para essas notas na nota explicativa única requerida pelo item 30A. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
 
 ## Natureza e extensão dos riscos decorrentes de instrumentos financeiros
 
@@ -847,6 +888,18 @@ fatos  e  circunstâncias  que  existiam  no  reconhecimento inicial do ativo fi
 Data de vigência e transição (Incluído pela Revisão de Pronunciamentos técnicos n. º24)
 
 44JJ A Revisão de Pronunciamentos Técnicos nº 24, aprovada pelo CPC em 1º de dezembro de 2023, que também alterou o CPC 03 (R2), alterou o item B11F. A entidade deverá aplicar essa alteração quando aplicar as alterações ao CPC 03 (R2). (Incluído pela Revisão de Pronunciamentos técnicos n. º24)
+
+44KK. Não utilizado. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+
+44LL. A Revisão de Pronunciamentos Técnicos nº 29, aprovada pelo CPC em 6 de fevereiro de 2026, adicionou os itens 20B, 20C e 20D e alterou os itens 11A e 11B. A entidade deve aplicar essas alterações quando aplicar as alterações ao CPC 48, de acordo com os itens 7.1.12 e 7.1.13 do CPC 48. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+
+44MM. No período de reporte em que a entidade aplica pela primeira vez as alterações do item 44LL da Revisão de Pronunciamentos Técnicos nº 29, a entidade não é requerida a divulgar a informação que seria de outra forma requerida pelo item 28(f) do CPC 23. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+
+44NN. A Revisão de Pronunciamentos Técnicos nº 29 também alterou o item B38. A entidade deve aplicar estas alterações para o período anual de reporte iniciado em, ou após, 1º de janeiro de 2026. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+
+44OO. A Revisão de Pronunciamentos Técnicos nº 29, que também alterou o CPC 48, adicionou os itens 5B a 5D, 30A a 30C e 44PP. A entidade deve aplicar esses itens quando aplicar as alterações ao CPC 48. Se a entidade não reapresenta a informação comparativa quando aplicar inicialmente as alterações ao CPC 48 de acordo com o item 7.2.51 daquele Pronunciamento Técnico, a entidade não deve divulgar informação comparativa para as divulgações requeridas pelos itens 30A a 30C. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+
+44PP. No período de reporte que a entidade aplica pela primeira vez os itens descritos no item 44OO da Revisão de Pronunciamentos Técnicos nº 29 a entidade não é requerida a divulgar a informação quantitativa que seria de outra forma requerida pelo item 28(f) do CPC 23. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
 
 <!-- image -->
 
@@ -1203,7 +1256,9 @@ Informações qualitativas (item 42E(f))
 
 Ganho ou perda no desreconhecimento (item 42G(a))
 
-- B38.  O item 42G(a) requer que a entidade divulgue o ganho ou a perda no desreconhecimento dos ativos  financeiros  em  que  a entidade tiver envolvimento contínuo. A entidade deve divulgar se o  ganho  ou a perda no  desreconhecimento  ocorreu  porque  os  valores  justos  dos componentes do ativo anteriormente reconhecido (ou seja, os juros no ativo desreconhecido e os  juros  retidos  pela  entidade)  eram  diferentes  do  valor  justo  do  ativo  anteriormente reconhecido  como  um  todo.  Nessa  situação,  a  entidade também  deve  divulgar  se  as mensurações do valor justo incluíram dados significativos que não eram baseados em dados de mercado observáveis, conforme descrito no item 27A.
+<del>- B38. O item 42G(a) requer que a entidade divulgue o ganho ou a perda no desreconhecimento dos ativos financeiros em que a entidade tiver envolvimento contínuo. A entidade deve divulgar se o ganho ou a perda no desreconhecimento ocorreu porque os valores justos dos componentes do ativo anteriormente reconhecido (ou seja, os juros no ativo desreconhecido e os juros retidos pela entidade) eram diferentes do valor justo do ativo anteriormente reconhecido como um todo. Nessa situação, a entidade também deve divulgar se as mensurações do valor justo incluíram dados significativos que não eram baseados em dados de mercado observáveis, conforme descrito no item 27A.</del>
+
+- B38. O item 42G(a) requer que a entidade divulgue o ganho ou a perda no desreconhecimento dos ativos financeiros em que a entidade tiver envolvimento contínuo. A entidade deve divulgar se o ganho ou a perda no desreconhecimento ocorreu porque os valores justos dos componentes do ativo anteriormente reconhecido (ou seja, os juros no ativo desreconhecido e os juros retidos pela entidade) eram diferentes do valor justo do ativo anteriormente reconhecido como um todo. Nessa situação, a entidade também deve divulgar se as mensurações do valor justo incluíram dados significativos não observáveis, conforme descrito nos itens 72 e 73 do CPC 46. (Alterado pela Revisão de Pronunciamentos Técnicos nº 29)
 
 Informações suplementares  (item 42H)
 
