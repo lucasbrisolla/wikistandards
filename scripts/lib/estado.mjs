@@ -8,7 +8,8 @@
 //   estado.ler()                                  seções com padrões + revisoes_cpc (registro de Revisões)
 //   estado.marcarRevisada(norma)
 //   estado.registrarTachados(norma, n)            n = 0 tira a norma do mapa
-//   estado.aceitarDivergencias(norma, [{ pdf, markdown, motivo }])
+//   estado.aceitarDivergencias(norma, [{ pdf, markdown, motivo }], conferencia?)  com a conferência recalculada,
+//                                                 grava aceitas + conferência juntas
 //   estado.registrarConferencia(norma, registro)  registro de proveniência do PDF, ou SEM_FONTE; guarda junto
 //                                                 a impressão digital do Markdown (texto_conferido)
 //   estado.normalizar()                           regrava no formato canônico, sem mudar nada
@@ -93,6 +94,17 @@ export function estadoEditorial(raiz) {
       throw new Error(`norma não existe no repositório: ${norma}`);
   };
 
+  // valida a conferência e tira a impressão do Markdown como está agora (quem chama não tem como errá-la);
+  // devolve a mudança a aplicar
+  const prepararConferencia = (norma, registro) => {
+    exigir(validarProveniencia(registro), `conferência de ${norma}`);
+    const impressao = impressaoDoTexto(readFileSync(join(raiz, norma), 'utf8'));
+    return (e) => {
+      e.proveniencia[norma] = registro;
+      e.texto_conferido[norma] = impressao;
+    };
+  };
+
   // lê, aplica a mudança (que valida antes de mexer) e grava
   const operar = (mudar) => {
     const e = lerArquivo();
@@ -118,22 +130,19 @@ export function estadoEditorial(raiz) {
         else delete e.tachados[norma];
       });
     },
-    aceitarDivergencias(norma, lista) {
+    // com `conferencia` (recalculada já contando as novas aceitas), grava as duas coisas na mesma escrita
+    aceitarDivergencias(norma, lista, conferencia) {
       exigirNorma(norma);
       exigir(validarAceitas(lista), `divergências aceitas de ${norma}`);
+      const conferir = conferencia === undefined ? null : prepararConferencia(norma, conferencia);
       return operar((e) => {
         e.divergencias_aceitas[norma] = [...(e.divergencias_aceitas[norma] ?? []), ...lista];
+        conferir?.(e);
       });
     },
     registrarConferencia(norma, registro) {
       exigirNorma(norma);
-      exigir(validarProveniencia(registro), `conferência de ${norma}`);
-      // a impressão é tirada aqui, do arquivo como está agora: quem chama não tem como errá-la
-      const impressao = impressaoDoTexto(readFileSync(join(raiz, norma), 'utf8'));
-      return operar((e) => {
-        e.proveniencia[norma] = registro;
-        e.texto_conferido[norma] = impressao;
-      });
+      return operar(prepararConferencia(norma, registro));
     },
     normalizar() {
       return operar(() => {});

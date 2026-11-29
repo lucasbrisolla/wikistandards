@@ -146,3 +146,18 @@ test('ciclo: registrar, editar o Markdown, o lint acusa conferência velha; regi
   r.estado.registrarConferencia(N10, CONFERENCIA);
   assert.deepEqual(lint(), []);
 });
+
+test('aceitarDivergencias com a conferência recalculada grava as duas coisas juntas, com a impressão', () => {
+  const r = repo({ revisados: [N10], proveniencia: { [N10]: { ...CONFERENCIA, sem_explicacao: 2 } } });
+  const novo = r.estado.aceitarDivergencias(N10, [{ pdf: 'a', markdown: '', motivo: 'm' }], CONFERENCIA);
+  assert.equal(novo.divergencias_aceitas[N10].length, 1);
+  assert.equal(novo.proveniencia[N10].sem_explicacao, 0);
+  assert.match(novo.texto_conferido[N10], /^[0-9a-f]{64}$/);
+});
+
+test('aceitarDivergencias com conferência inválida não grava nada (nem as aceitas)', () => {
+  const r = repo({ revisados: [N10] });
+  const antes = r.arquivo();
+  assert.throws(() => r.estado.aceitarDivergencias(N10, [{ pdf: 'a', markdown: '', motivo: 'm' }], { ...CONFERENCIA, sha256: 'x' }), /sha256/);
+  assert.equal(r.arquivo(), antes);
+});
