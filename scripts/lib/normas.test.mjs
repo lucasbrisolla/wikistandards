@@ -75,7 +75,7 @@ test('divergências aceitas precisam de trecho e motivo', () => {
 });
 
 // ---------- parágrafo cortado e alínea emendada (avisos) ----------
-import { alineaEmendada, paragrafosCortados } from './normas.mjs';
+import { alineaEmendada, paragrafosCortados, paragrafosCortadosMaiuscula } from './normas.mjs';
 
 test('parágrafo partido pela quebra de página é apontado, com a linha', () => {
   const md = ['- 1.1 O objetivo forma a base. O conceito de entidade que', '', 'reporta, elementos e mensuração decorrem do objetivo.'];
@@ -94,6 +94,32 @@ test('não é parágrafo cortado: frase terminada, título, tabela, alínea nova
   assert.deepEqual(paragrafosCortados(['| a | b |', '', 'texto']), []);
   assert.deepEqual(paragrafosCortados(['- (a) primeira alínea; e', '', '- (b) segunda alínea.']), []);
   assert.deepEqual(paragrafosCortados(['texto sem ponto', '', 'Outro parágrafo.']), []);
+});
+
+// Casos reais (CPC 19 itens 11 e 24, CPC 15, CPC 30), achados só à vista na revisão de 29/11.
+const LONGA = 'Eu investidor deve contabilizar esse investimento utilizando o método da equivalência, de acordo com o';
+test('continuação em maiúscula depois de linha longa que para no meio da frase é apontada', () => {
+  assert.deepEqual(paragrafosCortadosMaiuscula([LONGA + ' Pronunciamento Técnico', '', 'CPC 18 - Investimento em Coligada.']), [1]);
+  assert.deepEqual(paragrafosCortadosMaiuscula([LONGA + ' que outros', '', '<sup>1</sup> Nota.', '', 'Pronunciamentos Técnicos se aplicam.']), [1]);
+  assert.deepEqual(paragrafosCortadosMaiuscula([LONGA + ' Passivos Contingentes e Ativos,', '', 'Contingentes. Os passivos.']), [1]);
+});
+
+test('não é continuação em maiúscula: título curto, conta, rótulo de item, alínea, frase terminada ou lista', () => {
+  assert.deepEqual(paragrafosCortadosMaiuscula(['9. Vendas de unidades imobiliárias', '', 'Este exemplo foi retirado.']), [], 'linha curta');
+  assert.deepEqual(paragrafosCortadosMaiuscula([LONGA + ' valor de $ 8', '', 'Observe-se que o AVP.']), [], 'termina em número');
+  assert.deepEqual(paragrafosCortadosMaiuscula([LONGA + ' contrato', '', 'B12. Negócios em conjunto.']), [], 'rótulo de item');
+  assert.deepEqual(paragrafosCortadosMaiuscula([LONGA + ' contrato', '', '38 a 42. (Eliminados).']), [], 'faixa de itens');
+  assert.deepEqual(paragrafosCortadosMaiuscula([LONGA + ' contrato', '', '(b) segunda alínea.']), [], 'alínea');
+  assert.deepEqual(paragrafosCortadosMaiuscula([LONGA + ' contrato.', '', 'Outro parágrafo.']), [], 'frase terminada');
+  assert.deepEqual(paragrafosCortadosMaiuscula(['- ' + LONGA + ' contrato', '', 'Outro parágrafo.']), [], 'linha de lista');
+  assert.deepEqual(paragrafosCortadosMaiuscula(['## ' + LONGA, '', 'Outro parágrafo.']), [], 'título');
+});
+
+test('em norma revisada, a continuação em maiúscula é erro; em norma crua, aviso', () => {
+  const texto = `${TEXTO}\n${LONGA} Pronunciamento Técnico\n\nCPC 18 - Investimento em Coligada.\n`;
+  const rev = lintar(NORMA, texto, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  assert.deepEqual(regras(rev, 'erro'), ['paragrafo-cortado-maiuscula']);
+  assert.deepEqual(regras(lintar(NORMA, texto, estado({ revisados: [] })), 'aviso'), ['paragrafo-cortado-maiuscula']);
 });
 
 test('alínea seguinte emendada na anterior é apontada; enumeração no meio da frase, não', () => {
