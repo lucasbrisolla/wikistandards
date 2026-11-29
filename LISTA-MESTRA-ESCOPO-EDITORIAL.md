@@ -84,7 +84,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 
 ## Normas ICPC
 
-- [x] `normas/ICPCs/ICPC_01.md` — `9.222` palavras
+- [x] `normas/ICPCs/ICPC_01.md` — `9.238` palavras
 - [ ] `normas/ICPCs/ICPC_02.md` — `2.397` palavras — não revisado: cabecalho, alinea-quebrada
 - [ ] `normas/ICPCs/ICPC_03.md` — `6.687` palavras — não revisado: cabecalho, alinea-quebrada
 - [ ] `normas/ICPCs/ICPC_04.md` — `1.401` palavras — não revisado: cabecalho

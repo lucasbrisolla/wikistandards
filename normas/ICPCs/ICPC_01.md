@@ -53,6 +53,7 @@
 - CPC 47 - Receita de Contrato com Cliente (Incluído pela Revisão CPC 12)
 - CPC 48 - Instrumentos Financeiros (Incluído pela Revisão CPC 12)
 - ICPC 03 - Aspectos Complementares das Operações de Arrendamento Mercantil, parte A: Determinação se um Contrato contém Arrendamento (Eliminada pela Revisão CPC 13)
+- ICPC 17 - Contratos de Concessão: Evidenciação (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Histórico
 
