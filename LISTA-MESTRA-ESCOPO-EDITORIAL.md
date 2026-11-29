@@ -32,7 +32,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_01.md` — `21.711` palavras
 - [x] `normas/CPCs/CPC_02.md` — `11.590` palavras
 - [x] `normas/CPCs/CPC_03.md` — `9.982` palavras
-- [x] `normas/CPCs/CPC_04.md` — `18.391` palavras
+- [x] `normas/CPCs/CPC_04.md` — `18.685` palavras
 - [x] `normas/CPCs/CPC_05.md` — `5.891` palavras
 - [x] `normas/CPCs/CPC_06.md` — `18.374` palavras
 - [x] `normas/CPCs/CPC_07.md` — `4.205` palavras
@@ -44,7 +44,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_13.md` — `5.810` palavras
 - [ ] `normas/CPCs/CPC_14.md` — `24.853` palavras — não revisado: cabecalho, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_15.md` — `37.660` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
-- [x] `normas/CPCs/CPC_16.md` — `4.796` palavras
+- [x] `normas/CPCs/CPC_16.md` — `4.925` palavras
 - [ ] `normas/CPCs/CPC_17.md` — `5.545` palavras — não revisado: cabecalho, alinea-quebrada
 - [x] `normas/CPCs/CPC_18.md` — `6.335` palavras
 - [ ] `normas/CPCs/CPC_19.md` — `16.860` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
@@ -90,7 +90,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [ ] `normas/ICPCs/ICPC_04.md` — `1.401` palavras — não revisado: cabecalho
 - [ ] `normas/ICPCs/ICPC_05.md` — `1.489` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/ICPCs/ICPC_06.md` — `4.804` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading
-- [x] `normas/ICPCs/ICPC_07.md` — `1.911` palavras
+- [x] `normas/ICPCs/ICPC_07.md` — `2.071` palavras
 - [x] `normas/ICPCs/ICPC_08.md` — `2.274` palavras
 - [x] `normas/ICPCs/ICPC_09.md` — `15.529` palavras
 - [x] `normas/ICPCs/ICPC_10.md` — `5.385` palavras
@@ -99,13 +99,13 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/ICPCs/ICPC_13.md` — `1.432` palavras
 - [x] `normas/ICPCs/ICPC_14.md` — `3.579` palavras
 - [x] `normas/ICPCs/ICPC_15.md` — `932` palavras
-- [x] `normas/ICPCs/ICPC_16.md` — `1.215` palavras
+- [x] `normas/ICPCs/ICPC_16.md` — `1.330` palavras
 - [x] `normas/ICPCs/ICPC_17.md` — `963` palavras
 - [x] `normas/ICPCs/ICPC_18.md` — `2.115` palavras
-- [x] `normas/ICPCs/ICPC_19.md` — `2.266` palavras
-- [x] `normas/ICPCs/ICPC_20.md` — `3.947` palavras
+- [x] `normas/ICPCs/ICPC_19.md` — `2.341` palavras
+- [x] `normas/ICPCs/ICPC_20.md` — `4.111` palavras
 - [x] `normas/ICPCs/ICPC_21.md` — `1.062` palavras
-- [x] `normas/ICPCs/ICPC_22.md` — `1.830` palavras
+- [x] `normas/ICPCs/ICPC_22.md` — `2.054` palavras
 - [x] `normas/ICPCs/ICPC_23.md` — `628` palavras
 
 ## Normas NBC TA/CTA

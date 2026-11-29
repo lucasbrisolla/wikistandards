@@ -19,8 +19,9 @@
 
 ## Referências
 
-- CPC 26 - Apresentação das Demonstrações Contábeis
-- CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
+- <del>CPC 26 - Apresentação das Demonstrações Contábeis</del> (Eliminado pela Revisão de Pronunciamentos Técnicos nº 28)
+- <del>CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro</del>
+- CPC 23 - Base de Preparação das Demonstrações Contábeis (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - CPC 24 - Evento Subsequente
 - CPC 32 - Tributos sobre o Lucro
 
@@ -78,7 +79,9 @@
 
 13. A entidade deve reavaliar o julgamento ou a estimativa requerida por esta Interpretação se os fatos e circunstâncias sobre os quais se baseiam o julgamento ou a estimativa mudarem ou como resultado de novas informações que afetam o julgamento ou a estimativa anterior. Por exemplo, a mudança em fatos e circunstâncias pode mudar as conclusões da entidade sobre a aceitabilidade do tratamento fiscal ou a estimativa da entidade do efeito da incerteza, ou ambos. Os itens A1 a A3, a seguir, estabelecem orientação sobre mudanças em fatos e circunstâncias.
 
-14. A entidade deve refletir o efeito da mudança em fatos e circunstâncias ou de novas informações como uma mudança na estimativa contábil, aplicando o CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro. A entidade deve aplicar o CPC 24 - Evento Subsequente para determinar se a mudança ocorrida após o encerramento do período contábil é evento que requer ajustes ou não.
+<del>14. A entidade deve refletir o efeito da mudança em fatos e circunstâncias ou de novas informações como uma mudança na estimativa contábil, aplicando o CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro. A entidade deve aplicar o CPC 24 - Evento Subsequente para determinar se a mudança ocorrida após o encerramento do período contábil é evento que requer ajustes ou não.</del>
+
+14. A entidade deve refletir o efeito da mudança em fatos e circunstâncias ou de novas informações como uma mudança na estimativa contábil, aplicando o CPC 23 – Base de Preparação das Demonstrações Contábeis. A entidade deve aplicar o CPC 24 – Evento Subsequente para determinar se a mudança ocorrida após o encerramento do período contábil é evento que requer ajustes ou não. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Apêndice A - Orientação de aplicação
 
@@ -103,8 +106,10 @@ A3. É improvável que a ausência de concordância ou discordância com tratame
 
 A4. Quando há incerteza sobre tratamentos de tributos sobre o lucro, a entidade deve determinar se deve divulgar:
 
-- (a) julgamentos feitos ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando o item 122 do CPC 26; e
-- (b) informações sobre as premissas e informações feitas ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando os itens 125 a 129 do CPC 26.
+<del>- (a) julgamentos feitos ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando o item 122 do CPC 26; e</del>
+- (a) julgamentos feitos ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando o item 27G do CPC 23; e (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
+<del>- (b) informações sobre as premissas e informações feitas ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando os itens 125 a 129 do CPC 26.</del>
+- (b) informações sobre as premissas e informações feitas ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando o os itens de 31A a 31E do CPC 23. (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
 
 A5. Se a entidade concluir que é provável que a autoridade fiscal aceite o tratamento fiscal incerto, a entidade deve determinar se deve divulgar o efeito potencial da incerteza como contingência relacionada a tributos, aplicando o item 88 do CPC 32.
 
@@ -115,6 +120,8 @@ Este Apêndice faz parte integrante desta Interpretação e tem a mesma importâ
 ### Data de vigência
 
 B1. A vigência da presente Interpretação será dada pelos órgãos reguladores que a aprovarem, não obstante, para atendimento às normas internacionais de contabilidade, a entidade deve aplicar esta Interpretação para períodos de relatórios anuais com início em, ou após, 1º de janeiro de 2019.
+
+B1A. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 14 e A4. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Transição
 

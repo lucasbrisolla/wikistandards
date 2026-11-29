@@ -18,8 +18,10 @@
 - CPC 00 - Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14)
 - CPC 10 - Pagamento Baseado em Ações
 - CPC 15 - Combinação de Negócios
-- CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
-- CPC 26 - Apresentação das Demonstrações Contábeis
+- <del>CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro</del>
+- CPC 23 - Base de Preparação das Demonstrações Contábeis (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
+- <del>CPC 26 - Apresentação das Demonstrações Contábeis</del>
+- CPC 51 - Apresentação e Divulgação nas Demonstrações Contábeis (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - <del>CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração</del> (Eliminado pela Revisão CPC 12)
 - CPC 48 - Instrumentos Financeiros (Incluído pela Revisão CPC 12)
 - CPC 39 - Instrumentos Financeiros: Apresentação
@@ -70,10 +72,14 @@
 
 10. Quando apenas parte do passivo financeiro for extinto, o valor deve ser atribuído de acordo com o item 8 desta interpretação. A importância atribuída à parte remanescente do passivo financeiro fará parte da avaliação se as condições dessa parcela remanescente tiverem sido substancialmente modificadas. Se o passivo remanescente tiver sido substancialmente alterado, a entidade deve contabilizar a alteração como extinção da obrigação original e o reconhecimento de novo passivo como requerido pelo item 3.3.2 do CPC 48. (Alterado pela Revisão CPC 12)
 
-11. A entidade deve divulgar o ganho ou a perda reconhecido de acordo com os itens 9 e 10 como item separado na demonstração do resultado ou em nota explicativa.
+<del>11. A entidade deve divulgar o ganho ou a perda reconhecido de acordo com os itens 9 e 10 como item separado na demonstração do resultado ou em nota explicativa.</del>
+
+11. A entidade deve apresentar o ganho ou a perda reconhecido de acordo com os itens 9 e 10 como item separado na demonstração do resultado ou deve divulgar em nota explicativa. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Data de transição
 
 12. (Eliminado).
 
 13. A entidade deve aplicar uma alteração de prática contábil de acordo com o CPC 23 a partir do início do primeiro período comparativo apresentado.
+
+18. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 11. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
