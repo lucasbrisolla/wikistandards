@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { impressaoDoTexto } from './estado.mjs';
 import { fielAoPdf, lerEstado, lintar, revisoesPendentes, ROOT, SEM_FONTE, validarAceitas, validarProveniencia, validarRevisoesCpc } from './normas.mjs';
 
 const NORMA = 'normas/CPCs/CPC_99.md';
@@ -16,6 +17,8 @@ const REGISTRO = {
   tachados_a_conferir: 0,
 };
 const estado = (extra = {}) => ({ revisados: [NORMA], tachados: {}, excecoes_sumario: {}, proveniencia: {}, divergencias_aceitas: {}, ...extra });
+// conferência válida e em dia com o texto (registro + impressão digital do Markdown)
+const emDia = (texto, registro = REGISTRO) => ({ proveniencia: { [NORMA]: registro }, texto_conferido: { [NORMA]: impressaoDoTexto(texto) } });
 const regras = (problemas, nivel) => problemas.filter((p) => !nivel || p.nivel === nivel).map((p) => p.regra);
 
 test('registro completo e "sem fonte" são válidos', () => {
@@ -52,8 +55,8 @@ test('lint: norma NÃO revisada sem proveniência não é cobrada', () => {
 });
 
 test('lint: proveniência válida passa; malformada é erro', () => {
-  assert.deepEqual(lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: REGISTRO } })), []);
-  assert.deepEqual(lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: SEM_FONTE } })), []);
+  assert.deepEqual(lintar(NORMA, TEXTO, estado(emDia(TEXTO))), []);
+  assert.deepEqual(lintar(NORMA, TEXTO, estado(emDia(TEXTO, SEM_FONTE))), []);
   assert.ok(regras(lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: { ...REGISTRO, sha256: '' } } })), 'erro').includes('proveniencia'));
 });
 
@@ -200,7 +203,7 @@ test('célula mesclada repetida em 3+ colunas é apontada; 2 colunas iguais ou s
 
 test('lint: os dois são aviso', () => {
   const texto = `${TEXTO}\n| A | A | A |\n|---|---|---|\n| b | 1.000 | 1.4 |\n`;
-  const p = lintar(NORMA, texto, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  const p = lintar(NORMA, texto, estado(emDia(texto)));
   assert.deepEqual(regras(p, 'erro'), []);
   assert.deepEqual(regras(p, 'aviso').sort(), ['celula-repetida', 'numero-truncado']);
 });
@@ -240,7 +243,7 @@ const REVISOES = [
 test('revisão pendente vira aviso na norma; incorporada não', () => {
   assert.deepEqual(revisoesPendentes(NORMA, REVISOES), [{ numero: 26, vigencia: 'a definir' }]);
   assert.deepEqual(revisoesPendentes('normas/CPCs/CPC_48.md', REVISOES), []);
-  const p = lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: REGISTRO }, revisoes_cpc: REVISOES }));
+  const p = lintar(NORMA, TEXTO, estado({ ...emDia(TEXTO), revisoes_cpc: REVISOES }));
   assert.deepEqual(regras(p), ['revisao-pendente']);
   assert.equal(p[0].nivel, 'aviso');
   assert.match(p[0].msg, /nº 26/);
@@ -261,4 +264,32 @@ test('em norma revisada, item como lista é erro; em norma crua, aviso', () => {
   const texto = `${TEXTO}\n- 46A. Item que virou lista.\n`;
   assert.deepEqual(regras(lintar(NORMA, texto, estado({ proveniencia: { [NORMA]: REGISTRO } })), 'erro'), ['item-em-lista']);
   assert.deepEqual(regras(lintar(NORMA, texto, estado({ revisados: [] })), 'aviso'), ['item-em-lista']);
+});
+
+// ---------- conferência velha: o texto mudou depois da conferência com o PDF ----------
+
+test('conferência velha: impressão registrada diferente do texto atual é erro em revisada e aviso em norma crua', async () => {
+  const { createHash } = await import('node:crypto');
+  const hash = (t) => createHash('sha256').update(t).digest('hex');
+  const texto = `${TEXTO}\nMais texto.\n`;
+  const comImpressao = (h, revisados = [NORMA]) => estado({ revisados, proveniencia: { [NORMA]: REGISTRO }, texto_conferido: { [NORMA]: h } });
+  assert.deepEqual(regras(lintar(NORMA, texto, comImpressao(hash(texto))), 'erro'), [], 'em dia: nada');
+  assert.ok(!regras(lintar(NORMA, texto, comImpressao(hash(texto)))).includes('conferencia-velha'));
+  const velha = lintar(NORMA, texto, comImpressao(hash(TEXTO)));
+  assert.deepEqual(regras(velha, 'erro'), ['conferencia-velha']);
+  assert.match(velha.find((p) => p.regra === 'conferencia-velha').msg, /verificar-fidelidade.*--registrar/);
+  assert.deepEqual(regras(lintar(NORMA, texto, comImpressao(hash(TEXTO), [])), 'aviso'), ['conferencia-velha']);
+});
+
+test('conferência sem impressão do Markdown: só aviso (até a migração dos registros)', () => {
+  const p = lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  assert.deepEqual(regras(p, 'erro'), []);
+  assert.deepEqual(regras(p, 'aviso'), ['conferencia-sem-impressao']);
+  assert.ok(!regras(lintar(NORMA, TEXTO, estado({ revisados: [] }))).includes('conferencia-sem-impressao'), 'sem conferência: nada a comparar');
+});
+
+test('"sem fonte" também é comparado pela impressão do Markdown', async () => {
+  const { createHash } = await import('node:crypto');
+  const e = estado({ proveniencia: { [NORMA]: SEM_FONTE }, texto_conferido: { [NORMA]: createHash('sha256').update('outro').digest('hex') } });
+  assert.deepEqual(regras(lintar(NORMA, TEXTO, e), 'erro'), ['conferencia-velha']);
 });

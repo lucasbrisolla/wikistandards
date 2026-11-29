@@ -35,7 +35,7 @@ Siga a skill [`skills/revisao-editorial-normas/SKILL.md`](skills/revisao-editori
 
 Concluir uma norma exige conferi-la contra o PDF com as ferramentas do mantenedor, que gravam a proveniência em `controle/revisoes.json`. Sem elas, deixe a norma fora de `revisados` e avise que está pronta para a conferência.
 
-`controle/revisoes.json` só se lê e grava pelo módulo `scripts/lib/estado.mjs` (operações como marcar revisada, aceitar divergências, registrar conferência), que valida o dado e mantém o arquivo num formato único: não edite o JSON à mão nem por script próprio.
+`controle/revisoes.json` só se lê e grava pelo módulo `scripts/lib/estado.mjs` (operações como marcar revisada, aceitar divergências, registrar conferência), que valida o dado e mantém o arquivo num formato único: não edite o JSON à mão nem por script próprio. A conferência guarda também a impressão digital do Markdown conferido (`texto_conferido`): se o texto de uma norma concluída mudar depois, o lint acusa `conferencia-velha` (erro) até ela ser conferida de novo.
 
 ## Revisões do CPC
 

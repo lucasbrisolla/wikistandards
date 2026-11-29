@@ -3,7 +3,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { estadoEditorial, SEM_FONTE, validarAceitas, validarProveniencia } from './estado.mjs';
+import { estadoEditorial, impressaoDoTexto, SEM_FONTE, validarAceitas, validarProveniencia } from './estado.mjs';
 
 export { SEM_FONTE, validarAceitas, validarProveniencia };
 
@@ -319,6 +319,16 @@ export function lintar(path, texto, estado) {
         });
     }
   }
+  // 7a. Conferência velha: o texto mudou depois da conferência com o PDF (ou do registro "sem fonte"), então a
+  //     contagem registrada não vale mais para ele.
+  if (estado.proveniencia?.[path] !== undefined) {
+    const registrada = estado.texto_conferido?.[path];
+    const reconferir = `node verificar-fidelidade.mjs ${path} --registrar (ferramentas locais)`;
+    if (registrada === undefined)
+      p.push({ regra: 'conferencia-sem-impressao', nivel: 'aviso', msg: `conferência sem a impressão digital do Markdown; registre de novo: ${reconferir}` });
+    else if (registrada !== impressaoDoTexto(texto))
+      p.push({ regra: 'conferencia-velha', nivel: 'aviso', msg: `o texto mudou depois da conferência com o PDF; reconfira: ${reconferir}` });
+  }
   const aceitas = estado.divergencias_aceitas?.[path];
   if (aceitas !== undefined) {
     const forma = validarAceitas(aceitas);
@@ -415,7 +425,7 @@ export function lintar(path, texto, estado) {
 }
 
 /** Avisos que apontam defeito real (não calibração): em norma revisada, são erro. */
-export const DEFEITOS = new Set(['paragrafo-cortado', 'paragrafo-cortado-maiuscula', 'item-colado', 'item-em-lista', 'tachado-colado', 'alinea-emendada', 'img-placeholder']);
+export const DEFEITOS = new Set(['conferencia-velha', 'paragrafo-cortado', 'paragrafo-cortado-maiuscula', 'item-colado', 'item-em-lista', 'tachado-colado', 'alinea-emendada', 'img-placeholder']);
 
 export function analisarTudo() {
   const estado = lerEstado();
