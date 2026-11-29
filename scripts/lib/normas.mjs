@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const ESTADO_PATH = join(ROOT, 'controle', 'revisoes.json');
+export const REVISOES_CPC_PATH = join(ROOT, 'controle', 'revisoes-do-cpc.json');
 
 export const FAMILIAS = [
   { dir: 'CPCs', titulo: 'Normas CPC', nome: 'CPCs' },
@@ -36,7 +37,32 @@ export function lerEstado() {
     excecoes_sumario: e.excecoes_sumario ?? {},
     proveniencia: e.proveniencia ?? {},
     divergencias_aceitas: e.divergencias_aceitas ?? {},
+    revisoes_cpc: existsSync(REVISOES_CPC_PATH) ? (JSON.parse(readFileSync(REVISOES_CPC_PATH, 'utf8')).revisoes ?? []) : [],
   };
+}
+
+// ---------- Revisões do CPC ainda não incorporadas ----------
+// controle/revisoes-do-cpc.json lista, por Revisão, as normas que ela altera: "pendente" ou "incorporada".
+
+export const SITUACOES_REVISAO = new Set(['pendente', 'incorporada']);
+
+/** Revisões do CPC que alteram a norma e ainda não entraram no texto: [{ numero, vigencia }]. */
+export function revisoesPendentes(path, revisoes = []) {
+  return revisoes.filter((r) => r.normas?.[path] === 'pendente').map((r) => ({ numero: r.numero, vigencia: r.vigencia }));
+}
+
+/** Problemas de forma do registro de Revisões (lista vazia = válido). Caminhos inexistentes também contam. */
+export function validarRevisoesCpc(revisoes, existe = () => true) {
+  const erros = [];
+  for (const r of revisoes) {
+    if (!Number.isInteger(r.numero)) erros.push(`Revisão sem número inteiro: ${JSON.stringify(r.numero)}`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(r.aprovacao ?? '')) erros.push(`Revisão ${r.numero}: aprovacao deve ser AAAA-MM-DD`);
+    for (const [path, situacao] of Object.entries(r.normas ?? {})) {
+      if (!SITUACOES_REVISAO.has(situacao)) erros.push(`Revisão ${r.numero}: ${path} com situação "${situacao}"`);
+      if (!existe(path)) erros.push(`Revisão ${r.numero}: ${path} não existe`);
+    }
+  }
+  return erros;
 }
 
 // ---------- proveniência do PDF ----------
@@ -361,7 +387,16 @@ export function lintar(path, texto, estado) {
   if (repetidas.length)
     p.push({ regra: 'celula-repetida', nivel: 'aviso', msg: `${repetidas.length} linha(s) de tabela com o mesmo texto em 3+ colunas (célula mesclada do PDF)`, linha: repetidas[0] });
 
-  // 10. Restos de conversão (aviso).
+  // 10. Revisão do CPC aprovada e ainda não incorporada ao texto (aviso: a fonte é que está atrasada).
+  const pendentes = revisoesPendentes(path, estado.revisoes_cpc);
+  if (pendentes.length)
+    p.push({
+      regra: 'revisao-pendente',
+      nivel: 'aviso',
+      msg: `Revisão(ões) do CPC ainda não incorporada(s): ${pendentes.map((r) => `nº ${r.numero} (vigência: ${r.vigencia})`).join('; ')}`,
+    });
+
+  // 11. Restos de conversão (aviso).
   const imgs = linhas.filter((l) => /<!--\s*image\s*-->/.test(l)).length;
   if (imgs) p.push({ regra: 'img-placeholder', nivel: 'aviso', msg: `${imgs} marcador(es) "<!-- image -->"` });
   if (/\n{4,}/.test(texto)) p.push({ regra: 'linhas-vazias', nivel: 'aviso', msg: '3+ linhas em branco seguidas' });

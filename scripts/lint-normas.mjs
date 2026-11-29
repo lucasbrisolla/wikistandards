@@ -18,6 +18,9 @@ if (args.includes('--summary')) {
     const ok = doGrupo.filter((t) => t.concluido).length;
     console.log(`${f.nome.padEnd(22)} ${String(ok).padStart(3)}/${String(doGrupo.length).padEnd(3)} concluídos`);
   }
+  const comRevisao = todos.filter((t) => t.problemas.some((p) => p.regra === 'revisao-pendente'));
+  if (comRevisao.length)
+    console.log(`\n${comRevisao.length} norma(s) com Revisão do CPC pendente (${comRevisao.filter((t) => t.concluido).length} delas concluídas); veja controle/revisoes-do-cpc.json`);
   process.exit(0);
 }
 

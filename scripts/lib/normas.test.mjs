@@ -1,7 +1,9 @@
 // Proveniência do PDF e critério de "concluída" (o repositório exige o registro, não o PDF).
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { fielAoPdf, lintar, SEM_FONTE, validarAceitas, validarProveniencia } from './normas.mjs';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { fielAoPdf, lerEstado, lintar, revisoesPendentes, ROOT, SEM_FONTE, validarAceitas, validarProveniencia, validarRevisoesCpc } from './normas.mjs';
 
 const NORMA = 'normas/CPCs/CPC_99.md';
 const TEXTO = '<div class="standard-header">\n  <h1 class="standard-title">CPC 99 · Teste</h1>\n  <p class="standard-summary">Pronunciamento</p>\n</div>\n\n1. Texto.\n';
@@ -193,4 +195,30 @@ test('aviso de calibração (número truncado, célula repetida) continua aviso 
   const p = lintar(NORMA, tabela, estado({ proveniencia: { [NORMA]: REGISTRO } }));
   assert.ok(regras(p, 'aviso').includes('numero-truncado'));
   assert.ok(!regras(p, 'erro').includes('numero-truncado'));
+});
+
+// Revisões do CPC aprovadas e ainda não incorporadas ao texto das normas.
+const REVISOES = [
+  { numero: 26, aprovacao: '2024-04-05', vigencia: 'a definir', normas: { [NORMA]: 'pendente', 'normas/CPCs/CPC_48.md': 'incorporada' } },
+  { numero: 28, aprovacao: '2025-10-10', vigencia: 'com o CPC 51', normas: { [NORMA]: 'incorporada' } },
+];
+
+test('revisão pendente vira aviso na norma; incorporada não', () => {
+  assert.deepEqual(revisoesPendentes(NORMA, REVISOES), [{ numero: 26, vigencia: 'a definir' }]);
+  assert.deepEqual(revisoesPendentes('normas/CPCs/CPC_48.md', REVISOES), []);
+  const p = lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: REGISTRO }, revisoes_cpc: REVISOES }));
+  assert.deepEqual(regras(p), ['revisao-pendente']);
+  assert.equal(p[0].nivel, 'aviso');
+  assert.match(p[0].msg, /nº 26/);
+});
+
+test('registro de Revisões: situação, data e caminho são conferidos', () => {
+  assert.deepEqual(validarRevisoesCpc(REVISOES), []);
+  assert.match(validarRevisoesCpc([{ ...REVISOES[0], normas: { [NORMA]: 'feita' } }]).join(), /situação "feita"/);
+  assert.match(validarRevisoesCpc([{ ...REVISOES[0], aprovacao: '05/04/2024' }]).join(), /AAAA-MM-DD/);
+  assert.match(validarRevisoesCpc(REVISOES, () => false).join(), /não existe/);
+});
+
+test('controle/revisoes-do-cpc.json é válido e só aponta normas que existem', () => {
+  assert.deepEqual(validarRevisoesCpc(lerEstado().revisoes_cpc, (p) => existsSync(join(ROOT, p))), []);
 });
