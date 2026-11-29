@@ -9,18 +9,24 @@
 //   estado.marcarRevisada(norma)
 //   estado.registrarTachados(norma, n)            n = 0 tira a norma do mapa
 //   estado.aceitarDivergencias(norma, [{ pdf, markdown, motivo }])
-//   estado.registrarConferencia(norma, registro)  registro de proveniência do PDF, ou SEM_FONTE
+//   estado.registrarConferencia(norma, registro)  registro de proveniência do PDF, ou SEM_FONTE; guarda junto
+//                                                 a impressão digital do Markdown (texto_conferido)
 //   estado.normalizar()                           regrava no formato canônico, sem mudar nada
 // Toda operação devolve o estado novo (sem revisoes_cpc). `norma` é o caminho no site: "normas/CPCs/CPC_02.md".
 
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 export const SEM_FONTE = 'sem fonte';
 
+/** Impressão digital de um texto de norma (sha256 do conteúdo inteiro, em UTF-8). */
+export const impressaoDoTexto = (texto) => createHash('sha256').update(texto).digest('hex');
+
 // ordem das chaves de topo; "_leia" é o comentário para quem abre o arquivo
-const SECOES = ['revisados', 'tachados', 'excecoes_sumario', 'proveniencia', 'divergencias_aceitas'];
-const PADRAO = { revisados: [], tachados: {}, excecoes_sumario: {}, proveniencia: {}, divergencias_aceitas: {} };
+// texto_conferido: sha256 do Markdown no momento da conferência com o PDF (o lint compara com o arquivo atual)
+const SECOES = ['revisados', 'tachados', 'excecoes_sumario', 'proveniencia', 'divergencias_aceitas', 'texto_conferido'];
+const PADRAO = { revisados: [], tachados: {}, excecoes_sumario: {}, proveniencia: {}, divergencias_aceitas: {}, texto_conferido: {} };
 
 const ordemDasNormas = (a, b) => a.localeCompare(b, 'pt', { numeric: true });
 const porChave = (mapa) => Object.fromEntries(Object.keys(mapa).sort(ordemDasNormas).map((k) => [k, mapa[k]]));
@@ -122,8 +128,11 @@ export function estadoEditorial(raiz) {
     registrarConferencia(norma, registro) {
       exigirNorma(norma);
       exigir(validarProveniencia(registro), `conferência de ${norma}`);
+      // a impressão é tirada aqui, do arquivo como está agora: quem chama não tem como errá-la
+      const impressao = impressaoDoTexto(readFileSync(join(raiz, norma), 'utf8'));
       return operar((e) => {
         e.proveniencia[norma] = registro;
+        e.texto_conferido[norma] = impressao;
       });
     },
     normalizar() {

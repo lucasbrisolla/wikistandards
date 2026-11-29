@@ -4,11 +4,15 @@
 
 **Blocked by:** 01 (Estado editorial: um dono para o controle).
 
-**Status:** ready-for-agent
+**Status:** resolved
 
-- [ ] A operação de registrar conferência recebe e grava a impressão digital do Markdown; normas "sem fonte" também a recebem.
-- [ ] O verificador de fidelidade com registro entrega essa impressão ao registrar.
-- [ ] Regra de lint nova: impressão registrada ≠ arquivo atual → erro em norma concluída, aviso nas demais; impressão ausente → aviso (por enquanto).
-- [ ] A mensagem nomeia a norma e o comando para reconferir; o lint continua sem ler PDF.
-- [ ] `npm run resumo` mostra quantas concluídas estão com conferência velha.
-- [ ] Teste de ponta a ponta em repositório temporário: registrar, editar o Markdown, lint acusa; registrar de novo, lint limpa. Mutações para a regra nova são pegas.
+- [x] A operação de registrar conferência recebe e grava a impressão digital do Markdown; normas "sem fonte" também a recebem.
+- [x] O verificador de fidelidade com registro entrega essa impressão ao registrar.
+- [x] Regra de lint nova: impressão registrada ≠ arquivo atual → erro em norma concluída, aviso nas demais; impressão ausente → aviso (por enquanto).
+- [x] A mensagem nomeia a norma e o comando para reconferir; o lint continua sem ler PDF.
+- [x] `npm run resumo` mostra quantas concluídas estão com conferência velha.
+- [x] Teste de ponta a ponta em repositório temporário: registrar, editar o Markdown, lint acusa; registrar de novo, lint limpa. Mutações para a regra nova são pegas.
+
+## Comments
+
+Resolvido em 29/11/2026. Mudança de desenho em relação à spec: a impressão do Markdown fica numa seção própria do controle (`texto_conferido`), porque o registro "sem fonte" é só um texto e não tem onde guardá-la; e quem calcula a impressão é a própria operação de registrar conferência (lê a norma na hora de gravar), então quem chama não pode passá-la errada e o verificador de fidelidade não precisou mudar. Lint: `conferencia-velha` (defeito: erro em revisada, aviso nas demais) e `conferencia-sem-impressao` (aviso, até o ticket 03). O resumo do lint conta as concluídas com conferência velha. 6 mutações novas, todas pegas.

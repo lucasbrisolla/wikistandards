@@ -60,9 +60,10 @@ for (const t of lista) {
 }
 const regress = todos.filter((t) => t.revisado && t.erros.length).length;
 const divergentes = todos.filter((t) => t.revisado && !t.erros.length && !t.fiel).length;
+const velhas = todos.filter((t) => t.revisado && t.erros.some((e) => e.regra === 'conferencia-velha')).length;
 console.log(
   alvos.length
     ? `\n${lista.length} arquivo(s) verificado(s); ${falhou} com erro.`
-    : `\n${todos.filter((t) => t.concluido).length}/${todos.length} concluídos; ${regress} revisado(s) com regressão; ${divergentes} revisado(s) divergente(s) do PDF.`,
+    : `\n${todos.filter((t) => t.concluido).length}/${todos.length} concluídos; ${regress} revisado(s) com regressão; ${divergentes} revisado(s) divergente(s) do PDF; ${velhas} com conferência velha.`,
 );
 process.exit(falhou ? 1 : 0);

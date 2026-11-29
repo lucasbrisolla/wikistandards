@@ -35,6 +35,7 @@ test('ler preenche as seções que faltam e anexa as Revisões do CPC', () => {
     excecoes_sumario: {},
     proveniencia: {},
     divergencias_aceitas: {},
+    texto_conferido: {},
     revisoes_cpc: [{ numero: 28 }],
   });
   assert.deepEqual(repo().estado.ler().revisados, [], 'sem arquivo: tudo vazio');
@@ -46,7 +47,7 @@ test('gravar é canônico: ordem numérica das normas, seções em ordem fixa, _
   const texto = r.arquivo();
   assert.ok(texto.endsWith('}\n'));
   const json = JSON.parse(texto);
-  assert.deepEqual(Object.keys(json), ['_leia', 'revisados', 'tachados', 'excecoes_sumario', 'proveniencia', 'divergencias_aceitas']);
+  assert.deepEqual(Object.keys(json), ['_leia', 'revisados', 'tachados', 'excecoes_sumario', 'proveniencia', 'divergencias_aceitas', 'texto_conferido']);
   assert.deepEqual(json.revisados, [N2, N10], 'CPC 2 antes de CPC 10');
   assert.deepEqual(Object.keys(json.tachados), [N2, N10]);
   assert.ok(!('revisoes_cpc' in json), 'o registro de Revisões não é gravado aqui');
@@ -110,4 +111,38 @@ test('uma seção desconhecida é preservada, depois das conhecidas', () => {
   r.estado.marcarRevisada(N10);
   assert.deepEqual(Object.keys(JSON.parse(r.arquivo())).at(-1), 'outra');
   assert.deepEqual(JSON.parse(r.arquivo()).outra, { x: 1 });
+});
+
+test('registrarConferencia guarda a impressão digital do Markdown conferido, também em "sem fonte"', async () => {
+  const { createHash } = await import('node:crypto');
+  const r = repo({});
+  writeFileSync(join(r.raiz, N10), '# Norma 10\n\nTexto.\n');
+  r.estado.registrarConferencia(N10, CONFERENCIA);
+  r.estado.registrarConferencia(N2, SEM_FONTE);
+  const hash = (n) => createHash('sha256').update(readFileSync(join(r.raiz, n), 'utf8')).digest('hex');
+  assert.deepEqual(r.estado.ler().texto_conferido, { [N2]: hash(N2), [N10]: hash(N10) });
+  assert.deepEqual(Object.keys(JSON.parse(r.arquivo())).at(-1), 'texto_conferido', 'seção nova depois das outras conhecidas');
+});
+
+test('outras operações não mexem na impressão registrada', () => {
+  const r = repo({});
+  r.estado.registrarConferencia(N10, CONFERENCIA);
+  const antes = r.estado.ler().texto_conferido[N10];
+  writeFileSync(join(r.raiz, N10), '# Mudou\n');
+  r.estado.marcarRevisada(N10);
+  r.estado.registrarTachados(N10, 1);
+  assert.equal(r.estado.ler().texto_conferido[N10], antes);
+});
+
+test('ciclo: registrar, editar o Markdown, o lint acusa conferência velha; registrar de novo, o lint limpa', async () => {
+  const { lintar } = await import('./normas.mjs');
+  const r = repo({ revisados: [N10] });
+  const md = join(r.raiz, N10);
+  const lint = () => lintar(N10, readFileSync(md, 'utf8'), r.estado.ler()).filter((p) => p.regra === 'conferencia-velha').map((p) => p.nivel);
+  r.estado.registrarConferencia(N10, CONFERENCIA);
+  assert.deepEqual(lint(), []);
+  writeFileSync(md, '# Norma\n\nTexto novo da Revisão.\n');
+  assert.deepEqual(lint(), ['erro']);
+  r.estado.registrarConferencia(N10, CONFERENCIA);
+  assert.deepEqual(lint(), []);
 });
