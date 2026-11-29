@@ -219,8 +219,9 @@ alterações  no  risco  de  crédito  do  passivo  no  resultado  (ver  item  5
 - (a)   que investimentos em instrumentos patrimoniais foram designados para serem mensurados ao valor justo por meio de outros resultados abrangentes;
 - (b)  as razões de utilizar essa alternativa de apresentação;
 <del>- (c) o valor justo de cada um desses investimentos ao final do período de relatório;</del>
-- (c) o valor justo ao final do período de relatório; (Alterada pela Revisão de Pronunciamentos Técnicos nº 29)
-- (d)  os  dividendos  reconhecidos  durante  o  período,  apresentando  separadamente  aqueles relativos  a  investimentos  desreconhecidos  durante  o  período  de  relatório  e  aqueles relativos a investimentos mantidos ao final do período de relatório;
+- (c) o valor justo ao fim do período de relatório; (Alterada pela Revisão de Pronunciamentos Técnicos nº 29)
+<del>- (d) os dividendos reconhecidos durante o período, apresentando separadamente aqueles relativos a investimentos desreconhecidos durante o período de relatório e aqueles relativos a investimentos mantidos ao final do período de relatório;</del>
+- (d) os dividendos reconhecidos durante o período, apresentando separadamente aqueles relativos a investimentos desreconhecidos durante o período de relatório e aqueles relativos a investimentos mantidos ao fim do período de relatório; (Alterada pela Revisão de Pronunciamentos Técnicos nº 29)
 <del>- (e) quaisquer transferências de ganho ou perda acumulada dentro do patrimônio líquido durante o período, incluindo as razões dessas transferências.</del> (Incluído pela Revisão CPC 12)
 - (e) quaisquer transferências de ganho ou perda acumulada dentro do patrimônio líquido durante o período, incluindo as razões dessas transferências; (Alterada pela Revisão de Pronunciamentos Técnicos nº 29)
 - (f) o ganho ou perda na mensuração do valor justo apresentada em outros resultados abrangentes durante o período, demonstrando separadamente o ganho ou perda na mensuração do valor justo relacionado a investimentos desreconhecidos durante o período e o ganho ou perda na mensuração do valor justo relacionado a investimentos mantidos na data do balanço. (Incluída pela Revisão de Pronunciamentos Técnicos nº 29)
