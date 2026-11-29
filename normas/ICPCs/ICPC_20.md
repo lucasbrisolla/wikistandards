@@ -18,8 +18,10 @@
 
 ## Referências
 
-- CPC 26 - Apresentação das Demonstrações Contábeis
-- CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
+- <del>CPC 26 - Apresentação das Demonstrações Contábeis</del>
+- CPC 51 - Apresentação e Divulgação nas Demonstrações Contábeis (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
+- <del>CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro</del>
+- CPC 23 - Base de Preparação das Demonstrações Contábeis (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - CPC 33 - Benefícios a Empregados
 - CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes
 
@@ -57,7 +59,9 @@
 
 9. O benefício econômico disponível não depende da forma como a entidade pretende usar o superávit. A entidade deve determinar o benefício econômico máximo que ficará disponível a partir das restituições, reduções nas contribuições futuras ou a combinação de ambas. A entidade não deve reconhecer benefícios econômicos de combinação de restituições e reduções nas contribuições futuras com base nas premissas que forem mutuamente exclusivas.
 
-10. De acordo com o CPC 26 - Apresentação das Demonstrações Contábeis, a entidade deve divulgar informações sobre as principais fontes de incerteza na estimativa ao final do período das demonstrações contábeis que tenham risco significativo de causar ajuste relevante no valor contábil do ativo ou passivo líquido reconhecido no balanço patrimonial. Isso poderia incluir a divulgação de quaisquer restrições sobre a atual capacidade de realização do superávit ou a divulgação da base utilizada para determinar o valor do benefício econômico disponível.
+<del>10. De acordo com o CPC 26 - Apresentação das Demonstrações Contábeis, a entidade deve divulgar informações sobre as principais fontes de incerteza na estimativa ao final do período das demonstrações contábeis que tenham risco significativo de causar ajuste relevante no valor contábil do ativo ou passivo líquido reconhecido no balanço patrimonial. Isso poderia incluir a divulgação de quaisquer restrições sobre a atual capacidade de realização do superávit ou a divulgação da base utilizada para determinar o valor do benefício econômico disponível.</del>
+
+10. De acordo com o CPC 23, a entidade deve divulgar informações sobre as principais fontes de incerteza na estimativa ao final do período das demonstrações contábeis que tenham risco significativo de causar ajuste relevante no valor contábil do ativo ou passivo líquido reconhecido no balanço patrimonial. Isso poderia incluir a divulgação de quaisquer restrições sobre a atual capacidade de realização do superávit ou a divulgação da base utilizada para determinar o valor do benefício econômico disponível. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Benefício econômico disponível como restituição
 
@@ -111,6 +115,10 @@ Um direito incondicional a uma restituição pode existir qualquer que seja o n�
 25. (Eliminado).
 
 26. (Eliminado).
+
+## Data de vigência
+
+27D. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 10. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Exemplos ilustrativos
 

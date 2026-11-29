@@ -22,7 +22,8 @@
 - Pronunciamento Técnico CPC 15 - Combinação de Negócios
 - Pronunciamento Técnico CPC 31 - Ativo Não Circulante Mantido para Venda e Operação Descontinuada
 - Pronunciamento Técnico CPC 40 - Instrumentos Financeiros: Evidenciação
-- Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis
+- <del>Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis</del>
+- Pronunciamento Técnico CPC 51 - Apresentação e Divulgação nas Demonstrações Contábeis (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - Pronunciamento Técnico CPC 24 - Evento Subsequente
 - Pronunciamento Técnico CPC 35 - Demonstrações Separadas
 - Pronunciamento Técnico CPC 36 - Demonstrações Consolidadas
@@ -32,7 +33,9 @@
 
 1. Por vezes uma entidade distribui aos seus acionistas ou sócios, ou a detentores de títulos especificados como patrimoniais (ações, cotas, etc.), lucros na forma de ativos que não são o próprio caixa, genericamente qualificados como "dividendos in natura". Nessas situações, a entidade pode conferir também àqueles que fazem jus aos seus dividendos ou outras formas de distribuição de lucros a faculdade de optarem entre receber o pagamento por meio desses ativos ou alternativamente em caixa. Eventuais demandas por orientação do CPC, acerca de como a entidade deve contabilizar ditas distribuições, podem ser aqui supridas.
 
-2. O Comitê de Pronunciamentos Contábeis (CPC) não oferece orientação acerca de como a entidade deve mensurar distribuições de seus lucros àqueles que façam jus a elas (comumente, e aqui, denominados dividendos). O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis requer que a entidade apresente os detalhes dos dividendos (entenda-se, para fins deste Pronunciamento, como representativos de distribuições de lucros para as sociedades que não sejam por ações) reconhecidos como distribuições para seus acionistas e demais beneficiados na demonstração das mutações do patrimônio líquido ou nas notas explicativas que acompanham as demonstrações contábeis.
+<del>2. O Comitê de Pronunciamentos Contábeis (CPC) não oferece orientação acerca de como a entidade deve mensurar distribuições de seus lucros àqueles que façam jus a elas (comumente, e aqui, denominados dividendos). O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis requer que a entidade apresente os detalhes dos dividendos (entenda-se, para fins deste Pronunciamento, como representativos de distribuições de lucros para as sociedades que não sejam por ações) reconhecidos como distribuições para seus acionistas e demais beneficiados na demonstração das mutações do patrimônio líquido ou nas notas explicativas que acompanham as demonstrações contábeis.</del>
+
+2. O Comitê de Pronunciamentos Contábeis (CPC) não oferece orientação acerca de como a entidade deve mensurar distribuições de seus lucros àqueles que façam jus a elas (comumente, e aqui, denominados dividendos). O Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis requer que a entidade apresente os detalhes dos dividendos (entenda-se, para fins deste Pronunciamento, como representativos de distribuições de lucros para as sociedades que não sejam por ações) reconhecidos como distribuições para seus acionistas e demais beneficiados na demonstração das mutações do patrimônio líquido ou divulgue nas notas explicativas. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Alcance
 
@@ -101,6 +104,8 @@
 ## Data efetiva
 
 18. A entidade deve aplicar esta Interpretação de forma prospectiva conforme determinado pelos órgãos reguladores. A aplicação retrospectiva não é permitida. Deve ser divulgada a data a partir da qual esta Interpretação passará a ser aplicada.
+
+21. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 2. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Exemplos ilustrativos
 

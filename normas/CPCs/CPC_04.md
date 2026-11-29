@@ -520,7 +520,9 @@ Caso esse custo seja significativo, quando comparado aos benefícios econômicos
 
 101.  O valor amortizável de ativo com vida útil definida deve ser determinado após a dedução de seu  valor  residual.  O  valor  residual  diferente  de  zero  implica  que  a  entidade  espera  a alienação do ativo intangível antes do final de sua vida econômica.
 
-102.  A estimativa do valor residual baseia-se no valor recuperável pela alienação, utilizando os preços em vigor na data da estimativa para a venda de ativo similar que tenha atingido o final de sua vida útil e que tenha sido operado em condições semelhantes àquelas em que o ativo  será  utilizado.  O  valor  residual  deve  ser  revisado  pelo  menos  ao  final  de  cada exercício.  Uma  alteração  no  valor  residual  deve  ser  contabilizada  como  mudança  na estimativa  contábil,  de  acordo  com  o  Pronunciamento  Técnico  CPC  23  -  Políticas
+<del>102. A estimativa do valor residual baseia-se no valor recuperável pela alienação, utilizando os preços em vigor na data da estimativa para a venda de ativo similar que tenha atingido o final de sua vida útil e que tenha sido operado em condições semelhantes àquelas em que o ativo será utilizado. O valor residual deve ser revisado pelo menos ao final de cada exercício. Uma alteração no valor residual deve ser contabilizada como mudança na estimativa contábil, de acordo com o Pronunciamento Técnico CPC 23 - Políticas</del>
+
+102. A estimativa do valor residual baseia-se no valor recuperável pela alienação, utilizando os preços em vigor na data da estimativa para a venda de ativo similar que tenha atingido o final de sua vida útil e que tenha sido operado em condições semelhantes àquelas em que o ativo será utilizado. O valor residual deve ser revisado pelo menos ao final de cada exercício. Uma alteração no valor residual deve ser contabilizada como mudança na estimativa contábil, de acordo com o Pronunciamento Técnico CPC 23 – Base de Preparação das Demonstrações Contábeis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 Contábeis, Mudança de Estimativa e Retificação de Erro.
 
 103.  O valor residual de ativo intangível pode ser aumentado. A despesa de amortização de ativo intangível será zero enquanto o valor residual subsequente for igual ou superior ao seu valor contábil.
@@ -663,6 +665,8 @@ As  classes  acima  mencionadas  devem  ser  separadas  (agregadas)  em  classes
 
 130M. A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 3. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Alterada pela Revisão de Pronunciamentos Técnicos n.º 21)
 
+130N. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 102 e o item 5 da Interpretação Técnica. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
+
 ### Permutas de ativos similares
 
 131.  A exigência prevista no item 130 para aplicação deste Pronunciamento Técnico prospectivamente deve ser entendida de forma tal que se uma permuta de ativos tiver sido mensurada antes da vigência deste Pronunciamento Técnico com base no valor contábil do ativo dado em troca, a entidade não deve reapresentar o valor contábil do ativo adquirido para refletir seu valor justo na data da aquisição.
@@ -745,7 +749,8 @@ Correlação às Normas Internacionais de Contabilidade - SIC 32 (BV 2010)
 
 ### Referências
 
-- CPC 26 - Apresentação das Demonstrações Contábeis
+- <del>CPC 26 - Apresentação das Demonstrações Contábeis</del>
+- CPC 51 - Apresentação e Divulgação nas Demonstrações Contábeis (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - CPC 16 - Estoques
 <del>- CPC 17 - Contratos de Construção</del> (Eliminado pela Revisão CPC 12)
 - CPC 27 - Ativo Imobilizado
@@ -774,7 +779,9 @@ Correlação às Normas Internacionais de Contabilidade - SIC 32 (BV 2010)
 
 <del>5. Esta Interpretação não se aplica aos gastos com a aquisição, desenvolvimento e operação de hardware (por exemplo, servidores de sítio na internet, servidores de teste, servidores de produção e conexões à internet) de um sítio na internet. Gastos dessa natureza devem ser contabilizados, de acordo com o Pronunciamento Técnico CPC 27 - Ativo Imobilizado. Além disso, quando uma entidade incorre em gastos com um fornecedor de serviços da internet, o qual realiza a hospedagem do sítio da entidade, o gasto deve ser reconhecido como uma despesa,  de  acordo  com  o  Pronunciamento  Técnico  CPC  26 -  Apresentação  das Demonstrações  Contábeis,  item  88,  e  com  a  Estrutura  Conceitual  para  a  Elaboração  e Apresentação das Demonstrações Contábeis do CPC, quando os serviços são recebidos.</del>
 
-5. Esta Interpretação não se aplica aos gastos com a aquisição, desenvolvimento e operação de hardware (por exemplo, servidores de sítio na internet, servidores de teste, servidores de produção e conexões à internet) de sítio na internet. Gastos dessa natureza devem ser contabilizados, de acordo com o Pronunciamento Técnico CPC 27 - Ativo Imobilizado. Além disso, quando a entidade incorre em gastos com o fornecedor de serviços da internet, o qual realiza a hospedagem do sítio da entidade, o gasto deve ser reconhecido como despesa, de acordo com o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, item 88, e com o CPC 00 - Estrutura Conceitual para Relatório Financeiro do CPC, quando os serviços são recebidos. (Alterado pela Revisão CPC 14)
+<del>5. Esta Interpretação não se aplica aos gastos com a aquisição, desenvolvimento e operação de hardware (por exemplo, servidores de sítio na internet, servidores de teste, servidores de produção e conexões à internet) de sítio na internet. Gastos dessa natureza devem ser contabilizados, de acordo com o Pronunciamento Técnico CPC 27 - Ativo Imobilizado. Além disso, quando a entidade incorre em gastos com o fornecedor de serviços da internet, o qual realiza a hospedagem do sítio da entidade, o gasto deve ser reconhecido como despesa, de acordo com o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, item 88, e com o CPC 00 - Estrutura Conceitual para Relatório Financeiro do CPC, quando os serviços são recebidos.</del> (Alterado pela Revisão CPC 14)
+
+5. Se Esta Interpretação não se aplica aos gastos com a aquisição, desenvolvimento e operação de hardware (por exemplo, servidores de sítio na internet, servidores de teste, servidores de produção e conexões à internet) de sítio na internet. Gastos dessa natureza devem ser contabilizados, de acordo com o Pronunciamento Técnico CPC 27 – Ativo Imobilizado. Além disso, quando a entidade incorre em gastos com o fornecedor de serviços da internet, o qual realiza a hospedagem do sítio da entidade, o gasto deve ser reconhecido como despesa, de acordo com o item 46 do Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis e com o CPC 00 – Estrutura Conceitual para Relatório Financeiro do CPC, quando os serviços são recebidos. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 <del>6. O Pronunciamento Técnico CPC 04 - Ativo Intangível não se aplica  a  ativos  intangíveis mantidos por uma entidade para venda no curso normal dos negócios (ver Pronunciamentos Técnicos CPC 16 - Estoques e CPC 17 - Contratos de Construção), nem a arrendamentos dentro do alcance do Pronunciamento Técnico CPC  06. Consequentemente, esta Interpretação não deve ser aplicada aos gastos com o desenvolvimento ou a operação de um sítio na internet (ou software de sítio na internet) para venda a outra entidade. Quando um  sítio  na  internet  é  arrendado  por  meio  de  arrendamento  ( leasing )  operacional,  o arrendador  deve  aplicar  esta  Interpretação.  Quando  um  sítio  na  internet  é  arrendado  nos termos de arrendamento ( leasing ) financeiro, o arrendatário deve aplicar esta Interpretação após o reconhecimento inicial do ativo arrendado.</del>
 
