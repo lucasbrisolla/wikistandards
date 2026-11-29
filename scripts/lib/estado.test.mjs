@@ -161,3 +161,60 @@ test('aceitarDivergencias com conferência inválida não grava nada (nem as ace
   assert.throws(() => r.estado.aceitarDivergencias(N10, [{ pdf: 'a', markdown: '', motivo: 'm' }], { ...CONFERENCIA, sha256: 'x' }), /sha256/);
   assert.equal(r.arquivo(), antes);
 });
+
+// ---------- incorporar Revisão: só com a conferência em dia ----------
+
+function comRevisao(r, situacao = 'pendente') {
+  writeFileSync(
+    join(r.raiz, 'controle', 'revisoes-do-cpc.json'),
+    `${JSON.stringify({ _leia: 'x', revisoes: [{ numero: 28, normas: { [N10]: situacao, [N2]: 'pendente' } }] }, null, 2)}\n`,
+  );
+  return () => readFileSync(join(r.raiz, 'controle', 'revisoes-do-cpc.json'), 'utf8');
+}
+
+test('incorporarRevisao marca a norma como incorporada quando a conferência está em dia', () => {
+  const r = repo({ revisados: [N10] });
+  const registro = comRevisao(r);
+  r.estado.registrarConferencia(N10, CONFERENCIA);
+  r.estado.incorporarRevisao(28, N10);
+  const json = JSON.parse(registro());
+  assert.equal(json.revisoes[0].normas[N10], 'incorporada');
+  assert.equal(json.revisoes[0].normas[N2], 'pendente', 'as outras normas não mudam');
+  assert.equal(json._leia, 'x');
+  assert.ok(registro().endsWith('}\n'));
+});
+
+test('incorporarRevisao recusa conferência velha (texto mudou) ou sem impressão, sem gravar', () => {
+  const r = repo({ revisados: [N10], proveniencia: { [N10]: CONFERENCIA } });
+  const registro = comRevisao(r);
+  const antes = registro();
+  assert.throws(() => r.estado.incorporarRevisao(28, N10), /conferência.*(velha|sem impressão)/);
+  r.estado.registrarConferencia(N10, CONFERENCIA);
+  writeFileSync(join(r.raiz, N10), '# Texto da Revisão\n');
+  assert.throws(() => r.estado.incorporarRevisao(28, N10), /conferência velha/);
+  assert.equal(registro(), antes);
+});
+
+test('incorporarRevisao em norma ainda sem conferência (crua) é permitido', () => {
+  const r = repo({});
+  const registro = comRevisao(r);
+  r.estado.incorporarRevisao(28, N2);
+  assert.equal(JSON.parse(registro()).revisoes[0].normas[N2], 'incorporada');
+});
+
+test('incorporarRevisao recusa Revisão inexistente ou norma que ela não altera', () => {
+  const r = repo({});
+  comRevisao(r);
+  assert.throws(() => r.estado.incorporarRevisao(99, N10), /Revisão 99/);
+  writeFileSync(join(r.raiz, 'normas/CPCs/CPC_3.md'), '# x\n');
+  assert.throws(() => r.estado.incorporarRevisao(28, 'normas/CPCs/CPC_3.md'), /não altera/);
+});
+
+test('conferenciaVelha diz se a norma precisa ser conferida de novo', () => {
+  const r = repo({ revisados: [N10] });
+  assert.equal(r.estado.conferenciaVelha(N10), null, 'sem conferência: nada a comparar');
+  r.estado.registrarConferencia(N10, CONFERENCIA);
+  assert.equal(r.estado.conferenciaVelha(N10), null);
+  writeFileSync(join(r.raiz, N10), '# mudou\n');
+  assert.match(r.estado.conferenciaVelha(N10), /velha/);
+});

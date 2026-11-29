@@ -1,4 +1,4 @@
-Status: ready-for-agent
+Status: resolved
 > Decisões já confirmadas com o autor (29/11/2026): escopo = candidatos 1 e 3 da revisão de arquitetura (registro de conclusão que sabe quando ficou velho + um dono para o controle editorial); um só ponto de teste, no repositório: o módulo de estado editorial, com a conferência contra o PDF entrando como dado; a leitura do PDF continua nas ferramentas locais.
 
 ## Problem Statement
