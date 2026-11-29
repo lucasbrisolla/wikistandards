@@ -619,6 +619,7 @@ Se o valor justo líquido das despesas de alienação tiver sido mensurado, util
 137 a 140I. (Eliminados).
 
 140N A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 2. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Incluída pela Revisão de Pronunciamentos Técnicos n.º 21)
+
 141. Este Pronunciamento CPC 01 (R1) substitui o Pronunciamento CPC 01 emitido em 14 de setembro de 2007.
 
 ## APÊNDICE A
