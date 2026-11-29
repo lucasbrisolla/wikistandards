@@ -82,7 +82,7 @@ Várias partes numa célula: `<br><br>`. Chamada de nota de tabela: `<sup>(a)</s
 Marcador `<!-- image -->` classificado como logo: sai. Como figura: a imagem volta.
 
 - Figura embutida (`pdfimages -list` mostra a imagem): extraia com `pdfimages -png -f N -l N`; é o original, sem ganho em renderizar maior.
-- Figura vetorial (o PDF não tem imagem): recorte a página renderizada com `pdftoppm -r 200 -x -y -W -H`.
+- Figura vetorial (o PDF não tem imagem): recorte a página renderizada com `pdftoppm -r 200 -x -y -W -H` (coordenadas do PDF em pontos × 200/72). Figura partida entre páginas: recorte cada pedaço e junte com `magick a.png b.png -append`; rodapé ou número de página no meio sai com `magick … -fill white -draw "rectangle x0,y0 x1,y1"`.
 
 Salve em `assets/<norma>-<item ou número>-<tipo>.png` (ex.: `cpc-02-a1-fluxograma.png`, `cpc-00-diagrama-5-1.png`), na ordem do PDF, com texto alternativo que descreve a figura inteira. O texto da figura que estava no PDF vira divergência aceita.
 

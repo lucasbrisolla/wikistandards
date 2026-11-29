@@ -48,3 +48,15 @@ node scripts/baixar-revisoes-cpc.mjs <pasta> --apenas 28,29  # só essas Revisõ
 A pasta recebe uma subpasta por Revisão e um `indice.json` com datas e links de origem.
 
 As Revisões aprovadas que o texto das normas ainda não incorporou ficam em [`controle/revisoes-do-cpc.json`](controle/revisoes-do-cpc.json), norma a norma (`pendente` ou `incorporada`). O lint avisa em cada norma com Revisão pendente (`revisao-pendente`), e `npm run resumo` mostra quantas são.
+
+### Como incorporar uma Revisão
+
+O documento da Revisão marca o que sai (tachado) e o que entra (sublinhado). Na norma:
+
+- **Item alterado:** o texto antigo fica em `<del>` (nota antiga, como "(Alterado pela Revisão CPC 03)", fora do `<del>`) e o novo vem abaixo com "(Alterado pela Revisão de Pronunciamentos Técnicos nº N)". Item novo: "(Incluído pela …)". Tabela inteira substituída: "(Tabela alterada pela …)". Linha de lista de referências: a antiga em `<del>`, a nova abaixo.
+- **Vale a redação inteira da Revisão**, mesmo onde o texto de base dela difere do PDF compilado. Liste essas diferenças no commit.
+- **Erro de digitação do documento é reproduzido** e anotado em `observacao` no controle. Exceção: ponto final tachado junto com o texto antigo é mantido.
+- **Data em branco** ("aprovada pelo CPC em XXXXX de 2025"): preencha com a data do termo de aprovação.
+- **Nota de rodapé:** `<sup>*</sup>` no ponto citado e o texto da nota logo depois do item, nunca no meio de uma lista.
+- **Seção de vigência que a norma não tem:** crie o título com o nome que a Revisão usa.
+- **Depois de incorporar:** o texto novo não está no PDF compilado, então o verificador de fidelidade acusa divergência. Confira cada uma e aceite com o motivo "texto da Revisão … incorporada"; só então registre a proveniência de novo e marque a norma como `incorporada`. Em norma concluída, todo `<del>` novo entra em `tachados`.
