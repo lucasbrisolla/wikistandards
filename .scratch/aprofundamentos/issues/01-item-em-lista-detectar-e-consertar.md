@@ -4,9 +4,13 @@
 
 **Blocked by:** None (can start immediately).
 
-**Status:** ready-for-agent
+**Status:** resolved
 
-- [ ] Uma só gramática de rótulos no repositório; o lint e o passo de estrutura a usam (nenhuma expressão de rótulo duplicada nas ferramentas).
-- [ ] O conserto cobre exatamente o que o lint acusa: lista com rótulo de item, título com rótulo de letra e título numerado terminado em dois-pontos, em qualquer nível de título que o lint aceita; título numerado de verdade ("## 1. hedge…") não é tocado.
-- [ ] Teste de propriedade: para os casos de teste do defeito, lintar o texto consertado não acusa mais o defeito; consertar duas vezes dá o mesmo resultado.
-- [ ] Nenhuma norma concluída muda (rodar o conserto no acervo concluído dá diff vazio); `npm run check` passa; mutações novas pegas.
+- [x] Uma só gramática de rótulos no repositório; o lint e o passo de estrutura a usam (nenhuma expressão de rótulo duplicada nas ferramentas).
+- [x] O conserto cobre exatamente o que o lint acusa: lista com rótulo de item, título com rótulo de letra e título numerado terminado em dois-pontos, em qualquer nível de título que o lint aceita; título numerado de verdade ("## 1. hedge…") não é tocado.
+- [x] Teste de propriedade: para os casos de teste do defeito, lintar o texto consertado não acusa mais o defeito; consertar duas vezes dá o mesmo resultado.
+- [x] Nenhuma norma concluída muda (rodar o conserto no acervo concluído dá diff vazio); `npm run check` passa; mutações novas pegas.
+
+## Comments
+
+Resolvido em 29/11/2026. Módulo `scripts/lib/itens.mjs` com a gramática (`ehItem`, `ehRotuloDeLetra`) e o defeito `itemEmLista` (`achar`, `consertar`, por linha). O lint (regras `item-em-lista` e `item-colado`) e o passo `itens` do `estruturar` (via `repo.mjs`) usam o módulo; nenhuma expressão de rótulo ficou nas ferramentas. Divergências corrigidas: títulos de nível 5 e 6 agora são consertados; item em lista sem ponto ("- 60L A …") agora também é acusado. Acervo: 52 concluídas sem mudança pelo passo e sem aviso novo do lint. Testes do módulo com propriedade (consertado não é acusado; consertar é idempotente); 7 mutações novas no módulo, antigas atualizadas; 63/63 no lint, 48/48 nas ferramentas.
