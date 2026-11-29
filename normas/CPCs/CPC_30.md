@@ -445,6 +445,7 @@ Esta Interpretação trata da contabilização pela entidade que concede os cré
 10. (Eliminado).
 
 10A. (Eliminado).
+
 11. (Eliminado).
 
 ### Apêndice - Orientação de aplicação
@@ -453,15 +454,16 @@ Este apêndice é parte integrante da Interpretação A.
 
 #### Mensuração do valor justo dos créditos em prêmio
 
-- OA1. O item 6 do consenso exige que a contraprestação alocada aos créditos em prêmio seja mensurada com base no seu valor justo. Se não houver preço de mercado cotado para crédito prêmio idêntico, o valor justo deve ser mensurado utilizando outra técnica de avaliação.
-- OA2. A entidade pode mensurar o valor justo dos créditos em prêmio com base no valor justo dos prêmios por meio do qual eles podem ser resgatados. O valor justo dos prêmios deve levar em consideração, quando apropriado:
+OA1. O item 6 do consenso exige que a contraprestação alocada aos créditos em prêmio seja mensurada com base no seu valor justo. Se não houver preço de mercado cotado para crédito prêmio idêntico, o valor justo deve ser mensurado utilizando outra técnica de avaliação.
+
+OA2. A entidade pode mensurar o valor justo dos créditos em prêmio com base no valor justo dos prêmios por meio do qual eles podem ser resgatados. O valor justo dos prêmios deve levar em consideração, quando apropriado:
 - (a) o montante em descontos ou em incentivos que de outro modo seriam oferecidos aos clientes que não obtiveram créditos em prêmio na venda inicial;
 - (b) a proporção dos créditos em prêmio para a qual não há a expectativa de que seja resgatada pelos clientes; e
 - (c) risco de não desempenho (non-performance risk) .
 
 Se os clientes puderem escolher entre uma faixa alternativa de prêmios, o valor justo dos créditos em prêmio deve refletir o valor justo da faixa alternativa de prêmios disponíveis, ponderado pela proporção de frequência com a qual se espera que cada prêmio seja selecionado.
 
-- OA3. Em algumas circunstâncias, outras técnicas de avaliação podem ser usadas. Por exemplo, se um terceiro fornecer os prêmios e a entidade pagar o terceiro por cada crédito em prêmio que conceder, a entidade pode mensurar o valor justo dos créditos em prêmio com base no valor que paga ao terceiro, adicionando uma margem de lucro razoável. É necessário julgamento para selecionar e aplicar a técnica de avaliação que atenda aos requisitos do item 6 do consenso e seja mais adequada nas circunstâncias.
+OA3. Em algumas circunstâncias, outras técnicas de avaliação podem ser usadas. Por exemplo, se um terceiro fornecer os prêmios e a entidade pagar o terceiro por cada crédito em prêmio que conceder, a entidade pode mensurar o valor justo dos créditos em prêmio com base no valor que paga ao terceiro, adicionando uma margem de lucro razoável. É necessário julgamento para selecionar e aplicar a técnica de avaliação que atenda aos requisitos do item 6 do consenso e seja mais adequada nas circunstâncias.
 
 ### Exemplos ilustrativos
 
