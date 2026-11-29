@@ -425,7 +425,7 @@ export function lintar(path, texto, estado) {
 }
 
 /** Avisos que apontam defeito real (não calibração): em norma revisada, são erro. */
-export const DEFEITOS = new Set(['conferencia-velha', 'paragrafo-cortado', 'paragrafo-cortado-maiuscula', 'item-colado', 'item-em-lista', 'tachado-colado', 'alinea-emendada', 'img-placeholder']);
+export const DEFEITOS = new Set(['conferencia-velha', 'conferencia-sem-impressao', 'paragrafo-cortado', 'paragrafo-cortado-maiuscula', 'item-colado', 'item-em-lista', 'tachado-colado', 'alinea-emendada', 'img-placeholder']);
 
 export function analisarTudo() {
   const estado = lerEstado();
