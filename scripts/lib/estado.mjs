@@ -15,6 +15,8 @@
 //   estado.normalizar()                           regrava no formato canônico, sem mudar nada
 //   estado.conferenciaVelha(norma)                motivo se a conferência não vale para o texto atual, ou null
 //   estado.incorporarRevisao(numero, norma)       "incorporada" no registro de Revisões; recusa conferência velha
+//   estado.concluir(norma, { registro, dels }, validar?)  conferência + tachados + revisados numa escrita só,
+//                                                 depois de validar o estado como ficaria
 // Toda operação devolve o estado novo (sem revisoes_cpc). `norma` é o caminho no site: "normas/CPCs/CPC_02.md".
 
 import { createHash } from 'node:crypto';
@@ -33,6 +35,17 @@ const PADRAO = { revisados: [], tachados: {}, excecoes_sumario: {}, proveniencia
 
 const ordemDasNormas = (a, b) => a.localeCompare(b, 'pt', { numeric: true });
 const porChave = (mapa) => Object.fromEntries(Object.keys(mapa).sort(ordemDasNormas).map((k) => [k, mapa[k]]));
+
+/**
+ * Situação da conferência da norma para o texto dado: null (nunca conferida), 'sem-impressao', 'velha' (o texto
+ * mudou depois) ou 'em-dia'. É a única conta de "conferência velha": o lint e o estado usam esta função.
+ */
+export function situacaoDaConferencia(estado, norma, texto) {
+  if (estado.proveniencia?.[norma] === undefined) return null;
+  const registrada = estado.texto_conferido?.[norma];
+  if (registrada === undefined) return 'sem-impressao';
+  return registrada === impressaoDoTexto(texto) ? 'em-dia' : 'velha';
+}
 
 /** Problemas de forma de um registro de proveniência (lista vazia = válido). */
 export function validarProveniencia(registro) {
@@ -107,6 +120,14 @@ export function estadoEditorial(raiz) {
     };
   };
 
+  const lerRevisoes = () => (existsSync(caminhoRevisoes) ? (JSON.parse(readFileSync(caminhoRevisoes, 'utf8')).revisoes ?? []) : []);
+  const exigirTachados = (norma, n) =>
+    exigir(Number.isInteger(n) && n >= 0 ? [] : [`esperado inteiro ≥ 0, veio ${JSON.stringify(n)}`], `tachados de ${norma}`);
+  const aplicarTachados = (e, norma, n) => {
+    if (n) e.tachados[norma] = n;
+    else delete e.tachados[norma];
+  };
+
   // lê, aplica a mudança (que valida antes de mexer) e grava
   const operar = (mudar) => {
     const e = lerArquivo();
@@ -117,8 +138,7 @@ export function estadoEditorial(raiz) {
   return {
     ler() {
       const e = lerArquivo();
-      const revisoes = existsSync(caminhoRevisoes) ? (JSON.parse(readFileSync(caminhoRevisoes, 'utf8')).revisoes ?? []) : [];
-      return { ...Object.fromEntries(SECOES.map((s) => [s, e[s]])), revisoes_cpc: revisoes };
+      return { ...Object.fromEntries(SECOES.map((s) => [s, e[s]])), revisoes_cpc: lerRevisoes() };
     },
     marcarRevisada(norma) {
       exigirNorma(norma);
@@ -126,11 +146,8 @@ export function estadoEditorial(raiz) {
     },
     registrarTachados(norma, n) {
       exigirNorma(norma);
-      exigir(Number.isInteger(n) && n >= 0 ? [] : [`esperado inteiro ≥ 0, veio ${JSON.stringify(n)}`], `tachados de ${norma}`);
-      return operar((e) => {
-        if (n) e.tachados[norma] = n;
-        else delete e.tachados[norma];
-      });
+      exigirTachados(norma, n);
+      return operar((e) => aplicarTachados(e, norma, n));
     },
     // com `conferencia` (recalculada já contando as novas aceitas), grava as duas coisas na mesma escrita
     aceitarDivergencias(norma, lista, conferencia) {
@@ -154,12 +171,27 @@ export function estadoEditorial(raiz) {
      * em dia ou se a norma nunca foi conferida.
      */
     conferenciaVelha(norma) {
-      const e = lerArquivo();
-      if (e.proveniencia[norma] === undefined) return null;
-      const registrada = e.texto_conferido[norma];
-      if (registrada === undefined) return `${norma}: conferência sem impressão do Markdown`;
-      if (registrada !== impressaoDoTexto(readFileSync(join(raiz, norma), 'utf8'))) return `${norma}: conferência velha (o texto mudou depois)`;
+      const s = situacaoDaConferencia(lerArquivo(), norma, readFileSync(join(raiz, norma), 'utf8'));
+      if (s === 'sem-impressao') return `${norma}: conferência sem impressão do Markdown`;
+      if (s === 'velha') return `${norma}: conferência velha (o texto mudou depois)`;
       return null;
+    },
+    /**
+     * Conclui a norma numa escrita só: conferência (com a impressão do Markdown), tachados e `revisados`.
+     * Antes de gravar, chama `validar(simulado)` com o estado como ficaria (mesmo formato de `ler()`); se ele
+     * devolver problemas, nada é gravado. Devolve { ok: true, estado } ou { ok: false, problemas }.
+     */
+    concluir(norma, { registro, dels }, validar = () => []) {
+      exigirNorma(norma);
+      exigirTachados(norma, dels);
+      const conferir = prepararConferencia(norma, registro);
+      const e = lerArquivo();
+      conferir(e);
+      aplicarTachados(e, norma, dels);
+      e.revisados.push(norma);
+      const problemas = validar({ ...Object.fromEntries(SECOES.map((s_) => [s_, e[s_]])), revisados: [...new Set(e.revisados)], revisoes_cpc: lerRevisoes() });
+      if (problemas.length) return { ok: false, problemas };
+      return { ok: true, estado: gravar(e) };
     },
     /**
      * Marca a norma como "incorporada" na Revisão `numero` do registro de Revisões. Recusa se a conferência dela

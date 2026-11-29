@@ -218,3 +218,50 @@ test('conferenciaVelha diz se a norma precisa ser conferida de novo', () => {
   writeFileSync(join(r.raiz, N10), '# mudou\n');
   assert.match(r.estado.conferenciaVelha(N10), /velha/);
 });
+
+// ---------- situação da conferência: uma conta só, usada pelo lint e pelo estado ----------
+
+test('situacaoDaConferencia: sem conferência, sem impressão, velha ou em dia', async () => {
+  const { situacaoDaConferencia, impressaoDoTexto } = await import('./estado.mjs');
+  const texto = '# x\n';
+  assert.equal(situacaoDaConferencia({ proveniencia: {} }, N10, texto), null);
+  assert.equal(situacaoDaConferencia({ proveniencia: { [N10]: SEM_FONTE } }, N10, texto), 'sem-impressao');
+  const comImpressao = (t) => ({ proveniencia: { [N10]: CONFERENCIA }, texto_conferido: { [N10]: impressaoDoTexto(t) } });
+  assert.equal(situacaoDaConferencia(comImpressao(texto), N10, texto), 'em-dia');
+  assert.equal(situacaoDaConferencia(comImpressao('outro'), N10, texto), 'velha');
+});
+
+// ---------- concluir: simula, valida e grava numa escrita só ----------
+
+test('concluir grava revisada, tachados, conferência e impressão numa escrita só', () => {
+  const r = repo({});
+  const res = r.estado.concluir(N10, { registro: CONFERENCIA, dels: 2 });
+  assert.equal(res.ok, true);
+  const e = r.estado.ler();
+  assert.deepEqual(e.revisados, [N10]);
+  assert.equal(e.tachados[N10], 2);
+  assert.deepEqual(e.proveniencia[N10], CONFERENCIA);
+  assert.match(e.texto_conferido[N10], /^[0-9a-f]{64}$/);
+});
+
+test('concluir passa ao validador o estado como ficaria; com problema, não grava nada', () => {
+  const r = repo({ revisados: [N2] });
+  writeFileSync(join(r.raiz, 'controle', 'revisoes-do-cpc.json'), JSON.stringify({ revisoes: [{ numero: 28, normas: { [N10]: 'pendente' } }] }));
+  const antes = r.arquivo();
+  let visto;
+  const res = r.estado.concluir(N10, { registro: CONFERENCIA, dels: 1 }, (simulado) => {
+    visto = simulado;
+    return ['defeito qualquer'];
+  });
+  assert.deepEqual(res, { ok: false, problemas: ['defeito qualquer'] });
+  assert.deepEqual(visto.revisados, [N2, N10]);
+  assert.equal(visto.tachados[N10], 1);
+  assert.match(visto.texto_conferido[N10], /^[0-9a-f]{64}$/);
+  assert.deepEqual(visto.revisoes_cpc.map((x) => x.numero), [28], 'o validador vê também o registro de Revisões (aviso revisao-pendente)');
+  assert.equal(r.arquivo(), antes);
+});
+
+test('concluir com conferência inválida é recusado antes de validar', () => {
+  const r = repo({});
+  assert.throws(() => r.estado.concluir(N10, { registro: { ...CONFERENCIA, sha256: 'x' }, dels: 0 }), /sha256/);
+});
