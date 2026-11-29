@@ -38,3 +38,17 @@ Como validar e quando cada comando roda: [`CONTRIBUTING.md`](CONTRIBUTING.md). O
 ## Prioridade
 
 Instruções diretas do usuário têm prioridade; depois, siga este arquivo e as instruções específicas da tarefa.
+
+## Agent skills
+
+### Issue tracker
+
+Issues e specs ficam em markdown local, em `.scratch/<funcionalidade>/`. Ver `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Os cinco papéis padrão, com o mesmo nome (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). Ver `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Contexto único: `GLOSSARY.md` e `docs/adr/` na raiz. Ver `docs/agents/domain.md`.
