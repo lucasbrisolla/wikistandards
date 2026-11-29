@@ -48,7 +48,7 @@ A quebra de página partiu o parágrafo: uma linha termina sem pontuação e o t
 
 ## Item fora do lugar (avisos `item-em-lista` e `item-colado`)
 
-Item é parágrafo próprio, nunca lista nem título: `- 46A. …` e `### 70K. …` perdem o marcador (título numerado de verdade, como `## 1. hedge…` do CPC 14, fica). Item colado na linha de cima vira o mesmo parágrafo: separe com uma linha em branco. A exceção é item só de número (`6.`) abaixo de `5.` ou de alínea, que o Markdown já mostra como lista numerada. `estruturar --passo itens` faz as duas coisas.
+Item é parágrafo próprio, nunca lista nem título: `- 46A. …` e `### 70K. …` perdem o marcador (título numerado de verdade, como `## 1. hedge…` do CPC 14, fica). Item colado na linha de cima vira o mesmo parágrafo: separe com uma linha em branco. A exceção é item só de número (`6.`) abaixo de `5.` ou de alínea, que o Markdown já mostra como lista numerada. `estruturar --passo itens` faz as duas coisas. A gramática dos rótulos e o achar/consertar de cada defeito de item moram em `scripts/lib/itens.mjs`: o lint e o passo usam o mesmo código.
 
 ## Alíneas numeradas (erro `alinea-quebrada`)
 

@@ -3,6 +3,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ehItem, itemEmLista } from './itens.mjs';
 import { estadoEditorial, impressaoDoTexto, SEM_FONTE, validarAceitas, validarProveniencia } from './estado.mjs';
 
 export { SEM_FONTE, validarAceitas, validarProveniencia };
@@ -203,7 +204,6 @@ export function celulasRepetidas(linhas) {
 }
 
 /** "- (a) …; e (b) …": a alínea seguinte (letra seguinte) emendada dentro da linha da anterior. */
-const ITEM_QUALQUER = /^(?:<del>)?(?:[A-Z]{1,3}\d+[A-Z]{0,2}\.|\d+[A-Z]+\.?|\d+\.) /;
 // "6." abaixo de "5." ou de alínea abre lista numerada (o site mostra certo); os outros rótulos grudam
 const COLA_ITEM = (cima, l) =>
   cima.trim() !== '' && !/^(#|\||<\/?t)/.test(cima) && !(/^(?:<del>)?\d+\. /.test(l) && /^((?:<del>)?\d+\. |\s*- )/.test(cima));
@@ -374,7 +374,7 @@ export function lintar(path, texto, estado) {
   // 8c. Item logo abaixo de outra linha de texto vira o mesmo parágrafo (ou a continuação de uma alínea).
   //     "B24.", "33B." e "60M" nunca são lista no Markdown; "6." é, quando a linha de cima é "5." ou alínea.
   const itensColados = linhas
-    .map((l, i) => (i > 0 && ITEM_QUALQUER.test(l) && COLA_ITEM(linhas[i - 1], l) ? i + 1 : 0))
+    .map((l, i) => (i > 0 && ehItem(l) && COLA_ITEM(linhas[i - 1], l) ? i + 1 : 0))
     .filter(Boolean);
   if (itensColados.length)
     p.push({ regra: 'item-colado', nivel: 'aviso', msg: `${itensColados.length} item(ns) ("B24.", "33B.") colado(s) na linha de cima, no mesmo parágrafo; separe com uma linha em branco`, linha: itensColados[0] });
@@ -382,7 +382,7 @@ export function lintar(path, texto, estado) {
   // 8d. Item que o conversor fez virar lista ("- B1.", "- 46A.") ou título ("### 70K.", "## 30. Para ilustrar:"):
   //     no site aparece com marcador ou no sumário. Título numerado de verdade ("## 1. hedge…", CPC 14) não conta.
   const emLista = linhas
-    .map((l, i) => (/^- (?:<del>)?(?:[A-Z]{1,3}\d+[A-Z]{0,2}|\d+[A-Z]+)\. /.test(l) || /^#{2,6} (?:[A-Z]{1,3}\d+[A-Z]{0,2}\. |\d+[A-Z]*\. .*:$)/.test(l) ? i + 1 : 0))
+    .map((l, i) => (itemEmLista.achar(l) ? i + 1 : 0))
     .filter(Boolean);
   if (emLista.length)
     p.push({ regra: 'item-em-lista', nivel: 'aviso', msg: `${emLista.length} item(ns) como lista ("- B1.") ou título ("### 70K."); tire o marcador e separe com linha em branco (estruturar --passo itens)`, linha: emLista[0] });
