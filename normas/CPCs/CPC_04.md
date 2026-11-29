@@ -661,6 +661,7 @@ As  classes  acima  mencionadas  devem  ser  separadas  (agregadas)  em  classes
 - (a) para  contabilizar  um  ativo  intangível  adquirido  em  uma  combinação  de  negócios  de acordo com o alcance do Pronunciamento CPC 15 - Combinação de Negócios; e
 
 - (b)  para contabilizar todos os outros ativos intangíveis prospectivamente a partir do início do  primeiro  período  anual  de  aplicação  deste  Pronunciamento.  Desse  modo,  quando um ativo  intangível  existe  na  data  da  entrada  em  vigor  deste  Pronunciamento,  tendo sido esse custo anteriormente reconhecido como ativo, a entidade não deve ajustar o valor contábil dos ativos intangíveis reconhecidos nessa data. Entretanto, nessa data, a entidade deve aplicar este Pronunciamento para reavaliar as vidas úteis desses ativos intangíveis. Se, como resultado dessa reavaliação, a entidade mudar sua avaliação da vida  útil  de  um  ativo,  essa  mudança  deve  ser  contabilizada  como  mudança  em  uma estimativa  contábil  de  acordo  com  o  Pronunciamento  CPC  23  -  Políticas  Contábeis, Mudança de Estimativa e Retificação de Erros.
+
 130A a 130G. (Eliminados).
 
 130M. A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 3. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Alterada pela Revisão de Pronunciamentos Técnicos n.º 21)
