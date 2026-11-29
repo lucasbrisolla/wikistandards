@@ -24,6 +24,7 @@
     "normas/CPCs/CPC_21.md",
     "normas/CPCs/CPC_22.md",
     "normas/CPCs/CPC_24.md",
+    "normas/CPCs/CPC_26.md",
     "normas/CPCs/CPC_27.md",
     "normas/CPCs/CPC_29.md",
     "normas/CPCs/CPC_30.md",
@@ -72,6 +73,7 @@
     "normas/CPCs/CPC_21.md": 13,
     "normas/CPCs/CPC_22.md": 5,
     "normas/CPCs/CPC_24.md": 5,
+    "normas/CPCs/CPC_26.md": 119,
     "normas/CPCs/CPC_27.md": 26,
     "normas/CPCs/CPC_29.md": 63,
     "normas/CPCs/CPC_35.md": 36,
@@ -113,6 +115,9 @@
     ],
     "normas/CPCs/CPC_19.md": [
       "APÊNDICES"
+    ],
+    "normas/CPCs/CPC_26.md": [
+      "Fontes de incerteza nas estimativas"
     ]
   },
   "proveniencia": {
@@ -299,6 +304,14 @@
       "revisao": "CPC_24",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
+    },
+    "normas/CPCs/CPC_26.md": {
+      "arquivo": "CPCs/CPC 26.pdf",
+      "sha256": "e13631496a38670b99c0773b0c10d415489409b61c5f17ead7a475c1d2fa709e",
+      "conferido_em": "2026-11-29",
+      "revisao": "CPC_26(R1)_rev 23",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 3
     },
     "normas/CPCs/CPC_27.md": {
       "arquivo": "CPCs/CPC 27.pdf",
@@ -1141,6 +1154,118 @@
         "pdf": "identificar segmentos operacionais com base no sistema de informações gerenciais itens 5 a 10 alguns segmentos operacionais cumprem todos os critérios de agregação item 12 agregar segmento sim se desejado não alguns segmentos operacionais atingem os parâmetros quantitativos item 13 sim não sim agregar segmentos se desejado alguns segmentos operacionais remanescentes cumprem a maioria dos critérios de agregação item 14 não os segmentos informáveis identificados contabilizam 75 % da receita da entidade item 15 sim não informar segmento adicional se a receita externa de todos os segmentos for menor que 75 % da receita da entidade item 15 esses são os segmentos informáveis a serem divulgados agregar segmentos remanescentes na categoria todos os outros segmentos item 16",
         "markdown": "",
         "motivo": "texto do fluxograma do item A7 (p.17), figura vetorial que agora é imagem (assets/cpc-22-a7-diagrama.png) com texto alternativo"
+      }
+    ],
+    "normas/CPCs/CPC_26.md": [
+      {
+        "pdf": "termos de uso os pronunciamentos interpretações e orientações",
+        "markdown": "aviso",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "cpc inclusive",
+        "markdown": "wiki não faz parte do pronunciamento",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "pme contém material que está sujeito a direitos autorais da ifrs foundation fundação ifrs todos esses direitos são reservados este material é reproduzido",
+        "markdown": "51 apresentação",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "distribuído pela fundação de apoio aos comitês de pronunciamentos",
+        "markdown": "divulgação nas demonstrações",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "e de sustentabilidade facpcs somente para a república federativa",
+        "markdown": "substitui este pronunciamento item c8",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "brasil com",
+        "markdown": "cpc 51",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "autorização da fundação ifrs os direitos de outras partes com relação à utilização deste material estão definidos nos termos de uso link e qualquer utilização não prevista nos termos de uso deverá ser previamente autorizada por escrito pela facpcs e fundação ifrs os pronunciamentos interpretações e orientações",
+        "markdown": "vigência",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "inclusive",
+        "markdown": "51 é estabelecida pelos órgãos reguladores para",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "cpc pme são emitidos pelo comitê",
+        "markdown": "pleno atendimento às normas internacionais ele se aplica a períodos anuais iniciados em ou após 1o",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "pronunciamentos contábeis e",
+        "markdown": "janeiro",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "sustentabilidade organismo técnico apoiado pela facpcs para sua aplicação na república federativa",
+        "markdown": "2027 item c1",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "brasil e não foram preparados ou endossados pelo international accounting standards board iasb os pronunciamentos interpretações e orientações do",
+        "markdown": "",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "inclusive o cpc pme não devem ser distribuídos para fora da república federativa do brasil notice cpc cpc pme contain copyright material of the ifrs foundation foundation in respect of which all rights are reserved reproduced and distributed by the accounting and sustainability pronouncements committee support foundation with the permission of the foundation within the federal republic of brazil only",
+        "markdown": "51 ver também a revisão de pronunciamentos técnicos",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "rights granted to third parties other than",
+        "markdown": "28 que ajusta",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "permitted by the terms of use link without the prior written permission of accounting and sustainability pronouncements committee support foundation and the foundation cpc cpc pme are issued by accounting and sustainability pronouncements committee support foundation in respect of their application in federal republic of brazil and have not been prepared or endorsed by the international accounting standards board cpc cpc pme are not to be distributed outside of federal republic of brazil",
+        "markdown": "demais normas",
+        "motivo": "aviso do wiki (fora do texto normativo) sobre a substituição pelo CPC 51, no lugar dos blocos Termos de uso/Notice retirados (p.1)"
+      },
+      {
+        "pdf": "controlador es",
+        "markdown": "controladores",
+        "motivo": "quadro da DMPL do exemplo (refeito pela imagem): o PDF lê as colunas em outra ordem; mesmos valores (p.46)"
+      },
+      {
+        "pdf": "",
+        "markdown": "6.000 30.000",
+        "motivo": "quadro da DMPL do exemplo (refeito pela imagem): o PDF lê as colunas em outra ordem; mesmos valores (p.46)"
+      },
+      {
+        "pdf": "",
+        "markdown": "6.000 160.000",
+        "motivo": "quadro da DMPL do exemplo (refeito pela imagem): o PDF lê as colunas em outra ordem; mesmos valores (p.46)"
+      },
+      {
+        "pdf": "",
+        "markdown": "10.600 10.600",
+        "motivo": "quadro da DMPL do exemplo (refeito pela imagem): o PDF lê as colunas em outra ordem; mesmos valores (p.46)"
+      },
+      {
+        "pdf": "",
+        "markdown": "414.600 28.000 442.600",
+        "motivo": "quadro da DMPL do exemplo (refeito pela imagem): o PDF lê as colunas em outra ordem; mesmos valores (p.46)"
+      },
+      {
+        "pdf": "6.000 10.600 414.600",
+        "markdown": "",
+        "motivo": "quadro da DMPL do exemplo (refeito pela imagem): o PDF lê as colunas em outra ordem; mesmos valores (p.46)"
+      },
+      {
+        "pdf": "6.000 30.000 160.000 10.600 28.000 442.600",
+        "markdown": "",
+        "motivo": "quadro da DMPL do exemplo (refeito pela imagem): o PDF lê as colunas em outra ordem; mesmos valores (p.46)"
       }
     ],
     "normas/CPCs/CPC_27.md": [
