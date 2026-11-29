@@ -240,6 +240,11 @@ export function celulasRepetidas(linhas) {
 }
 
 /** "- (a) …; e (b) …": a alínea seguinte (letra seguinte) emendada dentro da linha da anterior. */
+const ITEM_QUALQUER = /^(?:<del>)?(?:[A-Z]{1,3}\d+[A-Z]{0,2}\.|\d+[A-Z]+\.?|\d+\.) /;
+// "6." abaixo de "5." ou de alínea abre lista numerada (o site mostra certo); os outros rótulos grudam
+const COLA_ITEM = (cima, l) =>
+  cima.trim() !== '' && !/^(#|\||<\/?t)/.test(cima) && !(/^(?:<del>)?\d+\. /.test(l) && /^((?:<del>)?\d+\. |\s*- )/.test(cima));
+
 export function alineaEmendada(linha) {
   const m = /^- \(([a-y])\) /.exec(linha);
   if (!m) return false;
@@ -393,13 +398,21 @@ export function lintar(path, texto, estado) {
   if (colados.length)
     p.push({ regra: 'tachado-colado', nivel: 'aviso', msg: `${colados.length} linha(s) tachada(s) colada(s) a um item vizinho; separe com uma linha em branco`, linha: colados[0] });
 
-  // 8c. Item de letra ("B24.", "IE3.") logo abaixo de outra linha de texto: não é lista no Markdown,
-  //     então os dois viram o mesmo parágrafo (ou a continuação de uma alínea).
+  // 8c. Item logo abaixo de outra linha de texto vira o mesmo parágrafo (ou a continuação de uma alínea).
+  //     "B24.", "33B." e "60M" nunca são lista no Markdown; "6." é, quando a linha de cima é "5." ou alínea.
   const itensColados = linhas
-    .map((l, i) => (i > 0 && /^(?:<del>)?[A-Z]{1,3}\d+[A-Z]{0,2}\. /.test(l) && linhas[i - 1].trim() && !/^(#|\||<\/?t)/.test(linhas[i - 1]) ? i + 1 : 0))
+    .map((l, i) => (i > 0 && ITEM_QUALQUER.test(l) && COLA_ITEM(linhas[i - 1], l) ? i + 1 : 0))
     .filter(Boolean);
   if (itensColados.length)
-    p.push({ regra: 'item-colado', nivel: 'aviso', msg: `${itensColados.length} item(ns) de letra ("B24.") colado(s) na linha de cima, no mesmo parágrafo; separe com uma linha em branco`, linha: itensColados[0] });
+    p.push({ regra: 'item-colado', nivel: 'aviso', msg: `${itensColados.length} item(ns) ("B24.", "33B.") colado(s) na linha de cima, no mesmo parágrafo; separe com uma linha em branco`, linha: itensColados[0] });
+
+  // 8d. Item que o conversor fez virar lista ("- B1.", "- 46A.") ou título ("### 70K.", "## 30. Para ilustrar:"):
+  //     no site aparece com marcador ou no sumário. Título numerado de verdade ("## 1. hedge…", CPC 14) não conta.
+  const emLista = linhas
+    .map((l, i) => (/^- (?:<del>)?(?:[A-Z]{1,3}\d+[A-Z]{0,2}|\d+[A-Z]+)\. /.test(l) || /^#{2,6} (?:[A-Z]{1,3}\d+[A-Z]{0,2}\. |\d+[A-Z]*\. .*:$)/.test(l) ? i + 1 : 0))
+    .filter(Boolean);
+  if (emLista.length)
+    p.push({ regra: 'item-em-lista', nivel: 'aviso', msg: `${emLista.length} item(ns) como lista ("- B1.") ou título ("### 70K."); tire o marcador e separe com linha em branco (estruturar --passo itens)`, linha: emLista[0] });
 
   // 9. Alínea seguinte emendada na anterior: "- (a) …; e (b) …".
   const emendadas = linhas.map((l, i) => (alineaEmendada(l) ? i + 1 : 0)).filter(Boolean);
@@ -439,7 +452,7 @@ export function lintar(path, texto, estado) {
 }
 
 /** Avisos que apontam defeito real (não calibração): em norma revisada, são erro. */
-export const DEFEITOS = new Set(['paragrafo-cortado', 'paragrafo-cortado-maiuscula', 'item-colado', 'tachado-colado', 'alinea-emendada', 'img-placeholder']);
+export const DEFEITOS = new Set(['paragrafo-cortado', 'paragrafo-cortado-maiuscula', 'item-colado', 'item-em-lista', 'tachado-colado', 'alinea-emendada', 'img-placeholder']);
 
 export function analisarTudo() {
   const estado = lerEstado();

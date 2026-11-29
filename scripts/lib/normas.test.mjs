@@ -152,6 +152,14 @@ test('item de letra ("B24.") colado na linha de cima vira o mesmo parágrafo: av
   assert.deepEqual(regras(comRegistro(`${TEXTO}\nB23. Texto.\nB24. Outro.\n`), 'aviso'), ['item-colado']);
   assert.deepEqual(regras(comRegistro(`${TEXTO}\n- (a) alínea;\nB2. Item seguinte.\n`), 'aviso'), ['item-colado']);
   assert.ok(!regras(comRegistro(`${TEXTO}\nB23. Texto.\n\nB24. Outro.\n`)).includes('item-colado'));
+  for (const md of ['33A. Texto.\n33B. Outro.', '5C. Texto.\n6. Outro.', '60L Texto.\n60M Outro.', 'Parágrafo.\n12. Item.'])
+    assert.ok(regras(comRegistro(`${TEXTO}\n${md}\n`)).includes('item-colado'), md);
+  for (const md of ['3. Texto.\n4. Outro.', '- (b) alínea;\n5. Item.', '### Título\n5. Item.', '5A. Texto.\n\n6. Outro.'])
+    assert.ok(!regras(comRegistro(`${TEXTO}\n${md}\n`)).includes('item-colado'), md);
+  for (const l of ['- B1. Item.', '- 46A. Item.', '- <del>C3. Item.</del>', '### 70K. Exemplo:', '## IE16. Item.', '## 30. Para ilustrar:'])
+    assert.ok(regras(comRegistro(`${TEXTO}\n${l}\n`)).includes('item-em-lista'), l);
+  for (const l of ['- (a) alínea;', '## 1. hedge de valor justo de estoque', '- 5. lista numerada', '## Objetivo:', '- CPC 18 - Investimento'])
+    assert.ok(!regras(comRegistro(`${TEXTO}\n${l}\n`)).includes('item-em-lista'), l);
   assert.ok(!regras(comRegistro(`${TEXTO}\n## Apêndice B\nB1. Texto.\n`)).includes('item-colado'), 'depois de título não cola');
 });
 

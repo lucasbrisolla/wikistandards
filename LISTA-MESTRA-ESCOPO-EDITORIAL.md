@@ -30,20 +30,20 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 
 - [x] `normas/CPCs/CPC_00.md` — `30.172` palavras
 - [x] `normas/CPCs/CPC_01.md` — `21.711` palavras
-- [x] `normas/CPCs/CPC_02.md` — `11.590` palavras
-- [x] `normas/CPCs/CPC_03.md` — `9.982` palavras
+- [x] `normas/CPCs/CPC_02.md` — `11.575` palavras
+- [x] `normas/CPCs/CPC_03.md` — `9.974` palavras
 - [x] `normas/CPCs/CPC_04.md` — `18.685` palavras
 - [x] `normas/CPCs/CPC_05.md` — `5.891` palavras
-- [x] `normas/CPCs/CPC_06.md` — `18.374` palavras
+- [x] `normas/CPCs/CPC_06.md` — `18.279` palavras
 - [x] `normas/CPCs/CPC_07.md` — `4.205` palavras
-- [x] `normas/CPCs/CPC_08.md` — `6.019` palavras
-- [x] `normas/CPCs/CPC_09.md` — `11.702` palavras
+- [x] `normas/CPCs/CPC_08.md` — `6.017` palavras
+- [x] `normas/CPCs/CPC_09.md` — `11.701` palavras
 - [x] `normas/CPCs/CPC_10.md` — `19.539` palavras
 - [x] `normas/CPCs/CPC_11.md` — `18.563` palavras
 - [x] `normas/CPCs/CPC_12.md` — `10.849` palavras
 - [x] `normas/CPCs/CPC_13.md` — `5.810` palavras
 - [ ] `normas/CPCs/CPC_14.md` — `24.853` palavras — não revisado: cabecalho, sumario-sem-heading
-- [x] `normas/CPCs/CPC_15.md` — `36.726` palavras
+- [x] `normas/CPCs/CPC_15.md` — `36.724` palavras
 - [x] `normas/CPCs/CPC_16.md` — `4.925` palavras
 - [x] `normas/CPCs/CPC_17.md` — `5.507` palavras
 - [x] `normas/CPCs/CPC_18.md` — `6.335` palavras
@@ -57,8 +57,8 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_26.md` — `23.555` palavras
 - [x] `normas/CPCs/CPC_27.md` — `9.369` palavras
 - [ ] `normas/CPCs/CPC_28.md` — `12.895` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
-- [x] `normas/CPCs/CPC_29.md` — `7.061` palavras
-- [x] `normas/CPCs/CPC_30.md` — `10.192` palavras
+- [x] `normas/CPCs/CPC_29.md` — `7.058` palavras
+- [x] `normas/CPCs/CPC_30.md` — `10.189` palavras
 - [ ] `normas/CPCs/CPC_31.md` — `10.906` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_32.md` — `30.728` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_33.md` — `20.876` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
@@ -72,7 +72,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_42.md` — `3.226` palavras
 - [x] `normas/CPCs/CPC_43.md` — `2.665` palavras
 - [x] `normas/CPCs/CPC_44.md` — `1.558` palavras
-- [x] `normas/CPCs/CPC_45.md` — `7.870` palavras
+- [x] `normas/CPCs/CPC_45.md` — `7.843` palavras
 - [ ] `normas/CPCs/CPC_46.md` — `31.163` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada
 - [ ] `normas/CPCs/CPC_47.md` — `25.711` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada
 - [ ] `normas/CPCs/CPC_48.md` — `81.916` palavras — não revisado: cabecalho, boilerplate, tachado-nao-confirmado
@@ -92,7 +92,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [ ] `normas/ICPCs/ICPC_06.md` — `4.804` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading
 - [x] `normas/ICPCs/ICPC_07.md` — `2.071` palavras
 - [x] `normas/ICPCs/ICPC_08.md` — `2.274` palavras
-- [x] `normas/ICPCs/ICPC_09.md` — `15.529` palavras
+- [x] `normas/ICPCs/ICPC_09.md` — `15.525` palavras
 - [x] `normas/ICPCs/ICPC_10.md` — `5.385` palavras
 - [ ] `normas/ICPCs/ICPC_11.md` — `2.876` palavras — não revisado: cabecalho, alinea-quebrada
 - [x] `normas/ICPCs/ICPC_12.md` — `2.807` palavras
@@ -101,8 +101,8 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/ICPCs/ICPC_15.md` — `932` palavras
 - [x] `normas/ICPCs/ICPC_16.md` — `1.330` palavras
 - [x] `normas/ICPCs/ICPC_17.md` — `963` palavras
-- [x] `normas/ICPCs/ICPC_18.md` — `2.115` palavras
-- [x] `normas/ICPCs/ICPC_19.md` — `2.341` palavras
+- [x] `normas/ICPCs/ICPC_18.md` — `2.111` palavras
+- [x] `normas/ICPCs/ICPC_19.md` — `2.339` palavras
 - [x] `normas/ICPCs/ICPC_20.md` — `4.111` palavras
 - [x] `normas/ICPCs/ICPC_21.md` — `1.062` palavras
 - [x] `normas/ICPCs/ICPC_22.md` — `2.054` palavras
