@@ -72,17 +72,18 @@
       "vigencia": "a definir pelos órgãos reguladores",
       "documento": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Revisoes/Revisao?Id=165",
       "normas": {
-        "normas/CPCs/CPC_03.md": "pendente",
-        "normas/CPCs/CPC_12.md": "pendente",
-        "normas/CPCs/CPC_25.md": "pendente",
-        "normas/CPCs/CPC_36.md": "pendente",
-        "normas/CPCs/CPC_37.md": "pendente",
+        "normas/CPCs/CPC_03.md": "incorporada",
+        "normas/CPCs/CPC_12.md": "incorporada",
+        "normas/CPCs/CPC_25.md": "incorporada",
+        "normas/CPCs/CPC_36.md": "incorporada",
+        "normas/CPCs/CPC_37.md": "incorporada",
         "normas/CPCs/CPC_40.md": "pendente",
         "normas/CPCs/CPC_48.md": "pendente"
       },
       "fora_do_acervo": [
         "OCPC 10"
-      ]
+      ],
+      "observacao": "O enunciado da parte 5 inclui os itens 39AJ e 39AK no CPC 37, mas o documento só traz o texto do 39AK; o 39AJ não foi criado. No sumário do CPC 03, o documento tacha \"– 44E\" na linha 44A–44E; mantido 44A–44E (o tachado parece engano: os itens 44A a 44E continuam)."
     }
   ]
 }
