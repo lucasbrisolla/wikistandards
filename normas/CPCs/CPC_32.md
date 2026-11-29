@@ -1478,13 +1478,15 @@ A tabela abaixo resume o imposto diferido que a Arrendatária reconhece no recon
 
 <!-- image -->
 
-|                                                           |   Valor Contibil | Base Tributaria   | Franquia/ (tributavel) diferenca temporaria   | Imposto diferido ativol (passivo)   |
-|-----------------------------------------------------------|------------------|-------------------|-----------------------------------------------|-------------------------------------|
-| -arrendamento de ativo                                    |               15 |                   | (15)                                          | (3)                                 |
-| - pagamento antecipado do arrendamento                    |                5 |                   | (3)                                           | (1)                                 |
-| -0 valor da mensuracao inicial do passivo de arrendamento |              435 |                   | (435)                                         | (87)                                |
-| Responsabilidade de arrendamento                          |              435 |                   | 435                                           | 87                                  |
-|                                                           |                  |                   |                                               | 11                                  |
+| | Valor Contábil | Base Tributária | Dedutível/ (tributável) diferença temporária | Imposto diferido ativo/ (passivo) |
+|---|---:|:---:|---:|---:|
+| Ativo de arrendamento | | | | |
+| — pagamento antecipado do arrendamento | 15 | — | (15) | (3) |
+| — custos diretos iniciais | 5 | — | (5) | (1) |
+| — o valor da mensuração inicial do passivo de arrendamento | 435 | — | (435) | (87) |
+| Passivo de arrendamento | 435 | — | 435 | 87 |
+
+(Tabela alterada pela Revisão de Pronunciamentos Técnicos nº 26)
 
 Aplicando o item 22 (b) do CPC 32, a Arrendatária reconhece ativos e passivos fiscais diferidos conforme ilustrado neste exemplo e reconhece a receita ou despesa de imposto diferido resultante no resultado.
 
