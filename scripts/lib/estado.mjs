@@ -13,6 +13,8 @@
 //   estado.registrarConferencia(norma, registro)  registro de proveniência do PDF, ou SEM_FONTE; guarda junto
 //                                                 a impressão digital do Markdown (texto_conferido)
 //   estado.normalizar()                           regrava no formato canônico, sem mudar nada
+//   estado.conferenciaVelha(norma)                motivo se a conferência não vale para o texto atual, ou null
+//   estado.incorporarRevisao(numero, norma)       "incorporada" no registro de Revisões; recusa conferência velha
 // Toda operação devolve o estado novo (sem revisoes_cpc). `norma` é o caminho no site: "normas/CPCs/CPC_02.md".
 
 import { createHash } from 'node:crypto';
@@ -146,6 +148,36 @@ export function estadoEditorial(raiz) {
     },
     normalizar() {
       return operar(() => {});
+    },
+    /**
+     * Por que a conferência da norma não vale para o texto atual ("velha" ou "sem impressão"), ou null se está
+     * em dia ou se a norma nunca foi conferida.
+     */
+    conferenciaVelha(norma) {
+      const e = lerArquivo();
+      if (e.proveniencia[norma] === undefined) return null;
+      const registrada = e.texto_conferido[norma];
+      if (registrada === undefined) return `${norma}: conferência sem impressão do Markdown`;
+      if (registrada !== impressaoDoTexto(readFileSync(join(raiz, norma), 'utf8'))) return `${norma}: conferência velha (o texto mudou depois)`;
+      return null;
+    },
+    /**
+     * Marca a norma como "incorporada" na Revisão `numero` do registro de Revisões. Recusa se a conferência dela
+     * estiver velha: confira de novo (verificar-fidelidade --registrar, aceitar, concluir) antes de incorporar.
+     */
+    incorporarRevisao(numero, norma) {
+      exigirNorma(norma);
+      const registro = existsSync(caminhoRevisoes) ? JSON.parse(readFileSync(caminhoRevisoes, 'utf8')) : { revisoes: [] };
+      const revisao = (registro.revisoes ?? []).find((r) => r.numero === numero);
+      if (!revisao) throw new Error(`Revisão ${numero} não está no registro de Revisões do CPC`);
+      if (!(norma in (revisao.normas ?? {}))) throw new Error(`a Revisão ${numero} não altera ${norma}`);
+      const velha = this.conferenciaVelha(norma);
+      if (velha) throw new Error(`${velha}; confira de novo antes de incorporar a Revisão ${numero}`);
+      revisao.normas[norma] = 'incorporada';
+      const tmp = `${caminhoRevisoes}.${process.pid}.tmp`;
+      writeFileSync(tmp, `${JSON.stringify(registro, null, 2)}\n`);
+      renameSync(tmp, caminhoRevisoes);
+      return revisao;
     },
   };
 }

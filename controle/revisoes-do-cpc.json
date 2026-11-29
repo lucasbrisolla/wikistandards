@@ -1,5 +1,5 @@
 {
-  "_leia": "Revisões de Pronunciamentos Técnicos publicadas pelo CPC que o texto das normas ainda não incorporou. Cada Revisão lista as normas que altera, com \"pendente\" ou \"incorporada\"; o lint avisa (regra revisao-pendente) em cada norma com Revisão pendente. Ao incorporar, troque para \"incorporada\" no mesmo commit da norma. Revisão nova: acrescente aqui (lista e PDFs: scripts/baixar-revisoes-cpc.mjs). As Revisões 03 a 25 e 27 já estão no texto das normas e não entram aqui. Normas fora do acervo (ex.: OCPC 10) ficam em fora_do_acervo.",
+  "_leia": "Revisões de Pronunciamentos Técnicos publicadas pelo CPC que o texto das normas ainda não incorporou. Cada Revisão lista as normas que altera, com \"pendente\" ou \"incorporada\"; o lint avisa (regra revisao-pendente) em cada norma com Revisão pendente. Ao incorporar, marque com node scripts/estado.mjs incorporar-revisao <número> <norma> (recusa conferência velha), no mesmo commit da norma. Revisão nova: acrescente aqui (lista e PDFs: scripts/baixar-revisoes-cpc.mjs). As Revisões 03 a 25 e 27 já estão no texto das normas e não entram aqui. Normas fora do acervo (ex.: OCPC 10) ficam em fora_do_acervo.",
   "revisoes": [
     {
       "numero": 26,

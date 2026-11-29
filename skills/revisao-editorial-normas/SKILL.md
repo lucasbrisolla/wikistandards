@@ -35,7 +35,7 @@ Trabalhe na raiz deste repositório, numa branch. As técnicas de cada tipo de d
 ## Arquivos de controle
 
 - `controle/revisoes.json` é o único arquivo de estado editado à mão: `revisados`, `tachados`, `excecoes_sumario`, `divergencias_aceitas`. A `proveniencia` é gravada pelo verificador.
-- `controle/revisoes-do-cpc.json` lista as Revisões do CPC aprovadas que o texto ainda não tem (aviso `revisao-pendente`). Incorporar uma Revisão é mudar palavra: mostre ao usuário o que entra e o que sai, item a item, com a página do documento da Revisão; aprovado, aplique e troque a norma para `"incorporada"` no mesmo commit.
+- `controle/revisoes-do-cpc.json` lista as Revisões do CPC aprovadas que o texto ainda não tem (aviso `revisao-pendente`). Incorporar uma Revisão é mudar palavra: mostre ao usuário o que entra e o que sai, item a item, com a página do documento da Revisão; aprovado, aplique, confira de novo (o lint acusa `conferencia-velha` enquanto não) e marque com `node scripts/estado.mjs incorporar-revisao <número> <norma>` no mesmo commit (roteiro no `CONTRIBUTING.md`, seção Revisões do CPC).
 - `LISTA-MESTRA-ESCOPO-EDITORIAL.md` é gerada pelo script: rode-o depois de mudar o estado.
 - `CONTROLE-EDITORIAL.md` e `BACKLOG.md` mudam só quando o usuário pedir.
 
