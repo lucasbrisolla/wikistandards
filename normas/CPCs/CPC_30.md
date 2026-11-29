@@ -166,9 +166,7 @@ Para efeito de reconhecimento das receitas de prestação de serviços, os pagam
   - (v) dividendos;
 - (c) o montante de receitas provenientes de troca de bens ou serviços incluídos em cada categoria significativa de receita; e
 - (d) a conciliação entre a receita divulgada na demonstração do resultado e a registrada para fins tributáveis, conforme itens 8A e 8B.
-36. A entidade deve divulgar quaisquer ativos contingentes e passivos contingentes, de acordo com o Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos
-
-Contingentes. Os passivos contingentes e os ativos contingentes podem surgir de itens tais como custos de garantia, indenizações, multas ou perdas possíveis.
+36. A entidade deve divulgar quaisquer ativos contingentes e passivos contingentes, de acordo com o Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes. Os passivos contingentes e os ativos contingentes podem surgir de itens tais como custos de garantia, indenizações, multas ou perdas possíveis.
 
 ## Disposições transitórias
 
