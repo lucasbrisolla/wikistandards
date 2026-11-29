@@ -17,7 +17,8 @@
 - <del>CPC 00 - Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro</del>
 - CPC 00 - Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14)
 - CPC 02 - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis
-- CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
+- <del>CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro</del>
+- CPC 23 - Base de Preparação das Demonstrações Contábeis (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Contexto
 
@@ -65,9 +66,11 @@ A1. A vigência desta interpretação é dada pelos órgãos reguladores que a a
 
 A2. Na adoção inicial, a entidade deve utilizar esta interpretação:
 
-- (a) aplicando, retrospectivamente, o CPC 23; ou
+- (a) aplicando, retrospectivamente, o CPC 23<sup>*</sup>; ou
 - (b) aplicando, prospectivamente, a todos os ativos, as despesas e as receitas no âmbito desta interpretação inicialmente reconhecidos em, ou após:
 - (i) o início do período em que a entidade utilizar pela primeira vez esta interpretação; ou
 - (ii) o início do período de relatório anterior apresentado como informação comparativa nas demonstrações contábeis do período em que a entidade utilizar pela primeira vez esta interpretação.
+
+<sup>*</sup> Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em 10 de outubro de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 A3. A entidade, que aplicar o item A2(b), deve, na adoção inicial, utilizar esta interpretação no ativo, despesa e receita inicialmente reconhecidos no, ou após o, início do período de reporte, no item A2(b)(i) ou (ii), para o qual a entidade tenha reconhecido ativo não monetário ou passivo não monetário, resultante da contraprestação antecipada, ocorrida antes dessa data.

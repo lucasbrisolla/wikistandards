@@ -21,7 +21,8 @@
 - CPC 00 - Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14)
 - CPC 04 - Ativo Intangível
 - CPC 16 - Estoques
-- CPC 26 - Apresentação das Demonstrações Contábeis
+- <del>CPC 26 - Apresentação das Demonstrações Contábeis</del>
+- CPC 51 - Apresentação e Divulgação nas Demonstrações Contábeis (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - CPC 27 - Ativo Imobilizado
 
 ## Antecedentes

@@ -36,7 +36,8 @@
 - CPC 00 - Estrutura Conceitual para Relatório Financeiro (Alterado pela Revisão CPC 14)
 - CPC 37 - Adoção Inicial das Normas Internacionais de Contabilidade
 - CPC 40 - Instrumentos Financeiros: Evidenciação
-- CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
+- <del>CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro</del>
+- CPC 23 - Base de Preparação das Demonstrações Contábeis (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - CPC 17 - Contratos de Construção (Eliminado pela Revisão CPC 12)
 - CPC 27 - Ativo Imobilizado
 - CPC 06 - Operações de Arrendamento Mercantil
