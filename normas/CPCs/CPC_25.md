@@ -579,43 +579,49 @@ Obrigação presente como resultado de evento passado que gera obrigação - Nã
 
 Conclusão - Nenhuma provisão é reconhecida (ver itens 14 e 17 a 19).
 
-## Exemplo 8 - Contrato oneroso
+## <del>Exemplo 8 - Contrato oneroso</del>
 
-Uma  entidade  opera  de  maneira  lucrativa  em  uma  fábrica  arrendada  conforme  arrendamento operacional. Durante dezembro de 20X0, a entidade transfere suas operações para nova fábrica. O arrendamento da antiga fábrica ainda terá que ser pago por mais quatro anos, não pode ser cancelado e a fábrica não pode ser subarrendada para outro usuário.
+(Eliminado pela Revisão de Pronunciamentos Técnicos nº 29)
 
-Obrigação presente como resultado de evento passado que gera obrigação - O evento que gera a obrigação é a assinatura do contrato de arrendamento, que dá origem a uma obrigação legal. (A expressão 'arrendamento mercantil' foi substituída em todo o pronunciamento por 'arrendamento' pela Revisão CPC 14)
+<del>Uma entidade opera de maneira lucrativa em uma fábrica arrendada conforme arrendamento operacional. Durante dezembro de 20X0, a entidade transfere suas operações para nova fábrica. O arrendamento da antiga fábrica ainda terá que ser pago por mais quatro anos, não pode ser cancelado e a fábrica não pode ser subarrendada para outro usuário.</del>
 
-Uma saída de recursos envolvendo benefícios futuros na liquidação - quando o arrendamento se torna oneroso, uma saída de recursos envolvendo benefícios econômicos é provável (até que o arrendamento se torne oneroso, a entidade contabiliza o arrendamento de acordo com o CPC 06.
+<del>Obrigação presente como resultado de evento passado que gera obrigação - O evento que gera a obrigação é a assinatura do contrato de arrendamento, que dá origem a uma obrigação legal. (A expressão 'arrendamento mercantil' foi substituída em todo o pronunciamento por 'arrendamento' pela Revisão CPC 14)</del>
 
-Conclusão - Uma provisão é reconhecida pela melhor estimativa dos pagamentos inevitáveis do arrendamento (ver itens 5(c), 14 e 66).
+<del>Uma saída de recursos envolvendo benefícios futuros na liquidação - quando o arrendamento se torna oneroso, uma saída de recursos envolvendo benefícios econômicos é provável (até que o arrendamento se torne oneroso, a entidade contabiliza o arrendamento de acordo com o CPC 06.</del>
 
-## Exemplo 9 - Garantia individual
+<del>Conclusão - Uma provisão é reconhecida pela melhor estimativa dos pagamentos inevitáveis do arrendamento (ver itens 5(c), 14 e 66).</del>
 
-Em 31 de dezembro de 20X0, a Entidade A dá  garantia a certos empréstimos da Entidade B, cuja condição financeira naquele momento é sólida. Durante 20X1, a condição financeira da Entidade B  se  deteriora,  e  em  30  de  junho  de  20X1  a  Entidade  B  entra  em  processo  de  recuperação judicial.
+## <del>Exemplo 9 - Garantia individual</del>
 
-Esse contrato atende à definição de contrato de seguro de acordo com o Pronunciamento Técnico CPC 11 - Contratos de Seguro, mas está dentro do alcance do Pronunciamento Técnico CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração, porque também atende à definição de contrato de garantia financeira do Pronunciamento Técnico CPC 38. Se o emissor previamente declarou  explicitamente  que  trata  tais  contratos  como  contratos  de  seguro  e  tem  utilizado  a contabilidade  aplicável  a  contratos  de  seguro,  o  emissor  pode  eleger  aplicar  tanto  o  CPC  38 quanto o CPC 11 em tais contratos de garantia. O Pronunciamento Técnico CPC 11 permite ao emissor  continuar  com  as  suas  políticas  contábeis  existentes  para  contratos  de  seguro  se determinados  requisitos  mínimos  são  atendidos.  O  Pronunciamento  Técnico  CPC  11  também permite mudanças em políticas contábeis que atendam a critérios específicos. O exemplo a seguir
+(Eliminado pela Revisão de Pronunciamentos Técnicos nº 29)
+
+<del>Em 31 de dezembro de 20X0, a Entidade A dá garantia a certos empréstimos da Entidade B, cuja condição financeira naquele momento é sólida. Durante 20X1, a condição financeira da Entidade B se deteriora, e em 30 de junho de 20X1 a Entidade B entra em processo de recuperação judicial.</del>
+
+<del>Esse contrato atende à definição de contrato de seguro de acordo com o Pronunciamento Técnico CPC 11 - Contratos de Seguro, mas está dentro do alcance do Pronunciamento Técnico CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração, porque também atende à definição de contrato de garantia financeira do Pronunciamento Técnico CPC 38. Se o emissor previamente declarou explicitamente que trata tais contratos como contratos de seguro e tem utilizado a contabilidade aplicável a contratos de seguro, o emissor pode eleger aplicar tanto o CPC 38 quanto o CPC 11 em tais contratos de garantia. O Pronunciamento Técnico CPC 11 permite ao emissor continuar com as suas políticas contábeis existentes para contratos de seguro se determinados requisitos mínimos são atendidos. O Pronunciamento Técnico CPC 11 também permite mudanças em políticas contábeis que atendam a critérios específicos. O exemplo a seguir</del>
 
 <!-- image -->
 
-ilustra  uma política contábil que o Pronunciamento Técnico CPC 11 permite e também está em conformidade com os requisitos do Pronunciamento Técnico CPC 38 com relação aos contratos de garantia financeira dentro do alcance do CPC 38.
+<del>ilustra uma política contábil que o Pronunciamento Técnico CPC 11 permite e também está em conformidade com os requisitos do Pronunciamento Técnico CPC 38 com relação aos contratos de garantia financeira dentro do alcance do CPC 38.</del>
 
-## (a) Em 31 de dezembro de 20X0
+## <del>(a) Em 31 de dezembro de 20X0</del>
 
-Obrigação presente como resultado de evento passado que gera obrigação - O evento que gera a obrigação é a concessão da garantia, que dá origem a uma obrigação legal.
+<del>Obrigação presente como resultado de evento passado que gera obrigação - O evento que gera a obrigação é a concessão da garantia, que dá origem a uma obrigação legal.</del>
 
-Saída de recursos envolvendo benefícios futuros na liquidação - Nenhuma saída de benefícios é provável em 31 de dezembro de 20X0.
+<del>Saída de recursos envolvendo benefícios futuros na liquidação - Nenhuma saída de benefícios é provável em 31 de dezembro de 20X0.</del>
 
-Conclusão - A garantia é reconhecida pelo valor justo.
+<del>Conclusão - A garantia é reconhecida pelo valor justo.</del>
 
-## (b) Em 31 de dezembro de 20X1
+## <del>(b) Em 31 de dezembro de 20X1</del>
 
-Obrigação presente como resultado de evento passado que gera obrigação - O evento que gera a obrigação é a concessão da garantia, que dá origem a uma obrigação legal.
+<del>Obrigação presente como resultado de evento passado que gera obrigação - O evento que gera a obrigação é a concessão da garantia, que dá origem a uma obrigação legal.</del>
 
-Uma saída de recursos  envolvendo  benefícios  futuros  na  liquidação  -  Em  31  de  dezembro  de 20X1,  é  provável  que  uma  saída  de  recursos  envolvendo  benefícios  econômicos  futuros  será requerida para liquidar a obrigação.
+<del>Uma saída de recursos envolvendo benefícios futuros na liquidação - Em 31 de dezembro de 20X1, é provável que uma saída de recursos envolvendo benefícios econômicos futuros será requerida para liquidar a obrigação.</del>
 
-Conclusão  -  A  garantia  é  posteriormente  mensurada  pelo  maior  dos  seguintes  valores:  (a)  a melhor estimativa da obrigação (ver itens 14 e 23), e (b) o valor inicialmente reconhecido menos, quando apropriado, a amortização acumulada de acordo com o Pronunciamento Técnico CPC 30 - Receitas.
+<del>Conclusão - A garantia é posteriormente mensurada pelo maior dos seguintes valores: (a) a melhor estimativa da obrigação (ver itens 14 e 23), e (b) o valor inicialmente reconhecido menos, quando apropriado, a amortização acumulada de acordo com o Pronunciamento Técnico CPC 30 - Receitas.</del>
 
-## Exemplo 10A - Caso judicial
+## Exemplo 10 - Caso judicial
+
+(Alterado pela Revisão de Pronunciamentos Técnicos nº 29; antes, Exemplo 10A)
 
 Após um casamento em 20X0, dez pessoas morreram, possivelmente por resultado de alimentos envenenados oriundos de produtos vendidos pela entidade. Procedimentos legais são instaurados para  solicitar  indenização  da  entidade,  mas  esta  disputa  o  caso  judicialmente.  Até  a  data  da autorização  para  a  publicação  das  demonstrações  contábeis  do  exercício  findo  em  31  de dezembro de 20X0, os advogados da entidade aconselham que é provável que a entidade não será responsabilizada. Entretanto, quando a entidade elabora as suas demonstrações contábeis para o exercício findo em 31 de dezembro de 20X1, os seus advogados aconselham que, dado o desenvolvimento do caso, é provável que a entidade será responsabilizada.
 

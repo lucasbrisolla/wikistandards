@@ -24,6 +24,7 @@
 | ALTERAÇÃO DA PARTICIPAÇÃO EM CONTROLADA E EM OUTROS NEGÓCIOS | 39–42B |
 | TRANSAÇÃO QUE NÃO ENVOLVE CAIXA OU EQUIVALENTES DE CAIXA | 43–44 |
 | ALTERAÇÃO DO PASSIVO DECORRENTE DE ATIVIDADE DE FINANCIAMENTO | 44A–44E |
+| ACORDOS DE FINANCIAMENTO DE FORNECEDORES | 44F |
 | COMPONENTES DE CAIXA E EQUIVALENTES DE CAIXA | 45–47 |
 | OUTRAS DIVULGAÇÕES | 48–52A |
 | DISPOSIÇÕES TRANSITÓRIAS | 53–56 |
@@ -194,7 +195,9 @@ Alternativamente, o fluxo de caixa líquido advindo das atividades operacionais 
 
 <del>37. Quando o critério contábil de investimento em coligada ou controlada basear-se no método da equivalência patrimonial ou no método de custo, a entidade investidora fica limitada a apresentar, na demonstração dos fluxos de caixa, os fluxos de caixa entre a própria entidade investidora e a entidade na qual participe (por exemplo, coligada ou controlada), representados, por exemplo, por dividendos e por adiantamentos.</del>
 
-37. Quando o critério contábil de investimento em coligada, empreendimento controlado em conjunto ou controlada basear-se no método da equivalência patrimonial ou no método de custo, a entidade investidora fica limitada a apresentar, na demonstração dos fluxos de caixa, os fluxos de caixa entre a própria entidade investidora e a entidade na qual participe (por exemplo, coligada, empreendimento controlado em conjunto ou controlada), representados, por exemplo, por dividendos e por adiantamentos. (Alterado pela Revisão CPC 03)
+<del>37. Quando o critério contábil de investimento em coligada, empreendimento controlado em conjunto ou controlada basear-se no método da equivalência patrimonial ou no método de custo, a entidade investidora fica limitada a apresentar, na demonstração dos fluxos de caixa, os fluxos de caixa entre a própria entidade investidora e a entidade na qual participe (por exemplo, coligada, empreendimento controlado em conjunto ou controlada), representados, por exemplo, por dividendos e por adiantamentos.</del> (Alterado pela Revisão CPC 03)
+
+37. Quando o critério contábil de investimento em coligada, empreendimento controlado em conjunto ou controlada basear-se no método da equivalência patrimonial ou no custo, a entidade investidora fica limitada a apresentar, na demonstração dos fluxos de caixa, os fluxos de caixa entre a própria entidade investidora e a entidade na qual participe representados, por exemplo, por dividendos e por adiantamentos. (Alterado pela Revisão de Pronunciamentos Técnicos nº 29)
 
 <del>38. A entidade que apresenta seus interesses (participações societárias, principalmente) em entidade controlada em conjunto (ver Pronunciamento Técnico CPC 19 - Investimento em Empreendimento Controlado em Conjunto (Joint Venture)), utilizando a consolidação proporcional, deve incluir em sua demonstração consolidada dos fluxos de caixa sua participação proporcional nos fluxos de caixa da entidade controlada em conjunto. A entidade que apresenta referidos interesses, utilizando o método da equivalência patrimonial deve incluir, em sua demonstração dos fluxos de caixa, os fluxos de caixa referentes a seus investimentos na entidade controlada em conjunto e as distribuições de lucros e outros pagamentos ou recebimentos entre a entidade e a entidade controlada em conjunto.</del>
 
@@ -312,6 +315,9 @@ Os efeitos dos fluxos de caixa decorrentes da perda de controle não devem ser d
 - (a) informações comparativas para quaisquer períodos de relatório apresentados antes do início do período de relatório anual em que a entidade aplicou essas alterações pela primeira vez.
 - (b) as informações requeridas pelo item 44H(b) (i) e (ii) no início do período de relatório anual em que a entidade aplicou essas alterações pela primeira vez; e
 - (c) as informações requeridas pelos itens 44F a 44H para qualquer período intermediário apresentado dentro do período de relatório anual em que a entidade aplicou essas alterações pela primeira vez. (Incluído pela Revisão Revisão de Pronunciamentos Técnicos nº 24)
+
+64. Não utilizado. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+65. A Revisão de Pronunciamentos Técnicos nº 29, aprovada pelo CPC em 6 de fevereiro de 2026, alterou o item 37. A entidade deve aplicar estas alterações para o período anual de reporte iniciado em, ou após, 1º de janeiro de 2026. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
 
 ## Exemplos ilustrativos
 

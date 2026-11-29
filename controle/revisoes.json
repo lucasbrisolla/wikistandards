@@ -51,7 +51,7 @@
   "tachados": {
     "normas/CPCs/CPC_01.md": 40,
     "normas/CPCs/CPC_02.md": 20,
-    "normas/CPCs/CPC_03.md": 10,
+    "normas/CPCs/CPC_03.md": 11,
     "normas/CPCs/CPC_04.md": 41,
     "normas/CPCs/CPC_05.md": 12,
     "normas/CPCs/CPC_06.md": 3,
@@ -74,7 +74,8 @@
     "normas/ICPCs/ICPC_14.md": 1,
     "normas/ICPCs/ICPC_16.md": 7,
     "normas/ICPCs/ICPC_17.md": 1,
-    "normas/ICPCs/ICPC_21.md": 1
+    "normas/ICPCs/ICPC_21.md": 1,
+    "normas/CPCs/CPC_12.md": 2
   },
   "excecoes_sumario": {
     "normas/CPCs/CPC_01.md": [
