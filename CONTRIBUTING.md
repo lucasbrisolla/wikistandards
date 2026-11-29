@@ -34,3 +34,15 @@ Os princípios, tokens e componentes estão no [`DESIGN.md`](DESIGN.md). Duas re
 Siga a skill [`skills/revisao-editorial-normas/SKILL.md`](skills/revisao-editorial-normas/SKILL.md). O texto normativo não se reescreve: ajustes se limitam a estrutura, legibilidade e fidelidade à fonte, e toda palavra que mudar passa por `npm run guardar`.
 
 Concluir uma norma exige conferi-la contra o PDF com as ferramentas do mantenedor, que gravam a proveniência em `controle/revisoes.json`. Sem elas, deixe a norma fora de `revisados` e avise que está pronta para a conferência.
+
+## Revisões do CPC
+
+As normas mudam por documentos de Revisão que o CPC publica em [Documentos Emitidos › Revisões](https://www.cpc.org.br/CPC/Documentos-Emitidos/Revisoes). Para baixá-los (documento, termo de aprovação e relatório de audiência de cada Revisão), numa pasta fora do repositório:
+
+```sh
+node scripts/baixar-revisoes-cpc.mjs <pasta> --listar        # só lista as Revisões do site
+node scripts/baixar-revisoes-cpc.mjs <pasta>                 # baixa todas; numa nova rodada, só as que faltam
+node scripts/baixar-revisoes-cpc.mjs <pasta> --apenas 28,29  # só essas Revisões de Pronunciamentos
+```
+
+A pasta recebe uma subpasta por Revisão e um `indice.json` com datas e links de origem.
