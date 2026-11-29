@@ -162,7 +162,9 @@ Os termos "controle", "entidade de investimento", "controle conjunto" e "influê
 - (f) pessoal chave da administração da entidade ou de sua controladora; e
 - (g) outras partes relacionadas.
 
-20. A classificação de montantes a pagar e a receber de partes relacionadas em diferentes categorias conforme requerido no item 19 é uma extensão dos requerimentos de divulgação do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, para informações a serem prestadas no balanço patrimonial ou nas notas explicativas que o acompanham. As categorias de partes relacionadas são ampliadas para proporcionar uma análise mais abrangente dos saldos entre partes relacionadas, aplicando-a a transações com essas partes.
+<del>20. A classificação de montantes a pagar e a receber de partes relacionadas em diferentes categorias conforme requerido no item 19 é uma extensão dos requerimentos de divulgação do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, para informações a serem prestadas no balanço patrimonial ou nas notas explicativas que o acompanham. As categorias de partes relacionadas são ampliadas para proporcionar uma análise mais abrangente dos saldos entre partes relacionadas, aplicando-a a transações com essas partes.</del>
+
+20. A classificação de montantes a pagar e a receber de partes relacionadas em diferentes categorias conforme requerido no item 19 é uma extensão dos requerimentos de divulgação do Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis para informações a serem apresentadas no balanço patrimonial ou divulgadas nas notas explicativas que o acompanham. As categorias de partes relacionadas são ampliadas para proporcionar uma análise mais abrangente dos saldos entre partes relacionadas, aplicando-a a transações com essas partes. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 21. Seguem exemplos de transações que devem ser divulgadas, se feitas com parte relacionada:
 
@@ -215,6 +217,8 @@ Os termos "controle", "entidade de investimento", "controle conjunto" e "influê
 ## Disposições transitórias
 
 28 e 29. (Eliminados)
+
+28D. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 20. A entidade aplicará essas alterações quando aplicar o CPC 51. 25. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Revogação de outro pronunciamento
 

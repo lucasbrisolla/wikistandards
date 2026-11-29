@@ -235,7 +235,10 @@ Subvenção governamental é definida no Pronunciamento Técnico CPC 07 - Subven
 - (a) a existência e o total de ativos biológicos cuja titularidade legal seja restrita, e o montante deles dado como garantia de exigibilidades;
 - (b) o montante de compromissos relacionados com o desenvolvimento ou aquisição de ativos biológicos; e
 - (c) as estratégias de administração de riscos financeiros relacionadas com a atividade agrícola.
-50. A entidade deve apresentar a conciliação das mudanças no valor contábil de ativos biológicos entre o início e o fim do período corrente. A conciliação inclui:
+
+<del>50. A entidade deve apresentar a conciliação das mudanças no valor contábil de ativos biológicos entre o início e o fim do período corrente. A conciliação inclui:</del>
+
+50. A entidade deve divulgar a conciliação das mudanças no valor contábil de ativos biológicos entre o início e o fim do período corrente. A conciliação inclui: (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - (a) ganho ou perda decorrente da mudança no valor justo menos a despesa de venda;
 - (b) aumentos devido às compras;
 - (c) reduções atribuíveis às vendas e aos ativos biológicos classificados como mantidos para venda ou incluídos em grupo de ativos mantidos para essa finalidade, de acordo com o Pronunciamento Técnico CPC 31 - Ativo Não Circulante Mantido para Venda e Operação Descontinuada;
@@ -246,7 +249,9 @@ Subvenção governamental é definida no Pronunciamento Técnico CPC 07 - Subven
 51. O valor justo, menos a despesa de venda de um ativo biológico pode se alterar devido a mudanças físicas e também de preços no mercado. Divulgações separadas são úteis para avaliar o desempenho do período corrente e para projeções futuras, particularmente quando há um ciclo de produção que compreende período superior a um ano. Em tais casos, a entidade é encorajada a divulgar, por grupo, ou de outra forma, o total da mudança no valor justo menos a despesa de venda, incluído no resultado, referente às mudanças físicas e de preços no mercado. Geralmente, essa informação não é tão útil quando o ciclo de produção é menor que um ano (por exemplo, quando se criam frangos ou se cultivam cereais).
 
 52. A transformação biológica resulta em várias mudanças físicas - crescimento, degeneração, produção e procriação, podendo cada uma delas ser observada e mensurada. Cada uma dessas mudanças físicas tem relação direta com os benefícios econômicos futuros. A mudança no valor justo de ativo biológico devido à colheita também é uma mudança física.
-53. A atividade agrícola é, frequentemente, exposta aos riscos climáticos, de doenças e outros riscos naturais. Se um evento ocorre e dá origem a um item material de receita ou despesa, a natureza e o total devem ser divulgados de acordo com o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis. Exemplos de tais eventos incluem surtos de viroses, inundações, seca, geada e praga de insetos.
+<del>53. A atividade agrícola é, frequentemente, exposta aos riscos climáticos, de doenças e outros riscos naturais. Se um evento ocorre e dá origem a um item material de receita ou despesa, a natureza e o total devem ser divulgados de acordo com o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis. Exemplos de tais eventos incluem surtos de viroses, inundações, seca, geada e praga de insetos.</del>
+
+53. A atividade agrícola é, frequentemente, exposta aos riscos climáticos, de doenças e outros riscos naturais. Se um evento ocorre e dá origem a um item material de receita ou despesa, a natureza e o total devem ser divulgados de acordo com o Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis. Exemplos de tais eventos incluem surtos de viroses, inundações, seca, geada e praga de insetos. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Divulgação adicional para ativo biológico cujo valor justo não pode ser mensurado de forma confiável
 
@@ -277,6 +282,8 @@ Subvenção governamental é definida no Pronunciamento Técnico CPC 07 - Subven
 
 63. No período em que são aplicadas, pela primeira vez, as alterações pertinentes a plantas portadoras, a entidade não precisa divulgar as informações quantitativas exigidas pelo item 28(f) do CPC 23 para o período atual. No entanto, a entidade deve apresentar as informações quantitativas exigidas pelo item 28(f) do CPC 23 para cada período anterior apresentado. (Incluído pela Revisão CPC 08)
 65. A Revisão CPC 19, aprovada pelo CPC em 1º de outubro de 2021, alterou o item 22. A vigência desta Revisão deve ser estabelecida pelos órgãos reguladores que a aprovarem, sendo que, para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar esta alteração para períodos anuais com início em, ou após, 1º de janeiro de 2022. (Incluído pela Revisão CPC 19)
+
+66. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 50 e 53. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Apêndice - Exemplos ilustrativos
 

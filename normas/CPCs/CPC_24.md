@@ -90,7 +90,9 @@ As demonstrações contábeis são autorizadas para emissão em 18 de março de 
 
 12. Se a entidade declarar dividendos aos detentores de instrumentos de patrimônio (como definido no Pronunciamento Técnico CPC 39 - Instrumentos Financeiros: Apresentação) após o período contábil a que se referem as demonstrações contábeis, a entidade não deve reconhecer esses dividendos como passivo ao final daquele período.
 
-13. Se forem declarados dividendos após o período contábil a que se referem as demonstrações contábeis, mas antes da data da autorização de emissão dessas demonstrações esses dividendos não devem ser reconhecidos como passivo ao final daquele período, em virtude de não atenderem aos critérios de obrigação presente na data das demonstrações contábeis como definido no Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes. Tais dividendos devem ser divulgados nas notas explicativas em conformidade com o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis.
+<del>13. Se forem declarados dividendos após o período contábil a que se referem as demonstrações contábeis, mas antes da data da autorização de emissão dessas demonstrações esses dividendos não devem ser reconhecidos como passivo ao final daquele período, em virtude de não atenderem aos critérios de obrigação presente na data das demonstrações contábeis como definido no Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes. Tais dividendos devem ser divulgados nas notas explicativas em conformidade com o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis.</del>
+
+13. Se forem declarados dividendos após o período contábil a que se referem as demonstrações contábeis, mas antes da data da autorização de emissão dessas demonstrações esses dividendos não devem ser reconhecidos como passivo ao final daquele período, em virtude de não atenderem aos critérios de obrigação presente na data das demonstrações contábeis como definido no Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes. Tais dividendos devem ser divulgados nas notas explicativas em conformidade com o Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Continuidade
 
@@ -98,7 +100,9 @@ As demonstrações contábeis são autorizadas para emissão em 18 de março de 
 
 15. A deterioração dos resultados operacionais e da situação financeira após o período contábil a que se referem as demonstrações contábeis pode indicar a necessidade de considerar se o pressuposto da continuidade ainda é apropriado. Se o pressuposto da continuidade não for mais apropriado, o efeito é tão profundo que este Pronunciamento requer uma mudança fundamental nos critérios contábeis adotados, em vez de apenas um ajuste dos valores reconhecidos pelos critérios originais.
 
-16. O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis especifica as divulgações exigidas se:
+<del>16. O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis especifica as divulgações exigidas se:</del>
+
+16. O CPC 23 – Base de Preparação das Demonstrações Contábeis especifica as divulgações exigidas se: (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 - (a) as demonstrações contábeis não forem elaboradas com base no pressuposto de continuidade; ou
 - (b) a administração estiver ciente de incertezas relacionadas a eventos ou condições que possam gerar dúvidas significativas sobre a capacidade de a sociedade continuar em operação. Os eventos e as condições que requerem divulgação podem surgir após o período contábil a que se referem as demonstrações contábeis.
@@ -136,3 +140,7 @@ As demonstrações contábeis são autorizadas para emissão em 18 de março de 
 - (h) alterações nas alíquotas de impostos ou na legislação tributária, promulgadas ou anunciadas após o período contábil a que se referem as demonstrações contábeis que tenham efeito significativo sobre os ativos e passivos fiscais correntes e diferidos (ver Pronunciamento Técnico CPC 32 - Tributos sobre o Lucro);
 - (i) assunção de compromissos ou de contingência passiva significativa, por exemplo, por meio da concessão de garantias significativas;
 - (j) início de litígio importante, proveniente exclusivamente de eventos que aconteceram após o período contábil a que se referem as demonstrações contábeis.
+
+## Data de vigência
+
+23D. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 13 e 16. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
