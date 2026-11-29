@@ -256,3 +256,9 @@ test('registro de Revisões: situação, data e caminho são conferidos', () => 
 test('controle/revisoes-do-cpc.json é válido e só aponta normas que existem', () => {
   assert.deepEqual(validarRevisoesCpc(lerEstado().revisoes_cpc, (p) => existsSync(join(ROOT, p))), []);
 });
+
+test('em norma revisada, item como lista é erro; em norma crua, aviso', () => {
+  const texto = `${TEXTO}\n- 46A. Item que virou lista.\n`;
+  assert.deepEqual(regras(lintar(NORMA, texto, estado({ proveniencia: { [NORMA]: REGISTRO } })), 'erro'), ['item-em-lista']);
+  assert.deepEqual(regras(lintar(NORMA, texto, estado({ revisados: [] })), 'aviso'), ['item-em-lista']);
+});
