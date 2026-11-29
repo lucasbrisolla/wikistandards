@@ -35,6 +35,8 @@ Siga a skill [`skills/revisao-editorial-normas/SKILL.md`](skills/revisao-editori
 
 Concluir uma norma exige conferi-la contra o PDF com as ferramentas do mantenedor, que gravam a proveniência em `controle/revisoes.json`. Sem elas, deixe a norma fora de `revisados` e avise que está pronta para a conferência.
 
+`controle/revisoes.json` só se lê e grava pelo módulo `scripts/lib/estado.mjs` (operações como marcar revisada, aceitar divergências, registrar conferência), que valida o dado e mantém o arquivo num formato único: não edite o JSON à mão nem por script próprio.
+
 ## Revisões do CPC
 
 As normas mudam por documentos de Revisão que o CPC publica em [Documentos Emitidos › Revisões](https://www.cpc.org.br/CPC/Documentos-Emitidos/Revisoes). Para baixá-los (documento, termo de aprovação e relatório de audiência de cada Revisão), numa pasta fora do repositório:
