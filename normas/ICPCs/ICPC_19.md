@@ -81,8 +81,9 @@
 
 Este apêndice é parte integrante da Interpretação e tem a mesma importância que as demais partes da Interpretação.
 
-- A1. (Eliminado).
-- A2. Mudanças nas políticas contábeis resultantes da aplicação inicial desta Interpretação devem ser contabilizadas retrospectivamente de acordo com o Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro<sup>*</sup>.
+A1. (Eliminado).
+
+A2. Mudanças nas políticas contábeis resultantes da aplicação inicial desta Interpretação devem ser contabilizadas retrospectivamente de acordo com o Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro<sup>*</sup>.
 
 <sup>*</sup> Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em 10 de outubro de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
