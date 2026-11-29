@@ -86,6 +86,7 @@
 ### Condição de entidade de investimento
 
 9A. Quando a controladora se qualificar como sendo entidade de investimento de acordo com o item 27 do Pronunciamento  Técnico  CPC  36,  a  entidade  de  investimento  deve  divulgar  informações  sobre julgamentos e premissas significativos que adotou ao determinar que é entidade de investimento. Se a entidade de investimento não tiver uma ou mais das características típicas de entidade de investimento (ver item 28 do Pronunciamento Técnico CPC 36), ela deve divulgar as suas razões para concluir que ainda assim é definida como entidade de investimento. (Incluído pela Revisão CPC 04)
+
 9B. Quando  se  tornar  ou  deixar  de  ser  entidade  de  investimento,  a  entidade  deve  divulgar  a mudança da condição de entidade de investimento e as razões para a mudança. Além disso, a entidade  que  se  tornar  entidade  de  investimento  deve  divulgar  o  efeito  da  mudança  de condição sobre as demonstrações contábeis para o período apresentado, incluindo:
 
 - (a) o valor justo total, na data da mudança de condição, das controladas que deixaram de ser consolidadas;
@@ -150,18 +151,24 @@
 ### Participações em controladas não consolidadas (entidades de investimento)
 
 19A. A entidade  de  investimento,  que,  de  acordo  com  o  Pronunciamento  Técnico  CPC  36,  seja obrigada  a  aplicar  a  exceção  à  consolidação  e,  em  decorrência  disso,  contabilize  seu investimento  em  controlada  ao  valor  justo  por  meio  do  resultado,  deve  divulgar  esse  fato. (Incluído pela Revisão CPC 04)
+
 19B.  Para cada controlada não consolidada, a entidade de investimento deve divulgar:
 - (a) o nome da controlada;
 - (b)  a sede (e o país de constituição, se diferente do da sede) da controlada; e
 - (c) a  proporção  da  participação  societária  detida  pela  entidade  de  investimento  e,  se diferente, a proporção de direitos de voto detidos. (Incluído pela Revisão CPC 04)
+
 19C.  Se  a  entidade  de  investimento  for  a  controladora  de  outra  entidade  de  investimento,  a controladora deve fornecer também  as divulgações contidas em 19B(a) a (c) para investimentos  que  sejam  controlados  por  sua  controlada  qualificada  como  entidade  de investimento. A divulgação pode ser fornecida pela inclusão, nas demonstrações contábeis da controladora,  das  demonstrações  contábeis  da  controlada  (ou  controladas)  que  contêm  as informações acima. (Incluído pela Revisão CPC 04)
+
 19D. A entidade de investimento deve divulgar:
 - (a) a natureza e a extensão de quaisquer restrições significativas (por exemplo, resultantes de acordos de empréstimo, requisitos regulatórios ou acordos contratuais) sobre a capacidade de controlada não consolidada de transferir recursos à entidade de investimento  na  forma  de  dividendos  em  dinheiro  ou  de  pagar  empréstimos  ou adiantamentos feitos à controlada não consolidada pela entidade de investimento; e
 - (b)  quaisquer  compromissos  ou  intenções  atuais  de  fornecer  suporte  financeiro  ou  outro  a uma  controlada  não  consolidada,  incluindo  compromissos  ou  intenções  de  auxiliar  a controlada na obtenção de suporte financeiro. (Incluído pela Revisão CPC 04)
+
 19E.  Se, durante o período das demonstrações contábeis, a entidade de investimento ou quaisquer de  suas  controladas  tiver,  sem  ter  a  obrigação  contratual  de  fazê-lo,  fornecido  suporte financeiro  ou  outro  tipo  de  suporte  a  uma  controlada  não  consolidada  (por  exemplo, adquirindo ativos da controlada ou instrumentos emitidos por ela ou auxiliando-a na obtenção de suporte financeiro), a entidade deve divulgar:
 - (a) o tipo e o valor do suporte fornecido a cada controlada não consolidada; e
 - (b)  as razões para o fornecimento do suporte. (Incluído pela Revisão CPC 04)
+
 19F.  A  entidade  de  investimento  deve  divulgar  os  termos  de  quaisquer  acordos  contratuais  que poderiam  exigir  que  a  entidade  ou  suas  controladas  não  consolidadas  fornecessem  suporte financeiro  à  entidade  não  consolidada,  controlada  e  estruturada,  incluindo  eventos  ou circunstâncias  que  poderiam  expor  a  entidade  que  está  divulgando  suas  demonstrações contábeis  a  uma  perda  (por  exemplo,  acordos  de  liquidez  ou  gatilhos  de  classificação  de crédito  associados  a  obrigações  de  comprar  ativos  da  entidade  estruturada  ou  de  fornecer suporte financeiro). (Incluído pela Revisão CPC 04)
+
 19G. Se, durante o período das demonstrações contábeis, a entidade de investimento ou qualquer de suas controladas não consolidadas tiver, sem ter a obrigação contratual de fazê-lo, fornecido suporte  financeiro  ou  outro  tipo  de  suporte  à  entidade  não  consolidada  e  estruturada  que  a entidade de investimento não controlava e se esse fornecimento de suporte tiver resultado no controle  da  entidade  estruturada  pela  entidade  de  investimento,  a  entidade  de  investimento deve divulgar uma explicação dos fatores relevantes para chegar à decisão de fornecer esse suporte. (Incluído pela Revisão CPC 04)
 
 ## Participação em negócios em conjunto e em coligadas
@@ -186,6 +193,7 @@
 - (c)  informações financeiras, conforme especificado no item B16, sobre os investimentos da entidade em empreendimentos em conjunto ( joint ventures ) e em coligadas que não sejam individualmente materiais:
 - (i) de  modo agregado para  todos  os  empreendimentos  controlados  em  conjunto  ( joint ventures ) que sejam individualmente imateriais e separadamente;
 - (ii) de modo agregado para todas as coligadas que sejam individualmente imateriais.
+
 21A. A entidade de investimento não precisa fornecer as divulgações exigidas pelos itens 21(b) e 21(c). (Incluído pela Revisão CPC 04)
 
 22. A entidade também deve divulgar:
@@ -275,20 +283,24 @@ Os termos a seguir são definidos no Pronunciamento Técnico CPC 35, no Pronunci
 
 Este apêndice é parte integrante do Pronunciamento. Ele descreve a aplicação dos itens 1 a 31 e tem a mesma autoridade que as demais partes do Pronunciamento.
 
-- B1. Os  exemplos  deste  apêndice  retratam  situações  hipotéticas.  Embora  alguns  aspectos  dos exemplos possam estar presentes em situações reais, todos os fatos e circunstâncias relevantes de uma situação específica devem ser avaliados ao aplicar este Pronunciamento.
+B1. Os  exemplos  deste  apêndice  retratam  situações  hipotéticas.  Embora  alguns  aspectos  dos exemplos possam estar presentes em situações reais, todos os fatos e circunstâncias relevantes de uma situação específica devem ser avaliados ao aplicar este Pronunciamento.
 
 ### Agregação (item 4)
 
-- B2. A entidade deve decidir, à luz das circunstâncias, a quantidade de detalhes que deve fornecer para satisfazer as necessidades de informações dos usuários e a ênfase que deve colocar nos diferentes aspectos das exigências e como agregar as informações. É necessário encontrar um equilíbrio  entre  sobrecarregar  as  demonstrações  contábeis  com  detalhes  excessivos,  que podem  não  auxiliar  os  usuários  de  demonstrações  contábeis,  e  omitir  informações  como resultado da excessiva agregação.
-- B3. A entidade pode agregar as divulgações exigidas por este Pronunciamento para participações em entidades similares se a agregação for consistente com o objetivo de divulgação e com o requisito do item B4 e não dificultar o entendimento das informações fornecidas. A entidade deve divulgar como agregou suas participações em entidades similares.
-- B4. A entidade deve apresentar informações separadamente para participações em:
+B2. A entidade deve decidir, à luz das circunstâncias, a quantidade de detalhes que deve fornecer para satisfazer as necessidades de informações dos usuários e a ênfase que deve colocar nos diferentes aspectos das exigências e como agregar as informações. É necessário encontrar um equilíbrio  entre  sobrecarregar  as  demonstrações  contábeis  com  detalhes  excessivos,  que podem  não  auxiliar  os  usuários  de  demonstrações  contábeis,  e  omitir  informações  como resultado da excessiva agregação.
+
+B3. A entidade pode agregar as divulgações exigidas por este Pronunciamento para participações em entidades similares se a agregação for consistente com o objetivo de divulgação e com o requisito do item B4 e não dificultar o entendimento das informações fornecidas. A entidade deve divulgar como agregou suas participações em entidades similares.
+
+B4. A entidade deve apresentar informações separadamente para participações em:
 - (a) controladas;
 - (b) empreendimentos controlados em conjunto ( joint ventures );
 - (c) operações em conjunto;
 - (d) coligadas; e
 - (e) entidades estruturadas não consolidadas.
-- B5. Ao  determinar  se  agrega  ou  não  informações,  a  entidade  deve  considerar  informações quantitativas  e  qualitativas  sobre  as  diferentes  características  de  risco  e  de  retorno  de  cada entidade cuja agregação estiver considerando e a significância de cada uma dessas entidades para a entidade que reporta a informação. A entidade deve apresentar as divulgações de modo a  explicar  claramente  aos  usuários  das  demonstrações  contábeis  a  natureza  e  a  extensão  de suas participações nessas outras entidades.
-- B6. São exemplos de níveis de agregação dentro das classes de entidades definidas no  item B4 que podem ser apropriados:
+
+B5. Ao  determinar  se  agrega  ou  não  informações,  a  entidade  deve  considerar  informações quantitativas  e  qualitativas  sobre  as  diferentes  características  de  risco  e  de  retorno  de  cada entidade cuja agregação estiver considerando e a significância de cada uma dessas entidades para a entidade que reporta a informação. A entidade deve apresentar as divulgações de modo a  explicar  claramente  aos  usuários  das  demonstrações  contábeis  a  natureza  e  a  extensão  de suas participações nessas outras entidades.
+
+B6. São exemplos de níveis de agregação dentro das classes de entidades definidas no  item B4 que podem ser apropriados:
 - (a) natureza das atividades (por exemplo, entidade de pesquisa e desenvolvimento, entidade de securitização de cartão de crédito rotativo);
 
 - (b) classificação por setor;
@@ -296,17 +308,21 @@ Este apêndice é parte integrante do Pronunciamento. Ele descreve a aplicação
 
 ### Participação em outras entidades
 
-- B7. A participação em outra entidade refere-se ao envolvimento contratual e não contratual que exponha  a  entidade  que  reporta  a  informação  à  variabilidade  de  retornos  oriundos  do desempenho da outra entidade. A consideração do propósito e da estrutura da outra entidade pode ajudar  a  entidade  que  reporta  a  informação,  quando  da  avaliação  se  tem  participação nessa entidade e, portanto, se está obrigada a fornecer as divulgações deste Pronunciamento. Essa avaliação deve incluir a consideração dos riscos que a outra entidade foi destinada a criar e os riscos que a outra entidade foi destinada a transferir à entidade que reporta a informação e a outras partes.
-- B8. A entidade que reporta  a  informação  está  normalmente  exposta  à  variabilidade  de  retornos oriundos  do  desempenho  de  outra  entidade  pela  detenção  de  instrumentos  (por  exemplo, instrumentos  patrimoniais  ou  de  dívida  emitidos  por  outra  entidade)  ou  por  ter  outro envolvimento  que  absorva  essa  variabilidade.  Por  exemplo,  suponha-se  que  a  entidade estruturada  detém uma carteira de empréstimos. A entidade estruturada obtém um swap de inadimplência  de  crédito  ( credit  default  swap) de  outra  entidade  (a  entidade  que  reporta  a informação) para proteger-se da inadimplência de pagamentos de principal e de juros sobre o empréstimo.  A  entidade  que  reporta  a  informação  tem  envolvimento  que  a  expõe  à variabilidade de retornos oriundos do desempenho da entidade estruturada porque o swap de inadimplência de crédito ( credit default swap) absorve a variabilidade de retornos da entidade estruturada.
-- B9. Alguns  instrumentos  se  destinam  a  transferir  o  risco  da  entidade  que  reporta  a  informação para outra entidade. Esses instrumentos criam variabilidade de retornos para a outra entidade, mas normalmente não expõem a entidade que reporta a informação à variabilidade de retornos oriundos  do  desempenho  de  outra  entidade.  Por  exemplo,  suponha-se  que  uma  entidade estruturada  é  constituída  para  oferecer  oportunidades  de  investimento  a  investidores  que desejam  ter  uma  exposição  ao  risco  de  crédito  da  entidade  Z  (a  entidade  Z  não  está relacionada com nenhuma parte envolvida no acordo). A entidade estruturada obtém recursos emitindo a esses investidores títulos vinculados ao risco de crédito da entidade Z (notas de crédito  vinculadas  ( credit  linked-notes) )  e  utiliza  o  produto  dessa  emissão  para  investir  em carteira de ativos financeiros livres de risco. A entidade estruturada obtém exposição ao risco de crédito da entidade Z ao celebrar um swap de inadimplência de crédito ( credit default swap (CDS))  com  a  contraparte  do swap .  O  CDS  transfere  o  risco  de  crédito  da  entidade  Z  à entidade  estruturada  em  troca  da  taxa  paga  pela  contraparte  do swap .  Os  investidores  da entidade  estruturada  recebem  retorno  mais  alto  que  reflete  tanto  o  retorno  da  entidade estruturada oriundo de sua carteira de ativos quanto à taxa do CDS. A contraparte do swap não tem envolvimento com a entidade estruturada que a exponha à variabilidade de retornos oriundos do desempenho  da  entidade estruturada, uma  vez  que o CDS  transfere a variabilidade  à  entidade  estruturada,  em  vez  de  absorver  a  variabilidade  de  retornos  da entidade estruturada.
+B7. A participação em outra entidade refere-se ao envolvimento contratual e não contratual que exponha  a  entidade  que  reporta  a  informação  à  variabilidade  de  retornos  oriundos  do desempenho da outra entidade. A consideração do propósito e da estrutura da outra entidade pode ajudar  a  entidade  que  reporta  a  informação,  quando  da  avaliação  se  tem  participação nessa entidade e, portanto, se está obrigada a fornecer as divulgações deste Pronunciamento. Essa avaliação deve incluir a consideração dos riscos que a outra entidade foi destinada a criar e os riscos que a outra entidade foi destinada a transferir à entidade que reporta a informação e a outras partes.
+
+B8. A entidade que reporta  a  informação  está  normalmente  exposta  à  variabilidade  de  retornos oriundos  do  desempenho  de  outra  entidade  pela  detenção  de  instrumentos  (por  exemplo, instrumentos  patrimoniais  ou  de  dívida  emitidos  por  outra  entidade)  ou  por  ter  outro envolvimento  que  absorva  essa  variabilidade.  Por  exemplo,  suponha-se  que  a  entidade estruturada  detém uma carteira de empréstimos. A entidade estruturada obtém um swap de inadimplência  de  crédito  ( credit  default  swap) de  outra  entidade  (a  entidade  que  reporta  a informação) para proteger-se da inadimplência de pagamentos de principal e de juros sobre o empréstimo.  A  entidade  que  reporta  a  informação  tem  envolvimento  que  a  expõe  à variabilidade de retornos oriundos do desempenho da entidade estruturada porque o swap de inadimplência de crédito ( credit default swap) absorve a variabilidade de retornos da entidade estruturada.
+
+B9. Alguns  instrumentos  se  destinam  a  transferir  o  risco  da  entidade  que  reporta  a  informação para outra entidade. Esses instrumentos criam variabilidade de retornos para a outra entidade, mas normalmente não expõem a entidade que reporta a informação à variabilidade de retornos oriundos  do  desempenho  de  outra  entidade.  Por  exemplo,  suponha-se  que  uma  entidade estruturada  é  constituída  para  oferecer  oportunidades  de  investimento  a  investidores  que desejam  ter  uma  exposição  ao  risco  de  crédito  da  entidade  Z  (a  entidade  Z  não  está relacionada com nenhuma parte envolvida no acordo). A entidade estruturada obtém recursos emitindo a esses investidores títulos vinculados ao risco de crédito da entidade Z (notas de crédito  vinculadas  ( credit  linked-notes) )  e  utiliza  o  produto  dessa  emissão  para  investir  em carteira de ativos financeiros livres de risco. A entidade estruturada obtém exposição ao risco de crédito da entidade Z ao celebrar um swap de inadimplência de crédito ( credit default swap (CDS))  com  a  contraparte  do swap .  O  CDS  transfere  o  risco  de  crédito  da  entidade  Z  à entidade  estruturada  em  troca  da  taxa  paga  pela  contraparte  do swap .  Os  investidores  da entidade  estruturada  recebem  retorno  mais  alto  que  reflete  tanto  o  retorno  da  entidade estruturada oriundo de sua carteira de ativos quanto à taxa do CDS. A contraparte do swap não tem envolvimento com a entidade estruturada que a exponha à variabilidade de retornos oriundos do desempenho  da  entidade estruturada, uma  vez  que o CDS  transfere a variabilidade  à  entidade  estruturada,  em  vez  de  absorver  a  variabilidade  de  retornos  da entidade estruturada.
 
 ### Informações financeiras resumidas para controladas, empreendimentos controlados em conjunto (joint ventures) e coligadas (itens 12 e 21)
 
-- B10.  Para cada controlada que tenha participação de não controladores que sejam materiais para a entidade que reporta a informação, devem ser divulgados:
+B10.  Para cada controlada que tenha participação de não controladores que sejam materiais para a entidade que reporta a informação, devem ser divulgados:
 - (a) dividendos ou lucros pagos a sócios não controladores;
 - (b)  informações financeiras resumidas sobre os ativos, passivos, lucros, prejuízos e fluxos de caixa  da  controlada  que  permitam  aos  usuários  compreender  as  participações  de  não controladores  nas  atividades  e  fluxos  de  caixa  do  grupo.  Essas  informações  podem incluir, por exemplo,  entre  outras, ativo circulante, ativo não  circulante, passivo circulante, passivo não circulante, receita, lucros, prejuízos e resultado abrangente total.
-- B11.  As informações financeiras resumidas exigidas pelo item B10(b) devem ser os valores antes das eliminações entre empresas.
-- B12.  Para  cada  empreendimento  controlado  em  conjunto  ( joint  venture )  e  coligada  que  seja material para a entidade que reporta a informação, devem ser divulgados:
+
+B11.  As informações financeiras resumidas exigidas pelo item B10(b) devem ser os valores antes das eliminações entre empresas.
+
+B12.  Para  cada  empreendimento  controlado  em  conjunto  ( joint  venture )  e  coligada  que  seja material para a entidade que reporta a informação, devem ser divulgados:
 - (a) dividendos  ou  distribuição  de  lucros  recebidos  do  empreendimento  controlado  em conjunto ( joint venture ) ou da coligada;
 - (b) informações financeiras resumidas para o empreendimento controlado em conjunto ( joint venture ) ou para a coligada (ver itens B14 e B15), incluindo, entre outras:
 - (i) ativos circulantes;
@@ -318,7 +334,8 @@ Este apêndice é parte integrante do Pronunciamento. Ele descreve a aplicação
 - (vii) lucros e prejuízos após impostos de operações descontinuadas;
 - (viii) outros resultados abrangentes;
 - (ix) resultado abrangente total.
-- B13.  Além  das  informações  financeiras  resumidas  exigidas  pelo  item  B12,  a  entidade  deve divulgar, para cada empreendimento controlado em conjunto ( joint venture ) que seja material para a entidade que reporta a informação, o que segue:
+
+B13.  Além  das  informações  financeiras  resumidas  exigidas  pelo  item  B12,  a  entidade  deve divulgar, para cada empreendimento controlado em conjunto ( joint venture ) que seja material para a entidade que reporta a informação, o que segue:
 - (a) caixa e equivalentes de caixa incluídos no item B12(b)(i);
 - (b) passivos  financeiros  circulantes  (excluindo  contas  a  pagar  a  fornecedores  e  outras  e provisões) incluídos no item B12(b)(iii);
 - (c) passivos financeiros não circulantes (excluindo contas a pagar a fornecedores e outras e provisões) incluídos no item B12(b)(iv);
@@ -328,17 +345,19 @@ Este apêndice é parte integrante do Pronunciamento. Ele descreve a aplicação
 - (g)  despesa ou receita de imposto sobre a renda.
 
 <del>- B14. As informações financeiras resumidas, apresentadas de acordo com os itens B12 e B13, devem ser os valores incluídos nas demonstrações contábeis, elaboradas em conformidade com os Pronunciamentos, Interpretações e Orientações do CPC, do empreendimento controlado em conjunto ( joint venture ) ou da coligada (e não a parcela da entidade sobre esses valores). Se a entidade contabilizar sua participação no empreendimento controlado em conjunto ( joint venture ) ou na coligada usando o método da equivalência patrimonial:</del>
-- B14. As informações financeiras resumidas, divulgadas de acordo com os itens B12 e B13, devem ser os valores incluídos nas demonstrações contábeis, elaboradas em conformidade com os Pronunciamentos, Interpretações e Orientações do CPC, do empreendimento controlado em conjunto (joint venture) ou da coligada (e não a parcela da entidade sobre esses valores). Se a entidade contabilizar sua participação no empreendimento controlado em conjunto (joint venture) ou na coligada usando o método da equivalência patrimonial: (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
+
+B14. As informações financeiras resumidas, divulgadas de acordo com os itens B12 e B13, devem ser os valores incluídos nas demonstrações contábeis, elaboradas em conformidade com os Pronunciamentos, Interpretações e Orientações do CPC, do empreendimento controlado em conjunto (joint venture) ou da coligada (e não a parcela da entidade sobre esses valores). Se a entidade contabilizar sua participação no empreendimento controlado em conjunto (joint venture) ou na coligada usando o método da equivalência patrimonial: (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - (a) os valores incluídos nas demonstrações contábeis, elaboradas em conformidade com os Pronunciamentos, Interpretações e Orientações do CPC, do empreendimento controlado em conjunto ( joint venture ) ou da coligada devem ser ajustados para refletir ajustes feitos pela  entidade  ao  utilizar  o  método  da  equivalência  patrimonial,  como,  por  exemplo, ajustes ao valor justo feitos por ocasião da aquisição e ajustes para refletir diferenças nas políticas contábeis;
 <del>- (b) a entidade deve fornecer uma conciliação das informações financeiras resumidas apresentadas com o valor contábil de sua participação no empreendimento controlado em conjunto ( joint venture ) ou na coligada.</del>
 - (b) a entidade deve fornecer uma conciliação das informações financeiras resumidas divulgadas com o valor contábil de sua participação no empreendimento controlado em conjunto (joint venture) ou na coligada. (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
-- B15.  A entidade pode apresentar as informações financeiras resumidas exigidas pelos itens B12 e B13  com  base  nas  demonstrações  contábeis  do  empreendimento  controlado  em  conjunto ( joint venture ) ou da coligada se:
+
+B15.  A entidade pode apresentar as informações financeiras resumidas exigidas pelos itens B12 e B13  com  base  nas  demonstrações  contábeis  do  empreendimento  controlado  em  conjunto ( joint venture ) ou da coligada se:
 - (a) a entidade mensurar sua participação no empreendimento controlado em conjunto ( joint venture ) ou na coligada ao valor justo de acordo com o Pronunciamento Técnico CPC 18; e
 - (b) o  empreendimento  controlado  em  conjunto  ( joint  venture )  ou  a  coligada  não  elaborar demonstrações  contábeis  em  conformidade  com  os  Pronunciamentos,  Interpretações  e Orientações  do  CPC,  e  a  elaboração  nessa  base  for  impraticável  ou  acarretar  custo excessivo.
 
 Nesse caso, a entidade deve divulgar em que base as informações financeiras resumidas foram elaboradas.
 
-- B16.  A entidade deve divulgar, de modo agregado, o valor contábil de suas participações em todos os empreendimentos controlados em conjunto ( joint ventures ) ou em coligadas individualmente  materiais  que  sejam  contabilizadas  usando  o  método  da  equivalência patrimonial.  A  entidade  deve  divulgar  também,  separadamente,  o  valor  agregado  de  sua parcela dos seguintes itens referentes a esses empreendimentos controlados em conjunto ( joint ventures ) ou essas coligadas:
+B16.  A entidade deve divulgar, de modo agregado, o valor contábil de suas participações em todos os empreendimentos controlados em conjunto ( joint ventures ) ou em coligadas individualmente  materiais  que  sejam  contabilizadas  usando  o  método  da  equivalência patrimonial.  A  entidade  deve  divulgar  também,  separadamente,  o  valor  agregado  de  sua parcela dos seguintes itens referentes a esses empreendimentos controlados em conjunto ( joint ventures ) ou essas coligadas:
 - (a) lucros e prejuízos de operações em continuidade;
 - (b) lucros e prejuízos após impostos de operações descontinuadas;
 - (c) outros resultados abrangentes;
@@ -346,16 +365,17 @@ Nesse caso, a entidade deve divulgar em que base as informações financeiras re
 
 A entidade deve fornecer as divulgações separadamente para  empreendimentos controlados em conjunto ( joint ventures ) e coligadas.
 
-- <del>B17.  Quando a participação da entidade em controlada, empreendimento controlado em conjunto ( joint venture ) ou em coligada (ou parcela de sua participação em empreendimento controlado em conjunto ( joint venture) ou coligada) for classificada como mantida para venda, de acordo com  o  Pronunciamento  Técnico  CPC  31 -Ativo  Não  Circulante  Mantido  para  Venda  e</del>
+<del>B17.  Quando a participação da entidade em controlada, empreendimento controlado em conjunto ( joint venture ) ou em coligada (ou parcela de sua participação em empreendimento controlado em conjunto ( joint venture) ou coligada) for classificada como mantida para venda, de acordo com  o  Pronunciamento  Técnico  CPC  31 -Ativo  Não  Circulante  Mantido  para  Venda  e</del>
 
 <del>Operação  Descontinuada,  a  entidade  não  está  obrigada  a  divulgar  informações  financeiras resumidas para essa controlada, empreendimento controlado em conjunto ( joint  venture )  ou coligada de acordo com os itens B10 a B16.</del>
 
-- B17.  Quando a participação da entidade em controlada, empreendimento controlado em conjunto ( joint venture ) ou em coligada (ou parcela de sua participação em empreendimento controlado em conjunto ( joint venture ) ou coligada) for classificada (ou incluída em grupo classificado para  alienação)  como  mantida  para  venda,  de  acordo  com  o  CPC  31,  a  entidade  não  está obrigada a divulgar informações financeiras resumidas para essa controlada, empreendimento controlado  em  conjunto  ( joint  venture )  ou  coligada,  de  acordo  com  os  itens  B10  a  B16. (Alterado pela Revisão CPC 12)
+B17.  Quando a participação da entidade em controlada, empreendimento controlado em conjunto ( joint venture ) ou em coligada (ou parcela de sua participação em empreendimento controlado em conjunto ( joint venture ) ou coligada) for classificada (ou incluída em grupo classificado para  alienação)  como  mantida  para  venda,  de  acordo  com  o  CPC  31,  a  entidade  não  está obrigada a divulgar informações financeiras resumidas para essa controlada, empreendimento controlado  em  conjunto  ( joint  venture )  ou  coligada,  de  acordo  com  os  itens  B10  a  B16. (Alterado pela Revisão CPC 12)
 
 ### Compromissos para empreendimentos controlados em conjunto (joint ventures) (item 23a)
 
-- B18.  A entidade deve divulgar o total de compromissos assumidos, mas não reconhecidos na data de  reporte  (incluindo  sua  parcela  de  compromissos  assumidos  em  conjunto  com  outros investidores  que  tenham  o  controle  conjunto  de  empreendimento  controlado  em  conjunto ( joint  venture) ),  em  relação  às  suas  participações  em  empreendimentos  controlados  em conjunto  ( joint  ventures ).  Compromissos  são  aqueles  que  podem  dar  origem  a  uma  saída futura de caixa ou de outros recursos.
-- B19.  Compromissos não reconhecidos que podem dar origem a uma saída futura de caixa ou de outros recursos incluem:
+B18.  A entidade deve divulgar o total de compromissos assumidos, mas não reconhecidos na data de  reporte  (incluindo  sua  parcela  de  compromissos  assumidos  em  conjunto  com  outros investidores  que  tenham  o  controle  conjunto  de  empreendimento  controlado  em  conjunto ( joint  venture) ),  em  relação  às  suas  participações  em  empreendimentos  controlados  em conjunto  ( joint  ventures ).  Compromissos  são  aqueles  que  podem  dar  origem  a  uma  saída futura de caixa ou de outros recursos.
+
+B19.  Compromissos não reconhecidos que podem dar origem a uma saída futura de caixa ou de outros recursos incluem:
 - (a)  compromissos não reconhecidos de fornecer  recursos financeiros ( funding )  ou  recursos como resultado de, por exemplo:
 - (i) constituição  ou  contratos  de  aquisição  de  empreendimento  controlado em  conjunto ( joint venture) (que, por exemplo, exijam que a entidade aporte recursos ao longo de um período específico);
 - (ii) projetos  intensivos  em  capital  conduzidos  por  empreendimento  controlado  em conjunto ( joint venture );
@@ -364,28 +384,33 @@ A entidade deve fornecer as divulgações separadamente para  empreendimentos co
 - (v) compromissos não reconhecidos  de  aportar  recursos  a  empreendimento  controlado em conjunto ( joint venture ), como, por exemplo, ativos ou serviços;
 - (vi) outros compromissos não reconhecidos e não canceláveis relativos a empreendimento controlado em conjunto ( joint venture );
 - (b)  compromissos  não  reconhecidos  de  adquirir  a  participação  de  outra  parte  (ou  parcela dessa participação) em empreendimento controlado em conjunto ( joint venture ) se evento específico ocorrer ou não ocorrer no futuro.
-- B20.  Os  requisitos  e  exemplos  dos  itens  B18  e  B19  ilustram  alguns  dos  tipos  de  divulgação exigidos  pelo  item  18  do  Pronunciamento  Técnico  CPC  05 -Divulgação  sobre  Partes Relacionadas.
+
+B20.  Os  requisitos  e  exemplos  dos  itens  B18  e  B19  ilustram  alguns  dos  tipos  de  divulgação exigidos  pelo  item  18  do  Pronunciamento  Técnico  CPC  05 -Divulgação  sobre  Partes Relacionadas.
 
 ### Participação em entidades estruturadas não consolidadas (itens 24 a 31)
 
 ### Entidade estruturada
 
-- B21.  Entidade estruturada é uma entidade que foi  projetada de modo que os  direitos de voto ou similares não são o fator dominante ao decidir quem controla a entidade, como, por exemplo, quando  quaisquer  direitos  de  voto  referem-se  somente  a  tarefas  administrativas,  e  as atividades relevantes são dirigidas por meio de acordos contratuais.
-- B22.  A entidade estruturada frequentemente possui algumas ou todas as características ou atributos seguintes:
+B21.  Entidade estruturada é uma entidade que foi  projetada de modo que os  direitos de voto ou similares não são o fator dominante ao decidir quem controla a entidade, como, por exemplo, quando  quaisquer  direitos  de  voto  referem-se  somente  a  tarefas  administrativas,  e  as atividades relevantes são dirigidas por meio de acordos contratuais.
+
+B22.  A entidade estruturada frequentemente possui algumas ou todas as características ou atributos seguintes:
 - (a) atividades restritas;
 - (b) objeto social restrito e bem definido, como, por exemplo, efetuar arrendamento eficiente em termos fiscais, conduzir atividades de pesquisa e desenvolvimento, oferecer fonte de capital ou de financiamento a uma entidade ou oferecer oportunidades de investimento a investidores  pela  transferência  aos  investidores  dos  riscos  e  benefícios  associados  aos ativos da entidade estruturada;
 - (c) patrimônio insuficiente para permitir que a entidade estruturada financie suas atividades sem suporte financeiro subordinado;
 - (d)  financiamento na forma de múltiplos instrumentos contratualmente vinculados a investidores que criam concentrações de riscos de crédito ou outros riscos ( tranches ).
-- B23.  Exemplos  de  entidades  que  são  consideradas  como  entidades  estruturadas  incluem,  entre outros:
+
+B23.  Exemplos  de  entidades  que  são  consideradas  como  entidades  estruturadas  incluem,  entre outros:
 - (a) veículos de securitização;
 - (b) financiamentos lastreados em ativos ( asset-backed );
 - (c) alguns fundos de investimento.
-- B24.  A entidade que é controlada por direitos de voto não é uma entidade estruturada pelo simples fato de que, por exemplo, recebe recursos financeiros de terceiros após sua reestruturação.
+
+B24.  A entidade que é controlada por direitos de voto não é uma entidade estruturada pelo simples fato de que, por exemplo, recebe recursos financeiros de terceiros após sua reestruturação.
 
 ### Natureza dos riscos decorrentes de participações em entidades estruturadas não consolidadas (itens 29 a 31)
 
-- B25.  Além  das  informações  exigidas  pelos  itens  29  a  31,  a  entidade  deve  divulgar  informações adicionais que sejam necessárias para atingir o objetivo de divulgação do item 24(b).
-- B26.  São  exemplos  de  informações  adicionais  que,  dependendo  das  circunstâncias,  podem  ser relevantes para avaliação dos riscos aos quais a entidade está exposta quando tem participação em entidade estruturada não consolidada:
+B25.  Além  das  informações  exigidas  pelos  itens  29  a  31,  a  entidade  deve  divulgar  informações adicionais que sejam necessárias para atingir o objetivo de divulgação do item 24(b).
+
+B26.  São  exemplos  de  informações  adicionais  que,  dependendo  das  circunstâncias,  podem  ser relevantes para avaliação dos riscos aos quais a entidade está exposta quando tem participação em entidade estruturada não consolidada:
 - (a) os  termos  do  acordo  que  poderia  exigir  que  a  entidade  fornecesse  suporte  financeiro  à entidade  estruturada  não  consolidada  (por  exemplo,  acordos  de  liquidez  ou  gatilhos  de classificação de crédito associados a obrigações de comprar ativos da entidade estruturada ou de fornecer suporte financeiro), incluindo:
 - (i) descrição  de  eventos  ou  circunstâncias  que  podem  expor  a  entidade  que  reporta  a informação a uma perda;
 

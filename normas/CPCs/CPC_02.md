@@ -95,10 +95,11 @@ Taxa de câmbio à vista é a taxa de câmbio normalmente utilizada para liquida
 
 #### Conversível (itens A2 a A10)
 
-- 8A. A entidade avalia se uma moeda é conversível em outra moeda:
+8A. A entidade avalia se uma moeda é conversível em outra moeda:
 - (a) em uma data de mensuração; e
 - (b) para uma finalidade especificada. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
-- 8B. Se a entidade for capaz de obter não mais do que uma quantia insignificante da outra moeda na data de mensuração para a finalidade especificada, a moeda não é conversível em outra moeda. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
+
+8B. Se a entidade for capaz de obter não mais do que uma quantia insignificante da outra moeda na data de mensuração para a finalidade especificada, a moeda não é conversível em outra moeda. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
 
 ### Moeda funcional
 
@@ -124,7 +125,7 @@ Taxa de câmbio à vista é a taxa de câmbio normalmente utilizada para liquida
 
 15. A entidade pode possuir item monetário caracterizado como recebível junto a uma entidade no exterior ou como contas a pagar à mesma. Um item para o qual sua liquidação não é provável de ocorrer, tampouco está planejada para um futuro previsível é, substancialmente, parte do investimento  líquido  da  entidade  nessa  entidade  no  exterior,  e  deve  receber  o  tratamento contábil previsto nos itens 32 e 33 deste Pronunciamento Técnico. Referidos itens monetários podem contemplar contas a receber de longo prazo e empréstimos de longo prazo. Eles não contemplam contas a receber e contas a pagar relacionados a operações comerciais normais.
 
-- 15A.  A entidade que possui item monetário a receber de entidade no exterior ou item monetário a pagar para entidade no exterior, conforme descrito no item 15, pode ser qualquer controlada do grupo econômico. Por exemplo, uma entidade possui duas controladas: 'A' e 'B'. A controlada 'B' é uma entidade no exterior. A controlada 'A' concede um empréstimo à controlada 'B'. O empréstimo que a controlada 'A' tem a receber da controlada 'B' será considerado parte do investimento líquido da controladora na controlada 'B' se a sua liquidação não for provável de ocorrer,  tampouco  estiver  planejada  para  um  futuro  previsível.  Do  mesmo  modo  esse entendimento valeria se a controlada 'A' fosse por completo uma entidade no exterior.
+15A.  A entidade que possui item monetário a receber de entidade no exterior ou item monetário a pagar para entidade no exterior, conforme descrito no item 15, pode ser qualquer controlada do grupo econômico. Por exemplo, uma entidade possui duas controladas: 'A' e 'B'. A controlada 'B' é uma entidade no exterior. A controlada 'A' concede um empréstimo à controlada 'B'. O empréstimo que a controlada 'A' tem a receber da controlada 'B' será considerado parte do investimento líquido da controladora na controlada 'B' se a sua liquidação não for provável de ocorrer,  tampouco  estiver  planejada  para  um  futuro  previsível.  Do  mesmo  modo  esse entendimento valeria se a controlada 'A' fosse por completo uma entidade no exterior.
 
 ### Item monetário
 
@@ -144,7 +145,7 @@ Taxa de câmbio à vista é a taxa de câmbio normalmente utilizada para liquida
 
 ## ESTIMATIVA  DA  TAXA  DE  CÂMBIO  À  VISTA  QUANDO  UMA  MOEDA  NÃO  É CONVERSÍVEL (ITENS A11 A A17)
 
-- 19A. A entidade deverá estimar a taxa de câmbio à vista na data de mensuração quando uma moeda não for conversível em outra moeda (conforme descrito nos itens 8, 8A -8B e A2 -A10) nessa data. O objetivo de uma entidade ao estimar a taxa de câmbio à vista é refletir a taxa à qual uma transação de câmbio regular ocorreria na data de mensuração entre participantes do mercado sob condições econômicas prevalecentes. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
+19A. A entidade deverá estimar a taxa de câmbio à vista na data de mensuração quando uma moeda não for conversível em outra moeda (conforme descrito nos itens 8, 8A -8B e A2 -A10) nessa data. O objetivo de uma entidade ao estimar a taxa de câmbio à vista é refletir a taxa à qual uma transação de câmbio regular ocorreria na data de mensuração entre participantes do mercado sob condições econômicas prevalecentes. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
 
 ## APRESENTAÇÃO DE TRANSAÇÃO EM MOEDA ESTRANGEIRA NA MOEDA FUNCIONAL
 
@@ -239,18 +240,23 @@ Essas variações cambiais não devem ser reconhecidas na demonstração do resu
 <del>48. Na baixa de entidade no exterior, o montante acumulado de variações cambiais relacionadas a essa entidade no exterior, reconhecido em outros resultados abrangentes e registrado em conta específica do patrimônio líquido, deve ser transferido do patrimônio líquido para a demonstração do resultado (como ajuste de reclassificação) quando o ganho ou a perda na baixa for reconhecido (a esse respeito ver Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis).</del>
 
 48. Na baixa de entidade no exterior, o montante acumulado de variações cambiais relacionadas a essa entidade no exterior, reconhecido em outros resultados abrangentes e registrado em conta específica do patrimônio líquido, deve ser transferido do patrimônio líquido para a demonstração do resultado (como ajuste de reclassificação) quando o ganho ou a perda na baixa for reconhecido (a esse respeito ver o Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis). (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
-- <del>48A. Além do tratamento contábil previsto para a baixa integral da participação da entidade em entidade no exterior, os seguintes eventos devem receber tratamento contábil similar - devem ser contabilizados como baixa - mesmo que a entidade mantenha participação na ex-controlada, na ex-coligada ou no ex-empreendimento controlado em conjunto:</del>
+
+<del>48A. Além do tratamento contábil previsto para a baixa integral da participação da entidade em entidade no exterior, os seguintes eventos devem receber tratamento contábil similar - devem ser contabilizados como baixa - mesmo que a entidade mantenha participação na ex-controlada, na ex-coligada ou no ex-empreendimento controlado em conjunto:</del>
 - <del>(a) a perda de controle de controlada que contenha entidade no exterior;</del>
 - <del>(b) a perda de influência significativa sobre coligada que contenha entidade no exterior;</del>
 - <del>(c) a perda de controle compartilhado sobre empreendimento controlado em conjunto que contenha entidade no exterior.</del>
-- 48A. Além do tratamento contábil previsto para a baixa integral da participação da entidade em entidade no exterior, as seguintes baixas parciais devem ser contabilizadas como baixa:
+
+48A. Além do tratamento contábil previsto para a baixa integral da participação da entidade em entidade no exterior, as seguintes baixas parciais devem ser contabilizadas como baixa:
 - (a) quando a baixa parcial envolver a perda de controle de controlada que contenha entidade no exterior, mesmo que a entidade mantenha participação na ex-controlada após a baixa parcial; e
 - (b) quando a participação retida após a alienação parcial de uma participação em um negócio em conjunto ou uma alienação parcial de uma participação em coligada que incluir uma operação no exterior for um ativo financeiro que inclui uma operação no exterior.
 - (c) eliminada. (Alterado pela Revisão CPC 03)
-- 48B. Na baixa de controlada que contenha entidade no exterior, o montante acumulado de variações cambiais relacionadas a essa entidade, que tenha sido atribuído à participação de não controladores, deve ser desreconhecido, sem, contudo, ser transferido para a demonstração do resultado.
-- 48C. Na baixa parcial de controlada que contenha entidade no exterior, a entidade deve realocar o montante acumulado de variações cambiais reconhecido no patrimônio líquido às participações de não controladores nessa entidade no exterior, na proporção da participação destes. Em qualquer outra baixa parcial de entidade no exterior, a entidade deve transferir para a demonstração do resultado tão somente a participação proporcional baixada sobre o montante acumulado de variações cambiais reconhecido em outros resultados abrangentes.
 
-- 48D.  A baixa parcial da participação de entidade em entidade no exterior é qualquer redução da participação mantida pela entidade na entidade no exterior, com exceção daquelas reduções previstas no item 48A que devem ser contabilizadas como baixa.
+48B. Na baixa de controlada que contenha entidade no exterior, o montante acumulado de variações cambiais relacionadas a essa entidade, que tenha sido atribuído à participação de não controladores, deve ser desreconhecido, sem, contudo, ser transferido para a demonstração do resultado.
+
+48C. Na baixa parcial de controlada que contenha entidade no exterior, a entidade deve realocar o montante acumulado de variações cambiais reconhecido no patrimônio líquido às participações de não controladores nessa entidade no exterior, na proporção da participação destes. Em qualquer outra baixa parcial de entidade no exterior, a entidade deve transferir para a demonstração do resultado tão somente a participação proporcional baixada sobre o montante acumulado de variações cambiais reconhecido em outros resultados abrangentes.
+
+48D.  A baixa parcial da participação de entidade em entidade no exterior é qualquer redução da participação mantida pela entidade na entidade no exterior, com exceção daquelas reduções previstas no item 48A que devem ser contabilizadas como baixa.
+
 49. Qualquer entidade pode baixar total ou parcialmente suas participações em entidade no exterior mediante venda, liquidação, resgate, reembolso ou amortização de ações, ou abandono do todo ou parte da operação. A redução do valor contábil de entidade no exterior, quer seja em função de suas próprias perdas, quer seja em função de desvalorização reconhecida ( impairment ), não caracteriza  baixa  parcial.  Desse  modo,  nenhuma  parte  do  ganho  ou  da  perda  cambial reconhecido  em  outros  resultados  abrangentes  deve  ser  transferida  para  a  demonstração  do resultado no momento dessa redução do valor contábil.
 
 ## EFEITOS FISCAIS DE TODAS AS VARIAÇÕES CAMBIAIS
@@ -273,17 +279,21 @@ Essas variações cambiais não devem ser reconhecidas na demonstração do resu
 - (a) identificar  claramente  as  informações  como  sendo  informações  suplementares  para distingui-las das informações que estão de acordo com as práticas contábeis adotadas no Brasil;
 - (b) divulgar a moeda utilizada para essas informações suplementares; e
 - (c) divulgar a moeda funcional da entidade e o método de conversão utilizado para determinar as informações suplementares.
-- 57A. Quando  a  entidade  estima  uma  taxa  de  câmbio  à  vista  pelo  fato  de  uma  moeda  não  ser conversível  em  outra  moeda  (ver  item  19A),  a  entidade  deverá  divulgar  informações  que permitam  aos  usuários  de  suas  demonstrações  contábeis  entender  como  a  moeda  não conversível em outra moeda afeta, ou espera-se afetar, o desempenho financeiro, posição e fluxos  de  caixa  da  entidade.  Para  atingir  esse  objetivo,  uma  entidade  deverá  divulgar informações sobre:
+
+57A. Quando  a  entidade  estima  uma  taxa  de  câmbio  à  vista  pelo  fato  de  uma  moeda  não  ser conversível  em  outra  moeda  (ver  item  19A),  a  entidade  deverá  divulgar  informações  que permitam  aos  usuários  de  suas  demonstrações  contábeis  entender  como  a  moeda  não conversível em outra moeda afeta, ou espera-se afetar, o desempenho financeiro, posição e fluxos  de  caixa  da  entidade.  Para  atingir  esse  objetivo,  uma  entidade  deverá  divulgar informações sobre:
 - (a) a natureza e os efeitos financeiros da moeda não conversível em outra moeda;
 - (b) a(s) taxa(s) de câmbio à vista utilizada(s);
 - (c) o processo de estimativa; e
 - (d) os riscos aos quais a entidade está exposta devido à moeda não ser conversível em outra moeda. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
-- 57B. Os itens de A18 a A20 especificam como uma entidade aplica o item 57A. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
+
+57B. Os itens de A18 a A20 especificam como uma entidade aplica o item 57A. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
 
 ## DISPOSIÇÕES TRANSITÓRIAS
 
 58. (Eliminado)
+
 58A. (Eliminado)
+
 59. A entidade deve aplicar o item 47 prospectivamente a todas as aquisições ocorridas após o início do período de reporte financeiro em que este Pronunciamento Técnico for inicialmente adotado. Aplicação retrospectiva do item 47 a aquisições anteriores é permitida. Para uma aquisição de entidade no exterior tratada prospectivamente, mas que tenha ocorrido anteriormente à data em que este Pronunciamento Técnico for inicialmente adotado, a entidade não deve reapresentar períodos anteriores e, dessa forma, pode, quando apropriado, tratar o ágio por expectativa de rentabilidade futura ( goodwill ) e os ajustes de valor justo originados da aquisição como ativos e passivos da entidade em vez de tratá-los como ativos e passivos da entidade no exterior. Desse modo, o ágio por expectativa de rentabilidade futura ( goodwill ) e os ajustes de valor justo já estarão expressos na moeda funcional da entidade ou serão considerados itens não monetários em moeda estrangeira, os quais devem ser contabilizados, utilizando-se a taxa de câmbio em vigor na data da aquisição.
 60. Todas as outras alterações resultantes da aplicação deste Pronunciamento Técnico devem ser contabilizadas de acordo com as exigências do Pronunciamento Técnico CPC 23 -Políticas Contábeis, Mudança de Estimativa e Retificação de Erro<sup>*</sup>.
 
@@ -291,10 +301,11 @@ Essas variações cambiais não devem ser reconhecidas na demonstração do resu
 
 60A a 60H. Eliminados.
 
-- 60L A Revisão de Pronunciamentos Técnicos nº 27, aprovada pelo CPC em 5 de julho de 2024, alterou  os  itens  8  e  26,  e  incluiu  os  itens  8A  e  8B,  19A,  57A  e  57B  e  o  Apêndice  A  ao Pronunciamento Técnico CPC 02 - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de  Demonstrações  Contábeis.  A  entidade  deverá  aplicar  essas  alterações  na  forma  como aprovada pelos orgãos reguladores. Não obstante para atendimento as normas internacionais de contabilidade, a entidade deverá aplicar essas alterações para os períodos anuais de reporte iniciados em ou após 1º de janeiro de 2025. A data de aplicação inicial é o início do período anual de reporte em que a entidade aplica estas alterações pela primeira vez. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
-- 60M  Ao aplicar a Revisão de Pronunciamentos Técnicos nº 27, a entidade não deverá reapresentar informações comparativas. Em vez disso:
+60L A Revisão de Pronunciamentos Técnicos nº 27, aprovada pelo CPC em 5 de julho de 2024, alterou  os  itens  8  e  26,  e  incluiu  os  itens  8A  e  8B,  19A,  57A  e  57B  e  o  Apêndice  A  ao Pronunciamento Técnico CPC 02 - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de  Demonstrações  Contábeis.  A  entidade  deverá  aplicar  essas  alterações  na  forma  como aprovada pelos orgãos reguladores. Não obstante para atendimento as normas internacionais de contabilidade, a entidade deverá aplicar essas alterações para os períodos anuais de reporte iniciados em ou após 1º de janeiro de 2025. A data de aplicação inicial é o início do período anual de reporte em que a entidade aplica estas alterações pela primeira vez. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
 
-- 60N. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 48. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
+60M  Ao aplicar a Revisão de Pronunciamentos Técnicos nº 27, a entidade não deverá reapresentar informações comparativas. Em vez disso:
+
+60N. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 48. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 - (a) quando a entidade apresenta transações em moeda estrangeira em sua moeda funcional e, na data da aplicação inicial, conclui que sua moeda funcional não é conversível em moeda estrangeira  ou,  se  aplicável,  conclui  que  a  moeda  estrangeira  não  é  conversível  em  sua moeda funcional, a entidade deverá, na data da aplicação inicial:
 
 - (i) converter  os  itens  monetários  em  moeda  estrangeira  afetados  e  os  itens  não monetários mensurados ao valor justo em moeda estrangeira, utilizando a taxa de câmbio à vista estimada naquela data; e
@@ -387,7 +398,7 @@ Essas variações cambiais não devem ser reconhecidas na demonstração do resu
 
 #### Divulgação quando uma moeda não é conversível
 
-- A18. A entidade deverá considerar quanto detalhe é necessário para cumprir o objetivo de divulgação do item 57A. A entidade deverá divulgar as informações especificadas nos itens A19 e A20 e quaisquer informações adicionais necessárias para cumprir o objetivo de divulgação do item 57A.
+A18. A entidade deverá considerar quanto detalhe é necessário para cumprir o objetivo de divulgação do item 57A. A entidade deverá divulgar as informações especificadas nos itens A19 e A20 e quaisquer informações adicionais necessárias para cumprir o objetivo de divulgação do item 57A.
 
 - A19  Ao aplicar o item 57A, a entidade deverá divulgar:
 - (a) a moeda e uma descrição das restrições que resultam na impossibilidade de conversão dessa moeda em outra moeda;

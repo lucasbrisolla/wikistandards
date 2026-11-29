@@ -37,9 +37,11 @@
 
 ## Considerações iniciais
 
-- IN1.  Após  a  edição  do  Pronunciamento  Técnico  CPC  15  -  Combinação  de  Negócios  tornou-se necessária a emissão de determinadas orientações e interpretações a respeito, principalmente, das demonstrações contábeis individuais da entidade adquirente, uma vez que o Pronunciamento Técnico  CPC  15  está  basicamente  voltado  à  elaboração  e  apresentação  das  demonstrações consolidadas.
-- IN2. Com a edição dos Pronunciamentos Técnicos CPC 04 - Ativo Intangível, CPC 18 - Investimento em Coligada e em Empreendimento Controlado em Conjunto, CPC 19 - Negócios em Conjunto, CPC 35 - Demonstrações Separadas e CPC 36 - Demonstrações Consolidadas, diversos pontos também passaram a exigir orientações e interpretações.
-- IN3.  Esta Interpretação visa a esclarecer e orientar questões inerentes aos pronunciamentos citados em IN1 e IN2, bem como define procedimentos contábeis específicos para as demonstrações individuais das controladoras, principalmente em relação ao (à):
+IN1.  Após  a  edição  do  Pronunciamento  Técnico  CPC  15  -  Combinação  de  Negócios  tornou-se necessária a emissão de determinadas orientações e interpretações a respeito, principalmente, das demonstrações contábeis individuais da entidade adquirente, uma vez que o Pronunciamento Técnico  CPC  15  está  basicamente  voltado  à  elaboração  e  apresentação  das  demonstrações consolidadas.
+
+IN2. Com a edição dos Pronunciamentos Técnicos CPC 04 - Ativo Intangível, CPC 18 - Investimento em Coligada e em Empreendimento Controlado em Conjunto, CPC 19 - Negócios em Conjunto, CPC 35 - Demonstrações Separadas e CPC 36 - Demonstrações Consolidadas, diversos pontos também passaram a exigir orientações e interpretações.
+
+IN3.  Esta Interpretação visa a esclarecer e orientar questões inerentes aos pronunciamentos citados em IN1 e IN2, bem como define procedimentos contábeis específicos para as demonstrações individuais das controladoras, principalmente em relação ao (à):
 - (a) uso das demonstrações individuais, consolidadas e separadas;
 - (b) diferenciação entre os métodos de mensuração de investimentos societários na demonstração contábil individual, na demonstração contábil separada e na demonstração contábil consolidada;
 - (c) aplicação inicial do método da equivalência patrimonial nas demonstrações individual e consolidada;
@@ -273,8 +275,11 @@ Resultado líquido após a eliminação: $ 450.000
 55A. Deve ser aplicado o item 55 quando a controladora for, por sua vez, controlada de outra entidade do  mesmo  grupo  econômico.  Por  exemplo,  a  controladora  E  controla  F  que,  por  sua  vez, controla G; F deve eliminar totalmente qualquer lucro não realizado ao vender um bem para G, por ser controladora de G.
 
 55B.  Nas demonstrações individuais, quando de operações de venda de ativos da controladora para suas controladas (downstream), a eliminação do lucro não realizado deve ser feita no resultado individual da controladora, deduzindo-se cem por cento do lucro contido no ativo ainda em poder do grupo econômico, em contrapartida da conta de investimento (como se fosse uma devolução de parte desse investimento), até sua efetiva realização pela baixa do ativo na(s) controlada(s).
+
 55C. A eliminação de que trata o item 55B na demonstração do resultado deve ser feita em linha logo após  o  resultado  da  equivalência  patrimonial,  com  destaque  na  própria  demonstração  do resultado ou em nota explicativa, conforme item 52. Podem ser eliminadas na demonstração do resultado  da  controladora  as  parcelas  de  venda,  custo  da  mercadoria  ou  produto  vendido, tributos e outros itens aplicáveis, já que a operação como um todo não se dá com genuínos terceiros. Se não eliminados, esses valores devem ser evidenciados na própria demonstração do resultado ou em notas explicativas.
+
 56. Nas operações de venda da controlada para a controladora (upstream) ou   para   outras controladas  do  mesmo  grupo  econômico,  o  lucro  deve  ser  reconhecido  na  vendedora normalmente. No caso de coligada e de empreendimento controlado em conjunto, adota-se o mesmo procedimento.
+
 56A. Nas demonstrações individuais da controladora, quando de operações de venda de ativos da controlada  para  a  controladora  ou  entre  controladas,  o  cálculo  da  equivalência  patrimonial deve ser feito deduzindo-se, do patrimônio líquido da controlada, cem por cento do lucro contido no ativo ainda em poder do grupo econômico. Com isso, a controladora deve registrar como resultado valor nulo, não tendo, por isso, afetação no seu resultado e no seu patrimônio líquido como decorrência do resultado reconhecido pela controlada.
 
 56B. No balanço consolidado, a parte do resultado da controlada que for atribuível aos sócios não controladores deve ser ajustada em decorrência da eliminação dos lucros não realizados.
@@ -534,6 +539,7 @@ Não foi aqui considerado o valor justo das ações em tesouraria, que são aç�
 70A.  No  caso  da  controladora  perder  o  controle  da  controlada,  consoante  preveem  os  itens  25  e B97 a B99 do Pronunciamento Técnico CPC 36 - Demonstrações Consolidadas, deve-se (i) desreconhecer o valor do investimento da ex-controlada no balanço individual e, no caso do balanço patrimonial consolidado, desreconhecer  os ativos e passivos da ex-controlada; e (ii) reconhecer  o  investimento  remanescente  na  ex-controlada,  se  houver,  ao  seu  valor  justo  na data  em  que  o  controle  foi  perdido,  tanto  nas  demonstrações  individuais  quanto  nas demonstrações consolidadas.
 
 70B.  O  valor  justo  a  que  se  refere  o  item  anterior  deve  ser  considerado  como  o  valor  justo  no reconhecimento inicial de ativo financeiro de acordo com o Pronunciamento Técnico CPC 48 - Instrumentos Financeiros ou, quando apropriado, como custo no reconhecimento inicial de investimento em coligada ou empreendimento controlado em conjunto (ver item 70C).
+
 70C.  Quando o investimento remanescente na ex-controladora ainda estiver sujeito à aplicação do método da equivalência patrimonial em função de a investidora perder o controle, mas manter influência significativa ou controle conjunto, nos termos do Pronunciamento Técnico CPC 18 - Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto, a investidora deve: (i) considerar o valor justo, na data em que o controle for perdido, da parcela remanescente  como  o  novo  custo  do  investimento;  (ii)  reconhecer  quaisquer diferenças entre o novo custo do investimento e a participação do investidor no valor justo líquido dos ativos e passivos identificáveis da investida nos termos nos itens 25 e 26 do Pronunciamento Técnico  CPC  36;  e  (iii)  passar  a  aplicar  o  método  da  equivalência patrimonial, de acordo com as previsões do Pronunciamento Técnico CPC 18, quando aplicável.
 
 70D.  As alterações de participação de uma investidora em uma controlada devem ser reconhecidas de  acordo  com  o  que  estabelece  o  Pronunciamento  Técnico  CPC  36.  Nas  demonstrações individuais  requeridas  pela  legislação  societária  brasileira,  esses  investimentos  devem  ser reconhecidos pelo método da equivalência patrimonial; todavia, os critérios de reconhecimento das variações de participação societária (perda de controle ou aquisição de novas participações) devem seguir  o  previsto  no  Pronunciamento  Técnico  CPC 36, considerando inclusive que o patrimônio  líquido  e  o  resultado  das  demonstrações  individuais  não  devem  apresentar divergências com as cifras correspondentes nas demonstrações consolidadas.
@@ -543,9 +549,13 @@ Não foi aqui considerado o valor justo das ações em tesouraria, que são aç�
 70E.  O Pronunciamento Técnico CPC 15, fundamentado na IFRS 3 do IASB, determina, em seu item  4,  que  as  operações  de  combinação  de  negócios  sejam  reconhecidas  contabilmente  de acordo com o método da aquisição ( The Acquisition Method ). De acordo com o CPC 15, em seu item 5, o método da aquisição exige a identificação da empresa adquirente e, por consequência, da  empresa  adquirida,  posto  que  os  ativos  líquidos  da  empresa  adquirida  serão  objeto  de mensuração ao valor justo.
 
 70F.  O  documento Basis  for  Conclusions da  IFRS  3,  em  seus  itens  BC22  a  BC55,  apresenta  as discussões que permearam a decisão tomada pelos boards do FASB e do IASB 3 , ao decidirem eleger o método da aquisição para tratamento contábil das combinações de negócios.
+
 70G. Até então, as práticas contábeis adotadas nos USGAAP ( APB Opinion 16 ) e nas IFRSs (IAS 22) admitiam, além do método da aquisição ( acquisition method ,  originalmente denominado purchase  method )  o  método  da  comunhão  de  interesses  ( pooling  of  interests  method ),  que abrigaria aquelas operações em que não se conseguisse identificar o adquirente: as denominadas fusões genuínas de controle ( true mergers ).
+
 70H.  Na primeira fase do projeto conjunto de regulação contábil das  combinações de negócios, o FASB e o IASB chegaram a cogitar a inclusão de um terceiro método contábil, qual seja, o da nova   base   de   mensuração   conjunta ( fresh-start   method ), voltado   a   abrigar   aquelas combinações em que a história da entidade combinada resultante começaria, por assim dizer, a partir da operação. A adquirente não poderia ser identificada, ou em sendo identificada, estaria substancialmente modificada pela transação. Casos concretos da aplicação do método da nova base de mensuração conjunta seriam as formações de empreendimentos conjuntos ou formações de  novas  entidades  decorrentes  de  combinações  de  negócios  envolvendo  múltiplas  outras entidades 4 .
+
 70I.    Ambos  os  boards concluíram que  a  maioria  das  combinações  de negócios  reside em aquisições de controle 5 ,  razão pela qual o método da aquisição foi dado como sendo o mais apropriado para tratar contabilmente ditas operações. Nem o método da comunhão de interesses, tampouco o método da nova base de mensuração conjunta poderia ser adotado de modo não ambíguo e dentro de limites não arbitrários. E as fusões genuínas de controle true mergers -seriam tão raras de serem observadas que não justificariam um tratamento contábil particular.
+
 70J.   A depender de cada caso, alguns incentivos econômicos, em certos ambientes de regulação, podem motivar a caracterização formal de uma operação como 'fusão genuína', mas tem que ser   tratada   contabilmente   como   aquisição   de   controle.   Por   exemplo,   a   elisão   da obrigatoriedade  de  formular  uma  Oferta  Pública  de  Aquisição  (OPA)  por  alienação  de controle, nos termos do art. 254-A da LSA, ou ainda, a elisão da obrigatoriedade estatutária de formular  uma  Oferta  Pública  de  Aquisição  (OPA)  por  aquisição  efetiva  ou  potencial  de controle a mercado, dentro do rito do art. 257 da LSA (a aquisição de percentual de ações em circulação fixado em estatuto, que aciona gatilho estatutário obrigando uma OPA por 100% das ações de emissão da companhia. As denominadas defesas 'anti-aquisição' de companhias
 
 3 O  processo  de  revisão  das  normas  contábeis  para  disciplinar  as  combinações de  negócios  foi  um  dos  projetos  em conjunto que envolveram os boards do FASB e do IASB, visando à convergência entre USGAAP e IFRSs. Assim foi também com o de valor justo, IFRS 13 (CPC 46) e da IFRS 9 (CPC 48).
@@ -556,9 +566,9 @@ Não foi aqui considerado o valor justo das ações em tesouraria, que são aç�
 
 com  controle  pulverizado,  que  receberam  a  alcunha  generalizada  no  mercado  brasileiro  de poison  pill ),  podem  estimular  o  tratamento  formal  como  comunhão  de  interesses,  mas contabilmente não podem ser assim reconhecidas. Assim, não há o que se falar em matéria de prática  contábil  alternativa  para  combinações  de  negócios  no  Brasil  e  quando  adotadas  as Normas Internacionais de Contabilidade: deve-se aplicar o método da aquisição para todos os casos que estejam dentro do alcance do Pronunciamento Técnico CPC 15.
 
-### 70K. A título de ilustração, seja admitido o seguinte exemplo:
+70K. A título de ilustração, seja admitido o seguinte exemplo:
 
-#### Antes da combinação de negócios
+### Antes da combinação de negócios
 
 **Estrutura da Cia. "Y"**
 
@@ -574,7 +584,7 @@ com  controle  pulverizado,  que  receberam  a  alcunha  generalizada  no  merca
 - Companhia: Cia. "X"
 - Descrição: a Cia. "X" é subsidiária integral da Cia. Alfa.
 
-#### Depois da combinação de negócios
+### Depois da combinação de negócios
 
 **Hipótese 1**
 

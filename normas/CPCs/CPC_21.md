@@ -87,6 +87,7 @@ Demonstração contábil intermediária significa uma demonstração contábil c
 11. Na demonstração que apresenta os componentes do resultado de período intermediário, a entidade deve apresentar o lucro por ação básico e diluído para esse período quando a entidade está dentro do alcance do Pronunciamento Técnico CPC 41 - Resultado por Ação.
 
 11A. (Eliminado).
+
 12. O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis proporciona orientação para a estrutura das demonstrações contábeis. O Guia de Implementação do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis ilustra modos pelos quais o balanço patrimonial, a demonstração do resultado abrangente e a demonstração das mutações do patrimônio líquido devem ser apresentadas.
 13. (Eliminado).
 14. A demonstração contábil intermediária deve ser elaborada em bases consolidadas se as demonstrações contábeis anuais mais recentes da entidade forem consolidadas. As demonstrações contábeis separadas ou individuais da controladora não são consistentes ou comparáveis com as demonstrações contábeis consolidadas anuais mais recentes. Se as demonstrações contábeis da entidade incluírem as demonstrações contábeis separadas ou individuais da controladora em adição às demonstrações contábeis consolidadas, este Pronunciamento não requer nem proíbe a inclusão das demonstrações contábeis separadas ou individuais da controladora no seu relatório intermediário.
@@ -114,6 +115,7 @@ Demonstração contábil intermediária significa uma demonstração contábil c
 - (m) mudanças nos passivos contingentes ou ativos contingentes.
 
 15C. Os pronunciamentos do CPC, individualmente, fornecem orientação acerca de como proceder na divulgação requerida para muitos dos itens listados no item 15B. Quando um evento ou transação é significativo para a compreensão das mudanças observadas na posição patrimonial, econômica e financeira da entidade e no seu desempenho desde o término do período anual relativo ao último exercício social, suas demonstrações intermediárias devem conter explicações acerca dos mesmos e uma atualização das informações relevantes incluídas nas demonstrações contábeis do último exercício social.
+
 16. (Eliminado).
 
 ### Outras divulgações

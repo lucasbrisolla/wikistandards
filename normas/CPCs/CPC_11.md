@@ -151,22 +151,27 @@
 20A. O CPC 48 trata da contabilização de instrumentos financeiros e é eficaz quando da sua aprovação pelos órgãos reguladores. Recomenda-se aos reguladores de que sua vigência seja para períodos anuais com início em, ou após, 1º de janeiro de 2018. No entanto, para a seguradora que atenda aos critérios do item 20B, este pronunciamento proporciona isenção temporária que permite, mas não exige, que a seguradora aplique o CPC 38 - Instrumentos financeiros: Reconhecimento e Mensuração em vez do CPC 48, para períodos anuais com início antes de 1º de janeiro de 2023, exceto se outra data for requerida ou definida pelos órgãos reguladores. A seguradora que aplicar a isenção temporária do CPC 48 deve: (Alterado pela Revisão de Pronunciamentos Técnicos nº20)
 - (a) usar os requisitos do CPC 48 necessários para fornecer as divulgações exigidas nos itens 39B a 39J deste pronunciamento; e
 - (b) aplicar todos os outros pronunciamentos aplicáveis a seus instrumentos financeiros, exceto no que se refere ao descrito nos itens 20A a 20Q, 39B a 39J e 46 e 47 deste pronunciamento. (Incluído pela Revisão CPC 12)
+
 20B. A seguradora pode aplicar a isenção temporária do CPC 48, se, e somente se:
 
 <sup>1</sup> Passivo por contrato de seguro relevante é o passivo por contrato de seguro (e os custos de aquisição diferidos e ativos intangíveis relacionados) em que a prática contábil da seguradora não requer teste de adequação de passivo que atenda aos requisitos mínimos do item 16.
 
 - (a) não tiver aplicado anteriormente qualquer versão do CPC 48, a não ser os requisitos para a apresentação de ganhos e perdas em passivos financeiros designados como ao valor justo por meio do resultado nos itens 5.7.1(c), 5.7.7 a 5.7.9, 7.2.14 e B5.7.5 a B5.7.20 do CPC 48; e
 - (b) as suas atividades são predominantemente relacionadas com seguro, como descrito no item 20D, na data do seu relatório anual que precede imediatamente 1º de abril de 2016, ou em data posterior da apresentação de relatórios anuais, conforme especificado no item 20G. (Incluído pela Revisão CPC 12)
+
 20C. É permitido à seguradora, que aplicar a isenção temporária do CPC 48, decidir aplicar apenas os requisitos para a apresentação de ganhos e perdas em passivos financeiros designados como ao valor justo por meio do resultado nos itens 5.7.1(c), 5.7.7 a 5.7.9, 7.2.14 e B5.7.5 a B5.7.20 do CPC 48. Se a seguradora optar por aplicar esses requisitos, deve aplicar as disposições transitórias relevantes do CPC 48, divulgar que aplicou esses requisitos e fornecer de forma contínua as divulgações relacionadas, estabelecidas nos itens 10 e 11 do CPC 40. (Incluído pela Revisão CPC 12)
+
 20D. As atividades da seguradora são predominantemente relacionadas com seguro se, e somente se:
 - (a) o valor contábil de seus passivos decorrentes de contratos dentro do âmbito deste pronunciamento, o que inclui todos os componentes de depósito ou derivativos embutidos contabilizados em separado dos contratos de seguro pela aplicação dos itens 7 a 12 deste pronunciamento, é significativo em comparação com a quantia total escriturada de todos seus passivos; e
 - (b) a percentagem do valor contábil total de suas obrigações relacionadas com seguro (ver item 20E) em relação ao valor contábil total de todos os seus passivos é a seguinte:
   - (i) maior do que 90%; ou
   - (ii) menor ou igual a 90%, mas superior a 80%, e a seguradora não se envolve em atividade significativa não relacionada com seguros (ver item 20F). (Incluído pela Revisão CPC 12)
+
 20E. Para efeitos da aplicação do item 20D(b), os passivos relacionados com o seguro compreendem:
 - (a) responsabilidades decorrentes de contratos dentro do âmbito deste pronunciamento, conforme descrito no item 20D(a);
 - (b) contratos de investimentos passivos, não derivativos, mensurados ao valor justo por meio do resultado, conforme aplicação do CPC 38 (incluindo os designados como ao valor justo por meio do resultado a que a seguradora tenha aplicado os requisitos do CPC 48 para a apresentação de ganhos e perdas (ver itens 20B(a) e 20C)); e
 - (c) passivos que surgem porque a seguradora emite os contratos previstos em (a) e (b), ou cumpre as obrigações decorrentes desses contratos. Exemplos de tais passivos incluem derivativos utilizados para mitigar os riscos decorrentes desses contratos e dos ativos representativos desses contratos, obrigações tributárias pertinentes, tais como os impostos diferidos passivos para as diferenças temporárias sobre as obrigações decorrentes desses contratos, e os instrumentos de dívida emitidos, que estão incluídos no capital regulatório da seguradora. (Incluído pela Revisão CPC 12)
+
 20F. Ao avaliar se está envolvida em atividade significativa, não relacionada com o seguro, para efeitos da aplicação do item 20D(b)(ii), a seguradora deve considerar:
 - (a) apenas as atividades nas quais pode obter receitas e incorrer em despesas; e
 - (b) fatores quantitativos ou qualitativos (ou ambos), incluindo informações disponíveis ao público, tais como a classificação da indústria para os usuários das demonstrações contábeis aplicáveis à companhia. (Incluído pela Revisão CPC 12)
@@ -174,6 +179,7 @@
 20G. O item 20B(b) exige que a entidade avalie se está qualificada, para a isenção temporária do CPC 48, na data do seu relatório anual que precede, imediatamente, o dia 1º de abril de 2016. Após essa data:
 - (a) a entidade, que já se qualificou para a isenção temporária do CPC 48, deve reavaliar se as suas atividades são, predominantemente, relacionadas com seguro no relatório anual seguinte, se, e somente se, houve alteração nas atividades da entidade, conforme descrito nos itens 20H e 20I, durante o período anual que terminou nessa data;
 - (b) é permitido à entidade que, anteriormente não se qualificava para a isenção temporária do CPC 48, reavaliar se as suas atividades são predominantemente relacionadas com o seguro na data de relato anual subsequente até 31 de dezembro 2018, se, e somente se, houve alteração nas atividades da entidade, conforme descrito nos itens 20H e 20I, durante o período anual que terminou nessa data. (Incluído pela Revisão CPC 12)
+
 20H. Para efeitos da aplicação do item 20G, a alteração nas atividades da entidade é a mudança que:
 - (a) é determinada pela direção da entidade como resultado de alterações internas ou externas;
 - (b) é significativa para as operações da entidade; e
@@ -194,7 +200,9 @@ Assim, tal mudança só ocorre quando a entidade começa ou deixa de realizar a 
 #### Adotante pela primeira vez
 
 20L. A entidade adotante pela primeira vez, tal como definido no CPC 37 - Adoção Inicial das Normas Internacionais de Contabilidade, pode aplicar a isenção temporária do CPC 48 descrito no item 20A, se, e somente se, cumpre os critérios descritos no item 20B. Ao aplicar o item 20B(b), o adotante pela primeira vez deve usar os valores contábeis determinados para aplicação das Normas Internacionais de Contabilidade na data especificada nesse item. (Incluído pela Revisão CPC 12)
+
 20M. O CPC 37 contém requisitos e isenções aplicáveis ao adotante pela primeira vez. Esses requisitos e isenções (por exemplo, itens D16 e D17 do CPC 37) não substituem os requisitos dos itens 20A a 20Q e 39B a 39J deste pronunciamento. Por exemplo, os requisitos e isenções no CPC 37 não substituem a exigência de que o adotante pela primeira vez deve atender aos critérios especificados no item 20L para aplicar a isenção temporária do CPC 48. (Incluído pela Revisão CPC 12)
+
 20N. O adotante pela primeira vez, que divulgar a informação exigida pelos itens 39B a 39J, deve utilizar os requisitos e isenções no CPC 37 que sejam pertinentes para fazer as alterações requeridas para essas divulgações. (Incluído pela Revisão CPC 12)
 
 #### Isenção temporária de requisitos específicos do CPC 18
@@ -204,6 +212,7 @@ Assim, tal mudança só ocorre quando a entidade começa ou deixa de realizar a 
 20O. Os itens 35 e 36 do CPC 18 - Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto exigem que a entidade aplique políticas contábeis uniformes ao utilizar o método da equivalência patrimonial. No entanto, para os períodos anuais com início antes de 1º de janeiro de 2023, é permitido à entidade, mas não exigido, manter as políticas contábeis relevantes aplicadas pela coligada ou empreendimento controlado em conjunto da seguinte forma: (Alterado pela Revisão de Pronunciamentos Técnicos nº20)
 - (a) a entidade aplica o CPC 48, mas a coligada ou empreendimento controlado em conjunto aplica a isenção temporária do CPC 48; ou
 - (b) a entidade aplica a isenção temporária do CPC 48, mas a coligada ou empreendimento controlado em conjunto aplica o CPC 48. (Incluído pela Revisão CPC 12)
+
 20P. Quando a entidade usa o método da equivalência patrimonial para contabilizar seu investimento em coligada ou empreendimento controlado em conjunto:
 - (a) se o CPC 48 foi aplicado anteriormente nas demonstrações contábeis utilizadas para aplicar o método da equivalência patrimonial a essa coligada ou empreendimento controlado em conjunto (depois de refletir eventuais ajustes feitos pela entidade), então o CPC 48 deve continuar a ser aplicado;
 - (b) se a isenção temporária do CPC 48 foi aplicada anteriormente nas demonstrações contábeis utilizadas para aplicar o método da equivalência patrimonial a essa coligada ou empreendimento controlado em conjunto (depois de refletir eventuais ajustes feitos pela entidade), então o CPC 48 pode ser aplicado posteriormente. (Incluído pela Revisão CPC 12)
@@ -213,6 +222,7 @@ Assim, tal mudança só ocorre quando a entidade começa ou deixa de realizar a 
 ### Mudanças na base para determinar os fluxos de caixa contratuais como resultado da reforma da taxa de juros de referência (Incluído pela Revisão CPC 17)
 
 20R. Uma seguradora que aplique a isenção temporária do CPC 48 deve aplicar os requisitos nos itens 5.4.6 a 5.4.9 do CPC 48 para um ativo ou passivo financeiro se, e somente se, a base para determinar o fluxo de caixa contratual desse ativo financeiro ou passivo financeiro muda como resultado da reforma da taxa de juros de referência. Para este efeito, o termo 'reforma da taxa de juros de referência' refere-se à reforma em todo o mercado de uma taxa de juros de referência como descrito no item 102B do CPC 38. (Incluído pela Revisão CPC 17)
+
 20S. Para efeitos de aplicação dos itens 5.4.6 a 5.4.9 das alterações aos CPC 48, as referências ao item B5.4.5 da CPC 48 devem ser lidas como referências ao item AG7 da CPC 38. Referências aos itens 5.4.3 e B5.4.6 do CPC 48 devem ser lidas como se referindo ao item AG8 da CPC 38. (Incluído pela Revisão CPC 17)
 
 ### Mudança nas políticas contábeis
@@ -289,6 +299,7 @@ Assim, tal mudança só ocorre quando a entidade começa ou deixa de realizar a 
 - (b) se o emitente classificar parte ou toda essa característica como componente separado do patrimônio líquido, o passivo reconhecido para todo o contrato não deve ser inferior ao valor que resultaria da aplicação do CPC 48 para os elementos garantidos. Esse montante deve incluir o valor intrínseco da opção de resgate do contrato, mas não precisa incluir o fator tempo, se o item 9 excetuar essa opção da mensuração ao valor justo. O emitente não precisa divulgar o montante que resultaria da aplicação do CPC 48 para o elemento garantido, nem precisa apresentar seu montante separadamente. Além disso, o emitente não precisa determinar esse valor se o passivo total reconhecido for claramente superior; (Alterada pela Revisão CPC 12)
 - (c) embora esses contratos sejam instrumentos financeiros, o emitente pode continuar a reconhecer os prêmios desses contratos como receita e a reconhecer como despesa o valor do aumento do passivo;
 - (d) embora esses contratos sejam instrumentos financeiros, a emitente que aplicar as normas de divulgação sobre instrumentos financeiros para contratos com participação discricionária deve divulgar o total da despesa de juros reconhecida no resultado, mas não precisa calcular tal despesa de juros utilizando o método de taxa efetiva de juros.
+
 35A. As isenções temporárias nos itens 20A, 20L e 20O e a abordagem de sobreposição no item 35B também estão disponíveis para o emitente de instrumento financeiro que contém característica de participação discricionária. Por conseguinte, todas as referências, nos itens 3(a) e (b), 20A a 20Q, 35B a 35N, 39B a 39M e 46 a 49 para a seguradora, devem ser lidas como abrangendo também o emitente de instrumento financeiro que contenha característica de participação discricionária. (Incluído pela Revisão CPC 12)
 
 ## Apresentação
@@ -301,32 +312,42 @@ Assim, tal mudança só ocorre quando a entidade começa ou deixa de realizar a 
   - (ii) o valor que teria sido reportado na demonstração do resultado para os ativos financeiros designados, se a seguradora tivesse aplicado o CPC 38;
 
 - (b) aplicar todos os outros pronunciamentos aplicáveis a seus instrumentos financeiros, exceto conforme descrito nos itens 35B a 35N, 39K a 39M, 48 e 49 deste pronunciamento. (Incluído pela Revisão CPC 12)
+
 35C. A seguradora pode optar pela aplicação da abordagem de sobreposição descrita no item 35B somente quando aplicar pela primeira vez o CPC 48, inclusive quando aplicar pela primeira vez o CPC 48, após aplicá-lo anteriormente, no tocante:
 - (a) à isenção temporária do CPC 48 descrita no item 20A; ou
 - (b) apenas aos requisitos para a apresentação do resultado sobre passivos financeiros, designados como ao valor justo por meio do resultado nos itens 5.7.1(c), 5.7.7 a 5.7.9, 7.2.14 e B5.7.5 a B5.7.20 do CPC 48. (Incluído pela Revisão CPC 12)
+
 35D. A seguradora deve apresentar o valor, reclassificado da demonstração do resultado para outros resultados abrangentes, da aplicação da abordagem de sobreposição:
 - (a) no resultado como item separado; e
 - (b) em outros resultados abrangentes como componente separado de outros resultados abrangentes. (Incluído pela Revisão CPC 12)
+
 35E. O ativo financeiro é elegível para designação da abordagem de sobreposição, se, e somente se, os seguintes critérios são atendidos:
 - (a) é mensurado ao valor justo por meio do resultado pela aplicação do CPC 48, mas não teria sido mensurado ao valor justo por meio do resultado, em sua totalidade, pela aplicação do CPC 38; e
 - (b) não é mantido em relação à atividade que é alheia a contratos dentro do âmbito deste pronunciamento. Exemplos de ativos financeiros que não seriam elegíveis para a abordagem de sobreposição são aqueles ativos mantidos no domínio das atividades bancárias ou ativos financeiros mantidos em fundos relacionados com contratos de investimento, que estão fora do âmbito deste pronunciamento. (Incluído pela Revisão CPC 12)
+
 35F. A seguradora pode designar o ativo financeiro como elegível para a abordagem de sobreposição quando optar pela aplicação da abordagem de sobreposição (ver item 35C). Posteriormente, poderá designar o ativo financeiro como elegível para a abordagem de sobreposição quando, e somente quando:
 - (a) esse ativo for inicialmente reconhecido; ou
 - (b) esse ativo passou a atender recentemente ao critério no item 35E(b) e não atendia a esse critério anteriormente. (Incluído pela Revisão CPC 12)
+
 35G. É permitido à seguradora aplicar o item 35F na base de instrumento-a-instrumento para designar ativos financeiros como elegíveis para a abordagem de sobreposição. (Incluído pela Revisão CPC 12)
+
 35H. Quando relevante, para fins da aplicação da abordagem de sobreposição em ativo financeiro recém-designado, na aplicação do item 35F(b):
 - (a) seu valor justo na data da designação deve ser seu novo valor contábil do custo amortizado; e
 - (b) a taxa de juros efetiva deve ser determinada com base no seu valor justo na data da designação. (Incluído pela Revisão CPC 12)
+
 35I. A entidade deve continuar a aplicar a abordagem de sobreposição em ativo financeiro designado até aquele ativo financeiro ser desreconhecido. No entanto, a entidade:
 - (a) deve retirar a designação do ativo financeiro quando este deixar de satisfazer o critério descrito no item 35E(b). Por exemplo, o ativo financeiro deixa de atender a esse critério, quando a entidade transfere esse ativo para que seja mantido no âmbito das suas atividades bancárias ou quando a entidade deixa de ser seguradora;
 
 - (b) pode, no início de qualquer período anual, parar de aplicar a abordagem de sobreposição para todos os ativos financeiros designados. A entidade, que opte por deixar de aplicar a abordagem de sobreposição, deve aplicar o CPC 23 para contabilizar a alteração da política contábil. (Incluído pela Revisão CPC 12)
+
 35J. Quando a entidade retirar a designação do ativo financeiro, aplicando o item 35I(a), ela deve reclassificá-lo de outros resultados abrangentes acumulados, para demonstração do resultado, como ajuste de reclassificação (ver CPC 26) de qualquer saldo relativo a esse ativo financeiro. (Incluído pela Revisão CPC 12)
+
 35K. Se a entidade parar de usar a abordagem de sobreposição, aplicando a opção prevista no item 35I(b) ou porque já não é seguradora, não deve aplicar, posteriormente, a abordagem de sobreposição. A seguradora que optou por aplicar a abordagem de sobreposição (ver item 35C), mas não tem ativos financeiros elegíveis (ver item 35E), pode aplicar, posteriormente, a abordagem de sobreposição quando possuir ativos financeiros elegíveis. (Incluído pela Revisão CPC 12)
 
 #### Interação com outros requisitos
 
 35L. O item 30 deste pronunciamento permite a prática que é algumas vezes descrita como shadow accounting . Se a seguradora aplicar a abordagem de sobreposição, a prática de shadow accounting pode ser aplicável. (Incluído pela Revisão CPC 12)
+
 35M. A reclassificação de valor da demonstração do resultado para outros resultados abrangentes, aplicando o item 35B, pode ter efeito consequente de incluir outros valores em outros resultados abrangentes, tais como tributos. A seguradora deve aplicar os pronunciamentos relevantes, como, por exemplo, o CPC 32 - Tributos sobre o Lucro, para determinar qualquer efeito consequente. (Incluído pela Revisão CPC 12)
 
 #### Adotante pela primeira vez
@@ -389,6 +410,7 @@ Assim, tal mudança só ocorre quando a entidade começa ou deixa de realizar a 
 39B. A seguradora, que optar pela aplicação da isenção temporária do CPC 48, deve divulgar informações que permitam aos usuários das demonstrações contábeis:
 - (a) entender como a seguradora se qualificou para a isenção temporária; e
 - (b) comparar as seguradoras, que aplicam a isenção temporária, com entidades que aplicam o CPC 48. (Incluído pela Revisão CPC 12)
+
 39C. Para cumprir o item 39B(a), a seguradora deve divulgar que está aplicando a isenção temporária do CPC 48 e ainda como concluiu, na data especificada no item 20B(b), que se qualifica para a isenção temporária do CPC 48, incluindo:
 - (a) se o valor contábil de seus passivos decorrentes de contratos dentro do âmbito deste pronunciamento (ou seja, as responsabilidades descritas no item 20E(a)) foi inferior ou igual a 90% do valor contábil total de todos os seus passivos, a natureza e o valor contábil das obrigações relacionadas com seguro que não são passivos decorrentes de contratos dentro do âmbito deste pronunciamento (ou seja, aqueles passivos descritos nos itens 20E(b) e 20E(c));
 - (b) se o percentual do valor contábil total de suas obrigações relacionadas com seguro em relação ao valor contábil total de todos os seus passivos era inferior ou igual a 90%, mas superior a 80%, como a seguradora determinou que não se envolve em atividade significativa não relacionada com seguro, incluindo as informações que considerou; e
@@ -396,10 +418,12 @@ Assim, tal mudança só ocorre quando a entidade começa ou deixa de realizar a 
   - (i) a razão para a reavaliação de qualificação;
   - (ii) a data em que a mudança relevante em suas atividades ocorreu; e
   - (iii) uma explicação detalhada da alteração em suas atividades e a descrição qualitativa do efeito dessa alteração sobre as demonstrações contábeis da seguradora. (Incluído pela Revisão CPC 12)
+
 39D. Se, ao aplicar o item 20G(a), a entidade concluir que as suas atividades não são mais predominantemente relacionadas com seguro, deve divulgar as seguintes informações em cada período das demonstrações contábeis, antes de começar a aplicar o CPC 48:
 - (a) o fato de que a entidade não se qualifica mais para a isenção temporária do CPC 48;
 - (b) a data em que ocorreu a alteração relevante em suas atividades; e
 - (c) uma explicação detalhada da alteração de suas atividades e a descrição qualitativa do efeito dessa mudança sobre as demonstrações contábeis da entidade. (Incluído pela Revisão CPC 12)
+
 39E. Para cumprir o item 39B(b), a seguradora deve divulgar o valor justo ao final do período das demonstrações contábeis e o valor da alteração no valor justo durante esse período para os dois grupos de ativos financeiros seguintes, de forma separada:
 - (a) ativos financeiros com termos contratuais que dão origem, em datas especificadas, a fluxos de caixa que constituam, exclusivamente, pagamentos de principal e juros sobre o valor principal em aberto (ou seja, ativos financeiros que atendam à condição descrita nos itens 4.1.2(b) e 4.1.2A(b) do CPC 48), exceto qualquer ativo financeiro que satisfaça à definição de mantidos para negociação do CPC 48, ou que seja gerenciado e cujo desempenho seja avaliado com base no valor justo (ver item B4.1.6 do CPC 48);
 - (b) todos os outros ativos financeiros que não os especificados no item 39E(a), isto é, qualquer ativo financeiro:
@@ -407,14 +431,19 @@ Assim, tal mudança só ocorre quando a entidade começa ou deixa de realizar a 
   - (i) com termos contratuais que não dão origem, em datas especificadas, a fluxos de caixa que constituam exclusivamente pagamentos de principal e juros sobre o valor principal em aberto;
   - (ii) que satisfaça à definição de mantido para negociação do CPC 48; ou
   - (iii) que seja gerenciado e cujo desempenho seja avaliado com base no valor justo. (Incluído pela Revisão CPC 12)
+
 39F. Ao divulgar a informação descrita no item 39E, a seguradora:
 - (a) pode julgar que o valor contábil do ativo financeiro mensurado, conforme aplicação do CPC 38, é uma aproximação razoável do seu valor justo, se a seguradora não for obrigada a divulgar o valor justo, aplicando o item 29(a) do CPC 40 (por exemplo, contas a receber em curto prazo); e
 - (b) deve considerar o nível de detalhe necessário para permitir que os usuários das demonstrações contábeis entendam as características dos ativos financeiros. (Incluído pela Revisão CPC 12)
+
 39G. Para cumprir o item 39B(b), a seguradora deve divulgar informações sobre a exposição ao risco de crédito, incluindo concentrações significativas de risco de crédito, inerentes aos ativos financeiros descritos no item 39E(a). No mínimo, a seguradora deve divulgar a seguinte informação para esses ativos financeiros no final do período das demonstrações contábeis:
 - (a) por classificação do grau de risco de crédito, tal como definido no CPC 40, os valores contábeis aplicáveis pelo CPC 38 (no caso de ativos financeiros mensurados pelo custo amortizado, antes de quaisquer ajustes para perdas por redução ao valor recuperável);
 - (b) para os ativos financeiros descritos no item 39E(a) que, no final do período das demonstrações contábeis, não possuem baixo risco de crédito, valor justo e valor contábil, aplicando o CPC 38 (no caso de ativos financeiros mensurados pelo custo amortizado, antes de quaisquer ajustes para perdas por redução ao valor recuperável). Para efeitos dessa divulgação, o item B5.5.22 do CPC 48 fornece os requisitos relevantes para avaliar se o risco de crédito do instrumento financeiro é considerado baixo. (Incluído pela Revisão CPC 12)
+
 39H. Para cumprir o item 39B(b), a seguradora deve divulgar o local em que o usuário das demonstrações contábeis pode obter qualquer informação publicamente disponível, requerida pelo CPC 48, que diga respeito à entidade que faça parte do grupo e que não sejam fornecidas nas demonstrações contábeis consolidadas desse grupo para o período. Por exemplo, essas informações requeridas pelo CPC 48 podem ser obtidas nas demonstrações contábeis individuais ou separadas disponíveis publicamente da entidade dentro do grupo que aplicou o CPC 48. (Incluído pela Revisão CPC 12)
+
 39I. Se a entidade optou por aplicar a isenção prevista no item 20O para os requisitos específicos descritos no CPC 18, deve divulgar esse fato. (Incluído pela Revisão CPC 12)
+
 39J. Se a entidade aplicou a isenção temporária do CPC 48 ao contabilizar o seu investimento em coligada ou empreendimento controlado em conjunto, utilizando o método da equivalência patrimonial (por exemplo, ver o item 20O(a)), a entidade deve divulgar o seguinte, além da informação requerida pelo CPC 45 - Divulgação de Participações em Outras Entidades:
 - (a) as informações descritas nos itens 39B a 39H para cada coligada ou empreendimento controlado em conjunto que seja relevante para a entidade. Os valores divulgados devem ser aqueles incluídos nas demonstrações contábeis, elaboradas em conformidade com os pronunciamentos, interpretações e orientações do CPC, da coligada ou empreendimento controlado em conjunto depois de refletir eventuais ajustes realizados pela entidade ao usar o método da equivalência patrimonial (ver item B14(a) do CPC 45), em vez da parcela da entidade sobre esses montantes;
 
@@ -427,6 +456,7 @@ Assim, tal mudança só ocorre quando a entidade começa ou deixa de realizar a 
 39K. A seguradora, que aplicar a abordagem de sobreposição, deve divulgar informações que permitam aos usuários das demonstrações contábeis compreender:
 - (a) como o montante total reclassificado da demonstração do resultado para outros resultados abrangentes no período das demonstrações contábeis foi calculado; e
 - (b) o efeito dessa reclassificação sobre as demonstrações contábeis. (Incluído pela Revisão CPC 12)
+
 39L. Para cumprir o item 39K, a seguradora deve divulgar:
 - (a) o fato de que está aplicando a abordagem de sobreposição;
 - (b) o valor, escriturado no fim do período das demonstrações contábeis, dos ativos financeiros, por classe, aos quais a seguradora aplica a abordagem de sobreposição;
@@ -439,6 +469,7 @@ Assim, tal mudança só ocorre quando a entidade começa ou deixa de realizar a 
   - (i) o valor reclassificado da demonstração do resultado para outros resultados abrangentes, no período relativo aos ativos financeiros recém-designados para aplicação da abordagem de sobreposição (ver item 35F(b));
   - (ii) a quantia que teria sido reclassificada da demonstração do resultado para outros resultados abrangentes, no período em análise, se os ativos financeiros não tivessem tido a designação retirada (ver item 35I(a)); e
   - (iii) o valor, reclassificado no período, de outros resultados abrangentes acumulados para o resultado, relativo aos ativos financeiros cuja designação foi retirada (ver item 35J). (Incluído pela Revisão CPC 12)
+
 39M. Se a entidade aplicou a abordagem de sobreposição ao contabilizar o seu investimento em coligada ou empreendimento controlado em conjunto, usando o método da equivalência patrimonial, a entidade deve divulgar o seguinte, além da informação requerida pelo CPC 45:
 
 - (a) as informações descritas nos itens 39K e 39L para cada coligada ou empreendimento controlado em conjunto que seja relevante para a entidade. Os valores divulgados são aqueles incluídos nas demonstrações contábeis, elaboradas em conformidade com os pronunciamentos, interpretações e orientações do CPC, da coligada ou empreendimento controlado em conjunto, após refletir eventuais ajustes realizados pela entidade ao usar o método da equivalência patrimonial (ver item B14(a) do CPC 45), em vez da parcela da entidade sobre esses montantes;

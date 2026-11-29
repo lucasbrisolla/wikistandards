@@ -85,10 +85,13 @@
 
 ## Apêndice A - Disposições transitórias
 
-- A1. (Eliminado).
-- A2. (Eliminado).
-- A3. No início do período mais antigo apresentado, qualquer ativo anteriormente reconhecido por força de atividades de remoção de estéril executadas durante a fase de produção (ativo de remoção anterior) deve ser reclassificado como parte de ativo existente para o qual a atividade de remoção de estéril está relacionada, na extensão em que exista um componente identificável remanescente da jazida de minério para o qual o ativo predecessor da atividade de remoção possa ser associado. Ditos saldos devem ser depreciados ou amortizados ao longo da vida útil remanescente esperada do componente identificado da jazida de minério para o qual cada saldo de ativo de remoção anterior esteja relacionado.
-- A4. Caso não exista qualquer componente identificável da jazida de minério com o qual um ativo de remoção anterior possa estar relacionado, ele deve ser reconhecido no saldo de abertura de lucros acumulados no início do período mais antigo apresentado.
+A1. (Eliminado).
+
+A2. (Eliminado).
+
+A3. No início do período mais antigo apresentado, qualquer ativo anteriormente reconhecido por força de atividades de remoção de estéril executadas durante a fase de produção (ativo de remoção anterior) deve ser reclassificado como parte de ativo existente para o qual a atividade de remoção de estéril está relacionada, na extensão em que exista um componente identificável remanescente da jazida de minério para o qual o ativo predecessor da atividade de remoção possa ser associado. Ditos saldos devem ser depreciados ou amortizados ao longo da vida útil remanescente esperada do componente identificado da jazida de minério para o qual cada saldo de ativo de remoção anterior esteja relacionado.
+
+A4. Caso não exista qualquer componente identificável da jazida de minério com o qual um ativo de remoção anterior possa estar relacionado, ele deve ser reconhecido no saldo de abertura de lucros acumulados no início do período mais antigo apresentado.
 
 <sup>1</sup> Conforme salientado no documento emitido pelo IASB, *Basis for Conclusions* da IFRIC 20, item BC3, há uma diversidade de tratamento contábil para a matéria. Algumas entidades tratam os custos de remoção da fase produtiva como despesa do período (custo de produção); outras capitalizam parte ou a totalidade dos custos de remoção, com base na vida útil esperada da mina; outras ainda capitalizam tão somente os custos associados com alguma melhoria.
 

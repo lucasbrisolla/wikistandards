@@ -167,8 +167,11 @@ Todos os demais componentes da participação de não controladores devem ser me
 - (a) reconhecidos pela aplicação de condições de reconhecimento adicionais àquelas previstas nos itens 11 e 12, ou pela aplicação das exigências de outros Pronunciamentos, Interpretações e Orientações do CPC, com resultados diferentes dos que seriam obtidos mediante aplicação do princípio e das condições de reconhecimento;
 
 - (b) mensurados por montante diferente do seu valor justo na data da aquisição.
+
 21A. O item 21B aplica-se a passivos e passivos contingentes que estejam dentro do alcance do CPC 25 ou da ICPC 19 se fossem incorridos separadamente em vez de assumidos em combinação de negócios. (Incluído pela Revisão CPC 19)
+
 21B. A Estrutura Conceitual para Relatórios Financeiros define passivo como "uma obrigação presente da entidade de transferir um recurso econômico como resultado de eventos passados". Para provisão ou passivo contingente que esteja dentro do alcance do CPC 25, a adquirente deve aplicar os itens de 15 a 22 do CPC 25 para determinar se na data de aquisição existe uma obrigação presente como resultado de eventos passados. Para tributo que esteja dentro do alcance da ICPC 19, o adquirente deve aplicar a ICPC 19 para determinar se o evento que gera a obrigação de pagar a taxa ocorreu até a data de aquisição. (Incluído pela Revisão CPC 19)
+
 21C. A obrigação presente identificada, de acordo com o item 21B, pode corresponder à definição de passivo contingente estabelecida no item 22(b). Nesse caso, o item 23 aplica-se a esse passivo contingente. (Incluído pela Revisão CPC 19)
 
 ##### Exceções no reconhecimento
@@ -211,6 +214,7 @@ Todos os demais componentes da participação de não controladores devem ser me
 28A. O adquirente deve reconhecer o ativo de direito de uso e passivos de arrendamento para arrendamentos identificados de acordo com o CPC 06, no qual a adquirida é o arrendatário. O adquirente não é obrigado a reconhecer o ativo de direito de uso e os passivos de arrendamento para:
 - (a) arrendamento para o qual o prazo do arrendamento (conforme definido no CPC 06) termina dentro de 12 meses contados da data de aquisição; ou
 - (b) arrendamento para o qual o ativo subjacente é de baixo valor (conforme descrito nos itens B3 a B8 do CPC 06). (Incluído pela Revisão CPC 13)
+
 28B. O adquirente deve mensurar o passivo de arrendamento ao valor presente do saldo de arrendamento remanescente (conforme definido no CPC 06) como se o contrato de arrendamento adquirido fosse um novo contrato de arrendamento na data de aquisição. O adquirente deve mensurar o ativo de direito de uso ao mesmo valor do passivo de arrendamento, ajustado para refletir os termos favoráveis ou desfavoráveis do arrendamento quando comparado com os termos do mercado. (Incluído pela Revisão CPC 13)
 
 ##### Exceções na mensuração
@@ -231,7 +235,7 @@ Todos os demais componentes da participação de não controladores devem ser me
 
 ###### Contratos de seguros
 
-- 31A A adquirente deve mensurar um grupo de contratos dentro do alcance do CPC 50 Contratos de Seguro adquirido em uma combinação de negócios, e quaisquer ativos para fluxos de caixa de aquisição de Seguro conforme definido no CPC 50, como um passivo ou ativo de acordo com os itens 39 e de B93 a B95F do CPC 50, na data de aquisição. (Incluída pela Revisão de Pronunciamentos Técnicos n.º 21)
+31A A adquirente deve mensurar um grupo de contratos dentro do alcance do CPC 50 Contratos de Seguro adquirido em uma combinação de negócios, e quaisquer ativos para fluxos de caixa de aquisição de Seguro conforme definido no CPC 50, como um passivo ou ativo de acordo com os itens 39 e de B93 a B95F do CPC 50, na data de aquisição. (Incluída pela Revisão de Pronunciamentos Técnicos n.º 21)
 
 ### Reconhecimento e mensuração do ágio por expectativa de rentabilidade futura ( goodwill ) ou do ganho proveniente de compra vantajosa
 
@@ -403,7 +407,8 @@ Essa exigência não se aplica aos contratos contabilizados de acordo com o CPC 
 
 64D a 64F. (Eliminados).
 
-- 64N A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022 alterou os itens 17, 20, 21, 35 e B63, e após o item 31 incluiu título e o item 31A. A entidade deve aplicar as alterações ao item 17 a combinações de negócios com data de aquisição posterior à data de aplicação inicial do CPC 50. A entidade deve aplicar as outras alterações quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)
+64N A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022 alterou os itens 17, 20, 21, 35 e B63, e após o item 31 incluiu título e o item 31A. A entidade deve aplicar as alterações ao item 17 a combinações de negócios com data de aquisição posterior à data de aplicação inicial do CPC 50. A entidade deve aplicar as outras alterações quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)
+
 64Q. A Revisão CPC 19, aprovada pelo CPC em 1º de outubro de 2021, alterou os itens 11, 14, 21, 22 e 23 e adicionou os itens 21A, 21B, 21C e 23A. A vigência desta Revisão deve ser estabelecida pelos órgãos reguladores que a aprovarem, sendo que, para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar estas alterações para períodos anuais com início em, ou após, 1º de janeiro de 2022. (Incluído pela Revisão CPC 19)
 
 ### Transição
@@ -419,6 +424,7 @@ Essa exigência não se aplica aos contratos contabilizados de acordo com o CPC 
 65D. Entretanto, quando um acordo de combinação de negócios previr esse ajuste, ele não será incluído no custo da combinação de negócios no momento da sua contabilização inicial caso não seja provável de o ajuste ocorrer ou caso ele não possa ser mensurado com confiabilidade. Se tal ajuste se tornar provável subsequentemente e puder ser mensurado com confiabilidade, a contraprestação adicional deverá ser tratada como ajuste no custo da transação de combinação de negócios.
 
 65E. Em algumas situações, o adquirente pode ser requerido a fazer pagamentos subsequentes ao vendedor como compensação pela redução no valor de ativos dados, instrumentos patrimoniais emitidos ou passivos assumidos ou incorridos pelo adquirente em troca do controle da adquirida. Esse é o caso, por exemplo, quando o adquirente garante o preço de mercado de um instrumento patrimonial ou de um instrumento de dívida como parte do custo da combinação de negócios e é exigido a fazer emissões adicionais de instrumentos patrimoniais ou de instrumentos de dívida para recompor o custo originalmente determinado. Nesses casos, nenhum acréscimo no custo da combinação de negócios deve ser reconhecido. No caso de instrumentos patrimoniais, o valor justo do pagamento adicional deve ser compensado com igual redução no valor atribuído aos instrumentos inicialmente emitidos. No caso de instrumentos de dívida, o pagamento adicional deve ser considerado redução no prêmio ou acréscimo no deságio observado na emissão inicial.
+
 66. A entidade, como a entidade de mútuo, que não tiver aplicado este Pronunciamento e tiver contabilizado uma ou mais combinações de negócios pelo método de aquisição deve aplicar as disposições transitórias previstas nos itens B68 e B69.
 
 Tributos sobre o Lucro

@@ -102,13 +102,16 @@ Grupo de ativos biológicos é um conjunto de animais ou plantas vivos semelhant
 
 Colheita é a extração do produto de ativo biológico ou a cessação da vida desse ativo biológico.
 
-- 5A. Não são plantas portadoras:
+5A. Não são plantas portadoras:
 
 - (a) plantas cultivadas para serem colhidas como produto agrícola (por exemplo, árvores cultivadas para o uso como madeira);
 - (b) plantas cultivadas para a produção de produtos agrícolas, quando há a possibilidade maior do que remota de que a entidade também vai colher e vender a planta como produto agrícola, exceto as vendas de sucata como incidentais (por exemplo, árvores que são cultivadas por seus frutos e sua madeira); e
 - (c) culturas anuais (por exemplo, milho e trigo). (Incluído pela Revisão CPC 08)
-- 5B. Quando as plantas portadoras não são mais utilizadas para a produção de produtos, elas podem ser cortadas e vendidas como sucata, por exemplo, para uso como lenha. Essas vendas de sucata incidentais não impedem a planta de satisfazer à definição de planta portadora. (Incluído pela Revisão CPC 08)
-- 5C. Produto em desenvolvimento de planta portadora é ativo biológico. (Incluído pela Revisão CPC 08)
+
+5B. Quando as plantas portadoras não são mais utilizadas para a produção de produtos, elas podem ser cortadas e vendidas como sucata, por exemplo, para uso como lenha. Essas vendas de sucata incidentais não impedem a planta de satisfazer à definição de planta portadora. (Incluído pela Revisão CPC 08)
+
+5C. Produto em desenvolvimento de planta portadora é ativo biológico. (Incluído pela Revisão CPC 08)
+
 6. Atividade agrícola compreende uma série de atividades, por exemplo, aumento de rebanhos, silvicultura, colheita anual ou constante, cultivo de pomares e de plantações, floricultura e cultura aquática (incluindo criação de peixes). Certas características comuns existem dentro dessa diversidade:
 - (a) capacidade de mudança . Animais e plantas vivos são capazes de transformações biológicas;
 - (b) gerenciamento de mudança. O gerenciamento facilita a transformação biológica, promovendo, ou pelo menos estabilizando, as condições necessárias para que o processo ocorra (por exemplo, nível de nutrientes, umidade, temperatura, fertilidade, luz). Tal gerenciamento é que distingue as atividades agrícolas de outras atividades. Por exemplo, colher de fontes não gerenciadas, tais como pesca no oceano ou desflorestamento, não é atividade agrícola; e

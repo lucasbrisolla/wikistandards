@@ -158,6 +158,7 @@ Alternativamente, o fluxo de caixa líquido advindo das atividades operacionais 
 - (a) movimentação (depósitos e saques) em contas de depósitos à vista de banco;
 - (b) recursos mantidos para clientes por entidade de investimento; e
 - (c) aluguéis cobrados em nome de terceiros e pagos inteiramente aos proprietários dos imóveis.
+
 23A. Exemplos de recebimentos de caixa e pagamentos em caixa referentes ao item 22(b) são os adiantamentos destinados a, e o reembolso de:
 - (a) pagamentos e recebimentos relativos a cartões de crédito de clientes;
 - (b) compra e venda de investimentos; e
@@ -184,6 +185,7 @@ Alternativamente, o fluxo de caixa líquido advindo das atividades operacionais 
 33. Os juros pagos e recebidos e os dividendos e os juros sobre o capital próprio recebidos são comumente classificados como fluxos de caixa operacionais em instituições financeiras. Todavia, não há consenso sobre a classificação desses fluxos de caixa para outras entidades. Os juros pagos e recebidos e os dividendos e os juros sobre o capital próprio recebidos podem ser classificados como fluxos de caixa operacionais, porque eles entram na determinação do lucro líquido ou prejuízo. Alternativamente, os juros pagos e os juros, os dividendos e os juros sobre o capital próprio recebidos podem ser classificados, respectivamente, como fluxos de caixa de financiamento e fluxos de caixa de investimento, porque são custos de obtenção de recursos financeiros ou retornos sobre investimentos.
 
 34. Os dividendos e os juros sobre o capital próprio pagos podem ser classificados como fluxo de caixa de financiamento porque são custos da obtenção de recursos financeiros. Alternativamente, os dividendos e os juros sobre o capital próprio pagos podem ser classificados como componente dos fluxos de caixa das atividades operacionais, a fim de auxiliar os usuários a determinar a capacidade de a entidade pagar dividendos e juros sobre o capital próprio utilizando os fluxos de caixa operacionais.
+
 34A. Este Pronunciamento encoraja fortemente as entidades a classificarem os juros, recebidos ou pagos, e os dividendos e juros sobre o capital próprio recebidos como fluxos de caixa das atividades operacionais, e os dividendos e juros sobre o capital próprio pagos como fluxos de caixa das atividades de financiamento. Alternativa diferente deve ser seguida de nota evidenciando esse fato.
 
 ## Imposto de renda e contribuição social sobre o lucro líquido
@@ -211,12 +213,15 @@ Alternativamente, o fluxo de caixa líquido advindo das atividades operacionais 
 - (b) a parcela do montante total de compra paga ou de venda recebida em caixa e em equivalentes de caixa;
 - (c) o montante de caixa e equivalentes de caixa de controladas ou de outros negócios sobre o qual o controle foi obtido ou perdido; e
 - (d) o montante dos ativos e passivos, exceto caixa e equivalentes de caixa, das controladas e de outros negócios sobre o qual o controle foi obtido ou perdido, resumido pelas principais classificações.
+
 40A. Entidade de investimento, conforme definido no Pronunciamento Técnico CPC 36 – Demonstrações Consolidadas, não precisa aplicar os itens 40(c) ou 40(d) a investimento em controlada que deva ser mensurado ao valor justo por meio do resultado. (Incluído pela Revisão CPC 04)
+
 41. A apresentação separada dos efeitos dos fluxos de caixa resultantes da obtenção ou da perda de controle de controladas ou de outros negócios, em linhas específicas da demonstração, juntamente com a apresentação separada dos montantes dos ativos e passivos adquiridos ou alienados, possibilita a distinção desses fluxos de caixa dos fluxos de caixa advindos de outras atividades operacionais, de investimento e de financiamento.
 
 Os efeitos dos fluxos de caixa decorrentes da perda de controle não devem ser deduzidos dos efeitos decorrentes da obtenção do controle.
 
 42. O montante agregado de caixa pago ou recebido em contrapartida à obtenção ou à perda do controle de controladas ou de outros negócios deve ser apresentado na demonstração dos fluxos de caixa, líquido do saldo de caixa ou equivalentes de caixa adquirido ou alienado como parte dessas transações, eventos ou mudanças de circunstâncias.
+
 <del>42A. Os fluxos de caixa advindos de mudanças no percentual de participação em controlada, que não resultem na perda do controle, devem ser classificados como fluxos de caixa das atividades de financiamento.</del>
 
 42A. Os fluxos de caixa advindos de mudanças no percentual de participação em controlada, que não resultem em perda do controle, devem ser classificados como fluxos de caixa das atividades de financiamento, a menos que a controlada seja detida por entidade de investimento, conforme definido no Pronunciamento Técnico CPC 36 – Demonstrações Consolidadas, e deva ser mensurada ao valor justo por meio do resultado. (Alterado pela Revisão CPC 04)
@@ -293,6 +298,7 @@ Os efeitos dos fluxos de caixa decorrentes da perda de controle não devem ser d
 51. A divulgação separada dos fluxos de caixa que representam aumentos na capacidade operacional e dos fluxos de caixa que são necessários para manter a capacidade operacional é útil ao permitir ao usuário determinar se a entidade está investindo adequadamente na manutenção de sua capacidade operacional. A entidade que não investe adequadamente na manutenção de sua capacidade operacional pode estar prejudicando a futura lucratividade em favor da liquidez corrente e da distribuição de lucros aos proprietários.
 
 52. A divulgação dos fluxos de caixa por segmento de negócios permite aos usuários obter melhor entendimento da relação entre os fluxos de caixa do negócio como um todo e os de suas partes componentes, e a disponibilidade e variabilidade dos fluxos de caixa por segmento de negócios.
+
 52A. As demonstrações contábeis não devem divulgar o valor dos fluxos de caixa por ação. Nem o fluxo de caixa líquido nem quaisquer de seus componentes substituem o lucro líquido como indicador de desempenho da entidade, como a divulgação do fluxo de caixa por ação poderia sugerir.
 
 ## Disposições transitórias
@@ -590,12 +596,18 @@ Como alternativa, na demonstração dos fluxos de caixa pelo método indireto, o
 
 ## NOTA EXPLICATIVA AO PRONUNCIAMENTO
 
-- NE1. Esta nota explicativa acompanha, mas não é parte integrante do Pronunciamento. Destina-se esta nota a evidenciar situações em que o Pronunciamento possui certas diferenças com relação às Normas Internacionais de Contabilidade emitidas pelo IASB e, após isso, comentá-las.
-- NE2. No item 18 do Pronunciamento não é dada preferência ao método direto ou ao método indireto na apresentação da Demonstração dos Fluxos de Caixa. O IASB menciona, nesse item, sua preferência pelo método direto e o incentiva.
-- NE3. O item 20A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.
-- NE4. O item 34A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.
-- NE4. O item 50(e) não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.
-- NE5. O item 52A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.
-- NE6. O IASB, por meio do seu documento denominado Statement of Best Practice: Working Relationships between the IASB and other Accounting Standard-Setters , admite que as jurisdições limitem as opções por ele dadas, bem como que as jurisdições façam exigências de informações adicionais às requeridas por ele e declara que isso não impede que as demonstrações contábeis assim elaboradas possam ser declaradas como estando conforme as Normas Internacionais de Contabilidade por ele emitidas.
+NE1. Esta nota explicativa acompanha, mas não é parte integrante do Pronunciamento. Destina-se esta nota a evidenciar situações em que o Pronunciamento possui certas diferenças com relação às Normas Internacionais de Contabilidade emitidas pelo IASB e, após isso, comentá-las.
 
-- NE7. Assim, a existência das diferenças comentadas nos itens NE2 a NE5 não faz com que as demonstrações dos fluxos de caixa elaboradas conforme este Pronunciamento não estejam em conformidade com as normas do IASB.
+NE2. No item 18 do Pronunciamento não é dada preferência ao método direto ou ao método indireto na apresentação da Demonstração dos Fluxos de Caixa. O IASB menciona, nesse item, sua preferência pelo método direto e o incentiva.
+
+NE3. O item 20A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.
+
+NE4. O item 34A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.
+
+NE4. O item 50(e) não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.
+
+NE5. O item 52A não existe na versão do IASB; assim, essa exigência existe no Brasil, mas não necessariamente em outras jurisdições.
+
+NE6. O IASB, por meio do seu documento denominado Statement of Best Practice: Working Relationships between the IASB and other Accounting Standard-Setters , admite que as jurisdições limitem as opções por ele dadas, bem como que as jurisdições façam exigências de informações adicionais às requeridas por ele e declara que isso não impede que as demonstrações contábeis assim elaboradas possam ser declaradas como estando conforme as Normas Internacionais de Contabilidade por ele emitidas.
+
+NE7. Assim, a existência das diferenças comentadas nos itens NE2 a NE5 não faz com que as demonstrações dos fluxos de caixa elaboradas conforme este Pronunciamento não estejam em conformidade com as normas do IASB.

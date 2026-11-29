@@ -162,6 +162,7 @@ A entidade pode usar outros títulos nas demonstrações em vez daqueles usados 
 10A. A entidade pode, se permitido legalmente, apresentar uma única demonstração do resultado do período e outros resultados abrangentes, com a demonstração do resultado e outros resultados abrangentes apresentados em duas seções. As seções devem ser apresentadas juntas, com o resultado do período apresentado em primeiro lugar seguido pela seção de outros resultados abrangentes. A entidade pode apresentar a demonstração do resultado como uma demonstração separada. Nesse caso, a demonstração separada do resultado do período precederá imediatamente a demonstração que apresenta o resultado abrangente, que se inicia com o resultado do período. (Incluído pela Revisão CPC 03)
 
 10B. Quando da aprovação deste Pronunciamento Técnico, deve atentar-se para o fato importante de que a legislação societária brasileira requer que seja apresentada a demonstração do resultado do período como uma seção separada. (Incluído pela Revisão CPC 03)
+
 11. A entidade deve apresentar com igualdade de importância todas as demonstrações contábeis que façam parte do conjunto completo de demonstrações contábeis.
 12. (Eliminado).
 13. Muitas entidades apresentam, fora das demonstrações contábeis, comentários da administração que descrevem e explicam as características principais do desempenho e da posição financeira e patrimonial da entidade e as principais incertezas às quais está sujeita. Esse relatório pode incluir a análise:
@@ -305,6 +306,7 @@ Mudança na política contábil, demonstração retrospectiva ou reclassificaç�
 40C. Quando a entidade for requerida a apresentar um balanço patrimonial adicional, de acordo com o item 40A, deve divulgar a informação exigida pelos itens 41 a 44 e pelo Pronunciamento Técnico CPC 23. No entanto, não precisará apresentar as notas explicativas relacionadas com o balanço patrimonial de abertura no início do período anterior. (Incluído pela Revisão CPC 03)
 
 40D. A data do balanço patrimonial de abertura deve ser igual à data do período anterior, independentemente de as demonstrações contábeis da entidade apresentarem informação comparativa para períodos mais antigos (como previsto no item 38C). (Incluído pela Revisão CPC 03)
+
 41. Quando a apresentação ou a classificação de itens nas demonstrações contábeis forem modificadas, os montantes apresentados para fins comparativos devem ser reclassificados, a menos que a reclassificação seja impraticável. Quando os montantes apresentados para fins comparativos são reclassificados, a entidade deve divulgar:
 - (a) a natureza da reclassificação;
 - (b) o montante de cada item ou classe de itens que foi reclassificado; e
@@ -626,6 +628,7 @@ Se a entidade apresentar a demonstração do resultado em demonstração separad
 - (d) não ser exibidos com mais destaque do que os subtotais e totais exigidos nas demonstrações do resultado e de outros resultados abrangentes. (Incluído pela Revisão CPC 08)
 
 85B. A entidade deve apresentar as contas nas demonstrações do resultado e de outros resultados abrangentes que conciliem quaisquer subtotais, apresentados de acordo com o item 85, com os subtotais ou totais exigidos no pronunciamento específico. (Incluído pela Revisão CPC 08)
+
 86. Em função dos efeitos das várias atividades, transações e outros eventos da entidade diferirem em termos de frequência, potencial de ganho ou perda e previsibilidade, a divulgação dos componentes do desempenho ajuda na compreensão do desempenho alcançado e a fazer projeções de futuros resultados. Outras rubricas devem ser incluídas na demonstração do resultado abrangente e na demonstração do resultado do período, sendo as nomenclaturas utilizadas e a ordenação das rubricas modificadas quando seja necessário para explicar os elementos de seu desempenho. Os fatores a serem considerados incluem a relevância, a natureza e a função dos componentes das receitas e despesas dessas demonstrações. Por exemplo, uma instituição financeira modifica as nomenclaturas acima referidas a fim de fornecer a informação que é relevante para as operações de uma instituição financeira. Os itens de receitas e despesas não devem ser compensados a menos que sejam atendidos os critérios do item 32.
 87. A entidade não deve apresentar rubricas ou itens de receitas ou despesas como itens extraordinários, quer na demonstração do resultado abrangente, quer na demonstração do resultado do período, quer nas notas explicativas.
 
@@ -721,6 +724,7 @@ Se a entidade apresentar a demonstração do resultado em demonstração separad
 106A. Para cada componente do patrimônio líquido, a entidade deve apresentar, ou na demonstração das mutações do patrimônio líquido ou nas notas explicativas, uma análise dos outros resultados abrangentes por item (ver item 106 (d)(ii)).
 
 106B. O patrimônio líquido deve apresentar o capital social, as reservas de capital, os ajustes de avaliação patrimonial, as reservas de lucros, as ações ou quotas em tesouraria, os prejuízos acumulados, se legalmente admitidos os lucros acumulados e as demais contas exigidas pelos Pronunciamentos Técnicos emitidos pelo CPC.
+
 107. A entidade deve apresentar, na demonstração das mutações do patrimônio líquido ou nas notas explicativas, o montante de dividendos reconhecidos como distribuição aos proprietários durante o período e o respectivo montante dos dividendos por ação.
 108. Os componentes do patrimônio líquido referidos no item 106 incluem, por exemplo, cada classe de capital integralizado, o saldo acumulado de cada classe do resultado abrangente e a reserva de lucros retidos.
 109. As alterações no patrimônio líquido da entidade entre duas datas de balanço devem refletir o aumento ou a redução nos seus ativos líquidos durante o período. Com a exceção das alterações resultantes de transações com os proprietários agindo na sua capacidade de detentores de capital próprio (tais como integralizações de capital, reaquisições de instrumentos de capital próprio da entidade e distribuição de dividendos) e dos custos de transação diretamente relacionados com tais transações, a alteração global no patrimônio líquido durante um período representa o montante total líquido de receitas e despesas, incluindo ganhos e perdas, gerado pelas atividades da entidade durante esse período.

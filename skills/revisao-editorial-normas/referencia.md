@@ -46,6 +46,10 @@ A quebra de página partiu o parágrafo: uma linha termina sem pontuação e o t
 
 `- (a) …; e (b) …` numa linha só: separe a alínea seguinte em linha própria (`- (b) …`).
 
+## Item fora do lugar (avisos `item-em-lista` e `item-colado`)
+
+Item é parágrafo próprio, nunca lista nem título: `- 46A. …` e `### 70K. …` perdem o marcador (título numerado de verdade, como `## 1. hedge…` do CPC 14, fica). Item colado na linha de cima vira o mesmo parágrafo: separe com uma linha em branco. A exceção é item só de número (`6.`) abaixo de `5.` ou de alínea, que o Markdown já mostra como lista numerada. `estruturar --passo itens` faz as duas coisas.
+
 ## Alíneas numeradas (erro `alinea-quebrada`)
 
 `3. (a)` vira `- (a)`. O número veio do conversor; o verificador confirma que ele não existe no PDF.
