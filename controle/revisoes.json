@@ -140,10 +140,10 @@
     "normas/CPCs/CPC_02.md": {
       "arquivo": "CPCs/CPC 02.pdf",
       "sha256": "7beebab551d2225d375a288f58cc5cd56105f654d74428109e1dc48a0310d1a1",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC_02(R2)_rev_27",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 1
     },
     "normas/CPCs/CPC_03.md": {
       "arquivo": "CPCs/CPC 03.pdf",
@@ -156,18 +156,18 @@
     "normas/CPCs/CPC_04.md": {
       "arquivo": "CPCs/CPC 04.pdf",
       "sha256": "28a8ae024050b630483f9ad182168ffd1abf1825df2450ff48f008f168896c54",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC_04(R1)_rev_21",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 1
+      "tachados_a_conferir": 4
     },
     "normas/CPCs/CPC_05.md": {
       "arquivo": "CPCs/CPC 05.pdf",
       "sha256": "43f141c460b1ff4e183d40eac0d078b29df6a643d1ba41964be4722cb9c562e1",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC_05(R1)",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 1
+      "tachados_a_conferir": 2
     },
     "normas/CPCs/CPC_06.md": {
       "arquivo": "CPCs/CPC 06.pdf",
@@ -204,7 +204,7 @@
     "normas/CPCs/CPC_10.md": {
       "arquivo": "CPCs/CPC 10.pdf",
       "sha256": "10fc84b8edec0ae1953b39b0cb58b1f550ea06534f3c7f33f6443e11f49206c3",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC_10(R1)_rev 14",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
@@ -220,10 +220,10 @@
     "normas/CPCs/CPC_12.md": {
       "arquivo": "CPCs/CPC 12.pdf",
       "sha256": "356573e52dcccc952d813396eb5d4cf1226f38eb6629f175a12ff87ef6079276",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC_12 R1",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 2
     },
     "normas/CPCs/CPC_13.md": {
       "arquivo": "CPCs/CPC 13.pdf",
@@ -244,10 +244,10 @@
     "normas/CPCs/CPC_16.md": {
       "arquivo": "CPCs/CPC 16.pdf",
       "sha256": "b78bd34da5010237dd15a2f5c3477d26aa8c7c0edeb80907fd1c0053d121bde6",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC_16(R1)_Rev_13",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 1
     },
     "normas/CPCs/CPC_17.md": {
       "arquivo": "CPCs/CPC 17.pdf",
@@ -260,10 +260,10 @@
     "normas/CPCs/CPC_18.md": {
       "arquivo": "CPCs/CPC 18.pdf",
       "sha256": "fdc0f3dbb89b21549490aeffe4cadd3a5b2af9bcd3ac0771c6b793b42107adc7",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC 18(R3)",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 1
     },
     "normas/CPCs/CPC_19.md": {
       "arquivo": "CPCs/CPC 19.pdf",
@@ -292,18 +292,18 @@
     "normas/CPCs/CPC_22.md": {
       "arquivo": "CPCs/CPC 22.pdf",
       "sha256": "78ce8873ddafddd98f7afdb1370b7151af13f352ed29f9e1660043ec360838bc",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC_22",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 1
     },
     "normas/CPCs/CPC_24.md": {
       "arquivo": "CPCs/CPC 24.pdf",
       "sha256": "002601961b02de0be4f5f1e093178f0478950e00b89e09abc0e82a2fef057692",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC_24",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 2
     },
     "normas/CPCs/CPC_26.md": {
       "arquivo": "CPCs/CPC 26.pdf",
@@ -316,18 +316,18 @@
     "normas/CPCs/CPC_27.md": {
       "arquivo": "CPCs/CPC 27.pdf",
       "sha256": "0fa0400a65a27efaf66f38229d78fafa38a3078e0a5a299d2032a0b12dbbe3e2",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC_27_Rev_22",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 1
     },
     "normas/CPCs/CPC_29.md": {
       "arquivo": "CPCs/CPC 29.pdf",
       "sha256": "df3f67522469d210eec8c5580487b5d985576fc058b5c8c00f76563466de20af",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC_29_Rev_19",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 2
     },
     "normas/CPCs/CPC_30.md": {
       "arquivo": "CPCs/CPC 30.pdf",
@@ -340,7 +340,7 @@
     "normas/CPCs/CPC_35.md": {
       "arquivo": "CPCs/CPC 35.pdf",
       "sha256": "0da12f6a5a548b4953849320cb2a462084087865ea21c7e0f59625febe4d5b62",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC 35",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
@@ -348,10 +348,10 @@
     "normas/CPCs/CPC_42.md": {
       "arquivo": "CPCs/CPC 42.pdf",
       "sha256": "d54f40446f6966259372ca2700f94379212af0d93c7e171fcd2bf7adad35b30e",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC 42",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 2
     },
     "normas/CPCs/CPC_43.md": {
       "arquivo": "CPCs/CPC 43.pdf",
@@ -372,10 +372,10 @@
     "normas/CPCs/CPC_45.md": {
       "arquivo": "CPCs/CPC 45.pdf",
       "sha256": "4d954f2c320c85d912d49b7cfe6e1037260a924c58efd95141dd07291cbb42cd",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC_45_rev 12",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 2
     },
     "normas/CPCs/CPC_49.md": {
       "arquivo": "CPCs/CPC 49.pdf",
@@ -464,6 +464,21 @@
         "pdf": "d",
         "markdown": "b",
         "motivo": "alínea (b) do item 9, que o PDF numera (d) (p.5); decisão do usuário em 2026-11-27: o Markdown mantém a correção"
+      },
+      {
+        "pdf": "",
+        "markdown": "48 na baixa de entidade no exterior o montante acumulado de variações cambiais relacionadas a essa entidade no exterior reconhecido em outros resultados abrangentes e registrado em conta específica do patrimônio líquido deve ser transferido do patrimônio líquido para a demonstração do resultado como ajuste de reclassificação quando o ganho ou a perda na baixa for reconhecido a esse respeito ver o pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.17)"
+      },
+      {
+        "pdf": "",
+        "markdown": "quando emitiu a revisão de pronunciamentos técnicos no 28 em 10 de outubro de 2025 o cpc alterou o título do cpc 23 para base de preparação das demonstrações contábeis incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.20)"
+      },
+      {
+        "pdf": "",
+        "markdown": "60n a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item 48 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.20)"
       }
     ],
     "normas/CPCs/CPC_03.md": [
@@ -486,6 +501,16 @@
         "pdf": "Revisão",
         "markdown": "",
         "motivo": "o PDF repete a palavra (\"Incluído pela Revisão Revisão de Pronunciamentos Técnicos nº 24\"); o Markdown está correto (p.15)"
+      },
+      {
+        "pdf": "",
+        "markdown": "37 quando o critério contábil de investimento em coligada empreendimento controlado em conjunto ou controlada basear se no método da equivalência patrimonial ou no custo a entidade investidora fica limitada a apresentar na demonstração dos fluxos de caixa os fluxos de caixa entre a própria entidade investidora e a entidade na qual participe representados por exemplo por dividendos e por adiantamentos alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 29 incorporada, que o PDF compilado não tem (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "64 não utilizado incluído pela revisão de pronunciamentos técnicos no 29 65 a revisão de pronunciamentos técnicos no 29 aprovada pelo cpc em 6 de fevereiro de 2026 alterou o item 37 a entidade deve aplicar estas alterações para o período anual de reporte iniciado em ou após 1o de janeiro de 2026 incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 29 incorporada, que o PDF compilado não tem (p.15)"
       }
     ],
     "normas/CPCs/CPC_04.md": [
@@ -493,6 +518,31 @@
         "pdf": "Fase/Natureza do gasto Tratamento contábil",
         "markdown": "",
         "motivo": "o PDF repete o cabeçalho da tabela de exemplos no alto da p.38; no Markdown a tabela é uma só"
+      },
+      {
+        "pdf": "",
+        "markdown": "102 a estimativa do valor residual baseia se no valor recuperável pela alienação utilizando os preços em vigor na data da estimativa para a venda de ativo similar que tenha atingido o final de sua vida útil e que tenha sido operado em condições semelhantes àquelas em que o ativo será utilizado o valor residual deve ser revisado pelo menos ao final de cada exercício uma alteração no valor residual deve ser contabilizada como mudança na estimativa contábil de acordo com o pronunciamento técnico cpc 23 base de preparação das demonstrações",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.25)"
+      },
+      {
+        "pdf": "",
+        "markdown": "alterado pela revisão de pronunciamentos técnicos no 28 contábeis",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.25)"
+      },
+      {
+        "pdf": "",
+        "markdown": "130n a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item 102 e o item 5 da interpretação técnica a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.30)"
+      },
+      {
+        "pdf": "",
+        "markdown": "51 apresentação e divulgação nas demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28 cpc",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.33)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5 se esta interpretação não se aplica aos gastos com a aquisição desenvolvimento e operação de hardware por exemplo servidores de sítio na internet servidores de teste servidores de produção e conexões à internet de sítio na internet gastos dessa natureza devem ser contabilizados de acordo com o pronunciamento técnico cpc 27 ativo imobilizado além disso quando a entidade incorre em gastos com o fornecedor de serviços da internet o qual realiza a hospedagem do sítio da entidade o gasto deve ser reconhecido como despesa de acordo com o item 46 do pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis e com o cpc 00 estrutura conceitual para relatório financeiro do cpc quando os serviços são recebidos alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.35)"
       }
     ],
     "normas/CPCs/CPC_05.md": [
@@ -545,6 +595,16 @@
         "pdf": "",
         "markdown": "2 se a entidade que reporta a informação concluir que essa transação constitui uma assistência governamental ela deve levar em consideração as exigências de divulgação previstas no pronunciamento técnico cpc 07 subvenção e assistência governamentais",
         "motivo": "nota de rodapé 2, que o PDF imprime sobre o diagrama do EI4 (p.12); aqui vem logo depois do parágrafo que a chama"
+      },
+      {
+        "pdf": "",
+        "markdown": "20 a classificação de montantes a pagar e a receber de partes relacionadas em diferentes categorias conforme requerido no item 19 é uma extensão dos requerimentos de divulgação do pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis para informações a serem apresentadas no balanço patrimonial ou divulgadas nas notas explicativas que o acompanham as categorias de partes relacionadas são ampliadas para proporcionar uma análise mais abrangente dos saldos entre partes relacionadas aplicando a a transações com essas partes alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.8)"
+      },
+      {
+        "pdf": "",
+        "markdown": "28d a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item 20 a entidade aplicará essas alterações quando aplicar o cpc 51 25 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.10)"
       }
     ],
     "normas/CPCs/CPC_06.md": [
@@ -640,6 +700,11 @@
         "pdf": "",
         "markdown": "e",
         "motivo": "letras das alíneas do item B18, que o PDF lê na margem, fora do lugar (p.28)"
+      },
+      {
+        "pdf": "",
+        "markdown": "quando emitiu a revisão de pronunciamentos técnicos no 28 em 10 de outubro de 2025 o cpc alterou o título do cpc 23 para base de preparação das demonstrações contábeis incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.20)"
       }
     ],
     "normas/CPCs/CPC_12.md": [
@@ -672,6 +737,21 @@
         "pdf": "atualiza do",
         "markdown": "atualizado",
         "motivo": "o PDF quebra a palavra pela largura da coluna na tabela da p.10"
+      },
+      {
+        "pdf": "",
+        "markdown": "b em que situações é requerida a adoção do ajuste a valor presente de ativos e passivos se no momento de registro inicial de ativos e passivos se na mudança da base de avaliação de ativos e passivos ou se em ambos os momentos alterada pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 29 incorporada, que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "7 é necessário observar que a aplicação do conceito de ajuste a valor presente nem sempre equipara o ativo ou o passivo a seu valor justo o cpc 46 disciplina os aspectos a serem considerados na",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 29 incorporada, que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "do valor justo de ativos e passivos incluindo a abordagem de receita como uma técnica de avaliação na qual pode se aplicar o conceito de valor presente quando a mensuração do valor presente for realizada como uma metodologia para mensuração de valor justo o cpc 46 deve ser aplicado em sua completude no entanto nas situações em que a mensuração do valor presente não seja aplicada como uma medida de valor justo de ativos e passivos no contexto do cpc 46 ou que a mensuração não seja de outra forma disciplinada por outro pronunciamento específico vigente este pronunciamento deve ser aplicado alterado pela revisão de pronunciamentos técnicos no 29 mensuração",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 29 incorporada, que o PDF compilado não tem (p.3)"
       }
     ],
     "normas/CPCs/CPC_15.md": [
@@ -886,6 +966,18 @@
         "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
       }
     ],
+    "normas/CPCs/CPC_16.md": [
+      {
+        "pdf": "",
+        "markdown": "39 algumas entidades classificam despesas por natureza na categoria operacional da demonstração do resultado de uma forma que resulta em valores que estão sendo apresentados que não são o custo de estoques reconhecido como despesa durante o período nesse caso a entidade deve apresentar os custos reconhecidos como despesas item a item por natureza matérias primas e outros materiais benefícios aos empregados e outros custos juntamente com o valor da diferença líquida entre estoques iniciais e finais do período alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "data de vigência 40h a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item 39 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.11)"
+      }
+    ],
     "normas/CPCs/CPC_17.md": [
       {
         "pdf": "",
@@ -1048,6 +1140,16 @@
         "pdf": "mensurados",
         "markdown": "mensuradas",
         "motivo": "\"as controladas [...] são mensurados\": erro de concordância no PDF (p.5); o Markdown mantém a correção, decidida pelo usuário em 2026-11-27"
+      },
+      {
+        "pdf": "",
+        "markdown": "10 pelo método da equivalência patrimonial o investimento em coligada ou em empreendimento controlado em conjunto deve ser inicialmente reconhecido pelo custo e o seu valor contábil será aumentado ou diminuído pelo reconhecimento da participação do investidor nos lucros ou prejuízos do período gerados pela investida após a aquisição a participação do investidor no lucro ou prejuízo do período da investida deve ser reconhecida no resultado do investidor as distribuições recebidas da investida reduzem o valor contábil do investimento ajustes no valor contábil do investimento também são necessários pelo reconhecimento da participação proporcional do investidor nas variações de saldo dos componentes dos outros resultados abrangentes da investida tais variações incluem aquelas decorrentes da reavaliação de ativos imobilizados e das diferenças de conversão em moeda estrangeira quando aplicável a participação do investidor nessas mudanças deve ser reconhecida em outros resultados abrangentes do investidor ver pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "45l a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item 10 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.13)"
       }
     ],
     "normas/CPCs/CPC_19.md": [
@@ -1154,6 +1256,33 @@
         "pdf": "identificar segmentos operacionais com base no sistema de informações gerenciais itens 5 a 10 alguns segmentos operacionais cumprem todos os critérios de agregação item 12 agregar segmento sim se desejado não alguns segmentos operacionais atingem os parâmetros quantitativos item 13 sim não sim agregar segmentos se desejado alguns segmentos operacionais remanescentes cumprem a maioria dos critérios de agregação item 14 não os segmentos informáveis identificados contabilizam 75 % da receita da entidade item 15 sim não informar segmento adicional se a receita externa de todos os segmentos for menor que 75 % da receita da entidade item 15 esses são os segmentos informáveis a serem divulgados agregar segmentos remanescentes na categoria todos os outros segmentos item 16",
         "markdown": "",
         "motivo": "texto do fluxograma do item A7 (p.17), figura vetorial que agora é imagem (assets/cpc-22-a7-diagrama.png) com texto alternativo"
+      },
+      {
+        "pdf": "",
+        "markdown": "f itens materiais de receita e despesa divulgados de acordo com o item 42 do cpc 51 apresentação e divulgação nas demonstrações contábeis alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "transição e data de vigência 36d a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item 23 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.11)"
+      }
+    ],
+    "normas/CPCs/CPC_24.md": [
+      {
+        "pdf": "",
+        "markdown": "13 se forem declarados dividendos após o período contábil a que se referem as demonstrações contábeis mas antes da data da autorização de emissão dessas demonstrações esses dividendos não devem ser reconhecidos como passivo ao final daquele período em virtude de não atenderem aos critérios de obrigação presente na data das demonstrações contábeis como definido no pronunciamento técnico cpc 25 provisões passivos contingentes e ativos contingentes tais dividendos devem ser divulgados nas notas explicativas em conformidade com o pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "16 o cpc 23 base de preparação das demonstrações contábeis especifica as divulgações exigidas se alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "data de vigência 23d a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 13 e 16 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.7)"
       }
     ],
     "normas/CPCs/CPC_26.md": [
@@ -1273,6 +1402,16 @@
         "pdf": "CPC_27_rev 22",
         "markdown": "",
         "motivo": "rodapé da p.1 (\"CPC_27_rev 22\"), que só essa página traz; não é texto da norma"
+      },
+      {
+        "pdf": "",
+        "markdown": "51 o valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e se as expectativas diferirem das estimativas anteriores a mudança deve ser contabilizada como mudança de estimativa contábil segundo o pronunciamento técnico 23 base de preparação das demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.12)"
+      },
+      {
+        "pdf": "",
+        "markdown": "81o a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item 51 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.18)"
       }
     ],
     "normas/CPCs/CPC_29.md": [
@@ -1280,6 +1419,31 @@
         "pdf": "2",
         "markdown": "",
         "motivo": "número da p.2, que a extração lê no meio da tabela antiga do item 4 (lida coluna por coluna)"
+      },
+      {
+        "pdf": "",
+        "markdown": "50",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "entidade deve divulgar a conciliação das mudanças no valor contábil de ativos biológicos entre o início e o fim do período corrente a conciliação inclui alterado pela revisão de pronunciamentos técnicos no 28 a",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "53 a atividade agrícola é frequentemente exposta aos riscos climáticos de doenças e outros riscos naturais se um evento ocorre e dá origem a um item material de receita ou despesa a natureza e o total devem ser divulgados de acordo com o pronunciamento técnico cpc 51 apresentação e",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "nas demonstrações contábeis exemplos de tais eventos incluem surtos de viroses inundações seca geada e praga de insetos alterado pela revisão de pronunciamentos técnicos no 28 divulgação",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "66 a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 50 e 53 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.12)"
       }
     ],
     "normas/CPCs/CPC_30.md": [
@@ -1304,6 +1468,11 @@
         "pdf": "comparálos",
         "markdown": "compará-los",
         "motivo": "\"compará-los\" é quebrado com hífen no fim da linha do PDF (p.6) e a extração junta as partes"
+      },
+      {
+        "pdf": "",
+        "markdown": "quando emitiu a revisão de pronunciamentos técnicos no 28 em 10 de outubro de 2025 o cpc alterou o título do cpc 23 para base de preparação das demonstrações contábeis incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.8)"
       }
     ],
     "normas/CPCs/CPC_42.md": [
@@ -1311,6 +1480,53 @@
         "pdf": "matériasprimas",
         "markdown": "matérias-primas",
         "motivo": "\"matérias-primas\" é quebrado com hífen no fim da linha do PDF (p.3) e a extração junta as partes"
+      },
+      {
+        "pdf": "",
+        "markdown": "8 as demonstrações contábeis da entidade cuja moeda funcional é a moeda de uma economia hiperinflacionária sejam elas baseadas na abordagem de custo histórico ou na abordagem de custo corrente serão atualizadas em termos de unidade de mensuração corrente no final do período de relatório os valores correspondentes para o período anterior exigidos pelo cpc 51 apresentação e divulgação nas demonstrações contábeis e quaisquer informações referentes aos períodos anteriores também devem ser apresentados em termos da unidade de mensuração corrente no final do período de relatório para fins de apresentação de valores comparativos em moeda de apresentação diferente os itens 42 b e 43 do cpc 02 efeitos das mudanças nas taxas de câmbio e conversão de demonstrações contábeis são aplicáveis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "demonstração",
+        "markdown": "25 no final",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "resultado abrangente",
+        "markdown": "primeiro período e em períodos subsequentes todos os componentes do patrimônio líquido devem ser atualizados monetariamente pela aplicação do índice geral de preços desde o início do período ou da data de contribuição se posterior as mutações do patrimônio líquido durante o período devem ser divulgadas de acordo com o cpc 51 alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "demonstração do resultado abrangente",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "42 a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 8 e 25 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.7)"
+      }
+    ],
+    "normas/CPCs/CPC_45.md": [
+      {
+        "pdf": "",
+        "markdown": "b14 as informações financeiras resumidas divulgadas de acordo com os itens b12 e b13 devem ser os valores incluídos nas demonstrações contábeis elaboradas em conformidade com os pronunciamentos interpretações e orientações do cpc do empreendimento controlado em conjunto joint venture ou da coligada e não",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "parcela da entidade sobre esses valores se a entidade contabilizar sua participação no empreendimento controlado em conjunto joint venture ou na coligada usando o método da equivalência patrimonial alterado pela revisão de pronunciamentos técnicos no 28 a",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b a entidade deve fornecer uma conciliação das informações financeiras resumidas divulgadas com o valor contábil de sua participação no empreendimento controlado em conjunto joint venture ou na coligada alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "apêndice c data de vigência e transição c1e a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item b14 a entidade deve aplicar essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.19)"
       }
     ],
     "normas/CPCs/CPC_49.md": [
