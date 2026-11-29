@@ -1,0 +1,113 @@
+// Estado editorial: testes pela interface (operações sobre um repositório temporário).
+import assert from 'node:assert/strict';
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { test } from 'node:test';
+import { estadoEditorial, SEM_FONTE } from './estado.mjs';
+
+const N2 = 'normas/CPCs/CPC_2.md';
+const N10 = 'normas/CPCs/CPC_10.md';
+const CONFERENCIA = {
+  arquivo: 'CPCs/CPC 10.pdf',
+  sha256: 'a'.repeat(64),
+  conferido_em: '2026-11-29',
+  revisao: 'CPC_10_rev_1',
+  sem_explicacao: 0,
+  tachados_a_conferir: 0,
+};
+
+function repo(controle) {
+  const raiz = mkdtempSync(join(tmpdir(), 'estado-'));
+  mkdirSync(join(raiz, 'normas', 'CPCs'), { recursive: true });
+  mkdirSync(join(raiz, 'controle'));
+  for (const n of [N2, N10]) writeFileSync(join(raiz, n), '# Norma\n');
+  if (controle !== undefined) writeFileSync(join(raiz, 'controle', 'revisoes.json'), typeof controle === 'string' ? controle : JSON.stringify(controle));
+  return { raiz, arquivo: () => readFileSync(join(raiz, 'controle', 'revisoes.json'), 'utf8'), estado: estadoEditorial(raiz) };
+}
+
+test('ler preenche as seções que faltam e anexa as Revisões do CPC', () => {
+  const r = repo({ revisados: [N10] });
+  writeFileSync(join(r.raiz, 'controle', 'revisoes-do-cpc.json'), JSON.stringify({ revisoes: [{ numero: 28 }] }));
+  assert.deepEqual(r.estado.ler(), {
+    revisados: [N10],
+    tachados: {},
+    excecoes_sumario: {},
+    proveniencia: {},
+    divergencias_aceitas: {},
+    revisoes_cpc: [{ numero: 28 }],
+  });
+  assert.deepEqual(repo().estado.ler().revisados, [], 'sem arquivo: tudo vazio');
+});
+
+test('gravar é canônico: ordem numérica das normas, seções em ordem fixa, _leia no topo, quebra de linha no fim', () => {
+  const r = repo({ tachados: { [N10]: 3, [N2]: 1 }, revisados: [N10], _leia: 'comentário' });
+  r.estado.marcarRevisada(N2);
+  const texto = r.arquivo();
+  assert.ok(texto.endsWith('}\n'));
+  const json = JSON.parse(texto);
+  assert.deepEqual(Object.keys(json), ['_leia', 'revisados', 'tachados', 'excecoes_sumario', 'proveniencia', 'divergencias_aceitas']);
+  assert.deepEqual(json.revisados, [N2, N10], 'CPC 2 antes de CPC 10');
+  assert.deepEqual(Object.keys(json.tachados), [N2, N10]);
+  assert.ok(!('revisoes_cpc' in json), 'o registro de Revisões não é gravado aqui');
+});
+
+test('a ordem de entrada não muda a saída, e regravar não muda nada', () => {
+  const a = repo({ revisados: [N10, N2], tachados: { [N10]: 1 } });
+  const b = repo({ tachados: { [N10]: 1 }, revisados: [N2, N10] });
+  a.estado.normalizar();
+  b.estado.normalizar();
+  assert.equal(a.arquivo(), b.arquivo());
+  const antes = a.arquivo();
+  a.estado.normalizar();
+  assert.equal(a.arquivo(), antes);
+});
+
+test('marcarRevisada não duplica; registrarTachados com 0 tira a norma do mapa', () => {
+  const r = repo({ revisados: [N2] });
+  r.estado.marcarRevisada(N2);
+  r.estado.registrarTachados(N10, 4);
+  assert.deepEqual(r.estado.ler().revisados, [N2]);
+  assert.deepEqual(r.estado.ler().tachados, { [N10]: 4 });
+  r.estado.registrarTachados(N10, 0);
+  assert.deepEqual(r.estado.ler().tachados, {});
+});
+
+test('aceitarDivergencias acrescenta às que já existem, na ordem', () => {
+  const r = repo({ divergencias_aceitas: { [N10]: [{ pdf: 'a', markdown: '', motivo: 'm1' }] } });
+  r.estado.aceitarDivergencias(N10, [{ pdf: '', markdown: 'b', motivo: 'm2' }]);
+  assert.deepEqual(r.estado.ler().divergencias_aceitas[N10].map((a) => a.motivo), ['m1', 'm2']);
+});
+
+test('registrarConferencia grava o registro (ou "sem fonte") e devolve o estado novo', () => {
+  const r = repo({});
+  const novo = r.estado.registrarConferencia(N10, CONFERENCIA);
+  assert.deepEqual(novo.proveniencia[N10], CONFERENCIA);
+  r.estado.registrarConferencia(N2, SEM_FONTE);
+  assert.deepEqual(Object.keys(r.estado.ler().proveniencia), [N2, N10]);
+});
+
+test('dado inválido é recusado com mensagem clara e o arquivo não muda', () => {
+  const r = repo({ revisados: [N10] });
+  const antes = r.arquivo();
+  assert.throws(() => r.estado.registrarConferencia(N10, { ...CONFERENCIA, sem_explicacao: -1 }), /sem_explicacao/);
+  assert.throws(() => r.estado.registrarConferencia(N10, { ...CONFERENCIA, conferido_em: '29/11/2026' }), /conferido_em/);
+  assert.throws(() => r.estado.aceitarDivergencias(N10, [{ pdf: 'a', markdown: '' }]), /motivo/);
+  assert.throws(() => r.estado.registrarTachados(N10, -2), /tachados/);
+  assert.throws(() => r.estado.marcarRevisada('normas/CPCs/CPC_99.md'), /não existe/);
+  assert.equal(r.arquivo(), antes);
+});
+
+test('gravação atômica: nenhum arquivo temporário sobra na pasta do controle', () => {
+  const r = repo({});
+  r.estado.marcarRevisada(N10);
+  r.estado.registrarTachados(N10, 2);
+  assert.deepEqual(readdirSync(join(r.raiz, 'controle')), ['revisoes.json']);
+});
+
+test('uma seção desconhecida é preservada, depois das conhecidas', () => {
+  const r = repo({ outra: { x: 1 }, revisados: [] });
+  r.estado.marcarRevisada(N10);
+  assert.deepEqual(Object.keys(JSON.parse(r.arquivo())).at(-1), 'outra');
+  assert.deepEqual(JSON.parse(r.arquivo()).outra, { x: 1 });
+});

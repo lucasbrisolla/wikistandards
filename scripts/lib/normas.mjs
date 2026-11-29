@@ -3,10 +3,11 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { estadoEditorial, SEM_FONTE, validarAceitas, validarProveniencia } from './estado.mjs';
+
+export { SEM_FONTE, validarAceitas, validarProveniencia };
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-export const ESTADO_PATH = join(ROOT, 'controle', 'revisoes.json');
-export const REVISOES_CPC_PATH = join(ROOT, 'controle', 'revisoes-do-cpc.json');
 
 export const FAMILIAS = [
   { dir: 'CPCs', titulo: 'Normas CPC', nome: 'CPCs' },
@@ -29,17 +30,8 @@ export function listarNormas() {
   return out;
 }
 
-export function lerEstado() {
-  const e = existsSync(ESTADO_PATH) ? JSON.parse(readFileSync(ESTADO_PATH, 'utf8')) : {};
-  return {
-    revisados: e.revisados ?? [],
-    tachados: e.tachados ?? {},
-    excecoes_sumario: e.excecoes_sumario ?? {},
-    proveniencia: e.proveniencia ?? {},
-    divergencias_aceitas: e.divergencias_aceitas ?? {},
-    revisoes_cpc: existsSync(REVISOES_CPC_PATH) ? (JSON.parse(readFileSync(REVISOES_CPC_PATH, 'utf8')).revisoes ?? []) : [],
-  };
-}
+/** Estado editorial do repositório (seções com padrões + registro de Revisões). Quem grava é ./estado.mjs. */
+export const lerEstado = () => estadoEditorial(ROOT).ler();
 
 // ---------- Revisões do CPC ainda não incorporadas ----------
 // controle/revisoes-do-cpc.json lista, por Revisão, as normas que ela altera: "pendente" ou "incorporada".
@@ -67,37 +59,8 @@ export function validarRevisoesCpc(revisoes, existe = () => true) {
 
 // ---------- proveniência do PDF ----------
 // Cada norma revisada registra contra qual PDF foi conferida. Quem grava é o verificador de
-// fidelidade (fora do repositório, porque precisa do PDF); aqui só se confere a forma do registro.
+// fidelidade (fora do repositório, porque precisa do PDF), pela operação de ./estado.mjs, que também valida.
 //   { arquivo, sha256, conferido_em: "AAAA-MM-DD", revisao, sem_explicacao: n }   ou   "sem fonte"
-
-export const SEM_FONTE = 'sem fonte';
-
-/** Problemas de forma de um registro de proveniência (lista vazia = válido). */
-export function validarProveniencia(registro) {
-  if (registro === SEM_FONTE) return [];
-  if (!registro || typeof registro !== 'object' || Array.isArray(registro)) return [`esperado um objeto ou "${SEM_FONTE}"`];
-  const p = [];
-  if (typeof registro.arquivo !== 'string' || !registro.arquivo.endsWith('.pdf')) p.push('arquivo: caminho do PDF');
-  if (!/^[0-9a-f]{64}$/.test(registro.sha256 ?? '')) p.push('sha256: 64 dígitos hexadecimais');
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(registro.conferido_em ?? '')) p.push('conferido_em: data AAAA-MM-DD');
-  if (typeof registro.revisao !== 'string' || !registro.revisao.trim()) p.push('revisao: rótulo da revisão da norma');
-  if (!Number.isInteger(registro.sem_explicacao) || registro.sem_explicacao < 0) p.push('sem_explicacao: inteiro ≥ 0');
-  if (!Number.isInteger(registro.tachados_a_conferir) || registro.tachados_a_conferir < 0)
-    p.push('tachados_a_conferir: inteiro ≥ 0 (rode conferir-tachados ao registrar)');
-  return p;
-}
-
-/** Problemas de forma das divergências aceitas de uma norma: cada uma precisa de trecho e motivo. */
-export function validarAceitas(lista) {
-  if (!Array.isArray(lista)) return ['esperada uma lista'];
-  const p = [];
-  lista.forEach((a, i) => {
-    if (typeof a?.pdf !== 'string' || typeof a?.markdown !== 'string' || !(a.pdf.trim() || a.markdown.trim()))
-      p.push(`#${i + 1}: "pdf" e "markdown" (um deles pode ser vazio, não os dois)`);
-    if (typeof a?.motivo !== 'string' || !a.motivo.trim()) p.push(`#${i + 1}: falta o "motivo"`);
-  });
-  return p;
-}
 
 /** A norma está fiel ao PDF registrado? Sem fonte conta como fiel (não há contra o que conferir). */
 export function fielAoPdf(registro) {
