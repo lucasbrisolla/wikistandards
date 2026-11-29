@@ -609,10 +609,8 @@ B18. Em uma combinação de negócios, a nova entidade formada não é necessari
 ### Aquisição reversa
 
 B19. A aquisição reversa ocorre quando a entidade que emite os títulos (adquirente legal) é identificada como a adquirida para fins contábeis, conforme orientações constantes nos itens B13 a B18. A entidade cuja participação societária tiver sido adquirida (adquirida legal), deve ser considerada, para fins contábeis, como a adquirente para que a operação seja considerada uma aquisição reversa. Por exemplo, às vezes, a aquisição reversa ocorre quando a entidade fechada (sem ações listadas no mercado) quer tornar-se uma empresa listada, mas sem fazer o processo de abertura de seu capital, ou seja, sem obter o registro de companhia aberta. Para esse fim, a entidade fechada promove um acordo contratual com uma companhia aberta (a combinação propriamente) por meio do qual a entidade fechada passa a ser uma investida da companhia aberta e os ex-sócios da entidade fechada recebem participações no capital da companhia aberta<sup>4</sup>. Nesse exemplo, a companhia aberta é o adquirente legal porque ela emitiu instrumentos de participação societária e a entidade fechada é a adquirida legal porque seus instrumentos de capital foram adquiridos. Contudo, pela aplicação das orientações contidas nos itens B13 a B18, o resultado da identificação do adquirente revela que:
-
-(a) a companhia aberta é a adquirida para fins contábeis (adquirida contábil); e
-
-(b) a entidade fechada é o adquirente para fins contábeis (adquirente contábil).
+- (a) a companhia aberta é a adquirida para fins contábeis (adquirida contábil); e
+- (b) a entidade fechada é o adquirente para fins contábeis (adquirente contábil).
 
 Na operação, a adquirida contábil deve atender à definição de um negócio para ser contabilizada como aquisição reversa, bem como são aplicáveis todos os princípios de reconhecimento e mensuração previstos neste Pronunciamento, incluindo as exigências para reconhecimento do ágio por expectativa de rentabilidade futura ( goodwill ).
 
@@ -1284,9 +1282,7 @@ C55. No valor justo total da CM estão inclusos $ 8 milhões relativos ao valor 
 
 C56. Nesse exemplo, a CA deve calcular separadamente da combinação de negócios a perda de $ 5 milhões (o menor valor entre os $ 6 milhões para rescindir o contrato e o valor pelo qual o contrato é desfavorável para o adquirente). Os $ 3 milhões relativos aos componentes do contrato que estão em condições de mercado são parte do ágio por expectativa de rentabilidade futura ( goodwill ).
 
-C57. Caso a CA tivesse previamente reconhecido em suas demonstrações contábeis algum valor relativo ao relacionamento pré-existente, isso afetaria o montante reconhecido como ganho ou perda em relação à efetiva liquidação dessa relação. Suponha-se que outros
-
-Pronunciamentos Técnicos, Interpretações ou Orientações do CPC tenham exigido que a CA, antes da combinação, reconhecesse o passivo de $ 6 milhões para o contrato de fornecimento. Em tal situação, a CA reconheceria no resultado do período o ganho de $ 1 milhão proveniente da liquidação do contrato, na data da aquisição (a perda do contrato, mensurada em $ 5 milhões, menos a perda previamente reconhecida de $ 6 milhões). Em outras palavras, a CA efetivamente teria liquidado por $ 5 milhões o passivo reconhecido de $ 6 milhões, o que resultaria no ganho de $ 1 milhão.
+C57. Caso a CA tivesse previamente reconhecido em suas demonstrações contábeis algum valor relativo ao relacionamento pré-existente, isso afetaria o montante reconhecido como ganho ou perda em relação à efetiva liquidação dessa relação. Suponha-se que outros Pronunciamentos Técnicos, Interpretações ou Orientações do CPC tenham exigido que a CA, antes da combinação, reconhecesse o passivo de $ 6 milhões para o contrato de fornecimento. Em tal situação, a CA reconheceria no resultado do período o ganho de $ 1 milhão proveniente da liquidação do contrato, na data da aquisição (a perda do contrato, mensurada em $ 5 milhões, menos a perda previamente reconhecida de $ 6 milhões). Em outras palavras, a CA efetivamente teria liquidado por $ 5 milhões o passivo reconhecido de $ 6 milhões, o que resultaria no ganho de $ 1 milhão.
 
 #### Pagamentos contingentes a empregados
 
