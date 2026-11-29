@@ -1,4 +1,4 @@
-> **Status:** rascunho, ainda não publicado como issue. Rótulo pretendido ao publicar: `ready-for-agent` (antes, rodar `/setup-matt-pocock-skills` para configurar o rastreador).
+Status: ready-for-agent
 > Decisões já confirmadas com o autor (29/11/2026): escopo = candidatos 1 e 3 da revisão de arquitetura (registro de conclusão que sabe quando ficou velho + um dono para o controle editorial); um só ponto de teste, no repositório: o módulo de estado editorial, com a conferência contra o PDF entrando como dado; a leitura do PDF continua nas ferramentas locais.
 
 ## Problem Statement
@@ -112,4 +112,4 @@ Do ponto de vista de quem trabalha:
 
 - O incidente que motivou a spec, com números: depois das Revisões 28 e 29, 15 CPCs concluídos tinham de 1 a 5 divergências sem explicação cada (44 no total), todas texto da Revisão menos 2. O controle dizia zero em todos. Foi corrigido à mão em 29/11/2026, aceitando as divergências e registrando de novo. Esta spec torna esse estado impossível de passar pelo `check`.
 - O repositório é compartilhado e deve continuar leve: nenhuma dependência nova; o módulo usa só a biblioteca padrão do Node.
-- A revisão de arquitetura que originou a spec (`revisao-de-arquitetura-2026-11-29.html`, nesta pasta) traz os diagramas de antes e depois dos candidatos 1 e 3.
+- A revisão de arquitetura que originou a spec (`docs/arquitetura/revisao-de-arquitetura-2026-11-29.html`) traz os diagramas de antes e depois dos candidatos 1 e 3.
