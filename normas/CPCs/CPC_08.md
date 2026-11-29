@@ -71,8 +71,9 @@ Valor justo é o valor pelo qual um ativo pode ser negociado, ou um passivo liqu
 
 ## Alocação de custos de transação quando da emissão de instrumento composto ou na ocorrência de mais de uma distribuição concomitante
 
-- 18A. Custos de transação que se relacionam com a emissão de instrumento financeiro composto devem ser atribuídos aos componentes do patrimônio líquido e passivo do instrumento em proporção à alocação dos rendimentos.
-- 18B. Custos de transação que se relacionam conjuntamente a mais de uma transação (por exemplo, custos de oferta concorrente de algumas ações e listagem em bolsa de outras ações) devem ser atribuídos a essas transações utilizando uma base para alocação coerente e consistente com transações similares.
+18A. Custos de transação que se relacionam com a emissão de instrumento financeiro composto devem ser atribuídos aos componentes do patrimônio líquido e passivo do instrumento em proporção à alocação dos rendimentos.
+
+18B. Custos de transação que se relacionam conjuntamente a mais de uma transação (por exemplo, custos de oferta concorrente de algumas ações e listagem em bolsa de outras ações) devem ser atribuídos a essas transações utilizando uma base para alocação coerente e consistente com transações similares.
 
 ## Contabilização temporária dos custos de transação
 
