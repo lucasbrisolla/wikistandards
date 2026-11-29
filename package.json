@@ -12,6 +12,7 @@
     "lint:js": "eslint .",
     "lint:site": "node scripts/lint-site.mjs",
     "test": "node --test --test-reporter=dot \"scripts/**/*.test.mjs\"",
+    "serve": "python3 -m http.server 8765 --bind 127.0.0.1",
     "normalizar": "node scripts/normalizar.mjs",
     "guardar": "node scripts/guardar-palavras.mjs",
     "check": "npm run -s lint:html && npm run -s lint:js && npm run -s lint:site && npm run -s contraste && npm run -s test && node scripts/lint-normas.mjs --erros && node scripts/gerar-lista-mestra.mjs --check"
