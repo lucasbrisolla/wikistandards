@@ -21,6 +21,7 @@
     "normas/CPCs/CPC_18.md",
     "normas/CPCs/CPC_19.md",
     "normas/CPCs/CPC_20.md",
+    "normas/CPCs/CPC_21.md",
     "normas/CPCs/CPC_22.md",
     "normas/CPCs/CPC_24.md",
     "normas/CPCs/CPC_27.md",
@@ -68,6 +69,7 @@
     "normas/CPCs/CPC_18.md": 1,
     "normas/CPCs/CPC_19.md": 11,
     "normas/CPCs/CPC_20.md": 7,
+    "normas/CPCs/CPC_21.md": 13,
     "normas/CPCs/CPC_22.md": 5,
     "normas/CPCs/CPC_24.md": 5,
     "normas/CPCs/CPC_27.md": 26,
@@ -273,6 +275,14 @@
       "revisao": "CPC_20(R1)_Rev_22",
       "sem_explicacao": 0,
       "tachados_a_conferir": 1
+    },
+    "normas/CPCs/CPC_21.md": {
+      "arquivo": "CPCs/CPC 21.pdf",
+      "sha256": "8a8bb7c6f69e27070372509e40637f741fc017696bf393682cb47e30fcc376f2",
+      "conferido_em": "2026-11-29",
+      "revisao": "CPC21_R1_rev 20",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 0
     },
     "normas/CPCs/CPC_22.md": {
       "arquivo": "CPCs/CPC 22.pdf",
@@ -1112,6 +1122,13 @@
         "pdf": "",
         "markdown": "participação da companhia e nos ativos e passivos relacionados à operação conjunta d",
         "motivo": "tabela do IE55: cabeçalho lido em outra ordem pelo PDF (p.33)"
+      }
+    ],
+    "normas/CPCs/CPC_21.md": [
+      {
+        "pdf": "cpc21 r1 rev 20",
+        "markdown": "",
+        "motivo": "rodapé da p.1 (CPC21_R1_rev 20), que o verificador não reconhece por estar só nesta página com o sumário (p.1)"
       }
     ],
     "normas/CPCs/CPC_22.md": [
