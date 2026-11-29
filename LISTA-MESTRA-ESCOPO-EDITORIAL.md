@@ -30,10 +30,10 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 
 - [x] `normas/CPCs/CPC_00.md` — `30.172` palavras
 - [x] `normas/CPCs/CPC_01.md` — `21.711` palavras
-- [x] `normas/CPCs/CPC_02.md` — `11.430` palavras
+- [x] `normas/CPCs/CPC_02.md` — `11.590` palavras
 - [x] `normas/CPCs/CPC_03.md` — `9.982` palavras
 - [x] `normas/CPCs/CPC_04.md` — `18.391` palavras
-- [x] `normas/CPCs/CPC_05.md` — `5.763` palavras
+- [x] `normas/CPCs/CPC_05.md` — `5.891` palavras
 - [x] `normas/CPCs/CPC_06.md` — `18.374` palavras
 - [x] `normas/CPCs/CPC_07.md` — `4.205` palavras
 - [x] `normas/CPCs/CPC_08.md` — `6.019` palavras
@@ -46,18 +46,18 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [ ] `normas/CPCs/CPC_15.md` — `37.660` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [x] `normas/CPCs/CPC_16.md` — `4.796` palavras
 - [ ] `normas/CPCs/CPC_17.md` — `5.545` palavras — não revisado: cabecalho, alinea-quebrada
-- [x] `normas/CPCs/CPC_18.md` — `6.134` palavras
+- [x] `normas/CPCs/CPC_18.md` — `6.335` palavras
 - [ ] `normas/CPCs/CPC_19.md` — `16.860` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [x] `normas/CPCs/CPC_20.md` — `2.389` palavras
 - [ ] `normas/CPCs/CPC_21.md` — `11.169` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading
-- [x] `normas/CPCs/CPC_22.md` — `6.104` palavras
+- [x] `normas/CPCs/CPC_22.md` — `6.182` palavras
 - [ ] `normas/CPCs/CPC_23.md` — `6.300` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
-- [x] `normas/CPCs/CPC_24.md` — `2.731` palavras
+- [x] `normas/CPCs/CPC_24.md` — `2.898` palavras
 - [ ] `normas/CPCs/CPC_25.md` — `12.184` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading, tachado-nao-confirmado
 - [ ] `normas/CPCs/CPC_26.md` — `24.028` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
-- [x] `normas/CPCs/CPC_27.md` — `9.272` palavras
+- [x] `normas/CPCs/CPC_27.md` — `9.369` palavras
 - [ ] `normas/CPCs/CPC_28.md` — `12.895` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
-- [x] `normas/CPCs/CPC_29.md` — `6.908` palavras
+- [x] `normas/CPCs/CPC_29.md` — `7.061` palavras
 - [ ] `normas/CPCs/CPC_30.md` — `10.293` palavras — não revisado: cabecalho, alinea-quebrada
 - [ ] `normas/CPCs/CPC_31.md` — `10.906` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_32.md` — `30.728` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
@@ -69,10 +69,10 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [ ] `normas/CPCs/CPC_39.md` — `19.578` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_40.md` — `29.609` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading, tachado-nao-confirmado
 - [ ] `normas/CPCs/CPC_41.md` — `24.311` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
-- [x] `normas/CPCs/CPC_42.md` — `2.991` palavras
+- [x] `normas/CPCs/CPC_42.md` — `3.226` palavras
 - [x] `normas/CPCs/CPC_43.md` — `2.665` palavras
 - [x] `normas/CPCs/CPC_44.md` — `1.558` palavras
-- [x] `normas/CPCs/CPC_45.md` — `7.700` palavras
+- [x] `normas/CPCs/CPC_45.md` — `7.870` palavras
 - [ ] `normas/CPCs/CPC_46.md` — `31.163` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada
 - [ ] `normas/CPCs/CPC_47.md` — `25.711` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada
 - [ ] `normas/CPCs/CPC_48.md` — `81.916` palavras — não revisado: cabecalho, boilerplate, tachado-nao-confirmado

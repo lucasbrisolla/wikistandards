@@ -50,7 +50,9 @@
 
 ¹ As normas internacionais de contabilidade admitem a reavaliação de ativos imobilizados e de determinados ativos intangíveis, mas a lei brasileira (Lei n.º 11.638/2007, que alterou a Lei n.º 6.404/1976) impede esse procedimento atualmente.
 
-8. As demonstrações contábeis da entidade cuja moeda funcional é a moeda de uma economia hiperinflacionária, sejam elas baseadas na abordagem de custo histórico ou na abordagem de custo corrente, serão atualizadas em termos de unidade de mensuração corrente no final do período de relatório. Os valores correspondentes para o período anterior exigidos pelo CPC 26 - Apresentação das Demonstrações Contábeis e quaisquer informações referentes aos períodos anteriores também devem ser apresentados em termos da unidade de mensuração corrente no final do período de relatório. Para fins de apresentação de valores comparativos em moeda de apresentação diferente, os itens 42(b) e 43 do CPC 02 - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis são aplicáveis.
+<del>8. As demonstrações contábeis da entidade cuja moeda funcional é a moeda de uma economia hiperinflacionária, sejam elas baseadas na abordagem de custo histórico ou na abordagem de custo corrente, serão atualizadas em termos de unidade de mensuração corrente no final do período de relatório. Os valores correspondentes para o período anterior exigidos pelo CPC 26 - Apresentação das Demonstrações Contábeis e quaisquer informações referentes aos períodos anteriores também devem ser apresentados em termos da unidade de mensuração corrente no final do período de relatório. Para fins de apresentação de valores comparativos em moeda de apresentação diferente, os itens 42(b) e 43 do CPC 02 - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis são aplicáveis.</del>
+
+8. As demonstrações contábeis da entidade cuja moeda funcional é a moeda de uma economia hiperinflacionária, sejam elas baseadas na abordagem de custo histórico ou na abordagem de custo corrente, serão atualizadas em termos de unidade de mensuração corrente no final do período de relatório. Os valores correspondentes para o período anterior exigidos pelo CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis e quaisquer informações referentes aos períodos anteriores também devem ser apresentados em termos da unidade de mensuração corrente no final do período de relatório. Para fins de apresentação de valores comparativos em moeda de apresentação diferente, os itens 42(b) e 43 do CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis são aplicáveis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 9. Os ganhos ou as perdas na posição monetária líquida devem ser incluídos no resultado e divulgados separadamente.
 
@@ -90,7 +92,9 @@
 
 24. No início do primeiro período de aplicação deste Pronunciamento, os componentes do patrimônio líquido, exceto os lucros acumulados e qualquer reserva de reavaliação, devem ser atualizados monetariamente pela aplicação do Índice Geral de Preços, desde as datas em que os componentes foram contribuídos ou, de outro modo, surgiram. Qualquer reserva de reavaliação que tenha surgido em períodos anteriores é eliminada. Os lucros acumulados atualizados monetariamente são derivados de todos os outros valores no balanço patrimonial atualizados monetariamente.
 
-25. No final do primeiro período e em períodos subsequentes, todos os componentes do patrimônio líquido devem ser atualizados monetariamente pela aplicação do Índice Geral de Preços, desde o início do período ou da data de contribuição, se posterior. As mutações do patrimônio líquido durante o período devem ser divulgadas de acordo com o CPC 26.
+<del>25. No final do primeiro período e em períodos subsequentes, todos os componentes do patrimônio líquido devem ser atualizados monetariamente pela aplicação do Índice Geral de Preços, desde o início do período ou da data de contribuição, se posterior. As mutações do patrimônio líquido durante o período devem ser divulgadas de acordo com o CPC 26.</del>
+
+25. No final do primeiro período e em períodos subsequentes, todos os componentes do patrimônio líquido devem ser atualizados monetariamente pela aplicação do Índice Geral de Preços, desde o início do período ou da data de contribuição, se posterior. As mutações do patrimônio líquido durante o período devem ser divulgadas de acordo com o CPC 51. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ³ Veja-se a nota de rodapé n.º 1.
 
@@ -157,3 +161,5 @@
 ## Vigência
 
 41. A vigência deste Pronunciamento será dada pelos reguladores que o aprovarem.
+
+42. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 8 e 25. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)

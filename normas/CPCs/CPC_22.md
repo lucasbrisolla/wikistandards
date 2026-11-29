@@ -119,7 +119,8 @@ Devem ser efetuadas conciliações dos valores do balanço patrimonial para segm
 - (c) receitas financeiras;
 - (d) despesas financeiras;
 - (e) depreciações e amortizações;
-- (f) itens materiais de receita e despesa divulgados de acordo com o item 97 do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis;
+<del>- (f) itens materiais de receita e despesa divulgados de acordo com o item 97 do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis;</del>
+- (f) itens materiais de receita e despesa divulgados de acordo com o item 42 do CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis; (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
 - (g) participação da entidade nos lucros ou prejuízos de coligadas e de empreendimentos sob controle conjunto (joint ventures) contabilizados de acordo com o método da equivalência patrimonial;
 - (h) despesa ou receita com imposto de renda e contribuição social; e
 - (i) itens não-caixa considerados materiais, exceto depreciações e amortizações.
@@ -186,6 +187,10 @@ Se forem relevantes as informações por região geográfica dentro do Brasil, e
 ### Informação sobre os principais clientes
 
 34. A entidade deve fornecer informações sobre seu grau de dependência de seus principais clientes. Se as receitas provenientes das transações com um único cliente externo representarem 10% ou mais das receitas totais da entidade, esta deve divulgar tal fato, bem como o montante total das receitas provenientes de cada um desses clientes e a identidade do segmento ou dos segmentos em que as receitas são divulgadas. A entidade não está obrigada a divulgar a identidade de grande cliente nem o montante divulgado de receitas provenientes desse cliente em cada segmento. Para fins deste Pronunciamento, um conjunto de entidades, que a entidade divulgadora sabe que está sob controle comum, deve ser considerado um único cliente, assim como o governo (nacional, estadual, provincial, territorial, local ou estrangeiro) e as entidades que a entidade divulgadora sabe que estão sob controle comum desse governo, deve ser considerado um único cliente.
+
+## Transição e data de vigência
+
+36D. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 23. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## APÊNDICE A - GUIA DE IMPLEMENTAÇÃO
 

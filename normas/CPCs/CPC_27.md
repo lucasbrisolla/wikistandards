@@ -278,7 +278,9 @@ O valor do ajuste da depreciação acumulada faz parte do aumento ou da diminui�
 
 50. O valor depreciável de um ativo deve ser apropriado de forma sistemática ao longo da sua vida útil estimada.
 
-51. O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil, segundo o Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.
+<del>51. O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil, segundo o Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.</del>
+
+51. O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil, segundo o Pronunciamento Técnico 23 – Base de Preparação das Demonstrações Contábeis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 52. A depreciação é reconhecida mesmo que o valor justo do ativo exceda o seu valor contábil, desde que o valor residual do ativo não exceda o seu valor contábil. A reparação e a manutenção de um ativo não evitam a necessidade de depreciá-lo.
 
@@ -435,3 +437,5 @@ Por isso, as entidades são encorajadas a divulgar esses valores.
 81M. A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, acrescentou os itens 29A e 29B. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)
 
 81N. A Revisão CPC 19, aprovada pelo CPC em 1º de outubro de 2021, alterou os itens 17 e 74 e adicionou os itens 20A, 74A e 80D. A vigência desta Revisão deve ser estabelecida pelos órgãos reguladores que a aprovarem, sendo que, para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar estas alterações para períodos anuais com início em, ou após, 1º de janeiro de 2022. (Incluído pela Revisão CPC 19)
+
+81O. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 51. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
