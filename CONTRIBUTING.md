@@ -46,3 +46,5 @@ node scripts/baixar-revisoes-cpc.mjs <pasta> --apenas 28,29  # só essas Revisõ
 ```
 
 A pasta recebe uma subpasta por Revisão e um `indice.json` com datas e links de origem.
+
+As Revisões aprovadas que o texto das normas ainda não incorporou ficam em [`controle/revisoes-do-cpc.json`](controle/revisoes-do-cpc.json), norma a norma (`pendente` ou `incorporada`). O lint avisa em cada norma com Revisão pendente (`revisao-pendente`), e `npm run resumo` mostra quantas são.

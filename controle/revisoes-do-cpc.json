@@ -1,0 +1,88 @@
+{
+  "_leia": "Revisões de Pronunciamentos Técnicos publicadas pelo CPC que o texto das normas ainda não incorporou. Cada Revisão lista as normas que altera, com \"pendente\" ou \"incorporada\"; o lint avisa (regra revisao-pendente) em cada norma com Revisão pendente. Ao incorporar, troque para \"incorporada\" no mesmo commit da norma. Revisão nova: acrescente aqui (lista e PDFs: scripts/baixar-revisoes-cpc.mjs). As Revisões 03 a 25 e 27 já estão no texto das normas e não entram aqui. Normas fora do acervo (ex.: OCPC 10) ficam em fora_do_acervo.",
+  "revisoes": [
+    {
+      "numero": 26,
+      "aprovacao": "2024-04-05",
+      "vigencia": "a definir pelos órgãos reguladores",
+      "documento": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Revisoes/Revisao?Id=156",
+      "normas": {
+        "normas/CPCs/CPC_32.md": "pendente",
+        "normas/CPCs/CPC_48.md": "pendente"
+      }
+    },
+    {
+      "numero": 28,
+      "aprovacao": "2025-10-10",
+      "vigencia": "quando a entidade aplicar o CPC 51",
+      "documento": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Revisoes/Revisao?Id=163",
+      "observacao": "Alterações decorrentes do CPC 51 (IFRS 18). Tem errata (itens 18 e 20 do CPC 03), na mesma página.",
+      "normas": {
+        "normas/CPCs/CPC_02.md": "pendente",
+        "normas/CPCs/CPC_03.md": "pendente",
+        "normas/CPCs/CPC_04.md": "pendente",
+        "normas/CPCs/CPC_05.md": "pendente",
+        "normas/CPCs/CPC_06.md": "pendente",
+        "normas/CPCs/CPC_07.md": "pendente",
+        "normas/CPCs/CPC_10.md": "pendente",
+        "normas/CPCs/CPC_15.md": "pendente",
+        "normas/CPCs/CPC_16.md": "pendente",
+        "normas/CPCs/CPC_18.md": "pendente",
+        "normas/CPCs/CPC_19.md": "pendente",
+        "normas/CPCs/CPC_21.md": "pendente",
+        "normas/CPCs/CPC_22.md": "pendente",
+        "normas/CPCs/CPC_23.md": "pendente",
+        "normas/CPCs/CPC_24.md": "pendente",
+        "normas/CPCs/CPC_27.md": "pendente",
+        "normas/CPCs/CPC_28.md": "pendente",
+        "normas/CPCs/CPC_29.md": "pendente",
+        "normas/CPCs/CPC_31.md": "pendente",
+        "normas/CPCs/CPC_32.md": "pendente",
+        "normas/CPCs/CPC_33.md": "pendente",
+        "normas/CPCs/CPC_35.md": "pendente",
+        "normas/CPCs/CPC_36.md": "pendente",
+        "normas/CPCs/CPC_37.md": "pendente",
+        "normas/CPCs/CPC_39.md": "pendente",
+        "normas/CPCs/CPC_40.md": "pendente",
+        "normas/CPCs/CPC_41.md": "pendente",
+        "normas/CPCs/CPC_42.md": "pendente",
+        "normas/CPCs/CPC_45.md": "pendente",
+        "normas/CPCs/CPC_46.md": "pendente",
+        "normas/CPCs/CPC_47.md": "pendente",
+        "normas/CPCs/CPC_48.md": "pendente",
+        "normas/CPCs/CPC_50.md": "pendente",
+        "normas/ICPCs/ICPC_01.md": "pendente",
+        "normas/ICPCs/ICPC_07.md": "pendente",
+        "normas/ICPCs/ICPC_09.md": "pendente",
+        "normas/ICPCs/ICPC_12.md": "pendente",
+        "normas/ICPCs/ICPC_13.md": "pendente",
+        "normas/ICPCs/ICPC_15.md": "pendente",
+        "normas/ICPCs/ICPC_16.md": "pendente",
+        "normas/ICPCs/ICPC_17.md": "pendente",
+        "normas/ICPCs/ICPC_18.md": "pendente",
+        "normas/ICPCs/ICPC_19.md": "pendente",
+        "normas/ICPCs/ICPC_20.md": "pendente",
+        "normas/ICPCs/ICPC_21.md": "pendente",
+        "normas/ICPCs/ICPC_22.md": "pendente"
+      }
+    },
+    {
+      "numero": 29,
+      "aprovacao": "2026-02-06",
+      "vigencia": "a definir pelos órgãos reguladores",
+      "documento": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Revisoes/Revisao?Id=165",
+      "normas": {
+        "normas/CPCs/CPC_03.md": "pendente",
+        "normas/CPCs/CPC_12.md": "pendente",
+        "normas/CPCs/CPC_25.md": "pendente",
+        "normas/CPCs/CPC_36.md": "pendente",
+        "normas/CPCs/CPC_37.md": "pendente",
+        "normas/CPCs/CPC_40.md": "pendente",
+        "normas/CPCs/CPC_48.md": "pendente"
+      },
+      "fora_do_acervo": [
+        "OCPC 10"
+      ]
+    }
+  ]
+}
