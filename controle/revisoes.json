@@ -17,6 +17,7 @@
     "normas/CPCs/CPC_13.md",
     "normas/CPCs/CPC_15.md",
     "normas/CPCs/CPC_16.md",
+    "normas/CPCs/CPC_17.md",
     "normas/CPCs/CPC_18.md",
     "normas/CPCs/CPC_20.md",
     "normas/CPCs/CPC_22.md",
@@ -232,6 +233,14 @@
       "sha256": "b78bd34da5010237dd15a2f5c3477d26aa8c7c0edeb80907fd1c0053d121bde6",
       "conferido_em": "2026-11-28",
       "revisao": "CPC_16(R1)_Rev_13",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 0
+    },
+    "normas/CPCs/CPC_17.md": {
+      "arquivo": "CPCs/CPC 17.pdf",
+      "sha256": "11cb67fe8480c43ea2033288ac8e13fe62c5993b3f33fa24571bb6e4c85b6eeb",
+      "conferido_em": "2026-11-29",
+      "revisao": "CPC 17",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
     },
@@ -830,6 +839,153 @@
         "pdf": "",
         "markdown": "b64 f iii b64 g b67 b",
         "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      }
+    ],
+    "normas/CPCs/CPC_17.md": [
+      {
+        "pdf": "",
+        "markdown": "ano 1 ano 2 ano 3",
+        "motivo": "tabela Ano 1/2/3 do exemplo (p.13-14, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.13)"
+      },
+      {
+        "pdf": "",
+        "markdown": "9.000 9.000 9.000",
+        "motivo": "tabela Ano 1/2/3 do exemplo (p.13-14, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.13)"
+      },
+      {
+        "pdf": "",
+        "markdown": "0 200 200",
+        "motivo": "tabela Ano 1/2/3 do exemplo (p.13-14, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.13)"
+      },
+      {
+        "pdf": "13 ano 1 ano 2 ano 3",
+        "markdown": "",
+        "motivo": "tabela Ano 1/2/3 do exemplo (p.13-14, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.13)"
+      },
+      {
+        "pdf": "0 9.000 9.000 200",
+        "markdown": "",
+        "motivo": "tabela Ano 1/2/3 do exemplo (p.13-14, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.13)"
+      },
+      {
+        "pdf": "9.000 200",
+        "markdown": "",
+        "motivo": "tabela Ano 1/2/3 do exemplo (p.13-14, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.13)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b c d e total",
+        "motivo": "tabelas do exemplo (Ano 1/2/3 e contratos A a E, partidas na quebra de página e unidas): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.14)"
+      },
+      {
+        "pdf": "",
+        "markdown": "145 520 380 200 55 1.300",
+        "motivo": "tabelas do exemplo (Ano 1/2/3 e contratos A a E, partidas na quebra de página e unidas): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.14)"
+      },
+      {
+        "pdf": "",
+        "markdown": "110 450 350 250 55 1.215",
+        "motivo": "tabelas do exemplo (Ano 1/2/3 e contratos A a E, partidas na quebra de página e unidas): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.14)"
+      },
+      {
+        "pdf": "14 b c d e total 145 520 380 200 55 1.300 110 450 350 250 55 1.215",
+        "markdown": "",
+        "motivo": "tabelas do exemplo (Ano 1/2/3 e contratos A a E, partidas na quebra de página e unidas): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.14)"
+      },
+      {
+        "pdf": "",
+        "markdown": "55 1.215",
+        "motivo": "tabela dos contratos A a E (p.14-16, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "60 100 0 45 205",
+        "motivo": "tabela dos contratos A a E (p.14-16, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "145 520 380 200 55 1.300",
+        "motivo": "tabela dos contratos A a E (p.14-16, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "100 520 380 180 55 1.235",
+        "motivo": "tabela dos contratos A a E (p.14-16, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "adiantamentos item 41 60 100 0 145 520 380 200 100 520 380 180",
+        "markdown": "",
+        "motivo": "tabela dos contratos A a E (p.14-16, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "65 adiantamentos item 41 0",
+        "motivo": "tabela dos contratos A a E (p.14-16, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "55 1.215 45 205 55 1.300 55 1.235 0 65",
+        "markdown": "",
+        "motivo": "tabela dos contratos A a E (p.14-16, unida): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "110",
+        "markdown": "a",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "custos contratuais incorridos 110 510 450 250",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "lucros reconhecidos menos perdas reconhecidas",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "145 100 45 0",
+        "markdown": "",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "580 520 60 0",
+        "markdown": "",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "480 380 100 0",
+        "markdown": "",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "160 180 0 20",
+        "markdown": "",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "70 55",
+        "markdown": "",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "0 a custos contratuais incorridos lucros reconhecidos menos reconhecidas perdas",
+        "markdown": "145 580 480 160 70 1.435",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "100 520 380 180 55 1.235",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "45 60 100 0 15 220",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
+      },
+      {
+        "pdf": "15 1.435 1.235 220",
+        "markdown": "0 0 0 20 0",
+        "motivo": "tabela dos itens 40(a), 42(a) e 42(b) (contratos A a E): o PDF lê os rótulos antes das colunas de valores; mesmos valores (p.16)"
       }
     ],
     "normas/CPCs/CPC_18.md": [
