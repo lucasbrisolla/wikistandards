@@ -61,7 +61,7 @@ test('lint: proveniência válida passa; malformada é erro', () => {
 });
 
 test('lint: divergência sem explicação é aviso (não quebra o check), com a contagem', () => {
-  const p = lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: { ...REGISTRO, sem_explicacao: 4 } } }));
+  const p = lintar(NORMA, TEXTO, estado(emDia(TEXTO, { ...REGISTRO, sem_explicacao: 4 })));
   assert.deepEqual(regras(p, 'erro'), []);
   const aviso = p.find((x) => x.regra === 'fidelidade');
   assert.equal(aviso.nivel, 'aviso');
@@ -120,7 +120,7 @@ test('não é continuação em maiúscula: título curto, conta, rótulo de item
 
 test('em norma revisada, a continuação em maiúscula é erro; em norma crua, aviso', () => {
   const texto = `${TEXTO}\n${LONGA} Pronunciamento Técnico\n\nCPC 18 - Investimento em Coligada.\n`;
-  const rev = lintar(NORMA, texto, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  const rev = lintar(NORMA, texto, estado(emDia(texto)));
   assert.deepEqual(regras(rev, 'erro'), ['paragrafo-cortado-maiuscula']);
   assert.deepEqual(regras(lintar(NORMA, texto, estado({ revisados: [] })), 'aviso'), ['paragrafo-cortado-maiuscula']);
 });
@@ -221,7 +221,7 @@ test('proveniência sem a conferência de tachados é inválida', () => {
 
 test('em norma revisada, aviso de defeito vira erro; em norma não revisada continua aviso', () => {
   const cortado = `${TEXTO}\nTexto que termina sem ponto\n\ncontinua aqui.\n`;
-  const revisada = lintar(NORMA, cortado, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  const revisada = lintar(NORMA, cortado, estado(emDia(cortado)));
   assert.deepEqual(regras(revisada, 'erro'), ['paragrafo-cortado']);
   const crua = lintar(NORMA, cortado, estado({ revisados: [] }));
   assert.deepEqual(regras(crua, 'aviso'), ['paragrafo-cortado']);
@@ -229,7 +229,7 @@ test('em norma revisada, aviso de defeito vira erro; em norma não revisada cont
 
 test('aviso de calibração (número truncado, célula repetida) continua aviso mesmo em norma revisada', () => {
   const tabela = `${TEXTO}\n| a | b |\n|---|---|\n| 1.320 | 1.32 |\n`;
-  const p = lintar(NORMA, tabela, estado({ proveniencia: { [NORMA]: REGISTRO } }));
+  const p = lintar(NORMA, tabela, estado(emDia(tabela)));
   assert.ok(regras(p, 'aviso').includes('numero-truncado'));
   assert.ok(!regras(p, 'erro').includes('numero-truncado'));
 });
@@ -262,7 +262,7 @@ test('controle/revisoes-do-cpc.json é válido e só aponta normas que existem',
 
 test('em norma revisada, item como lista é erro; em norma crua, aviso', () => {
   const texto = `${TEXTO}\n- 46A. Item que virou lista.\n`;
-  assert.deepEqual(regras(lintar(NORMA, texto, estado({ proveniencia: { [NORMA]: REGISTRO } })), 'erro'), ['item-em-lista']);
+  assert.deepEqual(regras(lintar(NORMA, texto, estado(emDia(texto))), 'erro'), ['item-em-lista']);
   assert.deepEqual(regras(lintar(NORMA, texto, estado({ revisados: [] })), 'aviso'), ['item-em-lista']);
 });
 
@@ -281,10 +281,9 @@ test('conferência velha: impressão registrada diferente do texto atual é erro
   assert.deepEqual(regras(lintar(NORMA, texto, comImpressao(hash(TEXTO), [])), 'aviso'), ['conferencia-velha']);
 });
 
-test('conferência sem impressão do Markdown: só aviso (até a migração dos registros)', () => {
-  const p = lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: REGISTRO } }));
-  assert.deepEqual(regras(p, 'erro'), []);
-  assert.deepEqual(regras(p, 'aviso'), ['conferencia-sem-impressao']);
+test('conferência sem impressão do Markdown: erro em norma concluída, aviso nas outras', () => {
+  assert.deepEqual(regras(lintar(NORMA, TEXTO, estado({ proveniencia: { [NORMA]: REGISTRO } })), 'erro'), ['conferencia-sem-impressao']);
+  assert.deepEqual(regras(lintar(NORMA, TEXTO, estado({ revisados: [], proveniencia: { [NORMA]: REGISTRO } })), 'aviso'), ['conferencia-sem-impressao']);
   assert.ok(!regras(lintar(NORMA, TEXTO, estado({ revisados: [] }))).includes('conferencia-sem-impressao'), 'sem conferência: nada a comparar');
 });
 
