@@ -15,6 +15,7 @@
     "normas/CPCs/CPC_11.md",
     "normas/CPCs/CPC_12.md",
     "normas/CPCs/CPC_13.md",
+    "normas/CPCs/CPC_15.md",
     "normas/CPCs/CPC_16.md",
     "normas/CPCs/CPC_18.md",
     "normas/CPCs/CPC_20.md",
@@ -58,13 +59,17 @@
     "normas/CPCs/CPC_07.md": 2,
     "normas/CPCs/CPC_10.md": 12,
     "normas/CPCs/CPC_11.md": 44,
+    "normas/CPCs/CPC_12.md": 2,
+    "normas/CPCs/CPC_15.md": 72,
     "normas/CPCs/CPC_16.md": 13,
+    "normas/CPCs/CPC_18.md": 1,
     "normas/CPCs/CPC_20.md": 7,
     "normas/CPCs/CPC_22.md": 5,
     "normas/CPCs/CPC_24.md": 5,
     "normas/CPCs/CPC_27.md": 26,
     "normas/CPCs/CPC_29.md": 63,
     "normas/CPCs/CPC_35.md": 36,
+    "normas/CPCs/CPC_42.md": 2,
     "normas/CPCs/CPC_45.md": 6,
     "normas/CPCs/CPC_49.md": 1,
     "normas/ICPCs/ICPC_01.md": 14,
@@ -72,16 +77,13 @@
     "normas/ICPCs/ICPC_12.md": 1,
     "normas/ICPCs/ICPC_13.md": 4,
     "normas/ICPCs/ICPC_14.md": 1,
+    "normas/ICPCs/ICPC_15.md": 1,
     "normas/ICPCs/ICPC_16.md": 10,
     "normas/ICPCs/ICPC_17.md": 2,
-    "normas/ICPCs/ICPC_21.md": 2,
-    "normas/CPCs/CPC_12.md": 2,
-    "normas/ICPCs/ICPC_15.md": 1,
     "normas/ICPCs/ICPC_18.md": 1,
-    "normas/CPCs/CPC_18.md": 1,
-    "normas/CPCs/CPC_42.md": 2,
     "normas/ICPCs/ICPC_19.md": 2,
     "normas/ICPCs/ICPC_20.md": 3,
+    "normas/ICPCs/ICPC_21.md": 2,
     "normas/ICPCs/ICPC_22.md": 5
   },
   "excecoes_sumario": {
@@ -216,6 +218,14 @@
       "revisao": "CPC_13",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
+    },
+    "normas/CPCs/CPC_15.md": {
+      "arquivo": "CPCs/CPC 15.pdf",
+      "sha256": "d074e6d773a800e7fa9116af34e98453412238a3c4ccc74cfca3e9d3551f5472",
+      "conferido_em": "2026-11-29",
+      "revisao": "CPC_15(R1)_Rev_22",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 6
     },
     "normas/CPCs/CPC_16.md": {
       "arquivo": "CPCs/CPC 16.pdf",
@@ -608,6 +618,218 @@
         "pdf": "atualiza do",
         "markdown": "atualizado",
         "motivo": "o PDF quebra a palavra pela largura da coluna na tabela da p.10"
+      }
+    ],
+    "normas/CPCs/CPC_15.md": [
+      {
+        "pdf": "$",
+        "markdown": "",
+        "motivo": "cabeçalho \"$\" da tabela do C7, que o verificador junta à nota 7 logo acima (o PDF põe a nota no meio do C7)"
+      },
+      {
+        "pdf": "58",
+        "markdown": "",
+        "motivo": "o PDF traz o item 58 antigo tachado e o novo logo abaixo; o verificador lê o número 58 fora de ordem (p.21)"
+      },
+      {
+        "pdf": "",
+        "markdown": "58",
+        "motivo": "o PDF traz o item 58 antigo tachado e o novo logo abaixo; o verificador lê o número 58 fora de ordem (p.21)"
+      },
+      {
+        "pdf": "c d e f",
+        "markdown": "",
+        "motivo": "letras das alíneas (c) a (f) do B32 ficam na margem do PDF e são lidas em bloco (p.29)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c",
+        "motivo": "letras das alíneas (c) a (f) do B32 ficam na margem do PDF e são lidas em bloco (p.29)"
+      },
+      {
+        "pdf": "",
+        "markdown": "d",
+        "motivo": "letras das alíneas (c) a (f) do B32 ficam na margem do PDF e são lidas em bloco (p.29)"
+      },
+      {
+        "pdf": "",
+        "markdown": "e",
+        "motivo": "letras das alíneas (c) a (f) do B32 ficam na margem do PDF e são lidas em bloco (p.29)"
+      },
+      {
+        "pdf": "",
+        "markdown": "f",
+        "motivo": "letras das alíneas (c) a (f) do B32 ficam na margem do PDF e são lidas em bloco (p.29)"
+      },
+      {
+        "pdf": "5 o valor",
+        "markdown": "",
+        "motivo": "nota 5, que o PDF parte entre as p.34 e 35, ficou inteira depois do item (p.34)"
+      },
+      {
+        "pdf": "das ações",
+        "markdown": "",
+        "motivo": "nota 5, que o PDF parte entre as p.34 e 35, ficou inteira depois do item (p.34)"
+      },
+      {
+        "pdf": "na entidade combinada justo da controladora legal adquirida contábil",
+        "markdown": "",
+        "motivo": "nota 5, que o PDF parte entre as p.34 e 35, ficou inteira depois do item (p.34)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5 o valor justo das ações da entidade combinada multiplicado pela participação final dos sócios da controladora legal adquirida contábil na entidade combinada",
+        "motivo": "nota 5, que o PDF parte entre as p.34 e 35, ficou inteira depois do item (p.35)"
+      },
+      {
+        "pdf": "reversas 6",
+        "markdown": "reversas6",
+        "motivo": "nota 6 sobrescrita no título \"Aquisições reversas\" (<sup>6</sup>) (p.54)"
+      },
+      {
+        "pdf": "",
+        "markdown": "7 uma forma intuitiva e lógica de visualizar o valor justo da contraprestação transferida seria raciocinar em termos de riqueza o quanto de riqueza os antigos sócios de a retiveram desse modo considerando o desfecho da distribuição de capital da entidade combinada os antigos sócios de a fazem jus a 40 % da riqueza envolvida que compreende 40 % das 60 ações de b ao valor justo por ação ou quota de $ 40 0,4 60 $ 40 $ 960 mais 40 % das 100 ações ou quotas de a ao valor justo por ação ou quota de $ 16 0,4 100 $ 16 $ 640 que resulta em $ 1.600 $ 960 $ 640 $",
+        "motivo": "nota 7, que o PDF põe junto à tabela do C7, ficou depois do item (p.56)"
+      },
+      {
+        "pdf": "e",
+        "markdown": "",
+        "motivo": "letra da alínea (e) na margem do PDF (p.58)"
+      },
+      {
+        "pdf": "",
+        "markdown": "$ $",
+        "motivo": "quadro de lançamentos do C48: o PDF lê a coluna de rótulos antes da de valores (p.67)"
+      },
+      {
+        "pdf": "",
+        "markdown": "250",
+        "motivo": "quadro de lançamentos do C48: o PDF lê a coluna de rótulos antes da de valores (p.67)"
+      },
+      {
+        "pdf": "",
+        "markdown": "150",
+        "motivo": "quadro de lançamentos do C48: o PDF lê a coluna de rótulos antes da de valores (p.67)"
+      },
+      {
+        "pdf": "",
+        "markdown": "50",
+        "motivo": "quadro de lançamentos do C48: o PDF lê a coluna de rótulos antes da de valores (p.67)"
+      },
+      {
+        "pdf": "",
+        "markdown": "8",
+        "motivo": "quadro de lançamentos do C48: o PDF lê a coluna de rótulos antes da de valores (p.67)"
+      },
+      {
+        "pdf": "$ 250 $ 150 50 8",
+        "markdown": "",
+        "motivo": "quadro de lançamentos do C48: o PDF lê a coluna de rótulos antes da de valores (p.67)"
+      },
+      {
+        "pdf": "esperacpc 15 r1 rev 22 b64 e b64 k b64 f i b64 f iv b64 f iii b64 g i b64 f b64 p i",
+        "markdown": "espera",
+        "motivo": "o PDF gruda \"Espera-\" do fim da p.72 ao rodapé CPC_15(R1)_Rev_22, seguido da tabela da nota explicativa do C72 (p.72)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b64 e",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b64 k",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b64 f i",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b64 f iv",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "4.000 b64 f iii b64 g i",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b64 f",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "10.000 b64 p i",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "b64 i b64 o i b64 f iv b64 f iii b64 g b67 b",
+        "markdown": "",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "1.250 b64 i",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3.500",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "1.000",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "10.000",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3.300",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "4.000",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "1.000",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "12.800 b64 o i",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3.300",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "1.250 3.500 1.000 10.000 3.300 4.000 1.000 12.800 3.300",
+        "markdown": "",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b64 f iv",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b64 f iii b64 g b67 b",
+        "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
       }
     ],
     "normas/CPCs/CPC_18.md": [
