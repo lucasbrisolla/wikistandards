@@ -1,3 +1,5 @@
+> **Aviso do wiki (não faz parte do Pronunciamento):** o CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis substitui este Pronunciamento (item C8 do CPC 51). A vigência do CPC 51 é estabelecida pelos órgãos reguladores; para o pleno atendimento às normas internacionais, ele se aplica a períodos anuais iniciados em, ou após, 1º de janeiro de 2027 (item C1 do CPC 51). Ver também a [Revisão de Pronunciamentos Técnicos nº 28](https://www.cpc.org.br/CPC/Documentos-Emitidos/Revisoes/Revisao?Id=163), que ajusta as demais normas.
+
 <!-- image -->
 
 ## COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS

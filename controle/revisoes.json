@@ -67,15 +67,17 @@
     "normas/CPCs/CPC_35.md": 36,
     "normas/CPCs/CPC_45.md": 4,
     "normas/CPCs/CPC_49.md": 1,
-    "normas/ICPCs/ICPC_01.md": 13,
+    "normas/ICPCs/ICPC_01.md": 14,
     "normas/ICPCs/ICPC_07.md": 2,
     "normas/ICPCs/ICPC_12.md": 1,
-    "normas/ICPCs/ICPC_13.md": 2,
+    "normas/ICPCs/ICPC_13.md": 4,
     "normas/ICPCs/ICPC_14.md": 1,
     "normas/ICPCs/ICPC_16.md": 7,
-    "normas/ICPCs/ICPC_17.md": 1,
-    "normas/ICPCs/ICPC_21.md": 1,
-    "normas/CPCs/CPC_12.md": 2
+    "normas/ICPCs/ICPC_17.md": 2,
+    "normas/ICPCs/ICPC_21.md": 2,
+    "normas/CPCs/CPC_12.md": 2,
+    "normas/ICPCs/ICPC_15.md": 1,
+    "normas/ICPCs/ICPC_18.md": 1
   },
   "excecoes_sumario": {
     "normas/CPCs/CPC_01.md": [

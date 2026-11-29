@@ -17,12 +17,14 @@
 
 ## Referências
 
-- CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
+- <del>CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro</del>
+- CPC 23 - Base de Preparação das Demonstrações Contábeis (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - CPC 36 - Demonstrações Consolidadas
 - CPC 35 - Demonstrações Separadas (Eliminado pela Revisão ICPC 01)
 - Interpretação anexa ao CPC 36 - Demonstrações Consolidadas - Entidade de Propósito Específico (Eliminado pela Revisão ICPC 01)
 - CPC 18 - Investimento em Coligada e em Controlada
-- CPC 18 - Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto (Alterado pela Revisão ICPC 01)
+- <del>CPC 18 - Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto</del> (Alterado pela Revisão ICPC 01)
+- CPC 18 - Investimento em Coligada e em Empreendimento em Conjunto (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - CPC 19 - Investimento em Empreendimento Controlado em Conjunto (*Joint Venture*)
 - CPC 19 - Negócios em Conjunto (Alterado pela Revisão ICPC 01)
 - CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes
