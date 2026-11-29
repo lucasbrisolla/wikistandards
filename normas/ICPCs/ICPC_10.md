@@ -41,6 +41,7 @@
 6. Com a emissão do Pronunciamento Técnico CPC 27 - Ativo Imobilizado neste exercício de 2009, o CPC tratou do valor depreciável e do período de depreciação, estabelecendo, dessa forma, o conceito de valor depreciável e a necessidade de revisão dos critérios utilizados para a determinação da vida útil estimada dos bens do imobilizado da seguinte forma:
 
 “50. O valor depreciável de um ativo deve ser apropriado de forma sistemática ao longo da sua vida útil estimada.
+
 51. O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício, e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil, segundo o Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.”
 
 7. Com isso, a obrigação da revisão periódica determinada pelo Pronunciamento Técnico CPC 13, item 54, a ser efetuada durante o exercício social iniciado a partir de 1o de janeiro de 2009, cuja aplicação em 2009 foi excepcionalizada, deverá ser efetuada na abertura do exercício social iniciado a partir de 1o de janeiro de 2010.
