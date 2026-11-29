@@ -31,12 +31,27 @@
   </div>
 </header>
 
+<section id="status" class="rounded-2xl border border-sky-200 bg-sky-50 p-6 space-y-3">
+  <p class="text-xs uppercase tracking-widest text-sky-700">Status em 29/11/2026</p>
+  <h2 class="text-xl font-semibold">Candidatos 1 e 3 implementados; 2, 4, 5 e 6 pendentes</h2>
+  <p class="text-slate-700 max-w-3xl">A spec <code>.scratch/estado-editorial/spec.md</code> cobriu os candidatos 1 e 3, em 7 tickets (todos resolvidos, um commit cada na <code>main</code>). Os demais seguem como descritos abaixo: as divergências que os motivam ainda estão no código.</p>
+  <div class="grid grid-cols-2 md:grid-cols-6 gap-2 text-xs text-center">
+    <div class="rounded bg-sky-600 text-white p-2">1 · feito</div>
+    <div class="rounded border border-slate-300 bg-white p-2">2 · pendente</div>
+    <div class="rounded bg-sky-600 text-white p-2">3 · feito</div>
+    <div class="rounded border border-slate-300 bg-white p-2">4 · pendente</div>
+    <div class="rounded border border-slate-300 bg-white p-2">5 · pendente</div>
+    <div class="rounded border border-slate-300 bg-white p-2">6 · pendente</div>
+  </div>
+</section>
+
 <section id="candidates" class="space-y-12">
 
 <!-- 1 -->
 <article class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 space-y-5">
   <div class="flex flex-wrap items-center gap-3">
     <h2 class="text-xl font-semibold">1. Um módulo de registro de conclusão que sabe quando ficou velho</h2>
+    <span class="rounded-full bg-sky-600 text-white text-xs font-semibold px-3 py-1">Implementado em 29/11</span>
     <span class="rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold px-3 py-1">Strong</span>
     <span class="rounded-full bg-slate-100 text-slate-700 text-xs px-3 py-1">local-substitutable</span>
   </div>
@@ -88,12 +103,23 @@ flowchart TB
     <li class="rounded bg-emerald-50 px-2 py-1">concluir sem raspar stdout</li>
     <li class="rounded bg-emerald-50 px-2 py-1">Testa invalidação por fixture</li>
   </ul>
+  <div class="rounded-lg border border-sky-200 bg-sky-50 p-4 space-y-2">
+    <p class="text-xs font-semibold text-sky-700">O QUE FOI FEITO</p>
+    <ul class="list-disc pl-5 text-sm text-slate-700 space-y-1">
+      <li>A impressão (sha256) do Markdown conferido fica numa seção própria do controle, <code>texto_conferido</code> (o registro "sem fonte" é só um texto e não tinha onde guardá-la); quem a calcula é a própria operação de registrar, lendo a norma na hora.</li>
+      <li>Lint: <code>conferencia-velha</code> e <code>conferencia-sem-impressao</code>, erro em norma concluída; o resumo conta as velhas.</li>
+      <li>Migração única: as 52 concluídas foram reconferidas e carimbadas (todas bateram com a contagem registrada).</li>
+      <li><code>aceitar --gravar</code> grava aceitas + conferência recalculada numa operação; <code>conferir-tachados --gravar</code> registra os tachados; <code>concluir</code> mede, roda o lint como se a norma já estivesse concluída e só então grava, sem ler a saída de outros comandos.</li>
+      <li>Incorporar Revisão é recusado enquanto a conferência da norma estiver velha.</li>
+    </ul>
+  </div>
 </article>
 
 <!-- 2 -->
 <article class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 space-y-5">
   <div class="flex flex-wrap items-center gap-3">
     <h2 class="text-xl font-semibold">2. Cada defeito de estrutura como um módulo: detectar + consertar juntos</h2>
+    <span class="rounded-full border border-slate-300 text-slate-600 text-xs font-semibold px-3 py-1">Pendente</span>
     <span class="rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold px-3 py-1">Strong</span>
     <span class="rounded-full bg-slate-100 text-slate-700 text-xs px-3 py-1">in-process</span>
   </div>
@@ -141,6 +167,7 @@ flowchart TB
 <article class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 space-y-5">
   <div class="flex flex-wrap items-center gap-3">
     <h2 class="text-xl font-semibold">3. Estado editorial com operações nomeadas, não JSON livre</h2>
+    <span class="rounded-full bg-sky-600 text-white text-xs font-semibold px-3 py-1">Implementado em 29/11</span>
     <span class="rounded-full bg-amber-100 text-amber-800 text-xs font-semibold px-3 py-1">Worth exploring</span>
     <span class="rounded-full bg-slate-100 text-slate-700 text-xs px-3 py-1">local-substitutable</span>
   </div>
@@ -191,12 +218,23 @@ flowchart LR
     <li class="rounded bg-emerald-50 px-2 py-1">Invariantes num lugar</li>
     <li class="rounded bg-emerald-50 px-2 py-1">Testes em memória</li>
   </ul>
+  <div class="rounded-lg border border-sky-200 bg-sky-50 p-4 space-y-2">
+    <p class="text-xs font-semibold text-sky-700">O QUE FOI FEITO</p>
+    <ul class="list-disc pl-5 text-sm text-slate-700 space-y-1">
+      <li><code>scripts/lib/estado.mjs</code> é o único dono de <code>controle/revisoes.json</code>: <code>ler</code>, <code>marcarRevisada</code>, <code>registrarTachados</code>, <code>aceitarDivergencias</code>, <code>registrarConferencia</code>, <code>conferenciaVelha</code>, <code>incorporarRevisao</code>, <code>normalizar</code>.</li>
+      <li>Formato canônico (seções em ordem fixa, normas em ordem numérica) e escrita atômica; dado inválido é recusado sem tocar no arquivo.</li>
+      <li>Comando de linha <code>scripts/estado.mjs</code>; o <code>aplicar.py</code> das Revisões grava por ele, não mais o JSON direto.</li>
+      <li>"Sem fonte" e os validadores moram só no módulo; as ferramentas locais (aceitar, concluir, verificar-fidelidade, tabelas, conferir-tachados) usam as operações.</li>
+      <li>Testes pela interface em repositório temporário; mutações pegas: 59/59 no lint, 49/49 nas ferramentas, 3/3 no <code>aplicar.py</code>.</li>
+    </ul>
+  </div>
 </article>
 
 <!-- 4 -->
 <article class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 space-y-5">
   <div class="flex flex-wrap items-center gap-3">
     <h2 class="text-xl font-semibold">4. Uma só definição de “palavra”</h2>
+    <span class="rounded-full border border-slate-300 text-slate-600 text-xs font-semibold px-3 py-1">Pendente</span>
     <span class="rounded-full bg-amber-100 text-amber-800 text-xs font-semibold px-3 py-1">Worth exploring</span>
     <span class="rounded-full bg-slate-100 text-slate-700 text-xs px-3 py-1">in-process</span>
   </div>
@@ -237,6 +275,7 @@ flowchart LR
 <article class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 space-y-5">
   <div class="flex flex-wrap items-center gap-3">
     <h2 class="text-xl font-semibold">5. Um adapter de PDF (poppler) atrás de um port</h2>
+    <span class="rounded-full border border-slate-300 text-slate-600 text-xs font-semibold px-3 py-1">Pendente</span>
     <span class="rounded-full bg-amber-100 text-amber-800 text-xs font-semibold px-3 py-1">Worth exploring</span>
     <span class="rounded-full bg-slate-100 text-slate-700 text-xs px-3 py-1">ports &amp; adapters</span>
   </div>
@@ -280,6 +319,7 @@ flowchart LR
 <article class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 space-y-5">
   <div class="flex flex-wrap items-center gap-3">
     <h2 class="text-xl font-semibold">6. “Fonte da norma”: PDF, família e caminho resolvidos uma vez</h2>
+    <span class="rounded-full border border-slate-300 text-slate-600 text-xs font-semibold px-3 py-1">Pendente</span>
     <span class="rounded-full bg-slate-200 text-slate-700 text-xs font-semibold px-3 py-1">Speculative</span>
     <span class="rounded-full bg-slate-100 text-slate-700 text-xs px-3 py-1">local-substitutable</span>
   </div>
@@ -321,9 +361,9 @@ flowchart LR
 </section>
 
 <section id="top-recommendation" class="rounded-2xl deep p-8 space-y-4">
-  <p class="text-xs uppercase tracking-widest text-slate-400">Recomendação principal</p>
-  <h2 class="text-2xl font-semibold">Comece pelo 1, apoiado num pedaço pequeno do 3</h2>
-  <p class="text-slate-200 max-w-3xl">É o único candidato em que o defeito já chegou às normas concluídas sem ninguém perceber (15 conferências velhas depois das Revisões), e é o que mais vai ser exercitado agora: faltam os lotes da Revisão 28 e dezenas de normas cruas, e cada uma passa por aceitar → registrar → concluir. Guardar o hash do Markdown no registro troca “lembrar de rodar de novo” por um erro de lint; a operação única de registrar já precisa de um dono para <code>controle/revisoes.json</code>, que é o núcleo do candidato 3. O candidato 2 vem logo depois: é barato, puro, e a deriva já existe hoje (“##### 70K.”).</p>
+  <p class="text-xs uppercase tracking-widest text-slate-400">Próxima recomendação (atualizada em 29/11)</p>
+  <h2 class="text-2xl font-semibold">Agora o 2: detectar e consertar cada defeito no mesmo módulo</h2>
+  <p class="text-slate-200 max-w-3xl">Os candidatos 1 e 3 estão feitos. O 2 é o próximo: é barato, puro (in-process) e a deriva continua no código — o lint aceita títulos <code>#{2,6}</code> como item e o passo <code>itens</code> do <code>estruturar</code> só conserta <code>#{2,4}</code>, então “##### 70K.” é acusado e nunca consertado. Depois, o 4 (uma só regra de palavras: a auditoria das Revisões ainda parte “1.000,50” em três) e o 5 (adapter do poppler, que destrava testes sem PDF). O 6 só vale junto de outro.</p>
 </section>
 
 </main>
