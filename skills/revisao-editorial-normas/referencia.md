@@ -40,6 +40,8 @@ O conversor parte uma tabela longa em várias, e a primeira linha de cada pedaç
 
 A quebra de página partiu o parágrafo: uma linha termina sem pontuação e o texto continua, em minúscula, depois de uma linha em branco. Emende as duas partes. Se houver notas de rodapé ou um marcador de imagem no meio, emende o texto e ponha as notas logo depois do parágrafo (ou depois da lista, se o corte foi entre alíneas). Alínea nova (`- (b) …`) nunca é continuação.
 
+**Continuação em maiúscula** (aviso `paragrafo-cortado-maiuscula`): a linha longa termina no meio da frase e o parágrafo seguinte começa em maiúscula ("…de acordo com o Pronunciamento Técnico" / "CPC 18 - …"). Confira no PDF: se for o mesmo parágrafo, emende (com ferramentas, `node estruturar.mjs <norma.md> --passo emendar` lista os candidatos e `--linhas N,M` emenda os confirmados); se a linha de cima for um título em texto simples, marque-a com `#`.
+
 ## Alínea emendada (aviso `alinea-emendada`)
 
 `- (a) …; e (b) …` numa linha só: separe a alínea seguinte em linha própria (`- (b) …`).

@@ -158,6 +158,28 @@ const SEM_PONTO_FINAL = (l) => l.trim() !== '' && !/[.:;!?)>|*"'”’\]]$/.test
 const CONTINUACAO = (l) => /^(- )?[a-zà-ú]/.test(l);
 const ENTREMEIO = (l) => l === '' || l.startsWith('<sup>') || /^<!--\s*image\s*-->$/.test(l.trim());
 
+/**
+ * Partido pela quebra de página com a continuação em maiúscula ("…de acordo com o Pronunciamento Técnico" /
+ * "CPC 18 - …"). Maiúscula também começa parágrafo novo, então o critério é estreito: a linha anterior é longa
+ * (80+ caracteres) e termina no meio da frase (letra minúscula ou vírgula), e a seguinte não é rótulo de item
+ * ("B12.", "21A.", "38 a 42", "(a)"). Um título em texto simples também cai aqui: vira título (`#`), não emenda.
+ */
+const MEIO_DA_FRASE = (l) => SEM_PONTO_FINAL(l) && !l.startsWith('- ') && l.length >= 80 && /[a-zà-ú,]$/.test(l);
+const ROTULO = /^(<del>)?(?:[A-Z]{1,3}\d+[A-Z]*|\d+[A-Z]*)\.?(\s|$)|^\d+ a \d+|^\(/;
+const CONTINUACAO_MAIUSCULA = (l) => /^[A-ZÀ-Ú0-9$]/.test(l) && !ROTULO.test(l);
+
+/** Linhas (a partir de 1) onde um parágrafo foi partido e a continuação começa em maiúscula. */
+export function paragrafosCortadosMaiuscula(linhas) {
+  const achados = [];
+  for (let i = 0; i < linhas.length; i++) {
+    if (!MEIO_DA_FRASE(linhas[i]) || linhas[i + 1] !== '') continue;
+    let j = i + 1;
+    while (j < linhas.length && ENTREMEIO(linhas[j])) j++;
+    if (j < linhas.length && CONTINUACAO_MAIUSCULA(linhas[j])) achados.push(i + 1);
+  }
+  return achados;
+}
+
 /** Linhas (a partir de 1) onde um parágrafo foi partido pela quebra de página. */
 export function paragrafosCortados(linhas) {
   const achados = [];
@@ -346,6 +368,16 @@ export function lintar(path, texto, estado) {
       linha: cortados[0],
     });
 
+  // 8a. O mesmo, com a continuação em maiúscula (critério estreito; ver paragrafosCortadosMaiuscula).
+  const cortadosM = paragrafosCortadosMaiuscula(linhas);
+  if (cortadosM.length)
+    p.push({
+      regra: 'paragrafo-cortado-maiuscula',
+      nivel: 'aviso',
+      msg: `${cortadosM.length} parágrafo(s) que termina(m) no meio da frase seguido(s) de parágrafo em maiúscula: emende (estruturar --passo emendar) ou, se for título, marque com #`,
+      linha: cortadosM[0],
+    });
+
   // 8b. Item numerado colado numa linha tachada: o Markdown só deixa lista numerada interromper um
   //     parágrafo se começar em 1, então "4. …" logo depois de "<del>…</del>" vira continuação dela.
   const colados = linhas
@@ -407,7 +439,7 @@ export function lintar(path, texto, estado) {
 }
 
 /** Avisos que apontam defeito real (não calibração): em norma revisada, são erro. */
-export const DEFEITOS = new Set(['paragrafo-cortado', 'item-colado', 'tachado-colado', 'alinea-emendada', 'img-placeholder']);
+export const DEFEITOS = new Set(['paragrafo-cortado', 'paragrafo-cortado-maiuscula', 'item-colado', 'tachado-colado', 'alinea-emendada', 'img-placeholder']);
 
 export function analisarTudo() {
   const estado = lerEstado();
