@@ -44,8 +44,10 @@ Typical files created or maintained in a Docsify project:
 ### Serve locally
 
 ```bash
-docsify serve . --port 3000
+npm run serve        # http://127.0.0.1:8765, sem dependência (python3 -m http.server)
 ```
+
+O site é estático: qualquer servidor de arquivos serve. `docsify serve` (pacote `docsify-cli`) não está instalado no projeto.
 
 ## Version Guidance
 
