@@ -1,0 +1,23 @@
+{
+  "_leia": "Exemplos de referência da regra única de palavras (palavras.mjs): cada texto e as palavras que a regra tem de devolver. Lidos pelos testes da regra no repositório e por quem reutiliza a regra fora dele (ferramentas locais, inclusive em Python). Acrescente aqui todo caso novo que a regra passar a tratar.",
+  "exemplos": [
+    { "texto": "Objetivo da norma, conforme o item 5.", "palavras": ["objetivo", "da", "norma", "conforme", "o", "item", "5"] },
+    { "texto": "taxa de 10% ao ano", "palavras": ["taxa", "de", "10", "%", "ao", "ano"] },
+    { "texto": "1,5%", "palavras": ["1,5", "%"] },
+    { "texto": "R$ 1.000,50", "palavras": ["r", "$", "1.000,50"] },
+    { "texto": "3/4", "palavras": ["3/4"] },
+    { "texto": "item 15A e 60C", "palavras": ["item", "15a", "e", "60c"] },
+    { "texto": "e/ou", "palavras": ["e", "ou"] },
+    { "texto": "auto-aplicável", "palavras": ["auto", "aplicável"] },
+    { "texto": "conver­são", "palavras": ["conver", "são"] },
+    { "texto": "Técnicos nº 28", "palavras": ["técnicos", "no", "28"] },
+    { "texto": "ﬁnanceiro", "palavras": ["financeiro"] },
+    { "texto": "ás e às", "palavras": ["ás", "e", "às"] },
+    { "texto": "**negrito** e [link](x.md)", "palavras": ["negrito", "e", "link"] },
+    { "texto": "- (a) <del>revogado</del> novo", "palavras": ["a", "revogado", "novo"] },
+    { "texto": "## Título do item", "palavras": ["título", "do", "item"] },
+    { "texto": "| Coluna | 1.000 |", "palavras": ["coluna", "1.000"] },
+    { "texto": "se a < b e c > d", "palavras": ["se", "a", "b", "e", "c", "d"] },
+    { "texto": "XXXXX de 2025", "palavras": ["xxxxx", "de", "2025"] }
+  ]
+}
