@@ -68,8 +68,8 @@ A2. Na adoção inicial, a entidade deve utilizar esta interpretação:
 
 - (a) aplicando, retrospectivamente, o CPC 23<sup>*</sup>; ou
 - (b) aplicando, prospectivamente, a todos os ativos, as despesas e as receitas no âmbito desta interpretação inicialmente reconhecidos em, ou após:
-- (i) o início do período em que a entidade utilizar pela primeira vez esta interpretação; ou
-- (ii) o início do período de relatório anterior apresentado como informação comparativa nas demonstrações contábeis do período em que a entidade utilizar pela primeira vez esta interpretação.
+  - (i) o início do período em que a entidade utilizar pela primeira vez esta interpretação; ou
+  - (ii) o início do período de relatório anterior apresentado como informação comparativa nas demonstrações contábeis do período em que a entidade utilizar pela primeira vez esta interpretação.
 
 <sup>*</sup> Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em 10 de outubro de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
