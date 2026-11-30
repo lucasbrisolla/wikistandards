@@ -90,12 +90,12 @@ Benefício adquirido é o benefício cujos direitos, de acordo com as condiçõe
 17. As demonstrações contábeis do plano de benefício definido devem conter:
 
 - (a) demonstração que mostre:
-- (i) os ativos líquidos disponíveis para benefícios;
-- (ii) o valor presente atuarial dos benefícios de aposentadoria prometidos, separados entre os benefícios concedidos (adquiridos) e os benefícios a conceder (não adquiridos); e
-- (iii) o superávit ou déficit resultante; ou
+  - (i) os ativos líquidos disponíveis para benefícios;
+  - (ii) o valor presente atuarial dos benefícios de aposentadoria prometidos, separados entre os benefícios concedidos (adquiridos) e os benefícios a conceder (não adquiridos); e
+  - (iii) o superávit ou déficit resultante; ou
 - (b) demonstração dos ativos líquidos disponíveis para benefícios, incluindo:
-- (i) nota divulgando o valor presente atuarial dos benefícios de aposentadoria prometidos, separados entre os benefícios concedidos (adquiridos) e os benefícios a conceder (não adquiridos); ou
-- (ii) referência a essas informações em relatório atuarial anexo.
+  - (i) nota divulgando o valor presente atuarial dos benefícios de aposentadoria prometidos, separados entre os benefícios concedidos (adquiridos) e os benefícios a conceder (não adquiridos); ou
+  - (ii) referência a essas informações em relatório atuarial anexo.
 
 Se a avaliação atuarial não tiver sido elaborada na data das demonstrações contábeis, a avaliação mais recente deve ser utilizada como base e a data da avaliação deve ser divulgada.
 
@@ -172,22 +172,22 @@ Em cada formato, o relatório dos depositários (`trustees`) com a natureza de r
 35. As demonstrações contábeis, fornecidas por planos de benefícios de aposentadoria, devem incluir as seguintes informações, quando aplicável:
 
 - (a) demonstração dos ativos líquidos disponíveis para benefícios, divulgando:
-- (i) ativos no final do período classificados adequadamente;
-- (ii) base de avaliação dos ativos;
-- (iii) detalhes de qualquer investimento único que exceda a 5% dos ativos líquidos disponíveis para benefícios ou a 5% de qualquer classe ou tipo de garantia;
-- (iv) detalhes de qualquer investimento no empregador; e
-- (v) passivos que não correspondam ao valor presente atuarial dos benefícios de aposentadoria prometidos;
+  - (i) ativos no final do período classificados adequadamente;
+  - (ii) base de avaliação dos ativos;
+  - (iii) detalhes de qualquer investimento único que exceda a 5% dos ativos líquidos disponíveis para benefícios ou a 5% de qualquer classe ou tipo de garantia;
+  - (iv) detalhes de qualquer investimento no empregador; e
+  - (v) passivos que não correspondam ao valor presente atuarial dos benefícios de aposentadoria prometidos;
 - (b) demonstração das mudanças nos ativos líquidos disponíveis para benefícios, divulgando:
-- (i) contribuições do empregador;
-- (ii) contribuições dos empregados;
-- (iii) renda do investimento, como, por exemplo, juros e dividendos;
-- (iv) outras receitas;
-- (v) benefícios pagos ou a pagar (analisados, por exemplo, como benefícios de aposentadoria, morte e invalidez e pagamentos totais);
-- (vi) despesas administrativas;
-- (vii) outras despesas;
-- (viii) tributos sobre o lucro;
-- (ix) ganhos e perdas na alienação de investimentos e mudanças no valor de investimentos; e
-- (x) transferências de/para outros planos;
+  - (i) contribuições do empregador;
+  - (ii) contribuições dos empregados;
+  - (iii) renda do investimento, como, por exemplo, juros e dividendos;
+  - (iv) outras receitas;
+  - (v) benefícios pagos ou a pagar (analisados, por exemplo, como benefícios de aposentadoria, morte e invalidez e pagamentos totais);
+  - (vi) despesas administrativas;
+  - (vii) outras despesas;
+  - (viii) tributos sobre o lucro;
+  - (ix) ganhos e perdas na alienação de investimentos e mudanças no valor de investimentos; e
+  - (x) transferências de/para outros planos;
 - (c) descrição da política de custeio;
 - (d) para planos de benefício definido, o valor presente atuarial dos benefícios de aposentadoria prometidos (que permita distinguir entre benefícios adquiridos e benefícios não adquiridos), com base nos benefícios prometidos nos termos do plano, em relação ao serviço prestado até a data, e utilizando os níveis atuais de salário ou os níveis projetados de salário. Essas informações podem ser incluídas no relatório atuarial anexo, a ser lido em conjunto com as respectivas demonstrações contábeis; e
 - (e) para planos de benefício definido, a descrição das premissas atuariais significativas feitas e o método utilizado para calcular o valor presente atuarial dos benefícios de aposentadoria prometidos.
