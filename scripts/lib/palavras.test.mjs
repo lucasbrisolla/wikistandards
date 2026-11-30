@@ -189,3 +189,10 @@ test('aleatório: aplicar as diferenças a "antes" reconstrói "depois" e a simi
     assert.equal(r.iguais, A.join(' ') === B.join(' '));
   }
 });
+
+test('exemplos de referência (palavras.exemplos.json, compartilhado com as ferramentas): a regra devolve exatamente as palavras', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { exemplos } = JSON.parse(readFileSync(new URL('./palavras.exemplos.json', import.meta.url), 'utf8'));
+  assert.ok(exemplos.length >= 10);
+  for (const { texto, palavras } of exemplos) assert.deepEqual(palavrasDe(texto), palavras, texto);
+});
