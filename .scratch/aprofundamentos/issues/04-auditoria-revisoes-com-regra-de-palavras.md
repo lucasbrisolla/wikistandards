@@ -4,9 +4,13 @@
 
 **Blocked by:** None (can start immediately).
 
-**Status:** ready-for-agent
+**Status:** resolved
 
-- [ ] A auditoria usa a regra de palavras do repositório (nenhuma expressão de palavra própria).
-- [ ] Teste com trecho sublinhado contendo "1.000,50" e "10%" que o texto em vigor tem: não acusa falta; sem ele: acusa.
-- [ ] A auditoria continua passando nas normas com Revisão incorporada e continua pegando o caso real do lote 1 da ICPC 01 (referência à ICPC 17 faltando).
-- [ ] Mutações pegas.
+- [x] A auditoria usa a regra de palavras do repositório (nenhuma expressão de palavra própria).
+- [x] Teste com trecho sublinhado contendo "1.000,50" e "10%" que o texto em vigor tem: não acusa falta; sem ele: acusa.
+- [x] A auditoria continua passando nas normas com Revisão incorporada e continua pegando o caso real do lote 1 da ICPC 01 (referência à ICPC 17 faltando).
+- [x] Mutações pegas.
+
+## Comments
+
+Resolvido em 29/11/2026. A auditoria das Revisões (ferramentas locais) usa `palavrasDe` do repositório no lugar do tokenizador próprio, tanto nas palavras marcadas do documento (cada fragmento mantém marca e página) quanto no texto em vigor. Teste novo: com "10%" e "R$ 1.000,50" sublinhados, o texto em vigor sem o "%" ou com o número partido é acusado (o tokenizador antigo deixava passar). Auditoria completa: as 33 normas com Revisão incorporada passam; a versão do lote 1 da ICPC 01 continua acusada (falta a referência à ICPC 17). Mutação "volta ao tokenizador próprio" pega.
