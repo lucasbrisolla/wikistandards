@@ -37,13 +37,13 @@
 2. Para atingir o objetivo do item 1, a entidade deve divulgar:
 - <del>(a) os julgamentos usados e as premissas significativas consideradas para determinar a natureza de sua participação em outra entidade ou acordo e para determinar o tipo de negócio em conjunto no qual tem participação (itens 7 a 9); e</del>
 - (a) os julgamentos usados e as premissas significativas consideradas para determinar:
-- (i) a natureza de sua participação em outra entidade ou negócio;
-- (ii) o tipo de negócio em conjunto no qual ela possui participação (itens 7 a 9);
-- (iii) que ela atende a definição de entidade de investimento, se aplicável (item 9A); e (Alterada pela Revisão CPC 04)
+  - (i) a natureza de sua participação em outra entidade ou negócio;
+  - (ii) o tipo de negócio em conjunto no qual ela possui participação (itens 7 a 9);
+  - (iii) que ela atende a definição de entidade de investimento, se aplicável (item 9A); e (Alterada pela Revisão CPC 04)
 - (b) as informações sobre suas participações em:
-- (i) controladas (itens 10 a 19);
-- (ii) negócios em conjunto e coligadas (itens 20 a 23); e
-- (iii) entidades estruturadas que não são controladas pela entidade (entidades estruturadas não consolidadas) (itens 24 a 31).
+  - (i) controladas (itens 10 a 19);
+  - (ii) negócios em conjunto e coligadas (itens 20 a 23); e
+  - (iii) entidades estruturadas que não são controladas pela entidade (entidades estruturadas não consolidadas) (itens 24 a 31).
 3. Se as divulgações exigidas por este Pronunciamento, juntamente com as divulgações exigidas por outros Pronunciamentos, Interpretações e Orientações do CPC, não atingirem o objetivo do item 1, a entidade deve divulgar quaisquer informações adicionais necessárias para atingir esse objetivo.
 4. A entidade deve considerar o nível de detalhe necessário para atingir o objetivo de divulgação e a ênfase que deve ser dada a cada uma das exigências deste Pronunciamento. Ela deve agregar ou desagregar divulgações de modo que informações úteis não sejam obscurecidas, seja pela inclusão de grande quantidade de detalhes insignificantes ou pela agregação de itens que possuem características diferentes (ver itens B2 a B6).
 
@@ -61,13 +61,13 @@
 - (a) planos  de  benefícios  pós-emprego  ou  outros  planos  de  benefícios  de  longo  prazo  a empregados aos quais se aplique o CPC 33 -Benefícios a Empregados;
 - <del>(b)  demonstrações separadas de entidade às quais se aplique o Pronunciamento Técnico CPC 35 -Demonstrações Separadas. Contudo, se a entidade tiver participações em entidades estruturadas  não  consolidadas  e  elaborar  demonstrações  separadas  como  suas  únicas demonstrações contábeis, ela deve aplicar os requisitos dos itens 24 a 31 ao elaborar essas demonstrações separadas;</del>
 - (b)  demonstrações  separadas  de  entidade  às  quais  se  aplique  o  CPC  35 -Demonstrações Separadas. Contudo:
-- (i)   se  a  entidade  tiver  participações  em  entidades  estruturadas  não  consolidadas  e elaborar  demonstrações  separadas  como  suas  únicas  demonstrações  contábeis,  ela deve  aplicar  os  requisitos  dos  itens  24  a  31  ao  elaborar  essas  demonstrações separadas;
-- (ii)  a  entidade  de  investimento  que  elaborar  demonstrações  contábeis  em  que  todas  as suas controladas são mensuradas ao valor justo por meio do resultado, de acordo com o  item  31  do  CPC  36,  deve  apresentar  as  divulgações  relativas  a  entidades  de investimento exigidas por este pronunciamento; (Alínea alterada pela Revisão CPC 08)
+  - (i)   se  a  entidade  tiver  participações  em  entidades  estruturadas  não  consolidadas  e elaborar  demonstrações  separadas  como  suas  únicas  demonstrações  contábeis,  ela deve  aplicar  os  requisitos  dos  itens  24  a  31  ao  elaborar  essas  demonstrações separadas;
+  - (ii)  a  entidade  de  investimento  que  elaborar  demonstrações  contábeis  em  que  todas  as suas controladas são mensuradas ao valor justo por meio do resultado, de acordo com o  item  31  do  CPC  36,  deve  apresentar  as  divulgações  relativas  a  entidades  de investimento exigidas por este pronunciamento; (Alínea alterada pela Revisão CPC 08)
 - (c) participação detida por entidade que tenha participação em negócio em conjunto, mas que não tenha o controle conjunto desse negócio em conjunto, a menos que sua participação resulte em influência significativa sobre o acordo ou constitua participação em entidade estruturada;
 - (d)  participação  em  outra  entidade  que  seja  contabilizada  de  acordo  com  o  CPC  48 -Instrumentos Financeiros. Contudo, a entidade deve aplicar este Pronunciamento:
-- (i) quando essa participação for uma participação em coligada ou em empreendimento controlado em conjunto ( joint venture ) que, de acordo com o CPC 18 -Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto, seja mensurada ao valor justo por meio do resultado; ou
+  - (i) quando essa participação for uma participação em coligada ou em empreendimento controlado em conjunto ( joint venture ) que, de acordo com o CPC 18 -Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto, seja mensurada ao valor justo por meio do resultado; ou
 
-- (ii)  quando essa participação for uma  participação em  entidade estruturada não consolidada.
+  - (ii)  quando essa participação for uma  participação em  entidade estruturada não consolidada.
 
 ## Julgamentos e premissas significativos
 
@@ -97,13 +97,13 @@
 
 10. A entidade deve divulgar informações que possibilitem aos usuários de suas demonstrações consolidadas:
 - (a)  compreender:
-- (i) a composição do grupo econômico; e
-- (ii) a participação de sócios não controladores nas atividades e fluxos de caixa do grupo econômico (ver item 12); e
+  - (i) a composição do grupo econômico; e
+  - (ii) a participação de sócios não controladores nas atividades e fluxos de caixa do grupo econômico (ver item 12); e
 - (b)  avaliar:
-- (i) a natureza e a extensão de restrições significativas sobre sua capacidade de acessar ou usar ativos e liquidar passivos do grupo (ver item 13);
-- (ii) a  natureza  dos  riscos  associados  as  suas  participações  em  entidades  estruturadas consolidadas e mudanças nesses riscos (ver itens 14 a 17);
-- (iii) os  efeitos  de  mudanças  em  sua  participação  societária  em  controlada  que  não resultam em perda de controle (ver item 18); e
-- (iv) os efeitos da perda de controle de controlada durante o período de reporte (ver item 19).
+  - (i) a natureza e a extensão de restrições significativas sobre sua capacidade de acessar ou usar ativos e liquidar passivos do grupo (ver item 13);
+  - (ii) a  natureza  dos  riscos  associados  as  suas  participações  em  entidades  estruturadas consolidadas e mudanças nesses riscos (ver itens 14 a 17);
+  - (iii) os  efeitos  de  mudanças  em  sua  participação  societária  em  controlada  que  não resultam em perda de controle (ver item 18); e
+  - (iv) os efeitos da perda de controle de controlada durante o período de reporte (ver item 19).
 11. Quando as demonstrações contábeis de controlada utilizadas na elaboração de demonstrações consolidadas  forem  referentes  a  uma  data  ou  período  diferente  do  das  demonstrações consolidadas  (ver  itens  B92  e  B93  do  Pronunciamento  Técnico  CPC  36),  a  entidade  deve divulgar:
 - (a) a data do final do período de reporte das demonstrações contábeis dessa controlada; e
 - (b)  a razão para utilizar uma data ou um período diferente.
@@ -124,8 +124,8 @@
 
 13. A entidade deve divulgar:
 - (a)   restrições significativas (por exemplo, restrições legais, contratuais e regulatórias) sobre a sua capacidade de acessar ou usar os ativos e liquidar os passivos do grupo, tais como:
-- (i) aquelas  que  restringem  a  capacidade  da  controladora  ou  de  suas  controladas  de transferir  caixa  ou  outros  ativos  para  (ou  de)  outras  entidades  dentro  do  grupo econômico;
-- (ii)  garantias  ou  outras  exigências  que  possam  restringir  que  dividendos  e  outras distribuições  de  capital  sejam  pagos  ou  que  empréstimos  e  adiantamentos  sejam feitos ou pagos a (ou por) outras entidades dentro do grupo econômico;
+  - (i) aquelas  que  restringem  a  capacidade  da  controladora  ou  de  suas  controladas  de transferir  caixa  ou  outros  ativos  para  (ou  de)  outras  entidades  dentro  do  grupo econômico;
+  - (ii)  garantias  ou  outras  exigências  que  possam  restringir  que  dividendos  e  outras distribuições  de  capital  sejam  pagos  ou  que  empréstimos  e  adiantamentos  sejam feitos ou pagos a (ou por) outras entidades dentro do grupo econômico;
 - (b) a natureza e a extensão em que direitos de proteção de sócios não controladores podem restringir  significativamente  a  capacidade  da  entidade  de  acessar  ou  usar  os  ativos  e liquidar os passivos do grupo (como, por exemplo, quando a controladora é obrigada a liquidar  passivos  de  controlada  antes  de  liquidar  seus  próprios  passivos  ou  quando  a aprovação  de  sócios  não  controladores  é  exigida  seja  para  acessar  os  ativos  seja  para liquidar os passivos de controlada);
 - (c) os valores contábeis, nas demonstrações consolidadas, dos ativos e passivos aos quais se aplicam essas restrições.
 
@@ -182,17 +182,17 @@
 21. A entidade deve divulgar:
 - (a) para cada negócio em conjunto e coligada que seja material para a entidade que reporta a informação:
 
-- (i) o nome do negócio em conjunto ou coligada;
-- (ii) a  natureza  da  relação  da  entidade  com  o  negócio  em  conjunto  ou  com  a  coligada (descrevendo, por exemplo, a natureza das atividades do negócio em conjunto ou da coligada e se elas são estratégicas para as atividades da entidade);
-- (iii) a sede (e o país de constituição, se aplicável e se diferente do da sede) do negócio em conjunto ou da coligada;
-- (iv) a  proporção  de  participações  societárias  detidas  pela  entidade  ou  participações detidas por outros meios ( participating share) (acordos contratuais, por exemplo) e, se diferente, a proporção de direitos de voto detidos (se aplicável);
+  - (i) o nome do negócio em conjunto ou coligada;
+  - (ii) a  natureza  da  relação  da  entidade  com  o  negócio  em  conjunto  ou  com  a  coligada (descrevendo, por exemplo, a natureza das atividades do negócio em conjunto ou da coligada e se elas são estratégicas para as atividades da entidade);
+  - (iii) a sede (e o país de constituição, se aplicável e se diferente do da sede) do negócio em conjunto ou da coligada;
+  - (iv) a  proporção  de  participações  societárias  detidas  pela  entidade  ou  participações detidas por outros meios ( participating share) (acordos contratuais, por exemplo) e, se diferente, a proporção de direitos de voto detidos (se aplicável);
 - (b)  para  cada  empreendimento  controlado  em  conjunto  ( joint  venture )  e  coligada  que  seja material para a entidade que reporta a informação:
-- (i) se o investimento no empreendimento controlado em conjunto ( joint venture ) ou na coligada  é  mensurado  usando-se  o  método  da  equivalência  patrimonial  ou  o  valor justo;
-- (ii) informações financeiras resumidas sobre o empreendimento controlado em conjunto ( joint venture ) ou sobre coligada, conforme especificado nos itens B12 e B13;
-- (iii) se o investimento em empreendimento controlado em conjunto ( joint venture ) ou em coligada for contabilizado usando-se o método da equivalência patrimonial, o valor justo de seu investimento no empreendimento controlado em conjunto ( joint venture ) ou na coligada, se houver preço de mercado cotado para o investimento;
+  - (i) se o investimento no empreendimento controlado em conjunto ( joint venture ) ou na coligada  é  mensurado  usando-se  o  método  da  equivalência  patrimonial  ou  o  valor justo;
+  - (ii) informações financeiras resumidas sobre o empreendimento controlado em conjunto ( joint venture ) ou sobre coligada, conforme especificado nos itens B12 e B13;
+  - (iii) se o investimento em empreendimento controlado em conjunto ( joint venture ) ou em coligada for contabilizado usando-se o método da equivalência patrimonial, o valor justo de seu investimento no empreendimento controlado em conjunto ( joint venture ) ou na coligada, se houver preço de mercado cotado para o investimento;
 - (c)  informações financeiras, conforme especificado no item B16, sobre os investimentos da entidade em empreendimentos em conjunto ( joint ventures ) e em coligadas que não sejam individualmente materiais:
-- (i) de  modo agregado para  todos  os  empreendimentos  controlados  em  conjunto  ( joint ventures ) que sejam individualmente imateriais e separadamente;
-- (ii) de modo agregado para todas as coligadas que sejam individualmente imateriais.
+  - (i) de  modo agregado para  todos  os  empreendimentos  controlados  em  conjunto  ( joint ventures ) que sejam individualmente imateriais e separadamente;
+  - (ii) de modo agregado para todas as coligadas que sejam individualmente imateriais.
 
 21A. A entidade de investimento não precisa fornecer as divulgações exigidas pelos itens 21(b) e 21(c). (Incluído pela Revisão CPC 04)
 
@@ -200,9 +200,9 @@
 
 - (a) a natureza e a extensão de quaisquer restrições significativas (por exemplo, resultantes de acordos de empréstimo, exigências regulatórias ou acordos contratuais entre investidores com controle conjunto ou influência significativa sobre empreendimento controlado em conjunto  ( joint  venture) ou  sobre  coligada)  sobre  a  capacidade  de  empreendimentos controlados em conjunto ( joint ventures ) ou de coligadas de transferir recursos à entidade na forma de dividendos ou lucros em caixa ou de pagar empréstimos ou adiantamentos feitos pela entidade;
 - (b)  quando  as  demonstrações  contábeis  do  empreendimento  controlado  em  conjunto  ( joint venture ) ou da coligada, utilizadas na aplicação do método da equivalência patrimonial, forem  referentes  a  uma  data  ou  período  diferente  do  das  demonstrações  contábeis  da entidade:
-- (i) a data do final do período de reporte das demonstrações contábeis desse empreendimento controlado em conjunto ( joint venture ) ou dessa coligada; e
+  - (i) a data do final do período de reporte das demonstrações contábeis desse empreendimento controlado em conjunto ( joint venture ) ou dessa coligada; e
 
-- (ii)  a razão para utilizar uma data ou período diferente;
+  - (ii)  a razão para utilizar uma data ou período diferente;
 - (c)  a parcela não reconhecida de perdas com empreendimento controlado em conjunto ( joint venture ) ou com coligada, tanto para o período de reporte quanto cumulativamente, se a entidade  tiver  deixado  de  reconhecer  sua  parcela  das  perdas  com  o  empreendimento controlado  em  conjunto  ( joint  venture )  ou  com  a  coligada  ao  aplicar  o  método  da equivalência patrimonial.
 
 ### Riscos associados às participações da entidade em empreendimentos controlados em conjunto (joint ventures) e em coligadas
@@ -325,15 +325,15 @@ B11.  As informações financeiras resumidas exigidas pelo item B10(b) devem ser
 B12.  Para  cada  empreendimento  controlado  em  conjunto  ( joint  venture )  e  coligada  que  seja material para a entidade que reporta a informação, devem ser divulgados:
 - (a) dividendos  ou  distribuição  de  lucros  recebidos  do  empreendimento  controlado  em conjunto ( joint venture ) ou da coligada;
 - (b) informações financeiras resumidas para o empreendimento controlado em conjunto ( joint venture ) ou para a coligada (ver itens B14 e B15), incluindo, entre outras:
-- (i) ativos circulantes;
-- (ii) ativos não circulantes;
-- (iii) passivos circulantes;
-- (iv) passivos não circulantes;
-- (v) receitas;
-- (vi) lucros e prejuízos de operações em continuidade;
-- (vii) lucros e prejuízos após impostos de operações descontinuadas;
-- (viii) outros resultados abrangentes;
-- (ix) resultado abrangente total.
+  - (i) ativos circulantes;
+  - (ii) ativos não circulantes;
+  - (iii) passivos circulantes;
+  - (iv) passivos não circulantes;
+  - (v) receitas;
+  - (vi) lucros e prejuízos de operações em continuidade;
+  - (vii) lucros e prejuízos após impostos de operações descontinuadas;
+  - (viii) outros resultados abrangentes;
+  - (ix) resultado abrangente total.
 
 B13.  Além  das  informações  financeiras  resumidas  exigidas  pelo  item  B12,  a  entidade  deve divulgar, para cada empreendimento controlado em conjunto ( joint venture ) que seja material para a entidade que reporta a informação, o que segue:
 - (a) caixa e equivalentes de caixa incluídos no item B12(b)(i);
@@ -377,12 +377,12 @@ B18.  A entidade deve divulgar o total de compromissos assumidos, mas não recon
 
 B19.  Compromissos não reconhecidos que podem dar origem a uma saída futura de caixa ou de outros recursos incluem:
 - (a)  compromissos não reconhecidos de fornecer  recursos financeiros ( funding )  ou  recursos como resultado de, por exemplo:
-- (i) constituição  ou  contratos  de  aquisição  de  empreendimento  controlado em  conjunto ( joint venture) (que, por exemplo, exijam que a entidade aporte recursos ao longo de um período específico);
-- (ii) projetos  intensivos  em  capital  conduzidos  por  empreendimento  controlado  em conjunto ( joint venture );
-- (iii) obrigações de compra incondicionais, que compreendam a aquisição de equipamentos, estoques ou serviços que a entidade esteja comprometida a adquirir de empreendimento controlado em conjunto ( joint venture ) ou em nome dele;
-- (iv) compromissos não reconhecidos de conceder empréstimos ou outro suporte financeiro a empreendimento controlado em conjunto ( joint venture );
-- (v) compromissos não reconhecidos  de  aportar  recursos  a  empreendimento  controlado em conjunto ( joint venture ), como, por exemplo, ativos ou serviços;
-- (vi) outros compromissos não reconhecidos e não canceláveis relativos a empreendimento controlado em conjunto ( joint venture );
+  - (i) constituição  ou  contratos  de  aquisição  de  empreendimento  controlado em  conjunto ( joint venture) (que, por exemplo, exijam que a entidade aporte recursos ao longo de um período específico);
+  - (ii) projetos  intensivos  em  capital  conduzidos  por  empreendimento  controlado  em conjunto ( joint venture );
+  - (iii) obrigações de compra incondicionais, que compreendam a aquisição de equipamentos, estoques ou serviços que a entidade esteja comprometida a adquirir de empreendimento controlado em conjunto ( joint venture ) ou em nome dele;
+  - (iv) compromissos não reconhecidos de conceder empréstimos ou outro suporte financeiro a empreendimento controlado em conjunto ( joint venture );
+  - (v) compromissos não reconhecidos  de  aportar  recursos  a  empreendimento  controlado em conjunto ( joint venture ), como, por exemplo, ativos ou serviços;
+  - (vi) outros compromissos não reconhecidos e não canceláveis relativos a empreendimento controlado em conjunto ( joint venture );
 - (b)  compromissos  não  reconhecidos  de  adquirir  a  participação  de  outra  parte  (ou  parcela dessa participação) em empreendimento controlado em conjunto ( joint venture ) se evento específico ocorrer ou não ocorrer no futuro.
 
 B20.  Os  requisitos  e  exemplos  dos  itens  B18  e  B19  ilustram  alguns  dos  tipos  de  divulgação exigidos  pelo  item  18  do  Pronunciamento  Técnico  CPC  05 -Divulgação  sobre  Partes Relacionadas.
@@ -412,10 +412,10 @@ B25.  Além  das  informações  exigidas  pelos  itens  29  a  31,  a  entidade
 
 B26.  São  exemplos  de  informações  adicionais  que,  dependendo  das  circunstâncias,  podem  ser relevantes para avaliação dos riscos aos quais a entidade está exposta quando tem participação em entidade estruturada não consolidada:
 - (a) os  termos  do  acordo  que  poderia  exigir  que  a  entidade  fornecesse  suporte  financeiro  à entidade  estruturada  não  consolidada  (por  exemplo,  acordos  de  liquidez  ou  gatilhos  de classificação de crédito associados a obrigações de comprar ativos da entidade estruturada ou de fornecer suporte financeiro), incluindo:
-- (i) descrição  de  eventos  ou  circunstâncias  que  podem  expor  a  entidade  que  reporta  a informação a uma perda;
+  - (i) descrição  de  eventos  ou  circunstâncias  que  podem  expor  a  entidade  que  reporta  a informação a uma perda;
 
-- (ii) se há quaisquer termos que limitam a obrigação;
-- (iii) se há quaisquer outras partes que fornecem suporte financeiro e, em caso afirmativo, como a obrigação da entidade que reporta a informação se classifica em relação às obrigações das demais partes;
+  - (ii) se há quaisquer termos que limitam a obrigação;
+  - (iii) se há quaisquer outras partes que fornecem suporte financeiro e, em caso afirmativo, como a obrigação da entidade que reporta a informação se classifica em relação às obrigações das demais partes;
 - (b) perdas  incorridas  pela  entidade  durante  o  período  de  reporte  em  relação  às  suas participações em entidades estruturadas não consolidadas;
 - (c) os tipos de receitas que a entidade recebeu durante o período de reporte em decorrência de suas participações em entidades estruturadas não consolidadas;
 - (d) se  a  entidade  está  obrigada  a  absorver  perdas  da  entidade  estruturada  não  consolidada antes de outras partes, o limite máximo dessas perdas para a entidade e (se relevante) o ordenamento  ( ranking )  e  os  valores  de  potenciais  perdas  assumidas  por  partes  cujas participações se classifiquem abaixo da participação da entidade na entidade estruturada não consolidada;

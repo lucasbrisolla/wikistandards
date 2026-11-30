@@ -55,18 +55,18 @@
 Parte relacionada é a pessoa ou a entidade que está relacionada com a entidade que está elaborando suas demonstrações contábeis (neste Pronunciamento Técnico, tratada como "entidade que reporta a informação").
 
 - (a) Uma pessoa, ou um membro próximo de sua família, está relacionada com a entidade que reporta a informação se:
-- (i) tiver o controle pleno ou compartilhado da entidade que reporta a informação;
-- (ii) tiver influência significativa sobre a entidade que reporta a informação; ou
-- (iii) for membro do pessoal chave da administração da entidade que reporta a informação ou da controladora da entidade que reporta a informação.
+  - (i) tiver o controle pleno ou compartilhado da entidade que reporta a informação;
+  - (ii) tiver influência significativa sobre a entidade que reporta a informação; ou
+  - (iii) for membro do pessoal chave da administração da entidade que reporta a informação ou da controladora da entidade que reporta a informação.
 - (b) Uma entidade está relacionada com a entidade que reporta a informação se qualquer das condições abaixo for observada:
-- (i) a entidade e a entidade que reporta a informação são membros do mesmo grupo econômico (o que significa dizer que a controladora e cada controlada são interrelacionadas, bem como as entidades sob controle comum são relacionadas entre si);
-- (ii) a entidade é coligada ou controlada em conjunto (joint venture) de outra entidade (ou coligada ou controlada em conjunto de entidade membro de grupo econômico do qual a outra entidade é membro);
-- (iii) ambas as entidades estão sob o controle conjunto (joint ventures) de uma terceira entidade;
-- (iv) uma entidade está sob o controle conjunto (joint venture) de uma terceira entidade e a outra entidade for coligada dessa terceira entidade;
-- (v) a entidade é um plano de benefício pós-emprego cujos beneficiários são os empregados de ambas as entidades, a que reporta a informação e a que está relacionada com a que reporta a informação. Se a entidade que reporta a informação for ela própria um plano de benefício pós-emprego, os empregados que contribuem com a mesma serão também considerados partes relacionadas com a entidade que reporta a informação;
-- (vi) a entidade é controlada, de modo pleno ou sob controle conjunto, por uma pessoa identificada na letra (a);
-- (vii) uma pessoa identificada na letra (a)(i) tem influência significativa sobre a entidade, ou for membro do pessoal chave da administração da entidade (ou de controladora da entidade);
-- (viii) a entidade, ou qualquer membro de grupo do qual ela faz parte, fornece serviços de pessoal-chave da administração da entidade que reporta ou à controladora da entidade que reporta. (Incluído pela Revisão CPC 06)
+  - (i) a entidade e a entidade que reporta a informação são membros do mesmo grupo econômico (o que significa dizer que a controladora e cada controlada são interrelacionadas, bem como as entidades sob controle comum são relacionadas entre si);
+  - (ii) a entidade é coligada ou controlada em conjunto (joint venture) de outra entidade (ou coligada ou controlada em conjunto de entidade membro de grupo econômico do qual a outra entidade é membro);
+  - (iii) ambas as entidades estão sob o controle conjunto (joint ventures) de uma terceira entidade;
+  - (iv) uma entidade está sob o controle conjunto (joint venture) de uma terceira entidade e a outra entidade for coligada dessa terceira entidade;
+  - (v) a entidade é um plano de benefício pós-emprego cujos beneficiários são os empregados de ambas as entidades, a que reporta a informação e a que está relacionada com a que reporta a informação. Se a entidade que reporta a informação for ela própria um plano de benefício pós-emprego, os empregados que contribuem com a mesma serão também considerados partes relacionadas com a entidade que reporta a informação;
+  - (vi) a entidade é controlada, de modo pleno ou sob controle conjunto, por uma pessoa identificada na letra (a);
+  - (vii) uma pessoa identificada na letra (a)(i) tem influência significativa sobre a entidade, ou for membro do pessoal chave da administração da entidade (ou de controladora da entidade);
+  - (viii) a entidade, ou qualquer membro de grupo do qual ela faz parte, fornece serviços de pessoal-chave da administração da entidade que reporta ou à controladora da entidade que reporta. (Incluído pela Revisão CPC 06)
 
 Transação com parte relacionada é a transferência de recursos, serviços ou obrigações entre uma entidade que reporta a informação e uma parte relacionada, independentemente de ser cobrado um preço em contrapartida.
 
@@ -108,9 +108,9 @@ Os termos "controle", "entidade de investimento", "controle conjunto" e "influê
 - <del>(b) dois investidores simplesmente por compartilharem o controle conjunto sobre um empreendimento controlado em conjunto (joint venture);</del>
 - (b) dois empreendedores em conjunto simplesmente por compartilharem o controle conjunto sobre um empreendimento controlado em conjunto (joint venture); (Alterada pela Revisão CPC 03)
 - (c) (i) entidades que proporcionam financiamentos;
-- (ii) sindicatos;
-- (iii) entidades prestadoras de serviços públicos; e
-- (iv) departamentos e agências de Estado que não controlam, de modo pleno ou em conjunto, ou exercem influência significativa sobre a entidade que reporta a informação, simplesmente em virtude dos seus negócios normais com a entidade (mesmo que possam afetar a liberdade de ação da entidade ou participar no seu processo de tomada de decisões);
+  - (ii) sindicatos;
+  - (iii) entidades prestadoras de serviços públicos; e
+  - (iv) departamentos e agências de Estado que não controlam, de modo pleno ou em conjunto, ou exercem influência significativa sobre a entidade que reporta a informação, simplesmente em virtude dos seus negócios normais com a entidade (mesmo que possam afetar a liberdade de ação da entidade ou participar no seu processo de tomada de decisões);
 - (d) cliente, fornecedor, franqueador, concessionário, distribuidor ou agente geral com quem a entidade mantém volume significativo de negócios, meramente em razão da resultante dependência econômica.
 
 12. Na definição de parte relacionada, uma coligada inclui controladas dessa coligada e uma entidade sob controle conjunto (joint venture) inclui controladas de entidade sob controle compartilhado (joint venture). Portanto, por exemplo, a controlada de uma coligada e o investidor que exerce influência significativa sobre a coligada são partes relacionadas um com o outro.
@@ -143,8 +143,8 @@ Os termos "controle", "entidade de investimento", "controle conjunto" e "influê
 
 - (a) montante das transações;
 - (b) montante dos saldos existentes, incluindo compromissos, e:
-- (i) seus prazos e condições, incluindo eventuais garantias, e a natureza da contrapartida a ser utilizada na liquidação; e
-- (ii) detalhes de quaisquer garantias dadas ou recebidas;
+  - (i) seus prazos e condições, incluindo eventuais garantias, e a natureza da contrapartida a ser utilizada na liquidação; e
+  - (ii) detalhes de quaisquer garantias dadas ou recebidas;
 - (c) provisão para créditos de liquidação duvidosa relacionada com o montante dos saldos existentes; e
 - (d) despesa reconhecida durante o período relacionada a dívidas incobráveis ou de liquidação duvidosa de partes relacionadas.
 
@@ -202,8 +202,8 @@ Os termos "controle", "entidade de investimento", "controle conjunto" e "influê
 
 - (a) o nome do ente estatal e a natureza de seu relacionamento com a entidade que reporta a informação (por exemplo, controle, pleno ou compartilhado, ou influência significativa);
 - (b) a informação que segue, em detalhe suficiente, para possibilitar a compreensão dos usuários das demonstrações contábeis da entidade dos efeitos das transações com partes relacionadas nas suas demonstrações contábeis:
-- (i) natureza e montante de cada transação individualmente significativa; e
-- (ii) para outras transações que no conjunto são significativas, mas individualmente não o são, uma indicação qualitativa e quantitativa de sua extensão. Tipos de transações incluem aquelas enumeradas no item 21.
+  - (i) natureza e montante de cada transação individualmente significativa; e
+  - (ii) para outras transações que no conjunto são significativas, mas individualmente não o são, uma indicação qualitativa e quantitativa de sua extensão. Tipos de transações incluem aquelas enumeradas no item 21.
 
 27. Ao recorrer ao julgamento para determinar o nível de detalhe a ser divulgado de acordo com as exigências do item 26(b), a administração da entidade que reporta a informação deve considerar o quão próximo é o relacionamento com a parte relacionada, e outros fatores relevantes para o estabelecimento do nível de significância da transação, ao avaliar se a transação é:
 

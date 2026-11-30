@@ -227,8 +227,8 @@ Subvenção governamental é definida no Pronunciamento Técnico CPC 07 - Subven
 46. As demonstrações contábeis devem divulgar, caso isso não tenha sido feito de outra forma:
 - (a) a natureza das atividades envolvendo cada grupo de ativos biológicos; e
 - (b) mensurações ou estimativas não financeiras de quantidade físicas:
-- (i) de cada grupo de ativos biológicos no final do período; e
-- (ii) da produção agrícola durante o período.
+  - (i) de cada grupo de ativos biológicos no final do período; e
+  - (ii) da produção agrícola durante o período.
 
 <del>47. A entidade deve evidenciar o método e as premissas significativas aplicados na determinação do valor justo de cada grupo de produto agrícola no momento da colheita e de cada grupo de ativos biológicos.</del> (Eliminado pela Revisão CPC 03)
 

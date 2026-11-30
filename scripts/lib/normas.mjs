@@ -3,7 +3,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { alineaEmendada, alineaNumerada } from './alineas.mjs';
+import { alineaEmendada, alineaNumerada, romanaSemRecuo } from './alineas.mjs';
 import { itemColado, itemEmLista, tachadoColado } from './itens.mjs';
 import { estadoEditorial, SEM_FONTE, situacaoDaConferencia, validarAceitas, validarProveniencia } from './estado.mjs';
 
@@ -368,6 +368,12 @@ export function lintar(path, texto, estado) {
   if (emendadas.length)
     p.push({ regra: 'alinea-emendada', nivel: 'aviso', msg: `${emendadas.length} alínea(s) emendada(s) na anterior (ex.: "- (a) …; e (b) …")`, linha: emendadas[0] });
 
+  // 9a. Alínea romana no nível da alínea de letra ("- (a) …" / "- (i) …"): no site parece irmã, não subalínea
+  //     (a regra, com o conserto, está em ./alineas.mjs).
+  const semRecuo = romanaSemRecuo.achar(linhas).map((i) => i + 1);
+  if (semRecuo.length)
+    p.push({ regra: 'romana-sem-recuo', nivel: 'aviso', msg: `${semRecuo.length} alínea(s) romana(s) no nível da alínea de letra; recue com "  - (i)" (estruturar --passo alineas)`, linha: semRecuo[0] });
+
   // 9b. Tabelas: número de milhar truncado ("1.32" por 1.320) e célula mesclada repetida em cada coluna.
   const truncados = numerosTruncados(linhas);
   if (truncados.length)
@@ -401,7 +407,7 @@ export function lintar(path, texto, estado) {
 }
 
 /** Avisos que apontam defeito real (não calibração): em norma revisada, são erro. */
-export const DEFEITOS = new Set(['conferencia-velha', 'conferencia-sem-impressao', 'paragrafo-cortado', 'paragrafo-cortado-maiuscula', 'item-colado', 'item-em-lista', 'tachado-colado', 'alinea-emendada', 'img-placeholder']);
+export const DEFEITOS = new Set(['conferencia-velha', 'conferencia-sem-impressao', 'paragrafo-cortado', 'paragrafo-cortado-maiuscula', 'item-colado', 'item-em-lista', 'tachado-colado', 'alinea-emendada', 'romana-sem-recuo', 'img-placeholder']);
 
 export function analisarTudo() {
   const estado = lerEstado();

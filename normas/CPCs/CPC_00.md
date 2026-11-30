@@ -312,11 +312,11 @@ A presente Estrutura Conceitual revisada foi emitida pelo Iasb em março de 2018
 - (a) no balanço patrimonial, ao reconhecer ativos, passivos e patrimônio líquido;
 - (b) na demonstração do resultado e na demonstração do resultado abrangente,<sup>9</sup> ao reconhecer receitas e despesas; e
 - (c) em outras demonstrações e notas explicativas, ao apresentar e divulgar informações sobre:
-- (i) ativos, passivos, patrimônio líquido, receitas e despesas reconhecidos (ver item 5.1), incluindo informações sobre sua natureza e sobre os riscos resultantes desses ativos e passivos reconhecidos;
-- (ii) ativos e passivos que não foram reconhecidos (ver item 5.6), incluindo informações sobre sua natureza e sobre os riscos resultantes deles;
-- (iii) fluxos de caixa;
-- (iv) contribuições de detentores de direitos sobre o patrimônio e distribuições a eles; e
-- (v) os métodos, premissas e julgamentos utilizados na estimativa dos valores apresentados ou divulgados, e mudanças nesses métodos, premissas e julgamentos.
+  - (i) ativos, passivos, patrimônio líquido, receitas e despesas reconhecidos (ver item 5.1), incluindo informações sobre sua natureza e sobre os riscos resultantes desses ativos e passivos reconhecidos;
+  - (ii) ativos e passivos que não foram reconhecidos (ver item 5.6), incluindo informações sobre sua natureza e sobre os riscos resultantes deles;
+  - (iii) fluxos de caixa;
+  - (iv) contribuições de detentores de direitos sobre o patrimônio e distribuições a eles; e
+  - (v) os métodos, premissas e julgamentos utilizados na estimativa dos valores apresentados ou divulgados, e mudanças nesses métodos, premissas e julgamentos.
 
 #### Período de relatório
 
@@ -425,13 +425,13 @@ Outra forma de fornecer informações sobre parte ou a totalidade dos ativos, pa
 
 - 4.6 Direitos que têm o potencial de produzir benefícios econômicos assumem muitas formas, incluindo:
 - (a) direitos que correspondem à obrigação de outra parte (ver item 4.39), por exemplo:
-- (i) direitos de receber caixa;
-- (ii) direitos de receber produtos ou serviços;
-- (iii) direitos de trocar recursos econômicos com outra parte em condições favoráveis. Esses direitos incluem, por exemplo, contrato a termo para comprar um recurso econômico em condições que são atualmente favoráveis ou a opção de comprar um recurso econômico;
-- (iv) direitos de beneficiar-se de obrigação de outra parte para transferir um recurso econômico se ocorrer evento futuro incerto especificado (ver item 4.37);
+  - (i) direitos de receber caixa;
+  - (ii) direitos de receber produtos ou serviços;
+  - (iii) direitos de trocar recursos econômicos com outra parte em condições favoráveis. Esses direitos incluem, por exemplo, contrato a termo para comprar um recurso econômico em condições que são atualmente favoráveis ou a opção de comprar um recurso econômico;
+  - (iv) direitos de beneficiar-se de obrigação de outra parte para transferir um recurso econômico se ocorrer evento futuro incerto especificado (ver item 4.37);
 - (b) direitos que não correspondem à obrigação de outra parte, por exemplo:
-- (i) direitos sobre bens corpóreos, tais como imobilizado ou estoques. Exemplos desses direitos são direito de utilizar bens corpóreos ou direito de beneficiar-se do valor residual de objeto arrendado;
-- (ii) direitos de utilizar propriedade intelectual.
+  - (i) direitos sobre bens corpóreos, tais como imobilizado ou estoques. Exemplos desses direitos são direito de utilizar bens corpóreos ou direito de beneficiar-se do valor residual de objeto arrendado;
+  - (ii) direitos de utilizar propriedade intelectual.
 - 4.7 Muitos direitos são estabelecidos por contrato, legislação ou meios similares. Por exemplo, a entidade pode obter direitos de deter ou arrendar bem corpóreo, de deter instrumento de dívida ou instrumento patrimonial, ou de deter patente registrada. Contudo, a entidade também pode obter direitos de outras formas, por exemplo:
 - (a) adquirindo ou criando know-how que não seja de domínio público (ver item 4.22); ou
 - (b) por meio do surgimento de obrigação de outra parte devido a essa outra parte não ter capacidade prática para agir de maneira inconsistente com suas práticas usuais, políticas publicadas ou declarações específicas (ver item 4.31).
@@ -456,9 +456,9 @@ Outra forma de fornecer informações sobre parte ou a totalidade dos ativos, pa
 - (a) receber fluxos de caixa contratuais ou outro recurso econômico;
 - (b) trocar recursos econômicos com outra parte em condições favoráveis;
 - (c) produzir fluxos de entrada de caixa ou evitar fluxos de saída de caixa, por exemplo:
-- (i) utilizando o recurso econômico individualmente ou em combinação com outros recursos econômicos para produzir produtos ou prestar serviços;
-- (ii) utilizando o recurso econômico para melhorar o valor de outros recursos econômicos; ou
-- (iii) arrendando o recurso econômico a outra parte;
+  - (i) utilizando o recurso econômico individualmente ou em combinação com outros recursos econômicos para produzir produtos ou prestar serviços;
+  - (ii) utilizando o recurso econômico para melhorar o valor de outros recursos econômicos; ou
+  - (iii) arrendando o recurso econômico a outra parte;
 - (d) receber caixa ou outros recursos econômicos por meio da venda do recurso econômico; ou
 - (e) extinguir passivos por meio da transferência do recurso econômico.
 - 4.17 Embora o valor do recurso econômico decorra do seu potencial atual de produzir benefícios econômicos futuros, o recurso econômico é o direito presente que contém esse potencial e, não, os benefícios econômicos futuros que o direito pode produzir. Por exemplo, o valor da opção comprada decorre de seu potencial de produzir benefícios econômicos por meio do exercício da opção em data futura. Contudo, o recurso econômico é o direito presente - o direito de exercer a opção em data futura. O recurso econômico não é o benefício econômico futuro que o titular receberá se a opção for exercida.
@@ -533,10 +533,10 @@ Outra forma de fornecer informações sobre parte ou a totalidade dos ativos, pa
 - 4.50 Se a entidade transfere parte de ativo ou parte de passivo, a unidade pode mudar nessa ocasião, de modo que o componente transferido e o componente mantido tornam-se unidades de conta separadas (ver itens de 5.26 a 5.33).
 - 4.51 Uma unidade de conta é selecionada para fornecer informações úteis, o que implica que:
 - (a) as informações fornecidas sobre o ativo ou passivo e sobre quaisquer receitas e despesas relacionadas devem ser relevantes. Tratar um grupo de direitos e obrigações como uma única unidade de conta pode fornecer informações mais relevantes do que tratar cada direito ou obrigação como unidade de conta separada se, por exemplo, esses direitos e obrigações:
-- (i) não puderem ser ou provavelmente não sejam o objeto de transações separadas;
-- (ii) não puderem vencer ou provavelmente não vencerem em diferentes normas;
-- (iii) tiverem características e riscos econômicos similares e, assim, provavelmente tiverem implicações similares para as perspectivas de futuros fluxos de entrada de caixa líquidos para a entidade ou fluxos de saída de caixa líquidos da entidade; ou
-- (iv) forem utilizados em conjunto nas atividades do negócio conduzidas pela entidade para produzir fluxos de caixa e forem mensurados por referência a estimativas de seus fluxos de caixa futuros interdependentes;
+  - (i) não puderem ser ou provavelmente não sejam o objeto de transações separadas;
+  - (ii) não puderem vencer ou provavelmente não vencerem em diferentes normas;
+  - (iii) tiverem características e riscos econômicos similares e, assim, provavelmente tiverem implicações similares para as perspectivas de futuros fluxos de entrada de caixa líquidos para a entidade ou fluxos de saída de caixa líquidos da entidade; ou
+  - (iv) forem utilizados em conjunto nas atividades do negócio conduzidas pela entidade para produzir fluxos de caixa e forem mensurados por referência a estimativas de seus fluxos de caixa futuros interdependentes;
 - (b) as informações fornecidas sobre o ativo ou passivo e sobre quaisquer receitas e despesas relacionadas devem representar fidedignamente a essência da transação ou outro evento do qual resultaram. Portanto, pode ser necessário tratar direitos ou obrigações provenientes de diferentes fontes como uma única unidade de conta, ou separar os direitos ou obrigações provenientes de uma única fonte (ver item 4.62). Da mesma forma, para fornecer representação fidedigna de direitos e obrigações não relacionados pode ser necessário reconhecê-los e mensurá-los separadamente.
 - 4.52 Assim como custo restringe outras decisões de relatório financeiro, também restringe a seleção de unidade de conta. Portanto, ao selecionar uma unidade de conta, é importante considerar se é provável que os benefícios das informações fornecidas a usuários das demonstrações contábeis ao selecionar essa unidade de conta justifiquem os custos de fornecer e utilizar essas informações. Em geral, os custos associados ao reconhecimento e à mensuração de ativos, passivos, receitas e despesas aumentam conforme o tamanho da unidade de conta diminui. Assim, de modo geral, os direitos e obrigações decorrentes da mesma origem são separados somente se as informações resultantes são mais úteis e os benefícios superam os custos.
 - 4.53 Às vezes, tanto direitos como obrigações decorrem da mesma origem. Por exemplo, alguns contratos estabelecem tanto direitos como obrigações para cada uma das partes. Se esses direitos e obrigações são interdependentes e não podem ser separados, eles constituem um único ativo ou passivo inseparável e, assim, formam uma única unidade de conta. Por exemplo, esse é o caso de contratos executórios (ver item 4.57). Por outro lado, se os direitos são separáveis das obrigações, às vezes pode ser apropriado agrupar os direitos separadamente das obrigações, resultando na identificação de um ou mais ativos e passivos separados. Em outros casos, pode ser mais apropriado agrupar direitos e obrigações separáveis em uma única unidade de conta, tratando-as como um único ativo ou um único passivo.
@@ -606,15 +606,15 @@ Outra forma de fornecer informações sobre parte ou a totalidade dos ativos, pa
 - 5.3 O reconhecimento vincula os elementos, o balanço patrimonial e a demonstração do resultado e a demonstração do resultado abrangente, conforme abaixo (ver Diagrama 5.1):
 - (a) no balanço patrimonial no início e no final do período de relatório, total do ativo menos total do passivo equivale ao total do patrimônio líquido; e
 - (b) alterações reconhecidas no patrimônio líquido durante o período de relatório compreendem:
-- (i) receitas menos despesas reconhecidas na demonstração do resultado e na demonstração do resultado abrangente; mais
-- (ii) contribuições de detentores de direitos sobre o patrimônio, menos distribuições aos detentores de direitos sobre o patrimônio.
+  - (i) receitas menos despesas reconhecidas na demonstração do resultado e na demonstração do resultado abrangente; mais
+  - (ii) contribuições de detentores de direitos sobre o patrimônio, menos distribuições aos detentores de direitos sobre o patrimônio.
 - 5.4 As demonstrações estão vinculadas porque o reconhecimento de item (ou mudança em seu valor contábil) exige o reconhecimento ou desreconhecimento de um ou mais outros itens (ou mudanças no valor contábil de um ou mais outros itens). Por exemplo:
 - (a) o reconhecimento de receita ocorre ao mesmo tempo que:
-- (i) o reconhecimento inicial do ativo, ou aumento no valor contábil do ativo; ou
-- (ii) o desreconhecimento do passivo, ou diminuição no valor contábil do passivo;
+  - (i) o reconhecimento inicial do ativo, ou aumento no valor contábil do ativo; ou
+  - (ii) o desreconhecimento do passivo, ou diminuição no valor contábil do passivo;
 - (b) o reconhecimento de despesa ocorre ao mesmo tempo que:
-- (i) o reconhecimento inicial do passivo, ou aumento no valor contábil do passivo; ou
-- (ii) o desreconhecimento do ativo, ou diminuição no valor contábil do ativo.
+  - (i) o reconhecimento inicial do passivo, ou aumento no valor contábil do passivo; ou
+  - (ii) o desreconhecimento do ativo, ou diminuição no valor contábil do ativo.
 
 **Diagrama 5.1: Como o reconhecimento vincula os elementos das demonstrações contábeis**
 
@@ -688,9 +688,9 @@ Outra forma de fornecer informações sobre parte ou a totalidade dos ativos, pa
 - (a) desreconhecendo quaisquer ativos ou passivos que expiraram ou foram consumidos, recebidos, executados ou transferidos, e reconhecendo quaisquer receitas ou despesas resultantes. No restante deste Capítulo, o termo 'componente transferido' refere-se a todos esses ativos e passivos;
 - (b) continuando a reconhecer os ativos ou passivos retidos, denominados 'componente retido', se houver. Esse componente retido torna-se uma unidade de conta separada do componente transferido. Dessa forma, nenhuma receita ou despesa deve ser reconhecida no componente retido como resultado do desreconhecimento do componente transferido, salvo se o reconhecimento resulta na mudança nos requisitos de mensuração aplicáveis ao componente retido; e
 - (c) aplicando um ou mais dos seguintes procedimentos, se isso for necessário para alcançar um ou ambos os objetivos descritos no item 5.27:
-- (i) apresentar qualquer componente retido separadamente no balanço patrimonial;
-- (ii) apresentar separadamente na demonstração do resultado e na demonstração do resultado abrangente quaisquer receitas ou despesas reconhecidas como resultado do desreconhecimento do componente transferido; ou
-- (iii) fornecer informações explicativas.
+  - (i) apresentar qualquer componente retido separadamente no balanço patrimonial;
+  - (ii) apresentar separadamente na demonstração do resultado e na demonstração do resultado abrangente quaisquer receitas ou despesas reconhecidas como resultado do desreconhecimento do componente transferido; ou
+  - (iii) fornecer informações explicativas.
 - 5.29 Em alguns casos, a entidade pode parecer transferir o ativo ou passivo, mas esse ativo ou passivo, não obstante, pode permanecer sendo ativo ou passivo da entidade. Por exemplo:
 - (a) se a entidade aparentemente tiver transferido o ativo, mas mantém exposição a significativas variações positivas ou negativas no valor dos benefícios econômicos que podem ser produzidos pelo ativo, isso algumas vezes indica que a entidade pode continuar controlando esse ativo (ver item 4.24); ou
 - (b) se a entidade tiver transferido o ativo a outra parte que detém o ativo como um agente da entidade, o transferente ainda controla o ativo (ver item 4.25).
@@ -973,8 +973,8 @@ Ao selecionar essas bases de mensuração, é necessário considerar os fatores 
 - 6.86 Nesses casos, a receita total ou a despesa total decorrente no período da mudança no valor corrente do ativo ou passivo é separada e classificada (ver itens de 7.14 a 7.19) de modo que:
 - (a) a demonstração do resultado inclui as receitas ou despesas mensuradas, aplicando a base de mensuração escolhida para essa demonstração; e
 - (b) a demonstração do resultado abrangente inclui todas as receitas ou despesas remanescentes. Como resultado, os outros resultados abrangentes acumulados referentes a esse ativo ou passivo equivalem à diferença entre:
-- (i) o valor contábil do ativo ou passivo no balanço patrimonial; e
-- (ii) o valor contábil que teria sido determinado aplicando a base de mensuração selecionada para a demonstração do resultado.
+  - (i) o valor contábil do ativo ou passivo no balanço patrimonial; e
+  - (ii) o valor contábil que teria sido determinado aplicando a base de mensuração selecionada para a demonstração do resultado.
 
 ### Mensuração do patrimônio líquido
 

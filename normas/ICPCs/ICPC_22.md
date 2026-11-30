@@ -94,9 +94,9 @@ A1. Ao aplicar o item 13, a entidade deve avaliar a relevância e o efeito da mu
 A2. Os exemplos abaixo de mudanças em fatos e circunstâncias ou novas informações que, dependendo das circunstâncias, podem resultar na reavaliação do julgamento ou da estimativa requerida por esta Interpretação incluem, sem limitação:
 
 - (a) exames ou ações por autoridade fiscal. Por exemplo:
-- (i) concordância ou discordância pela autoridade fiscal do tratamento fiscal ou de tratamento fiscal similar utilizado pela entidade;
-- (ii) informações com as quais a autoridade fiscal concordou ou discordou em relação a tratamento fiscal similar utilizado por outra entidade; e
-- (iii) informações sobre o valor recebido ou pago para liquidar um tratamento fiscal similar;
+  - (i) concordância ou discordância pela autoridade fiscal do tratamento fiscal ou de tratamento fiscal similar utilizado pela entidade;
+  - (ii) informações com as quais a autoridade fiscal concordou ou discordou em relação a tratamento fiscal similar utilizado por outra entidade; e
+  - (iii) informações sobre o valor recebido ou pago para liquidar um tratamento fiscal similar;
 - (b) mudanças em regras estabelecidas pela autoridade fiscal;
 - (c) a extinção/prescrição do direito de a autoridade fiscal examinar ou reexaminar o tratamento fiscal.
 

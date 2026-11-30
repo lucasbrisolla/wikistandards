@@ -51,12 +51,12 @@ em contrapartida de o concessionário:
 - (a) descrição do acordo contratual;
 - (b) termos significativos do contrato que possam afetar o montante, o período de ocorrência e a certeza dos fluxos de caixa futuros (por exemplo, período da concessão, datas de reajustes nos preços e bases sobre as quais o reajuste ou renegociação serão determinados);
 - (c) natureza e extensão (por exemplo, quantidade, período de ocorrência ou montante, conforme o caso) de:
-- (i) direitos de uso de ativos especificados;
-- (ii) obrigação de prestar serviços ou direitos de receber serviços;
-- (iii) obrigações para adquirir ou construir itens da infraestrutura da concessão;
-- (iv) obrigação de entregar ou direito de receber ativos especificados no final do prazo da concessão;
-- (v) opção de renovação ou de rescisão; e
-- (vi) outros direitos e obrigações (por exemplo, grandes manutenções periódicas);
+  - (i) direitos de uso de ativos especificados;
+  - (ii) obrigação de prestar serviços ou direitos de receber serviços;
+  - (iii) obrigações para adquirir ou construir itens da infraestrutura da concessão;
+  - (iv) obrigação de entregar ou direito de receber ativos especificados no final do prazo da concessão;
+  - (v) opção de renovação ou de rescisão; e
+  - (vi) outros direitos e obrigações (por exemplo, grandes manutenções periódicas);
 - (d) mudanças no contrato ocorridas durante o período; e
 - (e) como o contrato de concessão foi classificado.
 
