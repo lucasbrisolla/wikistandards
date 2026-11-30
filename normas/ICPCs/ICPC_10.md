@@ -113,9 +113,9 @@
 34. Os avaliadores devem apresentar relatório de avaliação fundamentado e com informações mínimas que permitam o pleno atendimento às práticas contábeis. Assim, esse relatório deve conter:
 
 - (a) indicação dos critérios de avaliação, das premissas e dos elementos de comparação adotados, tais como:
-- (i) antecedentes internos: investimentos em substituições dos bens, informações relacionadas à sobrevivência dos ativos, informações contábeis, especificações técnicas e inventários físicos existentes;
-- (ii) antecedentes externos: informações referentes ao ambiente econômico onde a entidade opera, novas tecnologias, benchmarking, recomendações e manuais de fabricantes e taxas de vivência dos bens;
-- (iii) estado de conservação dos bens: informações referentes a manutenção, falhas e eficiência dos bens; e outros dados que possam servir de padrão de comparação, todos suportados, dentro do possível, pelos documentos relativos aos bens avaliados;
+  - (i) antecedentes internos: investimentos em substituições dos bens, informações relacionadas à sobrevivência dos ativos, informações contábeis, especificações técnicas e inventários físicos existentes;
+  - (ii) antecedentes externos: informações referentes ao ambiente econômico onde a entidade opera, novas tecnologias, benchmarking, recomendações e manuais de fabricantes e taxas de vivência dos bens;
+  - (iii) estado de conservação dos bens: informações referentes a manutenção, falhas e eficiência dos bens; e outros dados que possam servir de padrão de comparação, todos suportados, dentro do possível, pelos documentos relativos aos bens avaliados;
 - (b) localização física e correlação com os registros contábeis ou razões auxiliares;
 - (c) valor residual dos bens para as situações em que a entidade tenha o histórico e a prática de alienar os bens após um período de utilização; e
 - (d) a vida útil remanescente estimada com base em informações e alinhamento ao planejamento geral do negócio da entidade.
