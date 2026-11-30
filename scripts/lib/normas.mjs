@@ -3,7 +3,8 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { itemColado, itemEmLista } from './itens.mjs';
+import { alineaEmendada, alineaNumerada } from './alineas.mjs';
+import { itemColado, itemEmLista, tachadoColado } from './itens.mjs';
 import { estadoEditorial, SEM_FONTE, situacaoDaConferencia, validarAceitas, validarProveniencia } from './estado.mjs';
 
 export { SEM_FONTE, validarAceitas, validarProveniencia };
@@ -203,14 +204,6 @@ export function celulasRepetidas(linhas) {
     .filter(Boolean);
 }
 
-/** "- (a) …; e (b) …": a alínea seguinte (letra seguinte) emendada dentro da linha da anterior. */
-export function alineaEmendada(linha) {
-  const m = /^- \(([a-y])\) /.exec(linha);
-  if (!m) return false;
-  const seguinte = String.fromCharCode(m[1].charCodeAt(0) + 1);
-  return new RegExp(`;\\s+(e|ou)\\s+\\(${seguinte}\\)\\s`).test(linha);
-}
-
 /**
  * Regras mecânicas. Cada problema: { regra, nivel: 'erro'|'aviso', msg, linha? }.
  * Só `erro` impede a norma de contar como concluída.
@@ -245,7 +238,7 @@ export function lintar(path, texto, estado) {
   });
 
   // 3. Alíneas viradas em lista numerada pela conversão: "3. (a)".
-  const quebradas = linhas.map((l, i) => (/^\d+\.\s+\([a-z]{1,4}\)/.test(l) ? i + 1 : 0)).filter(Boolean);
+  const quebradas = alineaNumerada.achar(linhas).map((i) => i + 1);
   if (quebradas.length)
     p.push({
       regra: 'alinea-quebrada',
@@ -352,18 +345,8 @@ export function lintar(path, texto, estado) {
       linha: cortadosM[0],
     });
 
-  // 8b. Item numerado colado numa linha tachada: o Markdown só deixa lista numerada interromper um
-  //     parágrafo se começar em 1, então "4. …" logo depois de "<del>…</del>" vira continuação dela.
-  const colados = linhas
-    .map((l, i) => {
-      if (i === 0) return 0;
-      // item numerado logo depois de linha tachada
-      if (/^<del>.*<\/del>/.test(linhas[i - 1]) && /^\d+[A-Z]?\. /.test(l) && !/^1\. /.test(l)) return i + 1;
-      // parágrafo tachado logo depois de item de lista: vira continuação do item
-      if (/^- /.test(linhas[i - 1]) && /^<del>\d/.test(l)) return i + 1;
-      return 0;
-    })
-    .filter(Boolean);
+  // 8b. Tachado colado a um item vizinho (a regra, com o conserto, está em ./itens.mjs).
+  const colados = tachadoColado.achar(linhas).map((i) => i + 1);
   if (colados.length)
     p.push({ regra: 'tachado-colado', nivel: 'aviso', msg: `${colados.length} linha(s) tachada(s) colada(s) a um item vizinho; separe com uma linha em branco`, linha: colados[0] });
 
@@ -381,7 +364,7 @@ export function lintar(path, texto, estado) {
     p.push({ regra: 'item-em-lista', nivel: 'aviso', msg: `${emLista.length} item(ns) como lista ("- B1.") ou título ("### 70K."); tire o marcador e separe com linha em branco (estruturar --passo itens)`, linha: emLista[0] });
 
   // 9. Alínea seguinte emendada na anterior: "- (a) …; e (b) …".
-  const emendadas = linhas.map((l, i) => (alineaEmendada(l) ? i + 1 : 0)).filter(Boolean);
+  const emendadas = alineaEmendada.achar(linhas).map((i) => i + 1);
   if (emendadas.length)
     p.push({ regra: 'alinea-emendada', nivel: 'aviso', msg: `${emendadas.length} alínea(s) emendada(s) na anterior (ex.: "- (a) …; e (b) …")`, linha: emendadas[0] });
 

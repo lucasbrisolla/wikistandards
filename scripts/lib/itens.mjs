@@ -58,3 +58,23 @@ export const itemColado = {
     return out;
   },
 };
+
+// tachado colado: o Markdown só deixa lista numerada interromper um parágrafo se começar em 1, então "4. …" logo
+// depois de "<del>…</del>" vira continuação dela; e o parágrafo tachado ("<del>4. …") logo depois de alínea vira
+// continuação da alínea. Alínea tachada em lista ("<del>- (a) …") não é defeito.
+const colaNoTachado = (cima, linha) =>
+  (/^<del>.*<\/del>/.test(cima) && /^\d+[A-Z]?\. /.test(linha) && !/^1\. /.test(linha)) || (/^- /.test(cima) && /^<del>\d/.test(linha));
+
+/** Defeito "tachado colado a um item vizinho": sobre a lista de linhas. */
+export const tachadoColado = {
+  achar: (linhas) => linhas.flatMap((l, i) => (i > 0 && colaNoTachado(linhas[i - 1], l) ? [i] : [])),
+  /** Linha em branco entre o tachado e o item vizinho. */
+  consertar(linhas) {
+    const out = [];
+    for (const l of linhas) {
+      if (out.length && colaNoTachado(out[out.length - 1], l)) out.push('');
+      out.push(l);
+    }
+    return out;
+  },
+};
