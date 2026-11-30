@@ -43,8 +43,7 @@ export const alineaNumerada = {
 };
 
 /**
- * "Romana sem recuo": "- (i)" no nível da alínea de letra, quando é subalínea. O passo de estrutura conserta;
- * o lint ainda não acusa (as normas concluídas têm casos assim, aceitos até decisão do usuário).
+ * "Romana sem recuo": "- (i)" no nível da alínea de letra, quando é subalínea (no site parece irmã dela).
  */
 export const romanaSemRecuo = {
   achar: (linhas) => classificar(linhas).flatMap((c, i) => (c?.romana && c.prefixo === '- ' ? [i] : [])),

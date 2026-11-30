@@ -284,3 +284,13 @@ test('"sem fonte" também é comparado pela impressão do Markdown', async () =>
   const e = estado({ proveniencia: { [NORMA]: SEM_FONTE }, texto_conferido: { [NORMA]: createHash('sha256').update('outro').digest('hex') } });
   assert.deepEqual(regras(lintar(NORMA, TEXTO, e), 'erro'), ['conferencia-velha']);
 });
+
+test('romana sem recuo: "- (i)" no nível da alínea de letra é erro em revisada e aviso em norma crua', () => {
+  const texto = `${TEXTO}\n- (a) um;\n- (i) sub;\n- (ii) sub2;\n- (b) dois.\n`;
+  const rev = lintar(NORMA, texto, estado(emDia(texto)));
+  assert.deepEqual(regras(rev, 'erro'), ['romana-sem-recuo']);
+  assert.match(rev.find((p) => p.regra === 'romana-sem-recuo').msg, /2 alínea/);
+  assert.deepEqual(regras(lintar(NORMA, texto, estado({ revisados: [] })), 'aviso'), ['romana-sem-recuo']);
+  const recuada = `${TEXTO}\n- (a) um;\n  - (i) sub;\n- (h) oito;\n- (i) nove.\n`;
+  assert.ok(!regras(lintar(NORMA, recuada, estado(emDia(recuada)))).includes('romana-sem-recuo'));
+});
