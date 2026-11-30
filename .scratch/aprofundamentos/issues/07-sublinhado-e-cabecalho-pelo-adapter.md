@@ -4,9 +4,13 @@
 
 **Blocked by:** 06 (Port de PDF e detecção de tachado testável sem PDF).
 
-**Status:** ready-for-agent
+**Status:** resolved
 
-- [ ] Nenhuma ferramenta chama o poppler fora do adapter.
-- [ ] Testes da leitura de sublinhado com fixture (sublinhado, tachado, borda de tabela rejeitada).
-- [ ] A leitura das Revisões 26, 28 e 29 dá o mesmo resultado de antes; a auditoria das normas incorporadas continua passando.
-- [ ] Mutações pegas.
+- [x] Nenhuma ferramenta chama o poppler fora do adapter.
+- [x] Testes da leitura de sublinhado com fixture (sublinhado, tachado, borda de tabela rejeitada).
+- [x] A leitura das Revisões 26, 28 e 29 dá o mesmo resultado de antes; a auditoria das normas incorporadas continua passando.
+- [x] Mutações pegas.
+
+## Comments
+
+Resolvido em 29/11/2026 (ferramentas locais). `marcas-revisao`: leitura das marcas virou `marcasDasPaginas(paginas, { tudo })`, pura sobre o port de PDF; `marcasDaRevisao` só liga `abrirPdf` a ela; `marcar` recebe caixas já em pixels (a escala saiu daqui). `cabecalho`: texto da primeira página por `extrairPaginas(pdf, { de: 1, ate: 1 })` (o adapter ganhou a faixa de páginas). Só o `poppler.mjs` chama o poppler. Testes da leitura com páginas montadas (sublinhado, tachado, borda de tabela rejeitada, tachado vence) e da faixa de páginas com PDF real de duas páginas; montador `imagemComRetangulos` no `repo-falso.mjs`. Acervo: leitura das Revisões 26, 28 e 29 idêntica byte a byte (116, 3.120 e 914 linhas); auditoria das 33 incorporadas passa; cabeçalho do CPC 29 confere. 5 mutações novas (1 sobreviveu e ganhou teste), 55/55.
