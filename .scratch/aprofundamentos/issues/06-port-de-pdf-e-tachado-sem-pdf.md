@@ -4,9 +4,13 @@
 
 **Blocked by:** None (can start immediately).
 
-**Status:** ready-for-agent
+**Status:** resolved
 
-- [ ] Um adapter real (poppler) e um de fixture, com a mesma interface; nenhuma chamada direta ao poppler na detecção de tachado.
-- [ ] Testes da detecção de tachado com fixture (linha tachada, palavra sublinhada, borda de tabela) sem PDF.
-- [ ] Conferência de tachados no acervo real dá o mesmo resultado de antes nas normas concluídas.
-- [ ] Mutações pegas.
+- [x] Um adapter real (poppler) e um de fixture, com a mesma interface; nenhuma chamada direta ao poppler na detecção de tachado.
+- [x] Testes da detecção de tachado com fixture (linha tachada, palavra sublinhada, borda de tabela) sem PDF.
+- [x] Conferência de tachados no acervo real dá o mesmo resultado de antes nas normas concluídas.
+- [x] Mutações pegas.
+
+## Comments
+
+Resolvido em 29/11/2026 (ferramentas locais). Port de PDF = páginas `{ numero, linhas (caixas em pixels), imagem() }`. Adapter real: `abrirPdf` no `poppler.mjs`, que agora guarda também `lerBbox`/`lerPgm`, a conversão pontos→pixels e o erro claro de poppler ausente; adapter de teste: páginas montadas à mão. Detecção pura: `tachadosDasPaginas` e `palavrasDasPaginas`; `acharTachados`/`acharPalavrasDoPdf` só ligam as duas pontas. Testes sem PDF (páginas montadas) e com PDF mínimo real de uma e de duas páginas, com risco desenhado (`pdfMinimo`/`pdfPaginas` em `repo-falso.mjs`). Conferência no acervo: palavras, tachadas e linhas tachadas idênticas byte a byte, antes e depois, nas 35 concluídas com PDF. 7 mutações novas (2 sobreviveram e ganharam o teste de duas páginas), 50/50. Ainda chamam o poppler por conta própria: `marcas-revisao` e `cabecalho` (ticket 07).
