@@ -4,9 +4,13 @@
 
 **Blocked by:** None (can start immediately).
 
-**Status:** ready-for-agent
+**Status:** resolved
 
-- [ ] Um módulo de fonte da norma; as ferramentas não resolvem PDF nem caminho por conta própria.
-- [ ] Mesma precedência de opções em todas as ferramentas (teste da precedência).
-- [ ] Aceitar respeita a pasta de PDFs indicada; a biblioteca Python acha o repositório sem caminho fixo.
-- [ ] Mutações pegas.
+- [x] Um módulo de fonte da norma; as ferramentas não resolvem PDF nem caminho por conta própria.
+- [x] Mesma precedência de opções em todas as ferramentas (teste da precedência).
+- [x] Aceitar respeita a pasta de PDFs indicada; a biblioteca Python acha o repositório sem caminho fixo.
+- [x] Mutações pegas.
+
+## Comments
+
+Resolvido em 29/11/2026 (ferramentas locais). Módulo `fonte.mjs`: `fonteDaNorma(md, { argv, env })` devolve caminho no site, família, pasta de PDFs, PDF e o nome relativo do PDF; `pastaDePdfs`, `localizarPdf`, `arquivoDoPdf` e a pasta padrão moram só aqui (saíram do módulo de lote, da conferência e de cada ferramenta). Precedência: `--pdf` > PDF na pasta; pasta = `--pdfs` > `PDF_DIR` > padrão. Migradas: aceitar (agora respeita `--pdfs`), cabeçalho, concluir, tabelas, conferir-tachados, histórico, limpar-marcadores, verificar-fidelidade e tachados. `aplicar.py` acha o repositório por `SITE_DIR` ou pela pasta irmã, como o `repo.mjs` (os scripts de lote antigos ficam como histórico). Testes da precedência e dos casos sem PDF; 6 mutações novas (1 sobreviveu e ganhou teste), 60/60 e 6/6. No acervo: CPC 29 concluído e verificado sem mudança; aceitar com `--pdfs` para pasta sem o PDF responde "sem fonte".
