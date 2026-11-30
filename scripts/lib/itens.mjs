@@ -36,3 +36,25 @@ export const itemEmLista = {
     return t && tituloDeItem(t[1]) ? t[1] : linha;
   },
 };
+
+// item colado: o item logo abaixo de outra linha de texto vira o mesmo parágrafo (ou a continuação de uma
+// alínea). "B24.", "33B." e "60M" nunca abrem lista no Markdown; "6." abre lista numerada quando a linha de
+// cima é "5." ou uma alínea, e aí o site mostra certo. Título, tabela e HTML de tabela já separam.
+const SO_NUMERO = /^(?:<del>)?\d+\. /;
+const cola = (cima, linha) =>
+  ehItem(linha) && cima.trim() !== '' && !/^(#|\||<\/?t)/.test(cima) && !(SO_NUMERO.test(linha) && /^((?:<del>)?\d+\. |\s*- )/.test(cima));
+
+/** Defeito "item colado no parágrafo de cima": sobre a lista de linhas (depende da linha anterior). */
+export const itemColado = {
+  /** Índices (base 0) dos itens colados na linha de cima. */
+  achar: (linhas) => linhas.flatMap((l, i) => (i > 0 && cola(linhas[i - 1], l) ? [i] : [])),
+  /** Linha em branco antes de cada item colado. */
+  consertar(linhas) {
+    const out = [];
+    for (const l of linhas) {
+      if (out.length && cola(out[out.length - 1], l)) out.push('');
+      out.push(l);
+    }
+    return out;
+  },
+};

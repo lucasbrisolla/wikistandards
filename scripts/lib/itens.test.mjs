@@ -40,3 +40,43 @@ test('propriedade: consertado, o defeito some; consertar de novo não muda nada'
     assert.equal(itemEmLista.consertar(uma), uma, l);
   }
 });
+
+// ---------- item colado no parágrafo de cima ----------
+
+const { itemColado } = await import('./itens.mjs');
+const COLADOS = [
+  ['B23. Texto.', 'B24. Outro.'],
+  ['33A. Um.', '33B. Dois.'],
+  ['5C. Texto.', '6. Outro.'],
+  ['60L Texto.', '60M Outro.'],
+  ['Parágrafo.', '12. Item.'],
+  ['- (a) alínea;', 'B2. Item seguinte.'],
+  ['“50. O valor depreciável', '51. O valor residual'],
+];
+const SEPARADOS = [
+  ['3. Texto.', '4. Outro.'], // lista numerada: o site mostra certo
+  ['- (b) alínea;', '5. Item.'],
+  ['  - (ii) romana;', '6. Item.'],
+  ['### Título', '5. Item.'],
+  ['| a | b |', 'B1. Item.'],
+  ['<td>x</td>', 'B1. Item.'],
+  ['5A. Texto.', '', '6. Outro.'],
+];
+
+test('item colado: achar devolve a linha do item (0-based) só quando ele gruda no de cima', () => {
+  for (const ls of COLADOS) assert.deepEqual(itemColado.achar(ls), [1], ls.join(' / '));
+  for (const ls of SEPARADOS) assert.deepEqual(itemColado.achar(ls), [], ls.join(' / '));
+});
+
+test('item colado: consertar põe linha em branco antes do item; o resto fica igual', () => {
+  assert.deepEqual(itemColado.consertar(['33A. Um.', '33B. Dois.', '5C. Três.', '6. Quatro.', '7. Cinco.']), ['33A. Um.', '', '33B. Dois.', '', '5C. Três.', '', '6. Quatro.', '7. Cinco.']);
+  for (const ls of SEPARADOS) assert.deepEqual(itemColado.consertar(ls), ls, ls.join(' / '));
+});
+
+test('item colado, propriedade: consertado não é acusado; consertar de novo não muda nada', () => {
+  for (const ls of [...COLADOS, ...SEPARADOS]) {
+    const uma = itemColado.consertar(ls);
+    assert.deepEqual(itemColado.achar(uma), [], ls.join(' / '));
+    assert.deepEqual(itemColado.consertar(uma), uma, ls.join(' / '));
+  }
+});

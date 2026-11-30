@@ -3,7 +3,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ehItem, itemEmLista } from './itens.mjs';
+import { itemColado, itemEmLista } from './itens.mjs';
 import { estadoEditorial, SEM_FONTE, situacaoDaConferencia, validarAceitas, validarProveniencia } from './estado.mjs';
 
 export { SEM_FONTE, validarAceitas, validarProveniencia };
@@ -204,10 +204,6 @@ export function celulasRepetidas(linhas) {
 }
 
 /** "- (a) …; e (b) …": a alínea seguinte (letra seguinte) emendada dentro da linha da anterior. */
-// "6." abaixo de "5." ou de alínea abre lista numerada (o site mostra certo); os outros rótulos grudam
-const COLA_ITEM = (cima, l) =>
-  cima.trim() !== '' && !/^(#|\||<\/?t)/.test(cima) && !(/^(?:<del>)?\d+\. /.test(l) && /^((?:<del>)?\d+\. |\s*- )/.test(cima));
-
 export function alineaEmendada(linha) {
   const m = /^- \(([a-y])\) /.exec(linha);
   if (!m) return false;
@@ -371,11 +367,8 @@ export function lintar(path, texto, estado) {
   if (colados.length)
     p.push({ regra: 'tachado-colado', nivel: 'aviso', msg: `${colados.length} linha(s) tachada(s) colada(s) a um item vizinho; separe com uma linha em branco`, linha: colados[0] });
 
-  // 8c. Item logo abaixo de outra linha de texto vira o mesmo parágrafo (ou a continuação de uma alínea).
-  //     "B24.", "33B." e "60M" nunca são lista no Markdown; "6." é, quando a linha de cima é "5." ou alínea.
-  const itensColados = linhas
-    .map((l, i) => (i > 0 && ehItem(l) && COLA_ITEM(linhas[i - 1], l) ? i + 1 : 0))
-    .filter(Boolean);
+  // 8c. Item colado no parágrafo de cima (a regra, com o conserto, está em ./itens.mjs).
+  const itensColados = itemColado.achar(linhas).map((i) => i + 1);
   if (itensColados.length)
     p.push({ regra: 'item-colado', nivel: 'aviso', msg: `${itensColados.length} item(ns) ("B24.", "33B.") colado(s) na linha de cima, no mesmo parágrafo; separe com uma linha em branco`, linha: itensColados[0] });
 
