@@ -124,7 +124,7 @@
     "normas/CPCs/CPC_00.md": {
       "arquivo": "CPCs/CPC 00.pdf",
       "sha256": "acb69b58ab30db63f39550bb4d1d95de2275eb70fb82f9a333de9512333c920d",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-11-29",
       "revisao": "CPC 00",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
@@ -1637,7 +1637,7 @@
     ]
   },
   "texto_conferido": {
-    "normas/CPCs/CPC_00.md": "b87c0b0897e18a0958182048fce78c71542e17712d5d85603bfb9d6a3f264ab5",
+    "normas/CPCs/CPC_00.md": "7fa5fb041a314c1765eef54597d9bcc41f3760c455ee415152e925666c76519d",
     "normas/CPCs/CPC_01.md": "e1900ab4e5c120ccf86dccbe648347febc6ab8f7b2dc8e59ed6b481a67a419ae",
     "normas/CPCs/CPC_02.md": "fe6ad1904df5fe5dcb5186d39ab109378526f0c75c64daccc1825af541ee7276",
     "normas/CPCs/CPC_03.md": "972f6e62975dde3f8e3fa68422679a26030a0be179807b92d8b987d3901fef87",
