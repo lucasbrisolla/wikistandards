@@ -26,6 +26,7 @@
     "normas/CPCs/CPC_24.md",
     "normas/CPCs/CPC_26.md",
     "normas/CPCs/CPC_27.md",
+    "normas/CPCs/CPC_28.md",
     "normas/CPCs/CPC_29.md",
     "normas/CPCs/CPC_30.md",
     "normas/CPCs/CPC_35.md",
@@ -75,6 +76,7 @@
     "normas/CPCs/CPC_24.md": 5,
     "normas/CPCs/CPC_26.md": 119,
     "normas/CPCs/CPC_27.md": 26,
+    "normas/CPCs/CPC_28.md": 71,
     "normas/CPCs/CPC_29.md": 63,
     "normas/CPCs/CPC_35.md": 36,
     "normas/CPCs/CPC_42.md": 2,
@@ -320,6 +322,14 @@
       "revisao": "CPC_27_Rev_22",
       "sem_explicacao": 0,
       "tachados_a_conferir": 1
+    },
+    "normas/CPCs/CPC_28.md": {
+      "arquivo": "CPCs/CPC 28.pdf",
+      "sha256": "8a47ce42c5b5245c7e4059c0192a07fe3764d341067d49dc04d8c2051d633891",
+      "conferido_em": "2026-11-29",
+      "revisao": "CPC_28_rev 21",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 5
     },
     "normas/CPCs/CPC_29.md": {
       "arquivo": "CPCs/CPC 29.pdf",
@@ -1424,6 +1434,18 @@
         "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.18)"
       }
     ],
+    "normas/CPCs/CPC_28.md": [
+      {
+        "pdf": "",
+        "markdown": "62",
+        "motivo": "ordem de leitura do PDF: o rótulo \"62.\" do item novo vem depois do texto do item no fluxo do PDF (conteúdo igual) (p.17)"
+      },
+      {
+        "pdf": "62",
+        "markdown": "",
+        "motivo": "ordem de leitura do PDF: o rótulo \"62.\" do item novo vem depois do texto do item no fluxo do PDF (conteúdo igual) (p.17)"
+      }
+    ],
     "normas/CPCs/CPC_29.md": [
       {
         "pdf": "2",
@@ -1662,6 +1684,7 @@
     "normas/CPCs/CPC_24.md": "1c4eb22a679b17267d2389edf3f36fb6253f8462e90783c74379403e44714c7f",
     "normas/CPCs/CPC_26.md": "2221ef1aca81bb6e21fe5bb86d14d28c789c64e8687cc0ba4c26fa57af9455e3",
     "normas/CPCs/CPC_27.md": "4eee812409bf2bb859a895e4cdacbc83eb7e94c35bf96b6c913d7c6677b9d746",
+    "normas/CPCs/CPC_28.md": "76be8141361e4ac76b708f23159923ec15ecfd8fb461bb3e1b2cdf08e8d299a0",
     "normas/CPCs/CPC_29.md": "18ee40253576ead5b9c27989f5dfe87422e53565a6f270cf2372520492259a49",
     "normas/CPCs/CPC_30.md": "37b5df3f8a8cf51f22ebdea67f781c495617eea66f4a74f4b883522e15e6955f",
     "normas/CPCs/CPC_35.md": "5b1d2827645be69d889dfbe2854209fa9237f49c6bc26af37d8b2378ca56c8dd",
