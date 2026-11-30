@@ -44,7 +44,7 @@ A quebra de página partiu o parágrafo: uma linha termina sem pontuação e o t
 
 ## Alínea emendada (aviso `alinea-emendada`)
 
-`- (a) …; e (b) …` numa linha só: separe a alínea seguinte em linha própria (`- (b) …`).
+`- (a) …; e (b) …` numa linha só: separe a alínea seguinte em linha própria (`- (b) …`); `estruturar --passo emendadas` faz isso.
 
 ## Item fora do lugar (avisos `item-em-lista` e `item-colado`)
 
@@ -52,7 +52,7 @@ Item é parágrafo próprio, nunca lista nem título: `- 46A. …` e `### 70K. �
 
 ## Alíneas numeradas (erro `alinea-quebrada`)
 
-`3. (a)` vira `- (a)`. O número veio do conversor; o verificador confirma que ele não existe no PDF.
+`3. (a)` vira `- (a)`. O número veio do conversor; o verificador confirma que ele não existe no PDF. Os defeitos de alínea (numerada, emendada) moram em `scripts/lib/alineas.mjs`, com achar e consertar juntos; o tachado colado, em `scripts/lib/itens.mjs`.
 
 ## Tachados (texto revogado)
 

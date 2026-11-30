@@ -80,3 +80,21 @@ test('item colado, propriedade: consertado não é acusado; consertar de novo n�
     assert.deepEqual(itemColado.consertar(uma), uma, ls.join(' / '));
   }
 });
+
+// ---------- tachado colado a um item vizinho ----------
+
+const { tachadoColado } = await import('./itens.mjs');
+
+test('tachado colado: item numerado logo depois de linha tachada; parágrafo tachado logo depois de alínea', () => {
+  assert.deepEqual(tachadoColado.achar(['<del>4. antigo</del>', '4. novo']), [1]);
+  assert.deepEqual(tachadoColado.achar(['- (b) alínea', '<del>4. antigo</del>']), [1]);
+  assert.deepEqual(tachadoColado.achar(['<del>texto</del>', '1. primeiro item']), [], '"1." pode interromper o parágrafo');
+  assert.deepEqual(tachadoColado.achar(['<del>- (a) velha</del>', '- (a) nova']), [], 'alínea tachada em lista não é defeito');
+  assert.deepEqual(tachadoColado.achar(['- (b) alínea', '<del>- (c) velha</del>']), [], 'alínea tachada logo depois de alínea, na mesma lista');
+  assert.deepEqual(tachadoColado.consertar(['- (b) alínea', '<del>4. antigo</del>', '4. novo']), ['- (b) alínea', '', '<del>4. antigo</del>', '', '4. novo']);
+  for (const ls of [['<del>4. antigo</del>', '4. novo'], ['- (b) alínea', '<del>4. antigo</del>'], ['<del>- (a) velha</del>', '- (a) nova']]) {
+    const uma = tachadoColado.consertar(ls);
+    assert.deepEqual(tachadoColado.achar(uma), []);
+    assert.deepEqual(tachadoColado.consertar(uma), uma);
+  }
+});

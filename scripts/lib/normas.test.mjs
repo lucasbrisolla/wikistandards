@@ -78,7 +78,7 @@ test('divergências aceitas precisam de trecho e motivo', () => {
 });
 
 // ---------- parágrafo cortado e alínea emendada (avisos) ----------
-import { alineaEmendada, paragrafosCortados, paragrafosCortadosMaiuscula } from './normas.mjs';
+import { paragrafosCortados, paragrafosCortadosMaiuscula } from './normas.mjs';
 
 test('parágrafo partido pela quebra de página é apontado, com a linha', () => {
   const md = ['- 1.1 O objetivo forma a base. O conceito de entidade que', '', 'reporta, elementos e mensuração decorrem do objetivo.'];
@@ -125,14 +125,6 @@ test('em norma revisada, a continuação em maiúscula é erro; em norma crua, a
   assert.deepEqual(regras(lintar(NORMA, texto, estado({ revisados: [] })), 'aviso'), ['paragrafo-cortado-maiuscula']);
 });
 
-test('alínea seguinte emendada na anterior é apontada; enumeração no meio da frase, não', () => {
-  assert.equal(alineaEmendada('- (a) ativos e passivos; e (b) receitas e despesas para o período.'), true);
-  assert.equal(alineaEmendada('- (b) uma coisa; ou (c) outra.'), true);
-  assert.equal(alineaEmendada('18. É permitido desde que: (i) as condições; e (ii) a documentação.'), false);
-  assert.equal(alineaEmendada('18. A entidade deve: (a) reconhecer o ativo; e (b) mensurá-lo.'), false, 'enumeração em prosa, com letra seguinte');
-  assert.equal(alineaEmendada('- (a) ativos; e (c) receitas.'), false, 'só a letra seguinte');
-  assert.equal(alineaEmendada('- (a) ativos e passivos; e'), false);
-});
 
 test('em norma não revisada, alínea emendada e parágrafo cortado são aviso, não erro', () => {
   const texto = `${TEXTO}\n- (a) ativos; e (b) receitas.\n\nconceito de entidade que\n\nreporta.\n`;
