@@ -132,9 +132,9 @@ Quando um contrato for contabilizado como proteção (hedge) de posição identi
 19. Pelo método direto, as informações sobre as principais classes de recebimentos brutos e de pagamentos brutos podem ser obtidas alternativamente:
 - (a) dos registros contábeis da entidade; ou
 - (b) pelo ajuste das vendas, dos custos dos produtos, mercadorias ou serviços vendidos (no caso de instituições financeiras, pela receita de juros e similares e despesa de juros e encargos e similares) e outros itens da demonstração do resultado ou do resultado abrangente referentes a:
-- (i) variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar;
-- (ii) outros itens que não envolvem caixa; e
-- (iii) outros itens tratados como fluxos de caixa advindos das atividades de investimento e de financiamento.
+  - (i) variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar;
+  - (ii) outros itens que não envolvem caixa; e
+  - (iii) outros itens tratados como fluxos de caixa advindos das atividades de investimento e de financiamento.
 20. De acordo com o método indireto, o fluxo de caixa líquido advindo das atividades operacionais é determinado ajustando o lucro líquido ou prejuízo quanto aos efeitos de:
 
 - (a) variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar;
@@ -270,11 +270,11 @@ Os efeitos dos fluxos de caixa decorrentes da perda de controle não devem ser d
 - (a) os termos e as condições dos acordos (por exemplo, prazos de pagamento estendidos e cauções ou garantias fornecidas). Entretanto, a entidade deverá divulgar separadamente os termos e as condições de acordos que tenham termos e condições diferentes.
 
 - (b) no início e no encerramento do período de reporte:
-- (i) os valores contábeis, e as rubricas associadas apresentadas no balanço patrimonial da entidade, dos passivos financeiros que fazem parte de um acordo de financiamento de fornecedores.
+  - (i) os valores contábeis, e as rubricas associadas apresentadas no balanço patrimonial da entidade, dos passivos financeiros que fazem parte de um acordo de financiamento de fornecedores.
 
-- (ii) os valores contábeis, e rubricas associadas, dos passivos financeiros divulgados de acordo com o item (i) acima para os quais os fornecedores já receberam o pagamento dos financiadores.
+  - (ii) os valores contábeis, e rubricas associadas, dos passivos financeiros divulgados de acordo com o item (i) acima para os quais os fornecedores já receberam o pagamento dos financiadores.
 
-- (iii) a faixa de datas de vencimento (por exemplo, 30 a 40 dias após a data da nota fiscal) tanto dos passivos financeiros divulgados de acordo com o item (i) acima como das contas a pagar a fornecedores comparáveis que não fazem parte de um acordo de financiamento de fornecedores. Contas a pagar a fornecedores comparáveis são, por exemplo, contas a pagar a fornecedores da entidade no mesmo setor de atuação ou jurisdição dos passivos financeiros divulgados de acordo com (i). Se as faixas de datas de vencimento de pagamento forem extensas, a entidade deverá divulgar informações explicativas sobre essas faixas ou divulgar faixas adicionais (por exemplo, faixas estratificadas).
+  - (iii) a faixa de datas de vencimento (por exemplo, 30 a 40 dias após a data da nota fiscal) tanto dos passivos financeiros divulgados de acordo com o item (i) acima como das contas a pagar a fornecedores comparáveis que não fazem parte de um acordo de financiamento de fornecedores. Contas a pagar a fornecedores comparáveis são, por exemplo, contas a pagar a fornecedores da entidade no mesmo setor de atuação ou jurisdição dos passivos financeiros divulgados de acordo com (i). Se as faixas de datas de vencimento de pagamento forem extensas, a entidade deverá divulgar informações explicativas sobre essas faixas ou divulgar faixas adicionais (por exemplo, faixas estratificadas).
 
 (c) o tipo e o efeito de alterações não caixa nos valores contábeis dos passivos financeiros divulgados de acordo com o item (b)(i). Exemplos de alterações não caixa incluem o efeito de combinações de negócios, variações cambiais ou outras transações que não requerem o uso de caixa ou equivalentes de caixa (ver item 43). (Incluído pela Revisão Revisão de Pronunciamentos Técnicos nº 24)
 
