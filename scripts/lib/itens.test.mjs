@@ -52,6 +52,8 @@ const COLADOS = [
   ['Parágrafo.', '12. Item.'],
   ['- (a) alínea;', 'B2. Item seguinte.'],
   ['“50. O valor depreciável', '51. O valor residual'],
+  ['<del>6. Revogado.</del> (Eliminado pela Revisão CPC 13)', '<del>7. Também revogado.</del>'], // "<del>6." não é lista
+  ['61. Item em vigor. (Alterado pela Revisão CPC 13)', '<del>62. Versão antiga.</del>'], // "<del>62." não abre lista
 ];
 const SEPARADOS = [
   ['3. Texto.', '4. Outro.'], // lista numerada: o site mostra certo

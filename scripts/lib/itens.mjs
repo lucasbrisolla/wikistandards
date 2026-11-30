@@ -40,9 +40,20 @@ export const itemEmLista = {
 // item colado: o item logo abaixo de outra linha de texto vira o mesmo parágrafo (ou a continuação de uma
 // alínea). "B24.", "33B." e "60M" nunca abrem lista no Markdown; "6." abre lista numerada quando a linha de
 // cima é "5." ou uma alínea, e aí o site mostra certo. Título, tabela e HTML de tabela já separam.
-const SO_NUMERO = /^(?:<del>)?\d+\. /;
+// tachado colado: o Markdown só deixa lista numerada interromper um parágrafo se começar em 1, então "4. …" logo
+// depois de "<del>…</del>" vira continuação dela; e o parágrafo tachado ("<del>4. …") logo depois de alínea vira
+// continuação da alínea. Alínea tachada em lista ("<del>- (a) …") não é defeito.
+const colaNoTachado = (cima, linha) =>
+  (/^<del>.*<\/del>/.test(cima) && /^\d+[A-Z]?\. /.test(linha) && !/^1\. /.test(linha)) || (/^- /.test(cima) && /^<del>\d/.test(linha));
+
+// "<del>6. …" não é lista no Markdown (a linha começa com HTML, é um parágrafo): a exceção vale só para número puro
+const SO_NUMERO = /^\d+\. /;
 const cola = (cima, linha) =>
-  ehItem(linha) && cima.trim() !== '' && !/^(#|\||<\/?t)/.test(cima) && !(SO_NUMERO.test(linha) && /^((?:<del>)?\d+\. |\s*- )/.test(cima));
+  ehItem(linha) &&
+  cima.trim() !== '' &&
+  !/^(#|\||<\/?t)/.test(cima) &&
+  !(SO_NUMERO.test(linha) && /^(\d+\. |\s*- )/.test(cima)) &&
+  !colaNoTachado(cima, linha); // esse caso é do defeito tachado-colado
 
 /** Defeito "item colado no parágrafo de cima": sobre a lista de linhas (depende da linha anterior). */
 export const itemColado = {
@@ -58,12 +69,6 @@ export const itemColado = {
     return out;
   },
 };
-
-// tachado colado: o Markdown só deixa lista numerada interromper um parágrafo se começar em 1, então "4. …" logo
-// depois de "<del>…</del>" vira continuação dela; e o parágrafo tachado ("<del>4. …") logo depois de alínea vira
-// continuação da alínea. Alínea tachada em lista ("<del>- (a) …") não é defeito.
-const colaNoTachado = (cima, linha) =>
-  (/^<del>.*<\/del>/.test(cima) && /^\d+[A-Z]?\. /.test(linha) && !/^1\. /.test(linha)) || (/^- /.test(cima) && /^<del>\d/.test(linha));
 
 /** Defeito "tachado colado a um item vizinho": sobre a lista de linhas. */
 export const tachadoColado = {
