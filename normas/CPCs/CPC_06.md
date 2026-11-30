@@ -211,8 +211,8 @@
 
 47. O arrendatário deve apresentar no balanço patrimonial ou divulgar nas notas explicativas:
 - (a) ativos  de  direito  de  uso  separadamente  de  outros  ativos.  Se  o  arrendatário  não apresentar ativos de direito de uso separadamente no balanço patrimonial, o arrendatário deve:
-- (i) incluir  ativos  de  direito  de  uso  na  mesma  rubrica  que  aquela  em  que  os  ativos subjacentes correspondentes seriam apresentados se fossem próprios; e
-- (ii) divulgar  quais  rubricas  no  balanço  patrimonial  incluem  esses  ativos  de  direito  de uso;
+  - (i) incluir  ativos  de  direito  de  uso  na  mesma  rubrica  que  aquela  em  que  os  ativos subjacentes correspondentes seriam apresentados se fossem próprios; e
+  - (ii) divulgar  quais  rubricas  no  balanço  patrimonial  incluem  esses  ativos  de  direito  de uso;
 - (b)  passivos de arrendamento separadamente de outros passivos. Se o arrendatário não apresentar  passivos  de  arrendamento  separadamente  no  balanço  patrimonial,  o arrendatário deve  divulgar quais rubricas no balanço  patrimonial incluem  esses passivos.
 48. O requisito do item 47(a) não se aplica a ativos de direito de uso que atendem à definição de propriedade para investimento, que devem ser apresentados no balanço patrimonial como propriedade para investimento.
 49. Na  demonstração  do  resultado  e  de  outros  resultados  abrangentes,  o  arrendatário  deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de  depreciação  para  o  ativo  de  direito  de  uso.  Despesas  de  juros  sobre  o  passivo  de arrendamento são um componente de despesas financeiras, em que o item 82(b) do CPC 26 -Apresentação de Demonstrações Contábeis requer que seja apresentado separadamente na demonstração do resultado e de outros resultados abrangentes.
@@ -245,10 +245,10 @@
 59. Além das divulgações exigidas nos itens 53 a 58, o arrendatário deve divulgar informações qualitativas  e  quantitativas  adicionais  sobre  suas  atividades  de  arrendamento  necessárias para  atingir  o  objetivo  de  divulgação  do  item  51  (conforme  descrito  no  item  B48).  Essas informações adicionais podem incluir, entre outras, informações que ajudem os usuários das demonstrações contábeis a avaliar:
 - (a)  a natureza das atividades de arrendamento do arrendatário;
 - (b) os  fluxos  de  saída  de  caixa  futuros,  aos  quais  o  arrendatário  está  potencialmente exposto, que não estão refletidos na mensuração de passivos de arrendamento. Isso inclui exposição decorrente de:
-- (i) pagamentos variáveis de arrendamento (conforme descrito no item B49);
-- (ii) opções de prorrogação e opções de rescisão (conforme descrito no item B50);
-- (iii)  garantias de valor residual (conforme descrito no item B51); e
-- (iv)  arrendamentos ainda não iniciados com os quais o arrendatário está comprometido;
+  - (i) pagamentos variáveis de arrendamento (conforme descrito no item B49);
+  - (ii) opções de prorrogação e opções de rescisão (conforme descrito no item B50);
+  - (iii)  garantias de valor residual (conforme descrito no item B51); e
+  - (iv)  arrendamentos ainda não iniciados com os quais o arrendatário está comprometido;
 - (c) restrições ou acordos impostos por arrendamentos; e
 - (d)  transações de venda e retroarrendamento (conforme descrito no item B52).
 60. O arrendatário que contabiliza arrendamentos de curto prazo ou arrendamentos de ativos de baixo valor, aplicando o item 6, deve divulgar esse fato.
@@ -322,8 +322,8 @@
 - (b)  a  contraprestação  pelo  arrendamento  aumentar  em  valor  compatível  com  o  preço individual  para  o  aumento  no  alcance  e  quaisquer  ajustes  apropriados  a  esse  preço individual para refletir as circunstâncias do contrato específico.
 80. Para a modificação em  arrendamento  financeiro, que  não  seja contabilizada  como arrendamento separado, o arrendador deve contabilizar a modificação da seguinte forma:
 - (a) se  o  arrendamento  tiver  sido  classificado  como  arrendamento  operacional,  caso  a modificação esteja vigente na data de celebração do arrendamento, o arrendador deve:
-- (i) contabilizar  a  modificação  do  arrendamento  como  novo  arrendamento a  partir  da data de vigência da modificação; e
-- (ii) mensurar  o  valor  contábil  do  ativo  subjacente  como  investimento  líquido  no arrendamento  imediatamente  antes  da  data  de  vigência  da  modificação do arrendamento.
+  - (i) contabilizar  a  modificação  do  arrendamento  como  novo  arrendamento a  partir  da data de vigência da modificação; e
+  - (ii) mensurar  o  valor  contábil  do  ativo  subjacente  como  investimento  líquido  no arrendamento  imediatamente  antes  da  data  de  vigência  da  modificação do arrendamento.
 - (b)  caso contrário, o arrendador deve aplicar os requisitos do CPC 48.
 
 ### Arrendamento operacional
@@ -351,9 +351,9 @@
 89. O  objetivo  da  divulgação  é  que  os  arrendadores  divulguem  informações  nas  notas explicativas que, juntamente com as informações fornecidas no balanço patrimonial, na demonstração do resultado e na demonstração dos fluxos de caixa, forneçam uma base  para  os  usuários  das  demonstrações  contábeis  avaliarem  o  efeito  que  os arrendamentos têm sobre a posição financeira, o desempenho financeiro e os fluxos de  caixa  do  arrendador.  Os  itens  90  a  97  especificam  os  requisitos  sobre  como atender a esse objetivo.
 90. O arrendador deve divulgar os seguintes valores para o período de relatório:
 - (a)  para arrendamentos financeiros:
-- (i) resultado na venda;
-- (ii) receita financeira sobre o investimento líquido no arrendamento; e
-- (iii)  receita  referente  a  recebimentos  variáveis  de  arrendamento  não  incluída  na mensuração do investimento líquido no arrendamento;
+  - (i) resultado na venda;
+  - (ii) receita financeira sobre o investimento líquido no arrendamento; e
+  - (iii)  receita  referente  a  recebimentos  variáveis  de  arrendamento  não  incluída  na mensuração do investimento líquido no arrendamento;
 - (b)  para arrendamentos operacionais, receita de arrendamento, divulgando separadamente a  receita  referente  a  recebimentos  variáveis  de  arrendamento  que  não  dependem  de índice ou taxa.
 91. O arrendador deve fornecer as divulgações especificadas no item 90 em forma de tabela, salvo se outro formato for mais apropriado.
 92. O arrendador deve divulgar informações qualitativas e quantitativas adicionais sobre suas atividades  de  arrendamento  necessárias  para  atingir  o  objetivo  de  divulgação  descrito  no item  89.  Essas  informações  adicionais  incluem,  entre  outras,  informações  que  ajudem  os usuários das demonstrações contábeis a avaliar:
@@ -585,8 +585,8 @@ B23.  Se o contrato exige que o cliente pague ao fornecedor, ou à outra parte, 
 B24.  O cliente tem o direito de direcionar o uso do ativo identificado durante todo o período de uso somente se:
 - (a) o  cliente  tiver  o  direito  de  direcionar  como  e  para  que  finalidade  o  ativo  deve  ser utilizado durante todo o período de uso (conforme descrito nos itens B25 a B30); ou
 - (b)  as  decisões  relevantes  sobre  como  e  para  que  finalidade  o  ativo  é  usado  são predeterminadas e:
-- (i) o cliente tem o direito de operar o ativo (ou de orientar outros para operar o ativo da forma  como  determina)  durante  todo  o  período  de  uso,  sem  o  fornecedor  ter  o direito de alterar essas instruções operacionais; ou
-- (ii) o  cliente  projetou  o  ativo  (ou  aspectos  específicos  do  ativo)  de  modo  que predetermina como e para qual finalidade o ativo  deve ser usado durante todo o período de uso.
+  - (i) o cliente tem o direito de operar o ativo (ou de orientar outros para operar o ativo da forma  como  determina)  durante  todo  o  período  de  uso,  sem  o  fornecedor  ter  o direito de alterar essas instruções operacionais; ou
+  - (ii) o  cliente  projetou  o  ativo  (ou  aspectos  específicos  do  ativo)  de  modo  que predetermina como e para qual finalidade o ativo  deve ser usado durante todo o período de uso.
 
 ##### Como e para qual finalidade o ativo deve ser usado
 
@@ -632,9 +632,9 @@ B36.  O  prazo  do  arrendamento  começa  na  data  de  início  e  inclui  qua
 
 B37.  Na  data  de  início,  a  entidade  deve  avaliar  se  o  arrendatário  está  razoavelmente  certo  de exercer a opção de prorrogar o arrendamento ou de comprar o ativo subjacente ou de não exercer a opção de rescindir o arrendamento. A entidade deve considerar todos os fatos e circunstâncias  relevantes  que  criam  incentivo  econômico  para  o  arrendatário  exercer,  ou não, a opção, incluindo quaisquer alterações esperadas em fatos e circunstâncias desde a data de início até a data de exercício da opção. Exemplos de fatores a serem considerados incluem, entre outros:
 - (a) termos  e  condições  contratuais  para  os  períodos  opcionais  comparados  às  taxas  de mercado, tais como:
-- (i) o valor de pagamentos pelo arrendamento em qualquer período opcional;
-- (ii) o valor de quaisquer pagamentos variáveis pelo arrendamento ou outros pagamentos  contingentes,  tais  como  pagamentos  resultantes  de  multas  por rescisão e garantias de valor residual; e
-- (iii)  os  termos  e  condições  de  quaisquer  opções  que  são  exercíveis  após  períodos opcionais  iniciais  (por  exemplo,  opção  de  compra  que  é  exercível  ao  final  do período  de  prorrogação  à  taxa  que  esteja  atualmente  abaixo  das  taxas  de mercado);
+  - (i) o valor de pagamentos pelo arrendamento em qualquer período opcional;
+  - (ii) o valor de quaisquer pagamentos variáveis pelo arrendamento ou outros pagamentos  contingentes,  tais  como  pagamentos  resultantes  de  multas  por rescisão e garantias de valor residual; e
+  - (iii)  os  termos  e  condições  de  quaisquer  opções  que  são  exercíveis  após  períodos opcionais  iniciais  (por  exemplo,  opção  de  compra  que  é  exercível  ao  final  do período  de  prorrogação  à  taxa  que  esteja  atualmente  abaixo  das  taxas  de mercado);
 - (b) benfeitorias  significativas  em  propriedades  arrendadas  realizadas  (ou  que  se  espera que  sejam  realizadas)  durante  a  vigência  do  contrato  e  que  se  espera  que  tenham benefício econômico significativo para o arrendatário, quando a opção de prorrogar ou rescindir o arrendamento, ou de comprar o ativo subjacente, tornar-se exercível;
 - (c) custos referentes à rescisão do arrendamento, tais como custos de negociação, custos de  realocação,  custos  de  identificação  de  outro  ativo  subjacente  apropriado  para  as necessidades do arrendatário, custos de integrar novo ativo às operações do arrendatário,  ou  multas  rescisórias  e  custos  similares,  incluindo  custos  associados  à devolução  do  ativo  subjacente  em  condição  especificada  contratualmente  ou  para  o local especificado contratualmente;
 - (d)  a importância desse ativo subjacente para as operações do arrendatário, considerando, por  exemplo,  se  o  ativo  subjacente  é  um  ativo  especializado,  a  localização  do  ativo subjacente e a disponibilidade de alternativas adequadas; e
@@ -656,8 +656,8 @@ B41.  O item 20 especifica que, após a data de início,  o arrendatário deve r
 
 B42.  Os  pagamentos de arrendamentos incluem quaisquer pagamentos fixos em essência. Os pagamentos fixos em essência são pagamentos que podem, na forma, conter variação, mas que, em essência, são inevitáveis. Os pagamentos fixos em essência existem, por exemplo, se:
 - (a)  os pagamentos estiverem estruturados como pagamentos variáveis de arrendamento, mas  não  existe  variação  autêntica  nesses  pagamentos.  Esses  pagamentos  contêm cláusulas variáveis que não possuem essência econômica real. Exemplos desses tipos de pagamentos incluem:
-- (i) pagamentos que devem ser efetuados somente se for provado que o ativo é capaz de  operar  durante  o  arrendamento,  ou  somente  se  ocorrer  evento  que  não  tem possibilidade verdadeira de não ocorrer; ou
-- (ii) pagamentos  que  são  inicialmente  estruturados  como  pagamentos  variáveis  de arrendamento vinculados ao uso do ativo subjacente, mas para o qual a variação será  resolvida  em  algum  momento  após  a  data  de  início  de  modo  que  os pagamentos  se  tornem  fixos  pelo  restante  do  prazo  do  arrendamento.  Esses pagamentos  tornam-se  pagamentos  fixos  em  essência,  quando  a  variação  for resolvida;
+  - (i) pagamentos que devem ser efetuados somente se for provado que o ativo é capaz de  operar  durante  o  arrendamento,  ou  somente  se  ocorrer  evento  que  não  tem possibilidade verdadeira de não ocorrer; ou
+  - (ii) pagamentos  que  são  inicialmente  estruturados  como  pagamentos  variáveis  de arrendamento vinculados ao uso do ativo subjacente, mas para o qual a variação será  resolvida  em  algum  momento  após  a  data  de  início  de  modo  que  os pagamentos  se  tornem  fixos  pelo  restante  do  prazo  do  arrendamento.  Esses pagamentos  tornam-se  pagamentos  fixos  em  essência,  quando  a  variação  for resolvida;
 
 - (b)  há  mais  de  um  conjunto  de  pagamentos  que  o  arrendatário  poderia  efetuar,  mas somente um desses conjuntos de pagamentos é realista. Nesse caso, a entidade deve considerar o  conjunto  de  pagamentos  realista  como  sendo  os  pagamentos  do arrendamento;
 - (c) há mais de um conjunto de pagamentos realista que o arrendatário poderia efetuar, mas deve efetuar pelo menos um desses conjuntos de pagamentos. Nesse caso, a entidade deve  considerar  o  conjunto  de  pagamentos  que  agrega  o  menor  valor  (em  base descontada) como sendo os pagamentos do arrendamento.
@@ -683,11 +683,11 @@ B47.  Contudo, se o arrendatário não obtém o controle do ativo subjacente ant
 B48.  Ao determinar se são necessárias informações adicionais sobre atividades de arrendamento para atingir o objetivo de divulgação do item 51, o arrendatário deve considerar:
 - (a)  se essas informações são relevantes para os usuários das demonstrações contábeis. O arrendatário deve fornecer as informações adicionais especificadas no item 59 somente se for esperado que essas informações sejam relevantes aos usuários das demonstrações  contábeis.  Nesse  contexto,  é  provável  que  esse  seja  o  caso  se  isso ajudar esses usuários a entenderem:
 
-- (i) a  flexibilidade  proporcionada  pelos  arrendamentos.  Os  arrendamentos  podem proporcionar  flexibilidade  se,  por  exemplo,  o  arrendatário  conseguir  reduzir  sua exposição ao exercer opções de rescisão ou renovar arrendamentos com termos e condições favoráveis;
-- (ii) as  restrições  impostas  por  arrendamentos.  Os  arrendamentos  podem  impor restrições,  por  exemplo,  ao  exigir  que  o  arrendatário  mantenha  determinados coeficientes financeiros;
-- (iii)  a sensibilidade das informações reportadas a variáveis importantes. As informações reportadas podem  ser sensíveis, por exemplo, a pagamentos  variáveis de arrendamento futuros;
-- (iv)  a exposição a outros riscos resultantes de arrendamentos;
-- (v) os desvios das práticas do setor. Esses desvios podem incluir, por exemplo, termos e  condições  de  arrendamento  incomuns  ou  únicos  que  afetam  a  carteira  de arrendamento do arrendatário;
+  - (i) a  flexibilidade  proporcionada  pelos  arrendamentos.  Os  arrendamentos  podem proporcionar  flexibilidade  se,  por  exemplo,  o  arrendatário  conseguir  reduzir  sua exposição ao exercer opções de rescisão ou renovar arrendamentos com termos e condições favoráveis;
+  - (ii) as  restrições  impostas  por  arrendamentos.  Os  arrendamentos  podem  impor restrições,  por  exemplo,  ao  exigir  que  o  arrendatário  mantenha  determinados coeficientes financeiros;
+  - (iii)  a sensibilidade das informações reportadas a variáveis importantes. As informações reportadas podem  ser sensíveis, por exemplo, a pagamentos  variáveis de arrendamento futuros;
+  - (iv)  a exposição a outros riscos resultantes de arrendamentos;
+  - (v) os desvios das práticas do setor. Esses desvios podem incluir, por exemplo, termos e  condições  de  arrendamento  incomuns  ou  únicos  que  afetam  a  carteira  de arrendamento do arrendatário;
 - (b)  se  essas  informações  resultam  de  informações  apresentadas  nas  demonstrações contábeis  primárias  ou  divulgadas  nas  notas  explicativas.  O  arrendatário  não  precisa repetir  as  informações que  já  estão  apresentadas  em  outro  lugar  nas  demonstrações contábeis.
 
 B49.  As  informações  adicionais  referentes  a  pagamentos  variáveis  de  arrendamento  que, dependendo  das  circunstâncias,  podem  ser  necessárias  para  satisfazer  ao  objetivo  de divulgação no item 51, podem incluir informações que ajudem os usuários das demonstrações contábeis a avaliar, por exemplo:
@@ -778,8 +778,8 @@ C7. Se  o  arrendatário  decidir  aplicar  este  pronunciamento  de  acordo  co
 C8. Se  o  arrendatário  decidir  aplicar  este  pronunciamento  de  acordo  com  o  item  C5(b),  o arrendatário deve:
 - (a)  reconhecer o passivo de arrendamento na data da aplicação inicial para arrendamentos anteriormente classificados como arrendamento operacional, utilizando o CPC 06 (IAS 17). O arrendatário deve mensurar esse passivo de arrendamento ao valor presente dos pagamentos de arrendamento remanescentes, descontado, utilizando a taxa incremental sobre empréstimo do arrendatário, na data da aplicação inicial;
 - (b)  reconhecer o ativo de direito de uso na data  da aplicação inicial para arrendamentos anteriormente classificados como arrendamento operacional, utilizando o CPC 06 (IAS 17).  O  arrendatário  deve  escolher,  na  base  de  arrendamento  por  arrendamento, mensurar esse ativo de direito de uso:
-- (i) ao seu valor contábil como se o pronunciamento tivesse sido aplicado desde a data de  início,  mas  descontado,  utilizando  a  taxa  incremental  sobre  empréstimo  do arrendatário na data da aplicação inicial; ou
-- (ii) ao valor equivalente ao passivo de arrendamento, ajustado pelo valor de quaisquer pagamentos  de  arrendamento  antecipados  ou  acumulados  referentes  a  esse arrendamento  que  tiver  sido  reconhecido  no  balanço  patrimonial  imediatamente antes da data da aplicação inicial;
+  - (i) ao seu valor contábil como se o pronunciamento tivesse sido aplicado desde a data de  início,  mas  descontado,  utilizando  a  taxa  incremental  sobre  empréstimo  do arrendatário na data da aplicação inicial; ou
+  - (ii) ao valor equivalente ao passivo de arrendamento, ajustado pelo valor de quaisquer pagamentos  de  arrendamento  antecipados  ou  acumulados  referentes  a  esse arrendamento  que  tiver  sido  reconhecido  no  balanço  patrimonial  imediatamente antes da data da aplicação inicial;
 
 - (c) aplicar  o  CPC  01  a  ativos  de  direito  de  uso  na  data  da  aplicação  inicial,  salvo  se  o arrendatário aplicar o expediente prático descrito no item C10(b).
 
@@ -792,8 +792,8 @@ C10.  O arrendatário pode utilizar um ou mais dos seguintes expedientes prátic
 - (a) o  arrendatário  pode  aplicar  uma taxa  de  desconto  única  à  carteira  de arrendamentos com características razoavelmente similares (tais como os arrendamentos com prazo de arrendamento  remanescente  similar  para  uma  classe  similar  de  ativo  subjacente  em ambiente econômico similar);
 - (b)  o  arrendatário  pode  basear-se  em  sua  avaliação  sobre  se  os  arrendamentos  são onerosos, utilizando o CPC 25 imediatamente antes da data da aplicação inicial como uma  alternativa  para  realizar  a  revisão  da  redução  ao  valor  recuperável.  Se  o arrendatário  escolher  esse  expediente  prático,  o  arrendatário  deve  ajustar  o  ativo  de direito  de  uso  na  data  da  aplicação  inicial  pelo  valor  de  qualquer  provisão  para arrendamentos onerosos reconhecida no balanço patrimonial imediatamente antes da data da aplicação inicial;
 - (c) o arrendatário pode decidir não aplicar os requisitos do item C8 a arrendamentos para os quais o prazo do arrendamento se encerra dentro de 12 meses da data da aplicação inicial. Nesse caso, o arrendatário deve:
-- (i) contabilizar  esses  arrendamentos  da  mesma  forma  que  arrendamentos  de  curto prazo, conforme descrito no item 6; e
-- (ii) incluir o custo, associado a esses arrendamentos, dentro da divulgação da despesa de arrendamento de curto prazo no período de relatório anual que incluir a data da aplicação inicial;
+  - (i) contabilizar  esses  arrendamentos  da  mesma  forma  que  arrendamentos  de  curto prazo, conforme descrito no item 6; e
+  - (ii) incluir o custo, associado a esses arrendamentos, dentro da divulgação da despesa de arrendamento de curto prazo no período de relatório anual que incluir a data da aplicação inicial;
 - (d)  o arrendatário pode excluir custos diretos iniciais da mensuração do ativo de direito de uso na data da aplicação inicial;
 - (e) o  arrendatário  pode  utilizar  percepção  tardia,  tal  como  ao  determinar  o  prazo  do arrendamento, se o contrato contém opções para prorrogar ou rescindir o arrendamento.
 
@@ -806,8 +806,8 @@ C11.  Se o arrendatário escolher aplicar este pronunciamento, de acordo com o i
 C12.  Se  o  arrendatário  escolher  utilizar  este  pronunciamento  de  acordo  com  o  item  C5(b),  o arrendatário deve divulgar informações sobre a aplicação inicial, requeridas pelo item 28 do CPC 23, exceto para as informações especificadas no item 28(f) do CPC 23. Em vez das informações especificadas no item 28(f) do CPC 23, o arrendatário deve divulgar:
 - (a) a  taxa  incremental  média  ponderada  sobre  empréstimo  do  arrendatário,  aplicada  a passivos de arrendamento reconhecidos no balanço patrimonial na data da aplicação inicial; e
 - (b)  uma explicação de qualquer diferença entre:
-- (i) compromissos de arrendamento operacional divulgados, utilizando o CPC 06 (IAS 17)  ao  final  do  período  de  relatório  anual  imediatamente  precedente  à  data  da aplicação inicial,  descontados,  utilizando  a  taxa  incremental  sobre  empréstimo  na data da aplicação inicial, conforme descrito no item C8(a); e
-- (ii) passivos  de  arrendamento  reconhecidos  no  balanço  patrimonial  na  data  da aplicação inicial.
+  - (i) compromissos de arrendamento operacional divulgados, utilizando o CPC 06 (IAS 17)  ao  final  do  período  de  relatório  anual  imediatamente  precedente  à  data  da aplicação inicial,  descontados,  utilizando  a  taxa  incremental  sobre  empréstimo  na data da aplicação inicial, conforme descrito no item C8(a); e
+  - (ii) passivos  de  arrendamento  reconhecidos  no  balanço  patrimonial  na  data  da aplicação inicial.
 
 C13.  Se o arrendatário utilizar um ou mais dos expedientes práticos especificados no item C10, ele deve divulgar esse fato.
 
