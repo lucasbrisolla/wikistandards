@@ -32,16 +32,16 @@
 </header>
 
 <section id="status" class="rounded-2xl border border-sky-200 bg-sky-50 p-6 space-y-3">
-  <p class="text-xs uppercase tracking-widest text-sky-700">Status em 29/11/2026</p>
-  <h2 class="text-xl font-semibold">Candidatos 1 e 3 implementados; 2, 4, 5 e 6 pendentes</h2>
-  <p class="text-slate-700 max-w-3xl">A spec <code>.scratch/estado-editorial/spec.md</code> cobriu os candidatos 1 e 3, em 7 tickets (todos resolvidos, um commit cada na <code>main</code>). Os demais seguem como descritos abaixo: as divergências que os motivam ainda estão no código.</p>
+  <p class="text-xs uppercase tracking-widest text-sky-700">Status em 29/11/2026 (fim do dia)</p>
+  <h2 class="text-xl font-semibold">Os seis candidatos implementados</h2>
+  <p class="text-slate-700 max-w-3xl">Candidatos 1 e 3: spec <code>.scratch/estado-editorial/</code> (7 tickets). Candidatos 2, 4, 5 e 6: tickets <code>.scratch/aprofundamentos/</code> (8 tickets). Todos resolvidos, cada um com teste antes do código, mutações pegas e conferência no acervo (nenhuma norma concluída mudou sem aprovação).</p>
   <div class="grid grid-cols-2 md:grid-cols-6 gap-2 text-xs text-center">
     <div class="rounded bg-sky-600 text-white p-2">1 · feito</div>
-    <div class="rounded border border-slate-300 bg-white p-2">2 · pendente</div>
+    <div class="rounded bg-sky-600 text-white p-2">2 · feito</div>
     <div class="rounded bg-sky-600 text-white p-2">3 · feito</div>
-    <div class="rounded border border-slate-300 bg-white p-2">4 · pendente</div>
-    <div class="rounded border border-slate-300 bg-white p-2">5 · pendente</div>
-    <div class="rounded border border-slate-300 bg-white p-2">6 · pendente</div>
+    <div class="rounded bg-sky-600 text-white p-2">4 · feito</div>
+    <div class="rounded bg-sky-600 text-white p-2">5 · feito</div>
+    <div class="rounded bg-sky-600 text-white p-2">6 · feito</div>
   </div>
 </section>
 
@@ -119,7 +119,7 @@ flowchart TB
 <article class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 space-y-5">
   <div class="flex flex-wrap items-center gap-3">
     <h2 class="text-xl font-semibold">2. Cada defeito de estrutura como um módulo: detectar + consertar juntos</h2>
-    <span class="rounded-full border border-slate-300 text-slate-600 text-xs font-semibold px-3 py-1">Pendente</span>
+    <span class="rounded-full bg-sky-600 text-white text-xs font-semibold px-3 py-1">Implementado em 29/11</span>
     <span class="rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold px-3 py-1">Strong</span>
     <span class="rounded-full bg-slate-100 text-slate-700 text-xs px-3 py-1">in-process</span>
   </div>
@@ -161,6 +161,16 @@ flowchart TB
     <li class="rounded bg-emerald-50 px-2 py-1">Teste: consertar zera o aviso</li>
     <li class="rounded bg-emerald-50 px-2 py-1">Outra pessoa ganha o conserto</li>
   </ul>
+  <div class="rounded-lg border border-sky-200 bg-sky-50 p-4 space-y-2">
+    <p class="text-xs font-semibold text-sky-700">O QUE FOI FEITO</p>
+    <ul class="list-disc pl-5 text-sm text-slate-700 space-y-1">
+      <li><code>scripts/lib/itens.mjs</code>: a gramática dos rótulos de item e os defeitos item como lista ou título, item colado e tachado colado, cada um com <code>achar</code> e <code>consertar</code>.</li>
+      <li><code>scripts/lib/alineas.mjs</code>: uma classificação de alíneas (letra ou romana) para os defeitos alínea numerada (agora também "(b1)"), alínea emendada (conserto novo, passo <code>emendadas</code>) e romana sem recuo.</li>
+      <li>O lint e os passos do <code>estruturar</code> usam o mesmo código; as derivas sumiram ("##### 70K." passou a ser consertado; "- 60L A …" passou a ser acusado).</li>
+      <li>Romana sem recuo virou defeito por decisão do usuário: 178 linhas recuadas em 15 concluídas, cada uma conferida de novo (o caso do CPC 05 (c)(i)–(iv) conferido no PDF).</li>
+      <li>Teste de propriedade em cada defeito: consertado não é acusado; consertar de novo não muda nada.</li>
+    </ul>
+  </div>
 </article>
 
 <!-- 3 -->
@@ -234,7 +244,7 @@ flowchart LR
 <article class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 space-y-5">
   <div class="flex flex-wrap items-center gap-3">
     <h2 class="text-xl font-semibold">4. Uma só definição de “palavra”</h2>
-    <span class="rounded-full border border-slate-300 text-slate-600 text-xs font-semibold px-3 py-1">Pendente</span>
+    <span class="rounded-full bg-sky-600 text-white text-xs font-semibold px-3 py-1">Implementado em 29/11</span>
     <span class="rounded-full bg-amber-100 text-amber-800 text-xs font-semibold px-3 py-1">Worth exploring</span>
     <span class="rounded-full bg-slate-100 text-slate-700 text-xs px-3 py-1">in-process</span>
   </div>
@@ -269,13 +279,22 @@ flowchart LR
     <li class="rounded bg-emerald-50 px-2 py-1">Auditoria e verificador concordam</li>
     <li class="rounded bg-emerald-50 px-2 py-1">Apaga 2 tokenizadores</li>
   </ul>
+  <div class="rounded-lg border border-sky-200 bg-sky-50 p-4 space-y-2">
+    <p class="text-xs font-semibold text-sky-700">O QUE FOI FEITO</p>
+    <ul class="list-disc pl-5 text-sm text-slate-700 space-y-1">
+      <li>A auditoria das Revisões usa <code>palavrasDe</code>: "%" e "1.000,50" contam como no verificador (o tokenizador próprio deixava passar a perda do "%").</li>
+      <li><code>scripts/lib/palavras.exemplos.json</code>: exemplos de referência da regra, lidos pelo teste JS e pelos testes Python.</li>
+      <li><code>aplicar.py</code> chama a regra do repositório pelo Node em vez de ter uma cópia em Python.</li>
+      <li>Auditoria completa: as 33 normas com Revisão incorporada passam; o erro do lote 1 da ICPC 01 continua acusado.</li>
+    </ul>
+  </div>
 </article>
 
 <!-- 5 -->
 <article class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 space-y-5">
   <div class="flex flex-wrap items-center gap-3">
     <h2 class="text-xl font-semibold">5. Um adapter de PDF (poppler) atrás de um port</h2>
-    <span class="rounded-full border border-slate-300 text-slate-600 text-xs font-semibold px-3 py-1">Pendente</span>
+    <span class="rounded-full bg-sky-600 text-white text-xs font-semibold px-3 py-1">Implementado em 29/11</span>
     <span class="rounded-full bg-amber-100 text-amber-800 text-xs font-semibold px-3 py-1">Worth exploring</span>
     <span class="rounded-full bg-slate-100 text-slate-700 text-xs px-3 py-1">ports &amp; adapters</span>
   </div>
@@ -313,13 +332,22 @@ flowchart LR
     <li class="rounded bg-emerald-50 px-2 py-1">Detectores testáveis sem PDF</li>
     <li class="rounded bg-emerald-50 px-2 py-1">Convenção de DPI num lugar</li>
   </ul>
+  <div class="rounded-lg border border-sky-200 bg-sky-50 p-4 space-y-2">
+    <p class="text-xs font-semibold text-sky-700">O QUE FOI FEITO</p>
+    <ul class="list-disc pl-5 text-sm text-slate-700 space-y-1">
+      <li>Port de PDF: páginas <code>{ numero, linhas (caixas em pixels), imagem() }</code>. Adapter real <code>abrirPdf</code> no <code>poppler.mjs</code>; adapter de teste: páginas montadas à mão.</li>
+      <li>Detecção de tachado (<code>tachadosDasPaginas</code>, <code>palavrasDasPaginas</code>) e de sublinhado (<code>marcasDasPaginas</code>) puras, testadas sem PDF; testes com PDF mínimo real de uma e duas páginas.</li>
+      <li>Só o <code>poppler.mjs</code> chama o poppler (inclusive o cabeçalho).</li>
+      <li>Resultado idêntico byte a byte no acervo: tachados das 35 concluídas com PDF e leitura das Revisões 26, 28 e 29.</li>
+    </ul>
+  </div>
 </article>
 
 <!-- 6 -->
 <article class="rounded-2xl border border-slate-200 bg-white shadow-sm p-6 space-y-5">
   <div class="flex flex-wrap items-center gap-3">
     <h2 class="text-xl font-semibold">6. “Fonte da norma”: PDF, família e caminho resolvidos uma vez</h2>
-    <span class="rounded-full border border-slate-300 text-slate-600 text-xs font-semibold px-3 py-1">Pendente</span>
+    <span class="rounded-full bg-sky-600 text-white text-xs font-semibold px-3 py-1">Implementado em 29/11</span>
     <span class="rounded-full bg-slate-200 text-slate-700 text-xs font-semibold px-3 py-1">Speculative</span>
     <span class="rounded-full bg-slate-100 text-slate-700 text-xs px-3 py-1">local-substitutable</span>
   </div>
@@ -356,14 +384,26 @@ flowchart LR
     <li class="rounded bg-emerald-50 px-2 py-1">Mesma precedência em toda CLI</li>
     <li class="rounded bg-emerald-50 px-2 py-1">Sem caminho fixo no Python</li>
   </ul>
+  <div class="rounded-lg border border-sky-200 bg-sky-50 p-4 space-y-2">
+    <p class="text-xs font-semibold text-sky-700">O QUE FOI FEITO</p>
+    <ul class="list-disc pl-5 text-sm text-slate-700 space-y-1">
+      <li><code>fonte.mjs</code>: <code>fonteDaNorma</code> devolve caminho no site, família, pasta de PDFs, PDF e nome relativo; precedência única (<code>--pdf</code> &gt; pasta; <code>--pdfs</code> &gt; <code>PDF_DIR</code> &gt; padrão).</li>
+      <li>Nove ferramentas migradas; o <code>aceitar</code> passou a respeitar <code>--pdfs</code>; o <code>aplicar.py</code> acha o repositório por <code>SITE_DIR</code> ou pela pasta irmã.</li>
+    </ul>
+  </div>
 </article>
 
 </section>
 
 <section id="top-recommendation" class="rounded-2xl deep p-8 space-y-4">
-  <p class="text-xs uppercase tracking-widest text-slate-400">Próxima recomendação (atualizada em 29/11)</p>
-  <h2 class="text-2xl font-semibold">Agora o 2: detectar e consertar cada defeito no mesmo módulo</h2>
-  <p class="text-slate-200 max-w-3xl">Os candidatos 1 e 3 estão feitos. O 2 é o próximo: é barato, puro (in-process) e a deriva continua no código — o lint aceita títulos <code>#{2,6}</code> como item e o passo <code>itens</code> do <code>estruturar</code> só conserta <code>#{2,4}</code>, então “##### 70K.” é acusado e nunca consertado. Depois, o 4 (uma só regra de palavras: a auditoria das Revisões ainda parte “1.000,50” em três) e o 5 (adapter do poppler, que destrava testes sem PDF). O 6 só vale junto de outro.</p>
+  <p class="text-xs uppercase tracking-widest text-slate-400">Depois desta revisão (atualizado em 29/11, fim do dia)</p>
+  <h2 class="text-2xl font-semibold">Todos os candidatos feitos; o que vale olhar numa próxima revisão</h2>
+  <ul class="list-disc pl-5 text-slate-200 space-y-2 max-w-3xl">
+    <li>Revisão de código das mudanças do dia (não feita, por decisão do usuário).</li>
+    <li>O estado editorial tem 9 operações: continua profundo (sem ele a lógica voltaria a seis ferramentas), mas vale não crescer mais.</li>
+    <li>A impressão do Markdown é do arquivo inteiro (decisão do usuário): qualquer edição numa norma concluída exige conferir de novo com o PDF, o que só as ferramentas locais fazem.</li>
+    <li>Os scripts de lote antigos das Revisões (<code>bloco*.py</code>, <code>lote*.py</code>) ficam como histórico, com caminho fixo; os próximos lotes usam <code>aplicar.py</code>.</li>
+  </ul>
 </section>
 
 </main>
