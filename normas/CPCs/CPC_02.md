@@ -308,12 +308,12 @@ Essas variações cambiais não devem ser reconhecidas na demonstração do resu
 60N. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 48. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 - (a) quando a entidade apresenta transações em moeda estrangeira em sua moeda funcional e, na data da aplicação inicial, conclui que sua moeda funcional não é conversível em moeda estrangeira  ou,  se  aplicável,  conclui  que  a  moeda  estrangeira  não  é  conversível  em  sua moeda funcional, a entidade deverá, na data da aplicação inicial:
 
-- (i) converter  os  itens  monetários  em  moeda  estrangeira  afetados  e  os  itens  não monetários mensurados ao valor justo em moeda estrangeira, utilizando a taxa de câmbio à vista estimada naquela data; e
-- (ii) reconhecer qualquer efeito da aplicação inicial das alterações como um ajuste no saldo inicial de lucros acumulados. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
+  - (i) converter  os  itens  monetários  em  moeda  estrangeira  afetados  e  os  itens  não monetários mensurados ao valor justo em moeda estrangeira, utilizando a taxa de câmbio à vista estimada naquela data; e
+  - (ii) reconhecer qualquer efeito da aplicação inicial das alterações como um ajuste no saldo inicial de lucros acumulados. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
 - (b) quando a entidade utiliza uma moeda de apresentação diferente de sua moeda funcional, ou converte os resultados e a posição financeira de uma operação no exterior e, na data da aplicação inicial, conclui que sua moeda funcional (ou a moeda funcional da operação no exterior) não é conversível em sua moeda de apresentação ou, se aplicável, conclui que sua moeda de apresentação não é conversível em sua moeda funcional (ou na moeda funcional da operação no exterior), a entidade deverá, na data da aplicação inicial:
-- (i) converter  os  ativos  e  passivos  afetados  utilizando  a  taxa  de  câmbio  à  vista estimada naquela data;
-- (ii) converter os itens de patrimônio líquido afetados utilizando a taxa de câmbio à vista estimada nessa data se a moeda funcional da entidade for hiperinflacionária; e
-- (iii) reconhecer qualquer efeito da aplicação inicial das alterações como um ajuste ao valor acumulado das diferenças de conversão -acumulados em um componente separado do patrimônio líquido. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
+  - (i) converter  os  ativos  e  passivos  afetados  utilizando  a  taxa  de  câmbio  à  vista estimada naquela data;
+  - (ii) converter os itens de patrimônio líquido afetados utilizando a taxa de câmbio à vista estimada nessa data se a moeda funcional da entidade for hiperinflacionária; e
+  - (iii) reconhecer qualquer efeito da aplicação inicial das alterações como um ajuste ao valor acumulado das diferenças de conversão -acumulados em um componente separado do patrimônio líquido. (Incluído pela Revisão de Pronunciamentos Técnicos 27)
 
 ## REVOGAÇÃO DE OUTRO PRONUNCIAMENTO
 
@@ -405,8 +405,8 @@ A18. A entidade deverá considerar quanto detalhe é necessário para cumprir o 
 - (b) uma descrição das transações afetadas;
 - (c) o valor contábil dos ativos e passivos afetados;
 - (d) as taxas de câmbio à vista utilizadas e se essas taxas são:
-- (i) taxas de câmbio observáveis sem ajuste (ver itens A12 a A16); ou
-- (ii) taxas de câmbio à vista estimadas com o uso de outra técnica de estimativa (ver item A17);
+  - (i) taxas de câmbio observáveis sem ajuste (ver itens A12 a A16); ou
+  - (ii) taxas de câmbio à vista estimadas com o uso de outra técnica de estimativa (ver item A17);
 - (e) uma descrição de qualquer técnica de estimativa que a entidade tenha usado e informações qualitativas e quantitativas sobre os dados e premissas usados nessa técnica de estimativa; e
 - (f) informações qualitativas sobre cada tipo de risco ao qual a entidade está exposta pelo fato de a moeda não ser conversível em outra moeda, e a natureza e o valor contábil dos ativos e passivos expostos a cada tipo de risco.
 - A20  Quando a moeda funcional de uma operação no exterior não  for  conversível  na  moeda  de apresentação ou, se aplicável, a moeda de apresentação não for conversível na moeda funcional de uma operação no exterior, a entidade também deverá divulgar:
