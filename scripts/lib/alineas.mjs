@@ -24,7 +24,9 @@ function classificar(linhas) {
     const m = ALINEA.exec(l);
     if (!m) return null;
     const [, prefixo, letra, digitos, resto] = m;
-    const romana = !digitos && ROMANO.test(letra) && !(letra === 'i' && ultima === 'h') && !(letra === 'v' && ultima === 'u') && !(letra === 'x' && ultima === 'w');
+    // romana já recuada é subalínea de verdade: não é a letra seguinte, nem conta como "última" letra
+    const recuada = prefixo.startsWith(' ');
+    const romana = !digitos && ROMANO.test(letra) && (recuada || !((letra === 'i' && ultima === 'h') || (letra === 'v' && ultima === 'u') || (letra === 'x' && ultima === 'w')));
     if (!romana && !digitos) ultima = letra;
     return { prefixo, letra, digitos, resto, romana };
   });

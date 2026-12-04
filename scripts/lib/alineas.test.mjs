@@ -70,3 +70,8 @@ test('alínea numerada: título recomeça a contagem; desdobramento "(i1)" nunca
   assert.deepEqual(alineaNumerada.consertar(L('- (h) oito;\n### Título\n5. (i) sub')), L('- (h) oito;\n### Título\n  - (i) sub'));
   assert.deepEqual(alineaNumerada.consertar(L('- (a) um;\n3. (i1) desdobramento')), L('- (a) um;\n- (i1) desdobramento'));
 });
+
+test('romana já recuada logo depois de (h) não confunde o (i) de letra que vem depois', () => {
+  const md = L('- (h) oito:\n  - (i) sub um;\n  - (ii) sub dois.\n- (i) nove.');
+  assert.deepEqual(romanaSemRecuo.achar(md), []);
+});
