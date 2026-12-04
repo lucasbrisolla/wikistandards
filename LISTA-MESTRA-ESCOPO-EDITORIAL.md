@@ -80,7 +80,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_50.md` — `39.917` palavras
 - [x] `normas/CPCs/CPC_51.md` — `28.328` palavras
 - [x] `normas/CPCs/CPC_LIQUIDAÇAO.md` — `8.427` palavras
-- [ ] `normas/CPCs/CPC_PME.md` — `103.394` palavras — não revisado: cabecalho
+- [ ] `normas/CPCs/CPC_PME.md` — `102.807` palavras — não revisado
 
 ## Normas ICPC
 
