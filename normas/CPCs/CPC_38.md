@@ -380,7 +380,7 @@ deve ser reconhecido no resultado. Ganho ou perda cumulativo que tenha sido reco
 
 44. Quando a entidade usa a contabilização pela data de liquidação para um ativo que é posteriormente mensurado pelo custo ou pelo custo amortizado, o ativo é reconhecido inicialmente pelo seu valor justo na data da negociação (ver o Apêndice A, itens AG53 a AG56).
 
-### Mensuração porterior de ativos financeiros
+### Mensuração posterior de ativos financeiros
 
 45. Para a finalidade de medir um ativo financeiro após o reconhecimento inicial, este Pronunciamento classifica os ativos financeiros nas quatro categorias definidas no item 9:
 - (a) ativos financeiros mensurados pelo valor justo por meio do resultado;
