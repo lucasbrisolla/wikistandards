@@ -5,6 +5,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { alineaEmendada, alineaNumerada, romanaSemRecuo } from './alineas.mjs';
 import { itemColado, itemEmLista, tachadoColado } from './itens.mjs';
+import { restosDoConversor } from './conversor.mjs';
 import { estadoEditorial, SEM_FONTE, situacaoDaConferencia, validarAceitas, validarProveniencia } from './estado.mjs';
 
 export { SEM_FONTE, validarAceitas, validarProveniencia };
@@ -387,6 +388,12 @@ export function lintar(path, texto, estado) {
   if (repetidas.length)
     p.push({ regra: 'celula-repetida', nivel: 'aviso', msg: `${repetidas.length} linha(s) de tabela com o mesmo texto em 3+ colunas (célula mesclada do PDF)`, linha: repetidas[0] });
 
+  // 9c. Restos do conversor com padrão fixo (a lista, com a mensagem de cada um, está em ./conversor.mjs).
+  for (const [regra, r] of Object.entries(restosDoConversor)) {
+    const achadas = r.achar(linhas);
+    if (achadas.length) p.push({ regra, nivel: 'aviso', msg: r.msg(achadas.length), linha: achadas[0] + 1 });
+  }
+
   // 10. Revisão do CPC aprovada e ainda não incorporada ao texto (aviso: a fonte é que está atrasada).
   const pendentes = revisoesPendentes(path, estado.revisoes_cpc);
   if (pendentes.length)
@@ -407,7 +414,11 @@ export function lintar(path, texto, estado) {
 }
 
 /** Avisos que apontam defeito real (não calibração): em norma revisada, são erro. */
-export const DEFEITOS = new Set(['conferencia-velha', 'conferencia-sem-impressao', 'paragrafo-cortado', 'paragrafo-cortado-maiuscula', 'item-colado', 'item-em-lista', 'tachado-colado', 'alinea-emendada', 'romana-sem-recuo', 'img-placeholder']);
+export const DEFEITOS = new Set([
+  'conferencia-velha', 'conferencia-sem-impressao', 'paragrafo-cortado', 'paragrafo-cortado-maiuscula', 'item-colado', 'item-em-lista', 'tachado-colado',
+  'alinea-emendada', 'romana-sem-recuo', 'img-placeholder',
+  ...Object.entries(restosDoConversor).filter(([, r]) => r.defeito).map(([regra]) => regra),
+]);
 
 export function analisarTudo() {
   const estado = lerEstado();
