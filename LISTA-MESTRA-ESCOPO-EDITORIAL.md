@@ -74,7 +74,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_44.md` — `1.558` palavras
 - [x] `normas/CPCs/CPC_45.md` — `7.843` palavras
 - [x] `normas/CPCs/CPC_46.md` — `29.377` palavras
-- [x] `normas/CPCs/CPC_47.md` — `25.305` palavras
+- [x] `normas/CPCs/CPC_47.md` — `25.304` palavras
 - [ ] `normas/CPCs/CPC_48.md` — `81.916` palavras — não revisado: cabecalho, boilerplate, tachado-nao-confirmado
 - [x] `normas/CPCs/CPC_49.md` — `3.854` palavras
 - [x] `normas/CPCs/CPC_50.md` — `39.917` palavras

@@ -106,7 +106,7 @@ EI8. Assuma-se que a avaliação de fluxo de caixa descontado com base em mercad
 Notas:
 
 - (1) Avaliação obtida de $ 115.000 mais custos de desativação de $ 11.600 considerada na avaliação, porém reconhecida como passivo separado = $ 126.600.
-- 1 Para exemplos desse princípio, ver CPC 01 - Redução no Valor Recuperável de Ativos e CPC 28 - Propriedade para Investimento.
+- <sup>1</sup> Para exemplos desse princípio, ver CPC 01 - Redução no Valor Recuperável de Ativos e CPC 28 - Propriedade para Investimento.
 - (2) Depreciação de três anos sobre o custo original $ 120.000 x 3/40 = $ 9.000 mais desconto acumulado em $ 10.000 a 5% composto = $ 1.600; total $ 10.600.
 - (3) Valor reavaliado $ 126.600 menos valor contábil líquido anterior de $ 111.000 (custo $ 120.000 menos depreciação acumulada de $ 9.000).
 
