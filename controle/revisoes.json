@@ -31,6 +31,7 @@
     "normas/CPCs/CPC_29.md",
     "normas/CPCs/CPC_30.md",
     "normas/CPCs/CPC_31.md",
+    "normas/CPCs/CPC_32.md",
     "normas/CPCs/CPC_33.md",
     "normas/CPCs/CPC_35.md",
     "normas/CPCs/CPC_38.md",
@@ -89,6 +90,7 @@
     "normas/CPCs/CPC_28.md": 71,
     "normas/CPCs/CPC_29.md": 63,
     "normas/CPCs/CPC_31.md": 15,
+    "normas/CPCs/CPC_32.md": 48,
     "normas/CPCs/CPC_33.md": 13,
     "normas/CPCs/CPC_35.md": 36,
     "normas/CPCs/CPC_38.md": 72,
@@ -385,6 +387,14 @@
       "revisao": "CPC_31",
       "sem_explicacao": 0,
       "tachados_a_conferir": 2
+    },
+    "normas/CPCs/CPC_32.md": {
+      "arquivo": "CPCs/CPC 32.pdf",
+      "sha256": "35d38f77f5f1be468939f3d02d3599c44dbfd8d9d22bcb39d0b2243ca8f8910c",
+      "conferido_em": "2026-12-04",
+      "revisao": "CPC_32_rev_24",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 3
     },
     "normas/CPCs/CPC_33.md": {
       "arquivo": "CPCs/CPC 33.pdf",
@@ -1639,6 +1649,443 @@
         "motivo": "Tabela do Exemplo 10 atravessa a página: a linha de $ está na p.18 do PDF (p.19)"
       }
     ],
+    "normas/CPCs/CPC_32.md": [
+      {
+        "pdf": "20",
+        "markdown": "",
+        "motivo": "Chamada de nota \"20\": o PDF a extrai em outra posição da frase; no Markdown fica no texto (conferido à vista no layout da página 7) (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "20",
+        "motivo": "Chamada de nota \"20\": o PDF a extrai em outra posição da frase; no Markdown fica no texto (conferido à vista no layout da página 7) (p.7)"
+      },
+      {
+        "pdf": "20",
+        "markdown": "",
+        "motivo": "Chamada de nota \"20\": o PDF a extrai em outra posição da frase; no Markdown fica no texto (conferido à vista no layout da página 7) (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "20",
+        "motivo": "Chamada de nota \"20\": o PDF a extrai em outra posição da frase; no Markdown fica no texto (conferido à vista no layout da página 7) (p.7)"
+      },
+      {
+        "pdf": "alíquota fiscal",
+        "markdown": "",
+        "motivo": "Tabela do item 22(c): mesmas palavras e números do PDF, em outra ordem de leitura (conferido contra o texto em layout da página 21) (p.21)"
+      },
+      {
+        "pdf": "",
+        "markdown": "alíquota",
+        "motivo": "Tabela do item 22(c): mesmas palavras e números do PDF, em outra ordem de leitura (conferido contra o texto em layout da página 21) (p.21)"
+      },
+      {
+        "pdf": "",
+        "markdown": "passivo fiscal diferido",
+        "motivo": "Tabela do item 22(c): mesmas palavras e números do PDF, em outra ordem de leitura (conferido contra o texto em layout da página 21) (p.21)"
+      },
+      {
+        "pdf": "",
+        "markdown": "acumulada para fins",
+        "motivo": "Tabela do item 22(c): mesmas palavras e números do PDF, em outra ordem de leitura (conferido contra o texto em layout da página 21) (p.21)"
+      },
+      {
+        "pdf": "acumulada para fins fiscais",
+        "markdown": "",
+        "motivo": "Tabela do item 22(c): mesmas palavras e números do PDF, em outra ordem de leitura (conferido contra o texto em layout da página 21) (p.21)"
+      },
+      {
+        "pdf": "observação",
+        "markdown": "o bservação",
+        "motivo": "Tabela do item 22(c): mesmas palavras e números do PDF, em outra ordem de leitura (conferido contra o texto em layout da página 21) (p.21)"
+      },
+      {
+        "pdf": "",
+        "markdown": "divulgados separadamente",
+        "motivo": "\"divulgados separadamente\": o PDF extrai o fim da frase depois da alínea seguinte (ordem de leitura) (p.28)"
+      },
+      {
+        "pdf": "divulgados",
+        "markdown": "",
+        "motivo": "\"divulgados separadamente\": o PDF extrai o fim da frase depois da alínea seguinte (ordem de leitura) (p.28)"
+      },
+      {
+        "pdf": "",
+        "markdown": "$ $ $ saldo contábil base fiscal diferenças temporárias",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "500 500",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2.000 2.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "de",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "250 250",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "33.000 33.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "37.200 12.900 24.300",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "saldo contábil 500 2.000 de 250",
+        "markdown": "72.950 48.400 24.550",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3.570 3.570",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "500 500",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "700 700",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2.000 2.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "12.475 12.475",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "9.020 9.020",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "28.265 26.265 2.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5.000 5.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "39.685 17.135",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "base diferenças fiscal temporárias 500 2.000 250 33.000 33.000 37.200 12.900",
+        "markdown": "",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "24.300 24.550 3.570 500 700 2.000 3.570 500 700 2.000 12.475 12.475 9.020 9.020 28.265 26.265 2.000 5.000 5.000 39.685 17.135 72.950 48.400",
+        "markdown": "",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "500 500",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "20.000 20.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "8.600 8.600",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "32.100 32.100",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5.000 5.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "34.900 13.400",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "500 500 20.000 8.600 32.100 20.000 8.600 32.100 5.000 34.900",
+        "markdown": "",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "5.000 13.400",
+        "markdown": "",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "21.500 a 40 % 8.600",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "500 500",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.40)"
+      },
+      {
+        "pdf": "",
+        "markdown": "500 500",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2.000 2.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "33.000 33.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "75.750 16.050 59.700",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "111.250 51.550 59.700",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2.359 2.359",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "500 500",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "700 700",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3.000 3.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "12.805 12.805",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "19.845 19.845",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "39.209 36.209 3.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5.000 5.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "19.637",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "47.404 19.341",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "saldo contábil 500 2.000 base fiscal 500 2.000 diferenças temporárias 33.000 75.750",
+        "markdown": "",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "33.000 16.050",
+        "markdown": "",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "59.700 59.700 2.359 2.359 500 700 3.000 500 700 3.000 12.805 19.845 39.209 5.000 19.637 47.404 111.250 12.805 19.845 36.209 5.000 19.341 51.550 3.000",
+        "markdown": "",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "56.700",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "59.700 a 35 % 20.895",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3.000 a 35 % 1.050",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "19.845",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "9.020",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "22.550 a 5 % 1.127",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "31.800 a 35 % 11.130",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "56.700 59.700 a 35 % 3.000 a 35 % 20.895 1.050 19.845 9.020 22.550 a 5 % 1.127 31.800 a 35 % 11.130",
+        "markdown": "",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "$ $ $ saldo contábil base fiscal diferenças temporárias",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "33.000 33.000",
+        "motivo": "Tabelas do Exemplo 2 refeitas a partir do texto em layout da página: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos contra esse texto) (p.41)"
+      },
+      {
+        "pdf": "arrendamentode",
+        "markdown": "arrendamento de",
+        "motivo": "No PDF o texto extraído traz \"arrendamentode\" colado; no Markdown a palavra está separada (\"arrendamento de\") (p.52)"
+      },
+      {
+        "pdf": "aoscustos",
+        "markdown": "aos custos",
+        "motivo": "No PDF o texto extraído traz \"aoscustos\" colado; no Markdown a palavra está separada (\"aos custos\") (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "valor contábil base tributária dedutível tributável diferença temporária imposto diferido ativo passivo ativo de arrendamento pagamento antecipado do arrendamento 15 15 3 custos diretos iniciais 5 5 1 o valor da mensuração inicial do passivo de arrendamento 435 435 87 passivo de arrendamento 435 435 87 tabela alterada pela revisão de pronunciamentos técnicos no 26",
+        "motivo": "Tabela do Exemplo 8 que vem da Revisão nº 26 (o PDF traz a tabela anterior como imagem, mantida como figura) e rodapé com outro número de revisão (p.54)"
+      },
+      {
+        "pdf": "cpc 32 rev 20",
+        "markdown": "",
+        "motivo": "Tabela do Exemplo 8 que vem da Revisão nº 26 (o PDF traz a tabela anterior como imagem, mantida como figura) e rodapé com outro número de revisão (p.54)"
+      },
+      {
+        "pdf": "2 cpc 32 rev 14",
+        "markdown": "",
+        "motivo": "Rodapé da última página com outro número de revisão (\"CPC 32 rev 14\") (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "36.000 15.000 21.000",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.39)"
+      },
+      {
+        "pdf": "500 2.000 500 500 2.000 500 33.000 36.000",
+        "markdown": "",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.39)"
+      },
+      {
+        "pdf": "33.000 15.000",
+        "markdown": "",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.39)"
+      },
+      {
+        "pdf": "",
+        "markdown": "serviços de empregados",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.44)"
+      },
+      {
+        "pdf": "",
+        "markdown": "opções ao final do ano",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.44)"
+      },
+      {
+        "pdf": "",
+        "markdown": "por opção",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.45)"
+      },
+      {
+        "pdf": "",
+        "markdown": "188.000 50.000 5",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.45)"
+      },
+      {
+        "pdf": "",
+        "markdown": "185.000 45.000 8",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.45)"
+      },
+      {
+        "pdf": "",
+        "markdown": "190.000 40.000 13",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.45)"
+      },
+      {
+        "pdf": "",
+        "markdown": "0 40.000 17",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.45)"
+      },
+      {
+        "pdf": "serviços de empregados 188.000 185.000 190.000",
+        "markdown": "",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.45)"
+      },
+      {
+        "pdf": "0 opções ao final do ano 50.000 45.000",
+        "markdown": "",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.45)"
+      },
+      {
+        "pdf": "40.000 40.000 por opção 5 8 13 17",
+        "markdown": "",
+        "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.45)"
+      }
+    ],
     "normas/CPCs/CPC_33.md": [
       {
         "pdf": "b",
@@ -2783,6 +3230,7 @@
     "normas/CPCs/CPC_29.md": "18ee40253576ead5b9c27989f5dfe87422e53565a6f270cf2372520492259a49",
     "normas/CPCs/CPC_30.md": "37b5df3f8a8cf51f22ebdea67f781c495617eea66f4a74f4b883522e15e6955f",
     "normas/CPCs/CPC_31.md": "4ecf3bf03b46b59fbdc24253f4fc9a1466ef45ca12377636167a49a33e5eb497",
+    "normas/CPCs/CPC_32.md": "094e8101966f28a202836975af0856bc9dc27404a253b6fdfa69cfa04f3cf540",
     "normas/CPCs/CPC_33.md": "ac6abb0cbbb9a643885bc91a89c63d71d64f4e5bd5bd234c9f7a69b1548b5722",
     "normas/CPCs/CPC_35.md": "5b1d2827645be69d889dfbe2854209fa9237f49c6bc26af37d8b2378ca56c8dd",
     "normas/CPCs/CPC_38.md": "17cd5a599236bc86548a92f0bf381d421577d514ae73f528a7386bfdde9ea5e1",
