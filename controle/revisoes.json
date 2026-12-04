@@ -24,6 +24,7 @@
     "normas/CPCs/CPC_21.md",
     "normas/CPCs/CPC_22.md",
     "normas/CPCs/CPC_24.md",
+    "normas/CPCs/CPC_25.md",
     "normas/CPCs/CPC_26.md",
     "normas/CPCs/CPC_27.md",
     "normas/CPCs/CPC_28.md",
@@ -76,6 +77,7 @@
     "normas/CPCs/CPC_21.md": 13,
     "normas/CPCs/CPC_22.md": 5,
     "normas/CPCs/CPC_24.md": 5,
+    "normas/CPCs/CPC_25.md": 28,
     "normas/CPCs/CPC_26.md": 119,
     "normas/CPCs/CPC_27.md": 26,
     "normas/CPCs/CPC_28.md": 71,
@@ -118,6 +120,9 @@
     ],
     "normas/CPCs/CPC_19.md": [
       "APÊNDICES"
+    ],
+    "normas/CPCs/CPC_25.md": [
+      "APLICAÇÃO DE REGRAS DE RECONHECIMENTO E DE MENSURAÇÃO"
     ],
     "normas/CPCs/CPC_26.md": [
       "Fontes de incerteza nas estimativas"
@@ -313,6 +318,14 @@
       "revisao": "CPC_24",
       "sem_explicacao": 0,
       "tachados_a_conferir": 2
+    },
+    "normas/CPCs/CPC_25.md": {
+      "arquivo": "CPCs/CPC 25.pdf",
+      "sha256": "65cf567bb61564745df0a78aa00a8f4249b1f15d96e3323c710e2c46feb636c3",
+      "conferido_em": "2026-12-04",
+      "revisao": "CPC_25_Rev_21",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 21
     },
     "normas/CPCs/CPC_26.md": {
       "arquivo": "CPCs/CPC 26.pdf",
@@ -1328,6 +1341,33 @@
         "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.7)"
       }
     ],
+    "normas/CPCs/CPC_25.md": [
+      {
+        "pdf": "início obrigação presente como resultado de evento que gera obrigação não obrigação possível sim saída provável sim não remota sim estimativa confiável não sim não não raro sim reconhecer divulgar o passivo contingente não fazer nada",
+        "markdown": "",
+        "motivo": "Texto da árvore de decisão (figura vetorial): virou imagem com texto alternativo que a transcreve (p.20)"
+      },
+      {
+        "pdf": "",
+        "markdown": "eliminado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Revisão nº 29: nota (Eliminado pela Revisão de Pronunciamentos Técnicos nº 29) nos Exemplos 8 e 9 (p.24)"
+      },
+      {
+        "pdf": "",
+        "markdown": "eliminado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Revisão nº 29: nota (Eliminado pela Revisão de Pronunciamentos Técnicos nº 29) nos Exemplos 8 e 9 (p.24)"
+      },
+      {
+        "pdf": "10a",
+        "markdown": "10",
+        "motivo": "Revisão nº 29: Exemplo 10a e nota (Alterado pela Revisão de Pronunciamentos Técnicos nº 29) (p.25)"
+      },
+      {
+        "pdf": "",
+        "markdown": "alterado pela revisão de pronunciamentos técnicos no 29 antes exemplo 10a",
+        "motivo": "Revisão nº 29: Exemplo 10a e nota (Alterado pela Revisão de Pronunciamentos Técnicos nº 29) (p.25)"
+      }
+    ],
     "normas/CPCs/CPC_26.md": [
       {
         "pdf": "termos de uso os pronunciamentos interpretações e orientações",
@@ -1759,6 +1799,7 @@
     "normas/CPCs/CPC_21.md": "d14d9f3abcc0684a1d9d312e69ffe2612a57fb3be69fb4ebbdce71156b931d46",
     "normas/CPCs/CPC_22.md": "880505870430a8c80c89e37e0f235c76334824019b912a3a04fbe660af9ee973",
     "normas/CPCs/CPC_24.md": "1c4eb22a679b17267d2389edf3f36fb6253f8462e90783c74379403e44714c7f",
+    "normas/CPCs/CPC_25.md": "5e45d420687081895252ec5069ba68d915fc8522fc3337aa613c7e4a43811201",
     "normas/CPCs/CPC_26.md": "2221ef1aca81bb6e21fe5bb86d14d28c789c64e8687cc0ba4c26fa57af9455e3",
     "normas/CPCs/CPC_27.md": "4eee812409bf2bb859a895e4cdacbc83eb7e94c35bf96b6c913d7c6677b9d746",
     "normas/CPCs/CPC_28.md": "76be8141361e4ac76b708f23159923ec15ecfd8fb461bb3e1b2cdf08e8d299a0",
