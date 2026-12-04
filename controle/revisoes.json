@@ -31,6 +31,7 @@
     "normas/CPCs/CPC_29.md",
     "normas/CPCs/CPC_30.md",
     "normas/CPCs/CPC_31.md",
+    "normas/CPCs/CPC_33.md",
     "normas/CPCs/CPC_35.md",
     "normas/CPCs/CPC_38.md",
     "normas/CPCs/CPC_39.md",
@@ -84,6 +85,7 @@
     "normas/CPCs/CPC_28.md": 71,
     "normas/CPCs/CPC_29.md": 63,
     "normas/CPCs/CPC_31.md": 15,
+    "normas/CPCs/CPC_33.md": 13,
     "normas/CPCs/CPC_35.md": 36,
     "normas/CPCs/CPC_38.md": 72,
     "normas/CPCs/CPC_39.md": 43,
@@ -376,6 +378,14 @@
       "revisao": "CPC_31",
       "sem_explicacao": 0,
       "tachados_a_conferir": 2
+    },
+    "normas/CPCs/CPC_33.md": {
+      "arquivo": "CPCs/CPC 33.pdf",
+      "sha256": "d3f2e544aca354f664b0e48ad772c003427588fce6a89ba4e8ce897f4e436d1d",
+      "conferido_em": "2026-12-04",
+      "revisao": "CPC_33(R1)_Rev_21",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 1
     },
     "normas/CPCs/CPC_35.md": {
       "arquivo": "CPCs/CPC 35.pdf",
@@ -1590,6 +1600,18 @@
         "motivo": "Tabela do Exemplo 10 atravessa a página: a linha de $ está na p.18 do PDF (p.19)"
       }
     ],
+    "normas/CPCs/CPC_33.md": [
+      {
+        "pdf": "b",
+        "markdown": "comitê de pronunciamentos contábeis pronunciamento técnico",
+        "motivo": "Cabeçalho: título do PDF reordenado para o standard-header; a letra \"b\" depois de \"Benefícios a Empregados\" é chamada de nota sem texto no PDF (p.1)"
+      },
+      {
+        "pdf": "contribuições de empregados ou de terceiros estabelecidos nos termos formais do plano ou surgem de obrigação construtiva que vá além desses termos não atreladas ao serviço por exemplo redução de déficit atreladas ao serviço depende do número de anos de serviço discricionário independe do número de anos de serviço 1 redução do custo do serviço atribuído a períodos de serviço item 93 a redução do custo do serviço no período em que o serviço seja prestado item 93 b afetam novas mensurações item 93 redução do custo do serviço mediante o pagamento do plano item 92",
+        "markdown": "",
+        "motivo": "Texto do diagrama do item A1 (figura): virou imagem com texto alternativo que o transcreve (p.47)"
+      }
+    ],
     "normas/CPCs/CPC_35.md": [
       {
         "pdf": "requeridopelo",
@@ -1816,6 +1838,7 @@
     "normas/CPCs/CPC_29.md": "18ee40253576ead5b9c27989f5dfe87422e53565a6f270cf2372520492259a49",
     "normas/CPCs/CPC_30.md": "37b5df3f8a8cf51f22ebdea67f781c495617eea66f4a74f4b883522e15e6955f",
     "normas/CPCs/CPC_31.md": "4ecf3bf03b46b59fbdc24253f4fc9a1466ef45ca12377636167a49a33e5eb497",
+    "normas/CPCs/CPC_33.md": "be092a87adce4bc533c0dd6b2f8c80d588f79e3981ad82c3acfe5e359ed27db3",
     "normas/CPCs/CPC_35.md": "5b1d2827645be69d889dfbe2854209fa9237f49c6bc26af37d8b2378ca56c8dd",
     "normas/CPCs/CPC_38.md": "17cd5a599236bc86548a92f0bf381d421577d514ae73f528a7386bfdde9ea5e1",
     "normas/CPCs/CPC_39.md": "46299c59dac3889fa122917ff398e46c5eb2ab53e0ddf413c49b0f0bf6d38d78",
