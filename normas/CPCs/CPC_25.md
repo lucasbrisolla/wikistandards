@@ -347,9 +347,8 @@ Não é exigida informação comparativa.
 92. Em casos extremamente raros, pode-se esperar que a divulgação de alguma ou de todas as informações exigidas pelos itens 84 a 89 prejudique seriamente a posição da entidade em uma disputa com outras partes sobre os assuntos da provisão, passivo contingente ou ativo contingente. Em tais casos, a entidade não precisa divulgar as informações, mas deve divulgar a natureza geral da disputa, juntamente com o fato de que as informações não foram divulgadas, com a devida justificativa.
 
 94A. A Revisão CPC 19, aprovada pelo CPC em 1º de outubro de 2021, acrescentou o item 68A e alterou o item 69. Uma entidade deve aplicar essas alterações aos contratos para os quais ainda não cumpriu todas as suas obrigações no início do primeiro período em que aplicar as alterações (data da aplicação inicial). A entidade não deve reapresentar informações comparativas. Em vez disso, a entidade deve reconhecer o efeito cumulativo da aplicação inicial das alterações como ajuste ao saldo inicial dos lucros acumulados ou outro componente do patrimônio líquido, conforme apropriado, na data da aplicação inicial. (Incluído pela Revisão CPC 19)
-- 103 A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de
 
-2022, alterou o item 5. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)
+103 A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 5. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)
 
 105. A Revisão CPC 19, aprovada pelo CPC em 1º de outubro de 2021, adicionou os itens 68A e 94A e alterou o item 69. A vigência desta Revisão deve ser estabelecida pelos órgãos reguladores que a aprovarem, sendo que, para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar estas alterações para períodos anuais com início em, ou após, 1º de janeiro de 2022. (Incluído pela Revisão CPC 19)
 
