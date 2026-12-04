@@ -33,6 +33,7 @@
     "normas/CPCs/CPC_31.md",
     "normas/CPCs/CPC_35.md",
     "normas/CPCs/CPC_38.md",
+    "normas/CPCs/CPC_39.md",
     "normas/CPCs/CPC_42.md",
     "normas/CPCs/CPC_43.md",
     "normas/CPCs/CPC_44.md",
@@ -85,6 +86,7 @@
     "normas/CPCs/CPC_31.md": 15,
     "normas/CPCs/CPC_35.md": 36,
     "normas/CPCs/CPC_38.md": 72,
+    "normas/CPCs/CPC_39.md": 43,
     "normas/CPCs/CPC_42.md": 2,
     "normas/CPCs/CPC_45.md": 6,
     "normas/CPCs/CPC_49.md": 1,
@@ -390,6 +392,14 @@
       "revisao": "CPC_38_Rev17",
       "sem_explicacao": 0,
       "tachados_a_conferir": 3
+    },
+    "normas/CPCs/CPC_39.md": {
+      "arquivo": "CPCs/CPC 39.pdf",
+      "sha256": "0c257e2596020fd9c64245a891171ed509810b6883ec0b2657d4d1dc2fcc1733",
+      "conferido_em": "2026-12-04",
+      "revisao": "CPC_39_rev 21",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 7
     },
     "normas/CPCs/CPC_42.md": {
       "arquivo": "CPCs/CPC 42.pdf",
@@ -1808,6 +1818,7 @@
     "normas/CPCs/CPC_31.md": "4ecf3bf03b46b59fbdc24253f4fc9a1466ef45ca12377636167a49a33e5eb497",
     "normas/CPCs/CPC_35.md": "5b1d2827645be69d889dfbe2854209fa9237f49c6bc26af37d8b2378ca56c8dd",
     "normas/CPCs/CPC_38.md": "17cd5a599236bc86548a92f0bf381d421577d514ae73f528a7386bfdde9ea5e1",
+    "normas/CPCs/CPC_39.md": "46299c59dac3889fa122917ff398e46c5eb2ab53e0ddf413c49b0f0bf6d38d78",
     "normas/CPCs/CPC_42.md": "31469d1c555da688eb4d876700d7d8164335fceb87ab64a41d1e865efbc433a8",
     "normas/CPCs/CPC_43.md": "1c3e94ce54cd47563bfa4d4b143948404438dd14088d40cde264336e353ac1ec",
     "normas/CPCs/CPC_44.md": "57526b1462a7f8b173aa9447e8c89babfdf1a98906228dc515506a34c678edab",
