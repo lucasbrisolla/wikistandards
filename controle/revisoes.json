@@ -43,6 +43,7 @@
     "normas/CPCs/CPC_46.md",
     "normas/CPCs/CPC_47.md",
     "normas/CPCs/CPC_49.md",
+    "normas/CPCs/CPC_50.md",
     "normas/CPCs/CPC_51.md",
     "normas/CPCs/CPC_LIQUIDAÇAO.md",
     "normas/ICPCs/ICPC_01.md",
@@ -478,6 +479,14 @@
       "sha256": "52027889bf701d41bace84617cdf10098bfd68ab19ef192929b471d2ffc197f8",
       "conferido_em": "2026-11-29",
       "revisao": "CPC_49_Rev_20",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 0
+    },
+    "normas/CPCs/CPC_50.md": {
+      "arquivo": "CPCs/CPC 50.pdf",
+      "sha256": "9316ce808bed976969fe37c5db89215db286a44cfe20b434a9803c39fb785b25",
+      "conferido_em": "2026-12-04",
+      "revisao": "CPC 50",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
     },
@@ -2786,6 +2795,7 @@
     "normas/CPCs/CPC_46.md": "cf30233ceace82ee964db6bc517a341514aa83609eddccebdcf50eb85d303b52",
     "normas/CPCs/CPC_47.md": "2b2594260c7df5caae3c2c77d657975002cbe9cfed172c820be4bd5386f157cb",
     "normas/CPCs/CPC_49.md": "be2440643388f20186f0fd691db1c3b43533d8544ae4590de6b3343bbbb09cc7",
+    "normas/CPCs/CPC_50.md": "af6e7a29c04bd5f219d8849fcb7ff5d793ec06f34c04a513f55e9003a5b7f88a",
     "normas/CPCs/CPC_51.md": "2e6cc7a8a775caad175a07f65dc0c81dec2e96297440b8b7b33a298ef2acc6f2",
     "normas/CPCs/CPC_LIQUIDAÇAO.md": "1e7aae58d0c9aa5bd85fc5babd4be6c770c3d1d6749cd56f283cb33c5b1745c4",
     "normas/ICPCs/ICPC_01.md": "f6f77c38581e9132963379b8cca98770fa1464a98b8ed1d6e555e2594bc24de9",
