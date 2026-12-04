@@ -30,6 +30,7 @@
     "normas/CPCs/CPC_29.md",
     "normas/CPCs/CPC_30.md",
     "normas/CPCs/CPC_35.md",
+    "normas/CPCs/CPC_38.md",
     "normas/CPCs/CPC_42.md",
     "normas/CPCs/CPC_43.md",
     "normas/CPCs/CPC_44.md",
@@ -79,6 +80,7 @@
     "normas/CPCs/CPC_28.md": 71,
     "normas/CPCs/CPC_29.md": 63,
     "normas/CPCs/CPC_35.md": 36,
+    "normas/CPCs/CPC_38.md": 72,
     "normas/CPCs/CPC_42.md": 2,
     "normas/CPCs/CPC_45.md": 6,
     "normas/CPCs/CPC_49.md": 1,
@@ -117,6 +119,9 @@
     ],
     "normas/CPCs/CPC_26.md": [
       "Fontes de incerteza nas estimativas"
+    ],
+    "normas/CPCs/CPC_38.md": [
+      "Objetos de hedge"
     ],
     "normas/CPCs/CPC_51.md": [
       "Frequência de relatórios"
@@ -354,6 +359,14 @@
       "revisao": "CPC 35",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
+    },
+    "normas/CPCs/CPC_38.md": {
+      "arquivo": "CPCs/CPC 38.pdf",
+      "sha256": "29e1f01520519f63f97bd958f566604bd879ff04e82e93f7e86ca7ab87018d6b",
+      "conferido_em": "2026-12-04",
+      "revisao": "CPC_38_Rev17",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 3
     },
     "normas/CPCs/CPC_42.md": {
       "arquivo": "CPCs/CPC 42.pdf",
@@ -1507,6 +1520,28 @@
         "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.8)"
       }
     ],
+    "normas/CPCs/CPC_38.md": [
+      {
+        "pdf": "",
+        "markdown": "cpc 38 instrumentos financeiros reconhecimento e mensuração comitê de pronunciamentos contábeis pronunciamento técnico correlação às normas internacionais de contabilidade ias 39",
+        "motivo": "Cabeçalho: título do PDF reordenado para o standard-header; \"CPC 38\" é o rodapé da página 1 (p.1)"
+      },
+      {
+        "pdf": "comitê de pronunciamentos contábeis pronunciamento técnico cpc 38 instrumentos financeiros reconhecimento e mensuração correlação às normas internacionais de contabilidade ias 39",
+        "markdown": "",
+        "motivo": "Cabeçalho: título do PDF reordenado para o standard-header; \"CPC 38\" é o rodapé da página 1 (p.1)"
+      },
+      {
+        "pdf": "cpc 38",
+        "markdown": "",
+        "motivo": "Cabeçalho: título do PDF reordenado para o standard-header; \"CPC 38\" é o rodapé da página 1 (p.1)"
+      },
+      {
+        "pdf": "primeira etapa consolidar todas as subsidiárias incluindo qualquer sociedade de propósito específico item 15 segunda etapa determinar se os critérios de desreconhecimento serão aplicados para uma parte do ativo ou todo o ativo item 16 terceira etapa os direitos de recebimento dos fluxos de caixa do ativo venceram item 17 a sim desreconheça o ativo não quarta etapa a entidade transferiu os direitos de recebimento dos fluxos de caixa do ativo item 18 a não a entidade assumiu uma obrigação de pagar os fluxos de caixa do ativo item 18 b não continue reconhecendo o ativo sim quinta etapa a entidade transferiu essencialmente todos os riscos e benefícios do ativo item 20 a não a entidade manteve essencialmente todos os riscos e benefícios do ativo item 20 b sim sim desreconheça ativo continue reconhecendo ativo o o não a entidade manteve o controle do ativo item 20 c sexta etapa não desreconheça ativo o sim continue reconhecendo o ativo na medida da participação da empresa no seu controle",
+        "markdown": "",
+        "motivo": "Texto do fluxograma do AG36 (figura vetorial): virou imagem com texto alternativo que o transcreve (p.63)"
+      }
+    ],
     "normas/CPCs/CPC_42.md": [
       {
         "pdf": "matériasprimas",
@@ -1688,6 +1723,7 @@
     "normas/CPCs/CPC_29.md": "18ee40253576ead5b9c27989f5dfe87422e53565a6f270cf2372520492259a49",
     "normas/CPCs/CPC_30.md": "37b5df3f8a8cf51f22ebdea67f781c495617eea66f4a74f4b883522e15e6955f",
     "normas/CPCs/CPC_35.md": "5b1d2827645be69d889dfbe2854209fa9237f49c6bc26af37d8b2378ca56c8dd",
+    "normas/CPCs/CPC_38.md": "4660915d770cc61107eb406806b7d8d867706ec8708ba3be01eb20ae3c41477d",
     "normas/CPCs/CPC_42.md": "31469d1c555da688eb4d876700d7d8164335fceb87ab64a41d1e865efbc433a8",
     "normas/CPCs/CPC_43.md": "1c3e94ce54cd47563bfa4d4b143948404438dd14088d40cde264336e353ac1ec",
     "normas/CPCs/CPC_44.md": "57526b1462a7f8b173aa9447e8c89babfdf1a98906228dc515506a34c678edab",

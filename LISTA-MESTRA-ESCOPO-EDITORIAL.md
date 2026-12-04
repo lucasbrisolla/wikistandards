@@ -19,12 +19,12 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 
 | Família | Qtde. | Concluídos | Situação |
 |---|---:|---:|---|
-| CPCs | 53 | 36 | Em andamento |
+| CPCs | 53 | 37 | Em andamento |
 | ICPCs | 23 | 17 | Em andamento |
 | NBC TA/CTA | 68 | 0 | Não iniciado |
 | NBC TG/ITG/CTG/OTG | 70 | 0 | Não iniciado |
 | NBC TI | 1 | 0 | Não iniciado |
-| **Total** | **215** | **53** | |
+| **Total** | **215** | **54** | |
 
 ## Normas CPC
 
@@ -65,7 +65,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_35.md` — `3.635` palavras
 - [ ] `normas/CPCs/CPC_36.md` — `25.267` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, tachado-nao-confirmado
 - [ ] `normas/CPCs/CPC_37.md` — `30.745` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading, tachado-nao-confirmado
-- [ ] `normas/CPCs/CPC_38.md` — `52.512` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading
+- [x] `normas/CPCs/CPC_38.md` — `52.223` palavras
 - [ ] `normas/CPCs/CPC_39.md` — `19.578` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [ ] `normas/CPCs/CPC_40.md` — `29.609` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading, tachado-nao-confirmado
 - [ ] `normas/CPCs/CPC_41.md` — `24.311` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
