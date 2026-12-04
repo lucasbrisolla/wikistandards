@@ -41,6 +41,7 @@
     "normas/CPCs/CPC_44.md",
     "normas/CPCs/CPC_45.md",
     "normas/CPCs/CPC_46.md",
+    "normas/CPCs/CPC_47.md",
     "normas/CPCs/CPC_49.md",
     "normas/CPCs/CPC_51.md",
     "normas/CPCs/CPC_LIQUIDAÇAO.md",
@@ -95,6 +96,7 @@
     "normas/CPCs/CPC_42.md": 2,
     "normas/CPCs/CPC_45.md": 6,
     "normas/CPCs/CPC_46.md": 3,
+    "normas/CPCs/CPC_47.md": 9,
     "normas/CPCs/CPC_49.md": 1,
     "normas/ICPCs/ICPC_01.md": 14,
     "normas/ICPCs/ICPC_07.md": 4,
@@ -460,6 +462,14 @@
       "sha256": "462ed34845f0b12b7b6a0df14a2bef51da193d9c89e34113c5de76193ba80d8a",
       "conferido_em": "2026-12-04",
       "revisao": "CPC_46_rev 14",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 0
+    },
+    "normas/CPCs/CPC_47.md": {
+      "arquivo": "CPCs/CPC 47.pdf",
+      "sha256": "54974979794e5af5cac454748eb68f7863d2f0f02ecb7dea2d0c48ceda0b5b5b",
+      "conferido_em": "2026-12-04",
+      "revisao": "CPC47_Rev_20",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
     },
@@ -2609,6 +2619,33 @@
         "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
       }
     ],
+    "normas/CPCs/CPC_47.md": [
+      {
+        "pdf": "b c d e",
+        "markdown": "",
+        "motivo": "Rótulos das alíneas (b) a (e) do item 38: o PDF os extrai agrupados antes do texto; no Markdown cada rótulo fica na sua alínea (conferido à vista na página 10) (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b",
+        "motivo": "Rótulos das alíneas (b) a (e) do item 38: o PDF os extrai agrupados antes do texto; no Markdown cada rótulo fica na sua alínea (conferido à vista na página 10) (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c",
+        "motivo": "Rótulos das alíneas (b) a (e) do item 38: o PDF os extrai agrupados antes do texto; no Markdown cada rótulo fica na sua alínea (conferido à vista na página 10) (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "d",
+        "motivo": "Rótulos das alíneas (b) a (e) do item 38: o PDF os extrai agrupados antes do texto; no Markdown cada rótulo fica na sua alínea (conferido à vista na página 10) (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "e",
+        "motivo": "Rótulos das alíneas (b) a (e) do item 38: o PDF os extrai agrupados antes do texto; no Markdown cada rótulo fica na sua alínea (conferido à vista na página 10) (p.10)"
+      }
+    ],
     "normas/CPCs/CPC_49.md": [
       {
         "pdf": "exempregados",
@@ -2747,6 +2784,7 @@
     "normas/CPCs/CPC_44.md": "57526b1462a7f8b173aa9447e8c89babfdf1a98906228dc515506a34c678edab",
     "normas/CPCs/CPC_45.md": "2164efa3ae1179eb9c1307a16c27255834ae28bf6c182e311c67c23cdda41f66",
     "normas/CPCs/CPC_46.md": "cf30233ceace82ee964db6bc517a341514aa83609eddccebdcf50eb85d303b52",
+    "normas/CPCs/CPC_47.md": "2b2594260c7df5caae3c2c77d657975002cbe9cfed172c820be4bd5386f157cb",
     "normas/CPCs/CPC_49.md": "be2440643388f20186f0fd691db1c3b43533d8544ae4590de6b3343bbbb09cc7",
     "normas/CPCs/CPC_51.md": "2e6cc7a8a775caad175a07f65dc0c81dec2e96297440b8b7b33a298ef2acc6f2",
     "normas/CPCs/CPC_LIQUIDAÇAO.md": "1e7aae58d0c9aa5bd85fc5babd4be6c770c3d1d6749cd56f283cb33c5b1745c4",
