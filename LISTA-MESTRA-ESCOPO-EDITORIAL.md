@@ -53,7 +53,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_22.md` — `6.182` palavras
 - [ ] `normas/CPCs/CPC_23.md` — `6.300` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
 - [x] `normas/CPCs/CPC_24.md` — `2.898` palavras
-- [x] `normas/CPCs/CPC_25.md` — `11.693` palavras
+- [x] `normas/CPCs/CPC_25.md` — `11.692` palavras
 - [x] `normas/CPCs/CPC_26.md` — `23.555` palavras
 - [x] `normas/CPCs/CPC_27.md` — `9.369` palavras
 - [x] `normas/CPCs/CPC_28.md` — `12.513` palavras
