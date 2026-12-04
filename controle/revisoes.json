@@ -1610,6 +1610,11 @@
         "pdf": "contribuições de empregados ou de terceiros estabelecidos nos termos formais do plano ou surgem de obrigação construtiva que vá além desses termos não atreladas ao serviço por exemplo redução de déficit atreladas ao serviço depende do número de anos de serviço discricionário independe do número de anos de serviço 1 redução do custo do serviço atribuído a períodos de serviço item 93 a redução do custo do serviço no período em que o serviço seja prestado item 93 b afetam novas mensurações item 93 redução do custo do serviço mediante o pagamento do plano item 92",
         "markdown": "",
         "motivo": "Texto do diagrama do item A1 (figura): virou imagem com texto alternativo que o transcreve (p.47)"
+      },
+      {
+        "pdf": "jurosde10",
+        "markdown": "juros de 10",
+        "motivo": "Aprovado: o PDF tem \"Jurosde10%\" (palavras coladas) na tabela do item 68; corrigido para \"Juros de 10%\" (p.20)"
       }
     ],
     "normas/CPCs/CPC_35.md": [
@@ -1838,7 +1843,7 @@
     "normas/CPCs/CPC_29.md": "18ee40253576ead5b9c27989f5dfe87422e53565a6f270cf2372520492259a49",
     "normas/CPCs/CPC_30.md": "37b5df3f8a8cf51f22ebdea67f781c495617eea66f4a74f4b883522e15e6955f",
     "normas/CPCs/CPC_31.md": "4ecf3bf03b46b59fbdc24253f4fc9a1466ef45ca12377636167a49a33e5eb497",
-    "normas/CPCs/CPC_33.md": "be092a87adce4bc533c0dd6b2f8c80d588f79e3981ad82c3acfe5e359ed27db3",
+    "normas/CPCs/CPC_33.md": "ac6abb0cbbb9a643885bc91a89c63d71d64f4e5bd5bd234c9f7a69b1548b5722",
     "normas/CPCs/CPC_35.md": "5b1d2827645be69d889dfbe2854209fa9237f49c6bc26af37d8b2378ca56c8dd",
     "normas/CPCs/CPC_38.md": "17cd5a599236bc86548a92f0bf381d421577d514ae73f528a7386bfdde9ea5e1",
     "normas/CPCs/CPC_39.md": "46299c59dac3889fa122917ff398e46c5eb2ab53e0ddf413c49b0f0bf6d38d78",

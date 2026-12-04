@@ -427,7 +427,7 @@ Um benefício de pagamento único a ser liquidado ao final do período trabalhad
 
 | Obrigação Inicial         | -    | $ 89   | $ 196   | $ 324   | $ 476   |
 |---------------------------|------|--------|---------|---------|---------|
-| Jurosde10%                | -    | $ 9    | $ 20    | $ 33    | $ 48    |
+| Juros de 10%                | -    | $ 9    | $ 20    | $ 33    | $ 48    |
 | Custo do serviço corrente | $ 89 | $ 98   | $ 108   | $ 119   | $ 131   |
 | Obrigação final           | $ 89 | $ 196  | $ 324   | $ 476   | $ 655   |
 
