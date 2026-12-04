@@ -40,6 +40,7 @@
     "normas/CPCs/CPC_43.md",
     "normas/CPCs/CPC_44.md",
     "normas/CPCs/CPC_45.md",
+    "normas/CPCs/CPC_46.md",
     "normas/CPCs/CPC_49.md",
     "normas/CPCs/CPC_51.md",
     "normas/CPCs/CPC_LIQUIDAÇAO.md",
@@ -93,6 +94,7 @@
     "normas/CPCs/CPC_41.md": 9,
     "normas/CPCs/CPC_42.md": 2,
     "normas/CPCs/CPC_45.md": 6,
+    "normas/CPCs/CPC_46.md": 3,
     "normas/CPCs/CPC_49.md": 1,
     "normas/ICPCs/ICPC_01.md": 14,
     "normas/ICPCs/ICPC_07.md": 4,
@@ -452,6 +454,14 @@
       "revisao": "CPC_45_rev 12",
       "sem_explicacao": 0,
       "tachados_a_conferir": 2
+    },
+    "normas/CPCs/CPC_46.md": {
+      "arquivo": "CPCs/CPC 46.pdf",
+      "sha256": "462ed34845f0b12b7b6a0df14a2bef51da193d9c89e34113c5de76193ba80d8a",
+      "conferido_em": "2026-12-04",
+      "revisao": "CPC_46_rev 14",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 0
     },
     "normas/CPCs/CPC_49.md": {
       "arquivo": "CPCs/CPC 49.pdf",
@@ -2117,6 +2127,488 @@
         "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.19)"
       }
     ],
+    "normas/CPCs/CPC_46.md": [
+      {
+        "pdf": "",
+        "markdown": "mensurações do valor justo na data das demonstrações contábeis utilizando",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.49)"
+      },
+      {
+        "pdf": "",
+        "markdown": "31/12 x9 preços cotados em mercados ativos para ativos idênticos nível 1 outros dados observáveis significativos nível 2 dados não observáveis significativos nível 3 total de ganhos perdas",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.49)"
+      },
+      {
+        "pdf": "",
+        "markdown": "93 70 23",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.49)"
+      },
+      {
+        "pdf": "",
+        "markdown": "45 45",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.49)"
+      },
+      {
+        "pdf": "",
+        "markdown": "15 15",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.49)"
+      },
+      {
+        "pdf": "31/12 x9 mensurações do valor justo na data das demonstrações contábeis utilizando preços outros dados não cotados em dados observáveis mercados observáveis significativos ativos para significativos nível 3 ativos nível 2 idênticos nível 1 93 45 15 70 45 15 23",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.49)"
+      },
+      {
+        "pdf": "",
+        "markdown": "150 150",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "163 110 53",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "32 32",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "25 25",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "15 15",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "150 163 32 25 150 110 15 15",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "53 32 25",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "$ em milhões descrição 31/12 x9 mensurações do valor justo na data das demonstrações contábeis utilizando preços outros dados não cotados em dados observáveis mercados observáveis significativos ativos para significativos nível 3 ativos nível 2 idênticos nível 1",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "149 24 125",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "50 50",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "35 35",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "85 85",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "149 50 35 85",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "94 108 24",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "94 108 210",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "55 35",
+        "markdown": "90",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "125 50 35 210 90",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "90",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "57 57",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "43 43",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "38 38",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "78 78",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "57 43 38 78",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "57 43",
+        "markdown": "20",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "78 120 38",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "",
+        "markdown": "1.424 577 341 506",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "1.424 total de ganhos perdas 90 38 78 20 78 577 120 341 38 506",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.50)"
+      },
+      {
+        "pdf": "saldo",
+        "markdown": "outros títulos patrimoniais títulos",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "abertura transferências para nível 3 transferências do nível 3 total",
+        "markdown": "dívida investimentos",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "ganhos ou perdas do período incluído no resultado incluído em outros resultados abrangentes compras emissões vendas e liquidações compras emissões vendas liquidações saldo",
+        "markdown": "fundo",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "fechamento mudança em ganhos ou perdas não realizadas do período incluídos em no resultado",
+        "markdown": "cobertura derivativos propriedades",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "ativos mantidos no final do período de relatório outros títulos patrimoniais",
+        "markdown": "investimento total",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "49 28 20 5 3 1 1 3 investimentos de fundo de cobertura",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "de dívida títulos",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "105 60 a b 5 b c 23",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "39 32 propriedades para investimento",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "total",
+        "markdown": "saldo de abertura 49 28 20 105 39",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "",
+        "markdown": "transferências para nível 3",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a b 60 transferências do nível 3",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b c",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "",
+        "markdown": "total de ganhos ou perdas do período incluído no resultado 5 23 5",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "",
+        "markdown": "incluído em outros resultados abrangentes 3 1",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "",
+        "markdown": "compras emissões vendas e liquidações compras 1 3",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "12 53 derivativos",
+        "markdown": "",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "31 27",
+        "markdown": "emissões vendas 12 62",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "",
+        "markdown": "liquidações",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "506 3 1 9 62",
+        "markdown": "15 saldo de fechamento 53 32",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "",
+        "markdown": "31 27 506 mudança em ganhos ou perdas não realizadas do período incluídos no resultado para ativos mantidos no final do período de relatório",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3 1 9",
+        "motivo": "Tabelas dos Exemplos 15 e 16 refeitas pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 49 a 51) (p.51)"
+      },
+      {
+        "pdf": "títulos de dívida títulos lastreados em hipoteca residencial títulos lastreados em hipoteca comercial obrigações de dívida garantidas investimentos de fundo de cobertura títulos de dívida de elevado rendimento derivativos contratos de crédito propriedades para investimento comercial ásia comercial europa",
+        "markdown": "",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "títulos de dívida títulos lastreados em hipoteca residencial",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3,5 % 5.5 % 4,5 %",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5 % 50 % 10 %",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "40 % 100 % 60 % títulos lastreados em hipoteca comercial 50 fluxo de caixa descontado",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3 % 5 % 4,1 %",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2 % 25 % 5 %",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "cotações oferecidas 3,5",
+        "markdown": "10",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "5.5",
+        "markdown": "50",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "4,5",
+        "markdown": "20",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "obrigações de dívida garantidas 35 precificação de consenso cotações oferecidas 20 45",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "n a n a 50 35 fluxo",
+        "markdown": "investimentos",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "caixa descontado precificação",
+        "markdown": "fundo",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "consenso",
+        "markdown": "cobertura títulos de dívida de elevado rendimento",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c n a n a derivativos contratos de crédito",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "31 fluxo de caixa descontado 27 abordagem comparável de mercado fluxo de caixa descontado abordagem comparável de mercado c 5 % 50 % 10 % 40 % 100 % 60 % 3 % 5 % 4,1 % 2 % 25 % 5 % 10 % 50 % 20 % 20 45",
+        "markdown": "",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "10 % 20 %",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "0,5 % 3,5 %",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "margem",
+        "markdown": "0,3 % 2,0 % propriedades para investimento comercial ásia 31 fluxo",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "lucro operacional líquido de longo prazo teto de taxa preço por m2 us $",
+        "markdown": "caixa descontado",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "teto de taxa preço por m2 euro 10 % 20 % 0,5 % 3,5 % 0,3 % 2,0 %",
+        "markdown": "",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "teto de taxa",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "abordagem comparável de mercado preço por m2 us",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "$",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "comercial europa 27 fluxo de caixa descontado margem de lucro operacional líquido de longo prazo",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "teto de taxa",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "abordagem comparável de mercado preço por m2 euro",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.53)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2 % 5 % 4,2 %",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3 % 20 % 10,3 %",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5 % 20 % 17 %",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "múltiplo de lajida ebitda b 2",
+        "markdown": "10",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "5",
+        "markdown": "30",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "4,2",
+        "markdown": "20",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "setor",
+        "markdown": "múltiplo",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "energia 32 fluxo de caixa descontado empresas comparáveis do mercado 3 % 20 % 10,3 % 5 % 20 % 17 %",
+        "markdown": "lajida ebitda b",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "% 30 % 20 % 10",
+        "markdown": "",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "",
+        "markdown": "1.5 2.0 1,7",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "prêmio de controle a custo médio ponderado de capital 1.5 2.0 1,7",
+        "markdown": "",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "",
+        "markdown": "prêmio de controle a",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "",
+        "markdown": "setor de energia 32 fluxo de caixa descontado custo médio ponderado de capital",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "",
+        "markdown": "10 % 20 % 12 % empresas comparáveis do mercado",
+        "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      }
+    ],
     "normas/CPCs/CPC_49.md": [
       {
         "pdf": "exempregados",
@@ -2254,6 +2746,7 @@
     "normas/CPCs/CPC_43.md": "1c3e94ce54cd47563bfa4d4b143948404438dd14088d40cde264336e353ac1ec",
     "normas/CPCs/CPC_44.md": "57526b1462a7f8b173aa9447e8c89babfdf1a98906228dc515506a34c678edab",
     "normas/CPCs/CPC_45.md": "2164efa3ae1179eb9c1307a16c27255834ae28bf6c182e311c67c23cdda41f66",
+    "normas/CPCs/CPC_46.md": "cf30233ceace82ee964db6bc517a341514aa83609eddccebdcf50eb85d303b52",
     "normas/CPCs/CPC_49.md": "be2440643388f20186f0fd691db1c3b43533d8544ae4590de6b3343bbbb09cc7",
     "normas/CPCs/CPC_51.md": "2e6cc7a8a775caad175a07f65dc0c81dec2e96297440b8b7b33a298ef2acc6f2",
     "normas/CPCs/CPC_LIQUIDAÇAO.md": "1e7aae58d0c9aa5bd85fc5babd4be6c770c3d1d6749cd56f283cb33c5b1745c4",
