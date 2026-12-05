@@ -873,7 +873,9 @@ C1B. A Revisão de Pronunciamentos Técnicos nº 29, aprovada pelo CPC em 6 de f
 
 <del>C2. A entidade deve aplicar este Pronunciamento Técnico retrospectivamente, de acordo com o Pronunciamento Técnico CPC 23 -Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, salvo conforme especificado nos itens C3 a C6.</del>
 
-C2. A entidade deve aplicar este Pronunciamento Técnico retrospectivamente, de acordo com o Pronunciamento Técnico CPC 23 -Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, salvo conforme especificado nos itens C2A a C6. (Alterado pela Revisão CPC 03)
+C2. A entidade deve aplicar este Pronunciamento Técnico retrospectivamente, de acordo com o Pronunciamento Técnico CPC 23 -Políticas Contábeis, Mudança de Estimativa e Retificação de Erro<sup>*</sup>, salvo conforme especificado nos itens C2A a C6. (Alterado pela Revisão CPC 03)
+
+<sup>*</sup> Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em 10 de outubro de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 <del>C2A. Não obstante os requisitos do item 28 do Pronunciamento Técnico CPC 23, quando este Pronunciamento Técnico for aplicado pela primeira vez, uma entidade somente precisará apresentar as informações quantitativas exigidas pelo item 28(f) do Pronunciamento Técnico CPC 23 para o período anual imediatamente precedente à data de aplicação inicial deste Pronunciamento Técnico (o 'período imediatamente precedente'). A entidade pode também apresentar essas informações em relação ao período atual ou a períodos comparativos anteriores, mas não está obrigada a fazê-lo.</del> (Incluído pela Revisão CPC 03)
 
