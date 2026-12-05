@@ -85,7 +85,7 @@
     "normas/CPCs/CPC_04.md": 44,
     "normas/CPCs/CPC_05.md": 13,
     "normas/CPCs/CPC_06.md": 4,
-    "normas/CPCs/CPC_07.md": 2,
+    "normas/CPCs/CPC_07.md": 5,
     "normas/CPCs/CPC_10.md": 12,
     "normas/CPCs/CPC_11.md": 44,
     "normas/CPCs/CPC_12.md": 2,
@@ -230,10 +230,10 @@
     "normas/CPCs/CPC_07.md": {
       "arquivo": "CPCs/CPC 07.pdf",
       "sha256": "11df55a6da361fc96d5a334253187cc3571131068de50a9e78eff1e33fb7ec8e",
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-12-05",
       "revisao": "CPC_07(R1)",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 3
     },
     "normas/CPCs/CPC_08.md": {
       "arquivo": "CPCs/CPC 08.pdf",
@@ -859,6 +859,36 @@
         "pdf": "comentálas",
         "markdown": "comentá-las",
         "motivo": "\"comentá-las\" é quebrado com hífen no fim da linha do PDF (p.11) e a extração junta as partes"
+      },
+      {
+        "pdf": "",
+        "markdown": "16 é fundamental pelo regime de competência que as subvenções governamentais sejam reconhecidas no resultado de forma sistemática ao longo dos períodos nos quais a entidade reconhece como despesas os respectivos custos que as subvenções pretendem compensar o reconhecimento de subvenções governamentais no resultado com base no seu recebimento não está de acordo com a premissa do regime de competência ver cpc 23 base de preparação das demonstrações contábeis e somente seria aceitável se não existisse outra base para alocar uma subvenção a períodos que não fossem aqueles em que ela foi recebida o reconhecimento da receita de subvenção governamental no resultado alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.6)"
+      },
+      {
+        "pdf": "na demonstração do",
+        "markdown": "relacionada a",
+        "motivo": "Revisão nº 28 (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "29 a subvenção relacionada a resultado é classificada e apresentada na demonstração do resultado de acordo com o pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis quer separadamente sob um título geral tal como receita quer alternativamente como dedução da despesa relacionada alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "32 uma subvenção governamental que tenha que ser devolvida deve ser contabilizada como revisão de estimativa contábil ver pronunciamento técnico cpc 23 base de preparação das demonstrações contábeis o reembolso deve ser aplicado em primeiro lugar contra qualquer crédito diferido não amortizado relacionado à subvenção na medida em que o reembolso exceda tal crédito diferido ou quando não exista crédito diferido o reembolso deve ser reconhecido imediatamente como despesa o reembolso de subvenção relacionada a ativo deve ser registrado aumentando o valor escriturado do ativo ou reduzindo o saldo da receita diferida pelo montante reembolsável a depreciação adicional acumulada que deveria ter sido reconhecida até a data como despesa na ausência da subvenção deve ser imediatamente reconhecida como despesa alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.8)"
+      },
+      {
+        "pdf": "",
+        "markdown": "data de vigência 49 a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 16 29 e 32 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.10)"
+      },
+      {
+        "pdf": "na demonstração do",
+        "markdown": "relacionada a",
+        "motivo": "Revisão nº 28 (título da seção 29 alterado: sumário e título passam a \"relacionada a resultado\") (p.7)"
       }
     ],
     "normas/CPCs/CPC_08.md": [
@@ -4656,7 +4686,7 @@
     "normas/CPCs/CPC_04.md": "1b4e936a0035dcbf6758a00f6af6f72a23d1726844143d961a6848eb52b75af2",
     "normas/CPCs/CPC_05.md": "e9c35e3dbbedebd6b3052c2d2140267eb93f2e0816de63bbc6fe177ff00ff7ec",
     "normas/CPCs/CPC_06.md": "c1bd432be4caca4bdd270b17b32e2e0a2a65c6ed8de27574400965a45b15b8d1",
-    "normas/CPCs/CPC_07.md": "f961dea50db9aac0ffa1c1100ef2575ab278a25f8504d6bb1379969352a0a172",
+    "normas/CPCs/CPC_07.md": "43f79a3f0d7749cd02828fd8f1af3e4f867ec3b4689d13b7342ea108d4c6c4e6",
     "normas/CPCs/CPC_08.md": "e31575d271814a2cca9b150f13c1d682b9b0f96a29b752e1d2e391e8ae5a3a95",
     "normas/CPCs/CPC_09.md": "7cd94703fcfc00b7cad88bd1aea18a57fc55c0c72c22dcb98cc913140ec4f808",
     "normas/CPCs/CPC_10.md": "726f585df8037a2c830bfdf813b3a49cbbe0493a4a7b37acd2ec3f8ee7e4f195",

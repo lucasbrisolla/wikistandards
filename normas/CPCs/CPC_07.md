@@ -10,7 +10,7 @@
 | SUBVENÇÃO GOVERNAMENTAL                                                                                  | 7 - 33    |
 | Ativo não monetário obtido como subvenção governamental                                                  | 23        |
 | Apresentação da subvenção no balanço patrimonial                                                         | 24 - 28   |
-| Apresentação da subvenção na demonstração do resultado                                                   | 29 - 31   |
+| Apresentação da subvenção relacionada a resultado                                                        | 29 - 31   |
 | Perda da subvenção governamental                                                                         | 32 - 33   |
 | ASSISTÊNCIA GOVERNAMENTAL                                                                                | 34 - 38   |
 | APLICAÇÃO DE PARCELA DO IMPOSTO DE RENDA DEVIDO EM FUNDOS DE INVESTIMENTO REGIONAIS                     | 38A - 38C |
@@ -99,7 +99,9 @@ Valor justo é o preço que seria recebido pela venda de um ativo ou que seria p
 
 15B. Há situações em que é necessário que o valor da subvenção governamental não seja distribuído ou de qualquer forma repassado aos sócios ou acionistas, fazendo-se necessária a retenção, após trânsito pela demonstração do resultado, em conta apropriada de patrimônio líquido, para comprovação do atendimento dessa condição. Nessas situações, tal valor, após ter sido reconhecido na demonstração do resultado, pode ser creditado à reserva própria (reserva de incentivos fiscais), a partir da conta de lucros ou prejuízos acumulados.
 
-16. É fundamental, pelo regime de competência, que a receita de subvenção governamental seja reconhecida em bases sistemáticas e racionais, ao longo do período necessário e confrontada com as despesas correspondentes. Assim, o reconhecimento da receita de subvenção governamental no momento de seu recebimento somente é admitido nos casos em que não há base de alocação da subvenção ao longo dos períodos beneficiados.
+<del>16. É fundamental, pelo regime de competência, que a receita de subvenção governamental seja reconhecida em bases sistemáticas e racionais, ao longo do período necessário e confrontada com as despesas correspondentes. Assim, o reconhecimento da receita de subvenção governamental no momento de seu recebimento somente é admitido nos casos em que não há base de alocação da subvenção ao longo dos períodos beneficiados.</del>
+
+16. É fundamental pelo regime de competência que as subvenções governamentais sejam reconhecidas no resultado de forma sistemática, ao longo dos períodos nos quais a entidade reconhece como despesas os respectivos custos que as subvenções pretendem compensar. O reconhecimento de subvenções governamentais no resultado com base no seu recebimento não está de acordo com a premissa do regime de competência (ver CPC 23 – Base de Preparação das Demonstrações Contábeis) e somente seria aceitável se não existisse outra base para alocar uma subvenção a períodos que não fossem aqueles em que ela foi recebida. o reconhecimento da receita de subvenção governamental no resultado. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 17. Na maioria dos casos essa correlação pode ser feita, e a subvenção deve ser reconhecida em confronto com as despesas correspondentes. Semelhantemente, a subvenção relacionada a ativo depreciável deve ser reconhecida como receita ao longo do período da vida útil do bem e na mesma proporção de sua depreciação.
 
@@ -129,9 +131,11 @@ Valor justo é o preço que seria recebido pela venda de um ativo ou que seria p
 
 28. A compra de ativos e o recebimento da subvenção a eles relacionada podem causar movimentos importantes nos fluxos de caixa de uma entidade. Por essa razão, e a fim de mostrar o investimento bruto em ativos, tais movimentos devem ser frequentemente divulgados como itens separados na demonstração dos fluxos de caixa, independentemente de a subvenção ser ou não deduzida do respectivo ativo na apresentação do balanço patrimonial.
 
-### Apresentação da subvenção na demonstração do resultado
+### Apresentação da subvenção relacionada a resultado
 
-29. A subvenção é algumas vezes apresentada como crédito na demonstração do resultado, quer separadamente sob um título geral tal como "outras receitas", quer, alternativamente, como dedução da despesa relacionada. A subvenção, seja por acréscimo de rendimento proporcionado ao empreendimento, ou por meio de redução de tributos ou outras despesas, deve ser registrada na demonstração do resultado no grupo de contas de acordo com a sua natureza.
+<del>29. A subvenção é algumas vezes apresentada como crédito na demonstração do resultado, quer separadamente sob um título geral tal como "outras receitas", quer, alternativamente, como dedução da despesa relacionada. A subvenção, seja por acréscimo de rendimento proporcionado ao empreendimento, ou por meio de redução de tributos ou outras despesas, deve ser registrada na demonstração do resultado no grupo de contas de acordo com a sua natureza.</del>
+
+29. A subvenção relacionada a resultado é classificada e apresentada na demonstração do resultado de acordo com o Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis, quer separadamente sob um título geral tal como receita, quer, alternativamente, como dedução da despesa relacionada. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 29A. (Eliminado).
 
@@ -141,7 +145,9 @@ Valor justo é o preço que seria recebido pela venda de um ativo ou que seria p
 
 ### Perda da subvenção governamental
 
-32. Uma subvenção governamental que tenha que ser devolvida deve ser contabilizada como revisão de estimativa contábil (ver Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro). O reembolso deve ser aplicado em primeiro lugar contra qualquer crédito diferido não amortizado relacionado à subvenção. Na medida em que o reembolso exceda tal crédito diferido, ou quando não exista crédito diferido, o reembolso deve ser reconhecido imediatamente como despesa. O reembolso de subvenção relacionada a ativo deve ser registrado aumentando o valor escriturado do ativo ou reduzindo o saldo da receita diferida pelo montante reembolsável. A depreciação adicional acumulada que deveria ter sido reconhecida até a data como despesa na ausência da subvenção deve ser imediatamente reconhecida como despesa.
+<del>32. Uma subvenção governamental que tenha que ser devolvida deve ser contabilizada como revisão de estimativa contábil (ver Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro). O reembolso deve ser aplicado em primeiro lugar contra qualquer crédito diferido não amortizado relacionado à subvenção. Na medida em que o reembolso exceda tal crédito diferido, ou quando não exista crédito diferido, o reembolso deve ser reconhecido imediatamente como despesa. O reembolso de subvenção relacionada a ativo deve ser registrado aumentando o valor escriturado do ativo ou reduzindo o saldo da receita diferida pelo montante reembolsável. A depreciação adicional acumulada que deveria ter sido reconhecida até a data como despesa na ausência da subvenção deve ser imediatamente reconhecida como despesa.</del>
+
+32. Uma subvenção governamental que tenha que ser devolvida deve ser contabilizada como revisão de estimativa contábil (ver Pronunciamento Técnico CPC 23 – Base de Preparação das Demonstrações Contábeis). O reembolso deve ser aplicado em primeiro lugar contra qualquer crédito diferido não amortizado relacionado à subvenção. Na medida em que o reembolso exceda tal crédito diferido, ou quando não exista crédito diferido, o reembolso deve ser reconhecido imediatamente como despesa. O reembolso de subvenção relacionada a ativo deve ser registrado aumentando o valor escriturado do ativo ou reduzindo o saldo da receita diferida pelo montante reembolsável. A depreciação adicional acumulada que deveria ter sido reconhecida até a data como despesa na ausência da subvenção deve ser imediatamente reconhecida como despesa. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 33. Circunstâncias que dão origem à devolução de subvenção relacionada com o ativo podem requerer reconhecimento de perda de valor do ativo, nos termos do Pronunciamento Técnico CPC 01 - Redução ao Valor Recuperável de Ativos, relativamente ao novo valor escriturado do ativo.
 
@@ -188,6 +194,10 @@ Valor justo é o preço que seria recebido pela venda de um ativo ou que seria p
 41. Este Pronunciamento Técnico revoga e substitui o CPC 07 - Subvenção e Assistência Governamentais, aprovado em 3.10.2008.
 
 42 a 46. Eliminados.
+
+## Data de vigência
+
+49. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 16, 29 e 32. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Interpretação técnica
 
