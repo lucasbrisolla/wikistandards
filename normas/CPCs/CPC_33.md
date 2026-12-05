@@ -259,7 +259,9 @@ A entidade deve reconhecer um passivo e uma despesa de 2,5% do lucro líquido.
 
 ### Divulgação
 
-25. Embora este Pronunciamento não exija divulgações específicas acerca de benefícios de curto prazo a empregados, outros Pronunciamentos podem exigi-las. Por exemplo, o Pronunciamento Técnico CPC 05 - Divulgação sobre Partes Relacionadas exige divulgação acerca de benefícios concedidos aos administradores da entidade. O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis exige a divulgação de despesas com benefícios a empregados.
+<del>25. Embora este Pronunciamento não exija divulgações específicas acerca de benefícios de curto prazo a empregados, outros Pronunciamentos podem exigi-las. Por exemplo, o Pronunciamento Técnico CPC 05 - Divulgação sobre Partes Relacionadas exige divulgação acerca de benefícios concedidos aos administradores da entidade. O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis exige a divulgação de despesas com benefícios a empregados.</del>
+
+25. Embora este Pronunciamento não exija divulgações específicas acerca de benefícios de curto prazo a empregados, outros pronunciamentos podem exigi-las. Por exemplo, o Pronunciamento Técnico CPC 05 - Divulgação sobre Partes Relacionadas exige divulgação acerca de benefícios concedidos aos administradores da entidade. O Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis exige a divulgação de despesas com benefícios a empregados. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Benefícios pós-emprego: distinção entre planos de contribuição definida e planos de benefício definido
 
@@ -718,7 +720,9 @@ Ao aplicar o item 123A, a entidade também deve levar em consideração quaisque
 
 #### Componente financeiro de custo de benefício definido
 
-134. O item 120 exige que a entidade reconheça o custo do serviço e os juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido em resultado. Este Pronunciamento não especifica como a entidade deve apresentar o custo do serviço e os juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido. A entidade deve apresentar esses componentes de acordo com o estabelecido no Pronunciamento CPC 26 -Apresentações das Demonstrações Contábeis.
+<del>134. O item 120 exige que a entidade reconheça o custo do serviço e os juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido em resultado. Este Pronunciamento não especifica como a entidade deve apresentar o custo do serviço e os juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido. A entidade deve apresentar esses componentes de acordo com o estabelecido no Pronunciamento CPC 26 -Apresentações das Demonstrações Contábeis.</del>
+
+134. O item 120 exige que a entidade reconheça o custo do serviço e os juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido em resultado. Este Pronunciamento não especifica como a entidade deve apresentar o custo do serviço e os juros líquidos sobre o valor líquido de passivo (ativo) de benefício definido. A entidade deve apresentar esses componentes de acordo com o estabelecido no CPC 51. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Divulgação
 
@@ -857,7 +861,9 @@ Ao aplicar o item 123A, a entidade também deve levar em consideração quaisque
 
 ### Divulgação
 
-158. Embora este Pronunciamento não exija divulgações específicas sobre outros benefícios de longo prazo aos empregados, outros Pronunciamentos do Comitê de Pronunciamentos Contábeis podem requerer tais divulgações. Por exemplo, o Pronunciamento CPC 05 -Divulgação sobre Partes Relacionadas requer divulgações sobre benefícios a empregados para os administradores da entidade. O Pronunciamento CPC 26 -Apresentação das Demonstrações Contábeis requer a divulgação das despesas de benefícios a empregados.
+<del>158. Embora este Pronunciamento não exija divulgações específicas sobre outros benefícios de longo prazo aos empregados, outros Pronunciamentos do Comitê de Pronunciamentos Contábeis podem requerer tais divulgações. Por exemplo, o Pronunciamento CPC 05 -Divulgação sobre Partes Relacionadas requer divulgações sobre benefícios a empregados para os administradores da entidade. O Pronunciamento CPC 26 -Apresentação das Demonstrações Contábeis requer a divulgação das despesas de benefícios a empregados.</del>
+
+158. Embora este Pronunciamento não exija divulgações específicas sobre outros benefícios de longo prazo aos empregados, outros Pronunciamentos do Comitê de Pronunciamentos Contábeis podem requerer tais divulgações. Por exemplo, o Pronunciamento CPC 05 – Divulgação sobre Partes Relacionadas requer divulgações sobre benefícios a empregados para os administradores da entidade. O CPC 51 requer a divulgação das despesas de benefícios aos empregados. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Benefícios rescisórios
 
@@ -915,20 +921,26 @@ Os benefícios adicionais que os empregados receberão se prestarem serviços du
 
 ### Divulgação
 
-171. Embora este Pronunciamento não exija divulgações específicas sobre benefícios rescisórios, outros Pronunciamentos emitidos pelo CPC podem exigir tais divulgações. Por exemplo, o Pronunciamento CPC 05 -Divulgação sobre Partes Relacionadas exige divulgações sobre os benefícios rescisórios de administradores da entidade. O Pronunciamento CPC 26 -Apresentação das Demonstrações Contábeis exige a divulgação das despesas de benefícios aos empregados.
+<del>171. Embora este Pronunciamento não exija divulgações específicas sobre benefícios rescisórios, outros Pronunciamentos emitidos pelo CPC podem exigir tais divulgações. Por exemplo, o Pronunciamento CPC 05 -Divulgação sobre Partes Relacionadas exige divulgações sobre os benefícios rescisórios de administradores da entidade. O Pronunciamento CPC 26 -Apresentação das Demonstrações Contábeis exige a divulgação das despesas de benefícios aos empregados.</del>
+
+171. Embora este Pronunciamento não exija divulgações específicas sobre benefícios rescisórios, outros Pronunciamentos emitidos pelo CPC podem exigir tais divulgações. Por exemplo, o Pronunciamento CPC 05 – Divulgação sobre Partes Relacionadas exige divulgações sobre os benefícios rescisórios de administradores da entidade. O CPC 51 exige a divulgação das despesas de benefícios aos empregados. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Disposições transitórias
 
 172. Este Pronunciamento substitui o Pronunciamento Técnico CPC 33 -Benefícios a Empregados aprovado pelo Comitê de Pronunciamentos Contábeis em 4 de setembro de 2009.
-173. A entidade deve aplicar este Pronunciamento de forma retrospectiva, de acordo com o Pronunciamento CPC 23 -Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, exceto nas seguintes situações:
+173. A entidade deve aplicar este Pronunciamento de forma retrospectiva, de acordo com o Pronunciamento CPC 23 -Políticas Contábeis, Mudança de Estimativa e Retificação de Erro<sup>*</sup>, exceto nas seguintes situações:
 - (a) a entidade não precisa ajustar o valor contábil de ativos não alcançados por este Pronunciamento em razão das mudanças em custos de benefícios a empregados que foram incluídos no valor contábil antes da data de aplicação inicial. A data de aplicação inicial é o início do período anterior mais antigo apresentado na primeira demonstração contábil em que a entidade adotar este Pronunciamento;
 - (b) em demonstrações contábeis referentes a exercícios sociais iniciados antes de 1º de janeiro de 2014, a entidade não precisa apresentar informações comparativas para as divulgações exigidas pelo item 145 sobre a sensibilidade da obrigação de benefício definido.
+
+<sup>*</sup> Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em 10 de outubro de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 174 a 176. (Eliminados).
 
 177. A entidade deve aplicar as alterações a este pronunciamento desde o início do primeiro período comparativo apresentado nas demonstrações contábeis nas quais a entidade aplicar essas alterações. Qualquer ajuste decorrente da aplicação das alterações deve ser reconhecido em resultados acumulados no início desse período. (Incluído pela Revisão CPC 08)
 
 178 A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou a nota de rodapé do item 8. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)
+
+180. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 25, 134, 158 e 171. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Apêndice A -Guia de Aplicação (Incluído pela Revisão CPC 06)
 
