@@ -15,6 +15,16 @@
 | Exemplo 2: Modelo de reavaliação  | EI6 - EI12  |
 | Exemplo 3: Transição              | EI13 - EI18 |
 
+## Referências
+
+- CPC 06 - Arrendamentos (Incluída pela Revisão de Pronunciamentos Técnicos nº 28)
+- CPC 51 - Apresentação e Divulgação nas Demonstrações Contábeis (Incluída pela Revisão de Pronunciamentos Técnicos nº 28)
+- CPC 23 - Base de Preparação das Demonstrações Contábeis (Incluída pela Revisão de Pronunciamentos Técnicos nº 28)
+- CPC 27 - Ativo Imobilizado (Incluída pela Revisão de Pronunciamentos Técnicos nº 28)
+- CPC 20 - Custos de Empréstimos (Incluída pela Revisão de Pronunciamentos Técnicos nº 28)
+- CPC 01 - Redução ao Valor Recuperável de Ativos (Incluída pela Revisão de Pronunciamentos Técnicos nº 28)
+- CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes (Incluída pela Revisão de Pronunciamentos Técnicos nº 28)
+
 ## Contexto
 
 1. Muitas entidades têm obrigações para desmontar, retirar e restaurar itens do imobilizado. Nesta Interpretação, essas obrigações são referidas como "passivos por desativação, restauração e outros passivos similares". De acordo com o CPC 27 - Ativo Imobilizado, o custo de um item do imobilizado inclui a estimativa inicial dos custos de desmontagem e retirada do item e restauração do local em que está localizado, em cuja obrigação uma entidade incorre, quando o item é adquirido ou como consequência de ter usado o item durante um período específico para fins que não sejam o de produzir estoques durante esse período. O CPC 25 - Provisões, Passivos Contingentes e Ativos Contingentes contém requisitos sobre como mensurar passivos por desativação, restauração e outros passivos similares. Esta Interpretação fornece orientação sobre como contabilizar o efeito das mudanças na mensuração dos passivos por desativação, restauração e outros passivos similares.
@@ -54,11 +64,18 @@ Por exemplo, um passivo por desativação, restauração ou outro passivo simila
   - (ii) o aumento no passivo é reconhecido no resultado, exceto aquele reconhecido em outros resultados abrangentes e reduzir a reserva de reavaliação no patrimônio líquido até o limite de qualquer saldo credor existente na reserva em relação a esse ativo;
 - (b) caso uma redução no passivo exceda o valor contábil que teria sido reconhecido caso o ativo tivesse sido registrado de acordo com o método do custo, o excedente será reconhecido imediatamente no resultado;
 - (c) uma mudança no passivo é uma indicação de que o ativo pode ter que ser reavaliado (se for permitido legalmente) para garantir que o valor contábil não difira significativamente daquele que seria determinado utilizando o valor justo no final do período de relatório. Qualquer reavaliação será levada em consideração na determinação dos valores a serem reconhecidos no resultado ou em outros resultados abrangentes de acordo com a alínea (a). Se a reavaliação for necessária, todos os ativos dessa classe serão reavaliados;
-- (d) o CPC 26 - Apresentação das Demonstrações Contábeis exige a divulgação na demonstração do resultado abrangente de cada componente de outra receita ou despesa abrangente. Ao cumprir esse requisito, a mudança na reserva de reavaliação resultante de mudança no passivo será identificada e divulgada separadamente como tal.
+- <del>(d) o CPC 26 - Apresentação das Demonstrações Contábeis exige a divulgação na demonstração do resultado abrangente de cada componente de outra receita ou despesa abrangente. Ao cumprir esse requisito, a mudança na reserva de reavaliação resultante de mudança no passivo será identificada e divulgada separadamente como tal.</del>
+- (d) O Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis exige que itens de outros resultados abrangentes sejam apresentados como rubricas na demonstração do resultado abrangente. Ao cumprir esse requisito, a mudança na reserva de reavaliação resultante de mudança no passivo será identificada e apresentada separadamente como tal. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 7. O valor depreciável ajustado do ativo é depreciado ao longo de sua vida útil. Portanto, uma vez que o respectivo ativo tenha chegado ao fim de sua vida útil, todas as mudanças subsequentes no passivo são reconhecidas no resultado à medida que ocorrerem. Isso é aplicável tanto no método de custo quanto no método de reavaliação.
 
-8. A reversão periódica do desconto deverá ser reconhecida no resultado como custo de financiamento à medida que ocorrer. A capitalização prevista no CPC 20 - Custos dos Empréstimos não é permitida.
+<del>8. A reversão periódica do desconto deverá ser reconhecida no resultado como custo de financiamento à medida que ocorrer. A capitalização prevista no CPC 20 - Custos dos Empréstimos não é permitida.</del>
+
+8. A reversão periódica do desconto deverá ser reconhecida no resultado como despesa de juros de passivos que surjam de transações que não envolvam apenas a obtenção de financiamento à medida que ocorrer e classificada – aplicando o item 61 do Pronunciamento Técnico CPC 51 – na categoria de financiamento da demonstração do resultado. A capitalização prevista no Pronunciamento Técnico CPC 20 – Custos dos Empréstimos não é permitida. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
+
+## Data de vigência
+
+9C. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 6 e 8 e adicionou as referências. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Exemplos ilustrativos
 
