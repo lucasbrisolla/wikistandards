@@ -19,12 +19,12 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 
 | Família | Qtde. | Concluídos | Situação |
 |---|---:|---:|---|
-| CPCs | 53 | 51 | Em andamento |
+| CPCs | 53 | 52 | Em andamento |
 | ICPCs | 23 | 17 | Em andamento |
 | NBC TA/CTA | 68 | 0 | Não iniciado |
 | NBC TG/ITG/CTG/OTG | 70 | 0 | Não iniciado |
 | NBC TI | 1 | 0 | Não iniciado |
-| **Total** | **215** | **68** | |
+| **Total** | **215** | **69** | |
 
 ## Normas CPC
 
@@ -51,7 +51,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_20.md` — `2.389` palavras
 - [x] `normas/CPCs/CPC_21.md` — `11.217` palavras
 - [x] `normas/CPCs/CPC_22.md` — `6.182` palavras
-- [ ] `normas/CPCs/CPC_23.md` — `6.300` palavras — não revisado: cabecalho, boilerplate, alinea-quebrada, sumario-sem-heading
+- [x] `normas/CPCs/CPC_23.md` — `5.966` palavras
 - [x] `normas/CPCs/CPC_24.md` — `2.898` palavras
 - [x] `normas/CPCs/CPC_25.md` — `11.692` palavras
 - [x] `normas/CPCs/CPC_26.md` — `23.555` palavras

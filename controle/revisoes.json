@@ -24,6 +24,7 @@
     "normas/CPCs/CPC_20.md",
     "normas/CPCs/CPC_21.md",
     "normas/CPCs/CPC_22.md",
+    "normas/CPCs/CPC_23.md",
     "normas/CPCs/CPC_24.md",
     "normas/CPCs/CPC_25.md",
     "normas/CPCs/CPC_26.md",
@@ -88,6 +89,7 @@
     "normas/CPCs/CPC_20.md": 7,
     "normas/CPCs/CPC_21.md": 13,
     "normas/CPCs/CPC_22.md": 5,
+    "normas/CPCs/CPC_23.md": 18,
     "normas/CPCs/CPC_24.md": 5,
     "normas/CPCs/CPC_25.md": 28,
     "normas/CPCs/CPC_26.md": 119,
@@ -343,6 +345,14 @@
       "revisao": "CPC_22",
       "sem_explicacao": 0,
       "tachados_a_conferir": 1
+    },
+    "normas/CPCs/CPC_23.md": {
+      "arquivo": "CPCs/CPC 23.pdf",
+      "sha256": "d76e50342da47bb3a284b235adc6e3d5fb3a4c0b54d5b76802c2e9f0f67b6634",
+      "conferido_em": "2026-12-05",
+      "revisao": "CPC_23_rev 20",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 0
     },
     "normas/CPCs/CPC_24.md": {
       "arquivo": "CPCs/CPC 24.pdf",
@@ -1950,6 +1960,13 @@
         "pdf": "",
         "markdown": "transição e data de vigência 36d a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item 23 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
         "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.11)"
+      }
+    ],
+    "normas/CPCs/CPC_23.md": [
+      {
+        "pdf": "cpc27",
+        "markdown": "cpc 27",
+        "motivo": "o PDF cola \"CPC27\"; o Markdown mantém o espaço (p.9)"
       }
     ],
     "normas/CPCs/CPC_24.md": [
@@ -4485,6 +4502,7 @@
     "normas/CPCs/CPC_20.md": "fa5e4100b26c8f0c2822c9042eedb66b5410b4309435bf3b875c33097b339c7e",
     "normas/CPCs/CPC_21.md": "d14d9f3abcc0684a1d9d312e69ffe2612a57fb3be69fb4ebbdce71156b931d46",
     "normas/CPCs/CPC_22.md": "880505870430a8c80c89e37e0f235c76334824019b912a3a04fbe660af9ee973",
+    "normas/CPCs/CPC_23.md": "221e4c09a0554ab345da28c0c226d7e7d4469df4c4b1bb63b1de2811881918bc",
     "normas/CPCs/CPC_24.md": "1c4eb22a679b17267d2389edf3f36fb6253f8462e90783c74379403e44714c7f",
     "normas/CPCs/CPC_25.md": "1975caf97a451afe4d923d4ebd23824db61591ad42650d2e6c0a8f27aeb9fa5a",
     "normas/CPCs/CPC_26.md": "2221ef1aca81bb6e21fe5bb86d14d28c789c64e8687cc0ba4c26fa57af9455e3",
