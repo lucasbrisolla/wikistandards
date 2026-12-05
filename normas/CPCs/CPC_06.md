@@ -215,7 +215,10 @@
   - (ii) divulgar  quais  rubricas  no  balanço  patrimonial  incluem  esses  ativos  de  direito  de uso;
 - (b)  passivos de arrendamento separadamente de outros passivos. Se o arrendatário não apresentar  passivos  de  arrendamento  separadamente  no  balanço  patrimonial,  o arrendatário deve  divulgar quais rubricas no balanço  patrimonial incluem  esses passivos.
 48. O requisito do item 47(a) não se aplica a ativos de direito de uso que atendem à definição de propriedade para investimento, que devem ser apresentados no balanço patrimonial como propriedade para investimento.
-49. Na  demonstração  do  resultado  e  de  outros  resultados  abrangentes,  o  arrendatário  deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de  depreciação  para  o  ativo  de  direito  de  uso.  Despesas  de  juros  sobre  o  passivo  de arrendamento são um componente de despesas financeiras, em que o item 82(b) do CPC 26 -Apresentação de Demonstrações Contábeis requer que seja apresentado separadamente na demonstração do resultado e de outros resultados abrangentes.
+
+<del>49. Na demonstração do resultado e de outros resultados abrangentes, o arrendatário deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de depreciação para o ativo de direito de uso. Despesas de juros sobre o passivo de arrendamento são um componente de despesas financeiras, em que o item 82(b) do CPC 26 -Apresentação de Demonstrações Contábeis requer que seja apresentado separadamente na demonstração do resultado e de outros resultados abrangentes.</del>
+
+49. Na demonstração do resultado e de outros resultados abrangentes, o arrendatário deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de depreciação para o ativo de direito de uso. O item 61 do CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis exige que uma entidade classifique na categoria de financiamento da demonstração do resultado as despesas de juros sobre o passivo de arrendamento, identificado pela entidade que aplica o item 36(a)é. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 50. Na demonstração dos fluxos de caixa, o arrendatário deve classificar:
 - (a)  pagamentos à vista para a parcela do principal do passivo de arrendamento dentro de atividades de financiamento;
 - (b)  pagamentos à vista para a parcela dos juros do passivo de arrendamento, aplicando os requisitos do CPC 03 - Demonstração dos Fluxos de Caixa para juros pagos; e
@@ -749,6 +752,8 @@ C1C. A revisão de Pronunciamentos Técnicos nº 18, aprovada em 11 de  junho de
 
 C1D. A Revisão de Pronunciamentos Técnicos nº 23, aprovada pelo CPC em 04 de agosto de 2023,  alterou  o  item  C2  e  incluiu  os  itens  102A  e  C20E.  A  vigência  desta  Revisão  será estabelecida pelos órgãos  reguladores que  a  aprovarem,  sendo  que  para  o  pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar esta revisão para períodos anuais com início em ou após 1º de janeiro de 2024. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 23)
 
+C1E. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 49. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
+
 ### Transição
 
 <del>C2. Para as finalidades dos requisitos dos itens C1 a C19, a data da aplicação inicial é o início do período de relatório anual em que a entidade aplicar este pronunciamento pela primeira vez.</del>
@@ -766,8 +771,10 @@ C4.   Se a entidade escolher o expediente prático constante do item C3, ela dev
 ### Arrendatário
 
 C5.   O arrendatário deve aplicar este pronunciamento a seus arrendamentos:
-- (a)  retrospectivamente, a cada período de relatório anterior apresentado, aplicando o CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro; ou
+- (a)  retrospectivamente, a cada período de relatório anterior apresentado, aplicando o CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro<sup>*</sup>; ou
 - (b) retrospectivamente,  com  efeito  cumulativo  de  inicialmente  utilizar  o  pronunciamento reconhecido na data da aplicação inicial de acordo com os itens C7 a C13.
+
+<sup>*</sup> Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em 10 de outubro de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 C6. O arrendatário deve aplicar a escolha descrita no item C5 consistentemente a todos os seus arrendamentos nos quais é arrendatário.
 
