@@ -35,6 +35,7 @@
     "normas/CPCs/CPC_33.md",
     "normas/CPCs/CPC_35.md",
     "normas/CPCs/CPC_36.md",
+    "normas/CPCs/CPC_37.md",
     "normas/CPCs/CPC_38.md",
     "normas/CPCs/CPC_39.md",
     "normas/CPCs/CPC_41.md",
@@ -95,6 +96,7 @@
     "normas/CPCs/CPC_33.md": 13,
     "normas/CPCs/CPC_35.md": 36,
     "normas/CPCs/CPC_36.md": 34,
+    "normas/CPCs/CPC_37.md": 54,
     "normas/CPCs/CPC_38.md": 72,
     "normas/CPCs/CPC_39.md": 43,
     "normas/CPCs/CPC_41.md": 9,
@@ -141,6 +143,9 @@
     ],
     "normas/CPCs/CPC_26.md": [
       "Fontes de incerteza nas estimativas"
+    ],
+    "normas/CPCs/CPC_37.md": [
+      "Demostrações contábeis intermediárias"
     ],
     "normas/CPCs/CPC_38.md": [
       "Objetos de hedge"
@@ -421,6 +426,14 @@
       "revisao": "CPC_36(R3)",
       "sem_explicacao": 0,
       "tachados_a_conferir": 15
+    },
+    "normas/CPCs/CPC_37.md": {
+      "arquivo": "CPCs/CPC 37.pdf",
+      "sha256": "7b3899d5265c43f7e63d912a96e694c9656607ddc55dc70c24565d9ac68df5f4",
+      "conferido_em": "2026-12-05",
+      "revisao": "CPC_37(R1)_rev 27",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 17
     },
     "normas/CPCs/CPC_38.md": {
       "arquivo": "CPCs/CPC 38.pdf",
@@ -2182,6 +2195,228 @@
         "motivo": "Texto vindo das Revisões de Pronunciamentos Técnicos nº 8, 4 e 29 (item novo ou alterado; o PDF compilado traz a versão anterior) (p.42)"
       }
     ],
+    "normas/CPCs/CPC_37.md": [
+      {
+        "pdf": "cpc 37 r1 rev 27",
+        "markdown": "",
+        "motivo": "Rodapé do PDF ('CPC_37(R1)_rev 27') que a leitura pegou na p.1 (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "39ak a revisão de pronunciamentos técnicos no 29 aprovada pelo cpc em 6 de fevereiro de 2026 alterou os itens b5 e b6 a entidade deve aplicar essas alterações para o período anual de reporte iniciado em ou após 1o de janeiro de 2026 incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Revisão de Pronunciamentos Técnicos nº 29 (item 39AK novo) (p.13)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b5 a entidade não deve incorporar em seu balanço patrimonial de abertura em ifrs a vinculação de proteção do tipo que não se qualifica como contabilidade de hedge proteção pela ifrs 9 cpc 48 por exemplo vinculações de proteção em que o instrumento de hedge é a opção lançada separada ou a opção lançada líquida ou quando o hedge for a posição líquida em hedge de fluxo de caixa para outro risco que não o risco de moeda vide item 6.4.1 a do cpc 48 contudo se a entidade designar a posição líquida como item de hedge proteção em conformidade com os critérios contábeis anteriores ela pode designar um item individual dentro dessa posição líquida como hedge de acordo com as ifrs ou a posição líquida se atender aos requisitos no item 6.6.1 do cpc 48 contanto que ela faça isso até a data de transição para as ifrs alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Revisão de Pronunciamentos Técnicos nº 29 (B5 e B6 alterados; a versão da Revisão 12 fica em <del>) (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b6 se antes da data de transição para as ifrs a entidade tiver designado a transação como hedge proteção porém esse hedge não atende aos critérios qualificáveis do item 6.4.1 b e c da ifrs 9 cpc 48 para a contabilidade de hedge proteção a entidade deve aplicar o disposto nos itens 6.5.6 e 6.5.7 da ifrs 9 cpc 48 para descontinuar tal contabilidade de hedge proteção transações levadas a efeito antes da data de transição para as ifrs não devem ser designadas retrospectivamente como hedge alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Revisão de Pronunciamentos Técnicos nº 29 (B5 e B6 alterados; a versão da Revisão 12 fica em <del>) (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "práticas contábeis anteriores $ efeito da transição para as ifrss $ ifrss $",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "8.299 100 8.399",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "1.220 150 1.370",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "208 150 58",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3.471 420 3.891",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "13.198 520 13.718",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3.710 0 3.710",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2.962 400 3.362",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "333 431 764",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "748 0 748",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "7.753 831 8.584",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "20.951 1.351 22.302",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "9.396 0 9.396",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "4.124 0 4.124",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "0 66 66",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "250 250 0",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "práticas contábeis anteriores $ 8.299 1.220 208 3.471 13.198 3.710 2.962 333 748 7.753 20.951 9.396 4.124 0 250",
+        "markdown": "",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "55 efeito da transição para as ifrss $ 100 150 150 420 520",
+        "markdown": "",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "400 431 0 831 1.351 0 0 66 250 0 ifrss $ 8.399 1.370 58 3.891 13.718 3.710 3.362 764 748 8.584 22.302 9.396 4.124 66 0",
+        "markdown": "",
+        "motivo": "Tabela da conciliação (IG Exemplo 11) partida entre as p.55 e 56: mesmas palavras, outra ordem de leitura (p.55)"
+      },
+      {
+        "pdf": "",
+        "markdown": "20.910 0 20.910",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "15.283 97 15.380",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5.627 97 5.530",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "0 180 180",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "1.907 30 1.937",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2.842 300 3.142",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "1.446 0 1.446",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "1.902 0 1.902",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "422 247 175",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "158 74 84",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "264 173 91 conciliação do resultado abrangente de 2009 contas",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "anteriores $",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "$ 20.910 0 15.283 97 5.627 97 0 180 1.907 30 2.842 300 1.446 0 1.902 0 422 247 158 74 264 173",
+        "markdown": "",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "20.910 15.380 5.530 180 1.937 3.142 1.446 1.902 175 84 91 conciliação do",
+        "markdown": "",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "abrangente de 2009 contas resultado",
+        "markdown": "",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "264 173 91",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "0 40 40",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "0 29 29",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "0 69 69",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "173 91 0 40 40 0 29 29 0 264 69",
+        "markdown": "",
+        "motivo": "Tabelas das conciliações do resultado e do resultado abrangente: mesmas palavras e valores (conferidos na imagem), outra ordem de leitura (p.57)"
+      },
+      {
+        "pdf": "práticas contábeis anteriores $ efeito da transição para as ifrss $ ifrss $",
+        "markdown": "",
+        "motivo": "Cabeçalho da tabela do resultado abrangente: mesmas palavras do cabeçalho presente no Markdown, em outra ordem de leitura do PDF (p.57)"
+      }
+    ],
     "normas/CPCs/CPC_38.md": [
       {
         "pdf": "",
@@ -3296,6 +3531,7 @@
     "normas/CPCs/CPC_33.md": "ac6abb0cbbb9a643885bc91a89c63d71d64f4e5bd5bd234c9f7a69b1548b5722",
     "normas/CPCs/CPC_35.md": "5b1d2827645be69d889dfbe2854209fa9237f49c6bc26af37d8b2378ca56c8dd",
     "normas/CPCs/CPC_36.md": "490e51ec21c3b667062e91976bb27352031f3db0ee6ff96f142fb84181249874",
+    "normas/CPCs/CPC_37.md": "72805252050c6ea652b7d3f4d62e81ff35a0bc2781d876becb9352d15d20bccb",
     "normas/CPCs/CPC_38.md": "17cd5a599236bc86548a92f0bf381d421577d514ae73f528a7386bfdde9ea5e1",
     "normas/CPCs/CPC_39.md": "46299c59dac3889fa122917ff398e46c5eb2ab53e0ddf413c49b0f0bf6d38d78",
     "normas/CPCs/CPC_41.md": "627677934d7a4f5308383e01ec520f6abba413d82a057c1dd4495dd34ddd733d",
