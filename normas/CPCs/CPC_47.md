@@ -187,7 +187,10 @@ Mensuração do progresso para a satisfação completa de obrigação de perform
 41. Métodos apropriados de mensuração do progresso incluem métodos de produto e métodos de insumo. Os itens B14 a B19 fornecem orientação para o uso de métodos de produto e métodos de insumo para mensurar o progresso da entidade em relação à satisfação completa da obrigação de performance . Ao determinar o método apropriado para mensurar o progresso, a entidade deve considerar a natureza do bem ou serviço que a entidade prometeu transferir ao cliente.
 
 42. Ao aplicar um método para mensurar o progresso, a entidade deve excluir da mensuração do progresso quaisquer bens ou serviços em relação aos quais a entidade não transfere o controle ao cliente. Inversamente, a entidade deve incluir na mensuração do progresso quaisquer bens ou serviços em relação aos quais a entidade efetivamente transfira o controle ao cliente ao satisfazer essa obrigação de performance .
-43. À medida que as circunstâncias se modifiquem ao longo do tempo, a entidade deve atualizar a sua mensuração do progresso para refletir quaisquer alterações no resultado da obrigação de performance . Essas alterações na mensuração do progresso da entidade devem ser contabilizadas como mudança na estimativa contábil de acordo com o CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.
+
+<del>43. À medida que as circunstâncias se modifiquem ao longo do tempo, a entidade deve atualizar a sua mensuração do progresso para refletir quaisquer alterações no resultado da obrigação de performance . Essas alterações na mensuração do progresso da entidade devem ser contabilizadas como mudança na estimativa contábil de acordo com o CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.</del>
+
+43. À medida que as circunstâncias se modifiquem ao longo do tempo, a entidade deve atualizar a sua mensuração do progresso para refletir quaisquer alterações no resultado da obrigação de performance . Essas alterações na mensuração do progresso da entidade devem ser contabilizadas como mudança na estimativa contábil de acordo com o CPC 23 – Base de Preparação das Demonstrações Contábeis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 Mensuração razoável do progresso
 
@@ -844,6 +847,8 @@ C1. A vigência deste Pronunciamento será definida pelos órgãos reguladores q
 
 C1C. A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 5. A entidade deve aplicar essa alteração quando aplicar o CPC 50. (Incluída pela Revisão de Pronunciamentos Técnicos n.º 21)
 
+C1D. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 43. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
+
 ### Transição
 
 C2. Para as finalidades dos requisitos de transição dos itens C3 a C8A:
@@ -851,8 +856,10 @@ C2. Para as finalidades dos requisitos de transição dos itens C3 a C8A:
 - (b) contrato concluído é um contrato pelo qual a entidade transferiu todos os bens ou serviços identificados de acordo com o CPC 17 - Contratos de Construção, com o CPC 30 - Receitas e com as respectivas interpretações técnicas.
 
 C3. A entidade deve aplicar este pronunciamento utilizando um dos seguintes métodos:
-- (a) retrospectivamente, a cada período anterior, apresentado de acordo com o CPC 23, sujeito aos expedientes práticos descritos no item C5; ou
+- (a) retrospectivamente, a cada período anterior, apresentado de acordo com o CPC 23<sup>*</sup>, sujeito aos expedientes práticos descritos no item C5; ou
 - (b) retrospectivamente, com efeito cumulativo da aplicação inicial deste pronunciamento, reconhecido na data da aplicação inicial de acordo com os itens C7 e C8.
+
+<sup>*</sup> Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em 10 de outubro de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 C4. Não obstante os requisitos do item 28 do CPC 23, quando este pronunciamento for aplicado pela primeira vez, a entidade precisa somente apresentar as informações quantitativas exigidas pelo item 28(f) do CPC 23 para o período anual imediatamente precedente ao primeiro período anual ao qual deve ser aplicado este pronunciamento ("período imediatamente precedente") e somente se a entidade aplicar este pronunciamento retrospectivamente de acordo com o item C3(a). A entidade pode também apresentar essas informações em relação ao período atual ou a períodos comparativos anteriores, mas não está obrigada a fazê-lo.
 
