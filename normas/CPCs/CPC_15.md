@@ -320,7 +320,10 @@ O objetivo da revisão é assegurar que as mensurações reflitam adequadamente 
 
 48. O adquirente deve reconhecer aumento (ou redução) nos valores provisórios reconhecidos para um ativo identificável (ou passivo assumido) por meio de aumento (ou redução) no ágio por expectativa de rentabilidade futura ( goodwill ). Contudo, por vezes, uma nova informação obtida durante o período de mensuração pode resultar em ajuste nos valores provisórios de mais de um ativo ou de um passivo. Por exemplo, o adquirente pode ter assumido um passivo em função do pagamento de perdas e danos relativos a um acidente em uma das instalações fabris da adquirida, o qual é total ou parcialmente coberto pela apólice de seguro da adquirida. Se o adquirente obtém nova informação durante o período de mensuração sobre o valor justo desse passivo na data da aquisição, o ajuste no ágio por expectativa de rentabilidade futura ( goodwill ) resultante da mudança no valor provisório do respectivo passivo será compensado (no todo ou em parte) pelo correspondente ajuste no ágio por expectativa de rentabilidade futura ( goodwill ) resultante da mudança no valor provisório reconhecido inicialmente para a indenização a ser recebida da seguradora.
 49. Durante o período de mensuração, o adquirente deve reconhecer os ajustes nos valores provisórios como se a contabilização da combinação de negócios tivesse sido completada na data da aquisição. Portanto, o adquirente deve revisar e ajustar a informação comparativa para períodos anteriores ao apresentado em suas demonstrações contábeis, sempre que necessário, incluindo mudança na depreciação, na amortização ou em qualquer outro efeito reconhecido na demonstração de resultado, ao completar a contabilização inicial.
-50. Após o encerramento do período de mensuração, o adquirente deve revisar os registros contábeis da combinação de negócios somente para corrigir erros, em conformidade com o disposto no Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.
+
+<del>50. Após o encerramento do período de mensuração, o adquirente deve revisar os registros contábeis da combinação de negócios somente para corrigir erros, em conformidade com o disposto no Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.</del>
+
+50. Após o encerramento do período de mensuração, o adquirente deve revisar os registros contábeis da combinação de negócios somente para corrigir erros, em conformidade com o disposto no Pronunciamento Técnico CPC 23 – Base de Preparação das Demonstrações Contábeis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Determinação do que é parte da operação da combinação de negócios
 
@@ -413,6 +416,8 @@ Essa exigência não se aplica aos contratos contabilizados de acordo com o CPC 
 64N A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022 alterou os itens 17, 20, 21, 35 e B63, e após o item 31 incluiu título e o item 31A. A entidade deve aplicar as alterações ao item 17 a combinações de negócios com data de aquisição posterior à data de aplicação inicial do CPC 50. A entidade deve aplicar as outras alterações quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)
 
 64Q. A Revisão CPC 19, aprovada pelo CPC em 1º de outubro de 2021, alterou os itens 11, 14, 21, 22 e 23 e adicionou os itens 21A, 21B, 21C e 23A. A vigência desta Revisão deve ser estabelecida pelos órgãos reguladores que a aprovarem, sendo que, para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar estas alterações para períodos anuais com início em, ou após, 1º de janeiro de 2022. (Incluído pela Revisão CPC 19)
+
+64R. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 50 e B64. A entidade deve aplicar essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Transição
 
@@ -881,7 +886,9 @@ As divulgações devem ser procedidas para as principais classes de recebíveis,
   - (i) os montantes das receitas e do resultado do período da adquirida a partir da data da aquisição que foram incluídos na demonstração consolidada do resultado do período de reporte; e
   - (ii) as receitas e o resultado do período da entidade combinada para o período de reporte corrente, como se a data da aquisição, para todas as combinações ocorridas durante o ano, fosse o início do período de reporte anual.
 
-Para o caso de ser impraticável a divulgação de qualquer das informações exigidas pela alínea (q), o adquirente deve divulgar esse fato e explicar por que sua divulgação é impraticável. Este Pronunciamento utiliza o termo 'impraticável' com o mesmo significado utilizado no Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.
+<del>Para o caso de ser impraticável a divulgação de qualquer das informações exigidas pela alínea (q), o adquirente deve divulgar esse fato e explicar por que sua divulgação é impraticável. Este Pronunciamento utiliza o termo 'impraticável' com o mesmo significado utilizado no Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.</del>
+
+Para o caso de ser impraticável a divulgação de qualquer das informações exigidas pela alínea (q), o adquirente deve divulgar esse fato e explicar por que sua divulgação é impraticável. Este Pronunciamento utiliza o termo “impraticável” com o mesmo significado do Pronunciamento Técnico CPC 23 – Base de Preparação das Demonstrações Contábeis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 B65. Para as combinações de negócios realizadas durante o período de reporte que individualmente são imateriais, mas que coletivamente são materiais, o adquirente pode divulgar as informações exigidas nos itens B64(e) a B64(q) de modo agregado.
 
