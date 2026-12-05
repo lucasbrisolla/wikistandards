@@ -119,6 +119,7 @@
     "normas/CPCs/CPC_47.md": 10,
     "normas/CPCs/CPC_48.md": 25,
     "normas/CPCs/CPC_49.md": 1,
+    "normas/CPCs/CPC_50.md": 5,
     "normas/CPCs/CPC_PME.md": 255,
     "normas/ICPCs/ICPC_01.md": 14,
     "normas/ICPCs/ICPC_03.md": 3,
@@ -566,10 +567,10 @@
     "normas/CPCs/CPC_50.md": {
       "arquivo": "CPCs/CPC 50.pdf",
       "sha256": "9316ce808bed976969fe37c5db89215db286a44cfe20b434a9803c39fb785b25",
-      "conferido_em": "2026-12-04",
+      "conferido_em": "2026-12-05",
       "revisao": "CPC 50",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 5
     },
     "normas/CPCs/CPC_51.md": {
       "arquivo": "CPCs/CPC 51.pdf",
@@ -4736,6 +4737,53 @@
         "motivo": "o PDF não tem o espaço (p.9); o Markdown está correto"
       }
     ],
+    "normas/CPCs/CPC_50.md": [
+      {
+        "pdf": "",
+        "markdown": "ela deve reclassificar no resultado como ajuste de reclassificação ver cpc 51 apresentação e divulgação nas demonstrações contábeis quaisquer valores remanescentes do grupo ou contrato que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 88",
+        "motivo": "Revisão nº 28: itens 91, 96, 103(c), B129, C2B e nota de rodapé em C3(a), que o PDF compilado não tem (p.22)"
+      },
+      {
+        "pdf": "",
+        "markdown": "alterado pela revisão de pronunciamentos técnicos no 28 b",
+        "motivo": "Revisão nº 28: itens 91, 96, 103(c), B129, C2B e nota de rodapé em C3(a), que o PDF compilado não tem (p.22)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ela não deve reclassificar no resultado como ajuste de reclassificação ver cpc 51 quaisquer valores remanescentes do grupo ou contrato que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 89 b alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 91, 96, 103(c), B129, C2B e nota de rodapé em C3(a), que o PDF compilado não tem (p.22)"
+      },
+      {
+        "pdf": "",
+        "markdown": "96 os itens 41",
+        "motivo": "Revisão nº 28: itens 91, 96, 103(c), B129, C2B e nota de rodapé em C3(a), que o PDF compilado não tem (p.23)"
+      },
+      {
+        "pdf": "",
+        "markdown": "43 do cpc 51 definem os requisitos referentes à agregação e desagregação de informações são exemplos de características que podem ser apropriadas como uma base para desagregar informações divulgadas sobre contratos de seguro alterado pela revisão de pronunciamentos técnicos no 28 a",
+        "motivo": "Revisão nº 28: itens 91, 96, 103(c), B129, C2B e nota de rodapé em C3(a), que o PDF compilado não tem (p.23)"
+      },
+      {
+        "pdf": "",
+        "markdown": "componentes de investimento excluídos das receitas de seguro e das despesas de seguro combinados com reembolsos de prêmios a menos que os reembolsos de prêmios sejam divulgados como parte dos fluxos de caixa no período descrito no item 105 a i alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 91, 96, 103(c), B129, C2B e nota de rodapé em C3(a), que o PDF compilado não tem (p.25)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b129 os itens 88 e 89 exigem que a entidade faça a escolha da política contábil quanto a se deve desagregar receitas ou despesas financeiras de seguro para o período entre o resultado e o resultado abrangente a entidade deve aplicar sua escolha de política contábil a carteiras de contratos de seguro ao avaliar a política contábil apropriada para a carteira de contratos de seguro aplicando o item 13 do cpc 23 base de preparação das demonstrações contábeis a entidade deve considerar para cada carteira os ativos que a entidade mantém e como contabiliza esses ativos alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 91, 96, 103(c), B129, C2B e nota de rodapé em C3(a), que o PDF compilado não tem (p.66)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c2b a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 91 96 103 e b129 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 91, 96, 103(c), B129, C2B e nota de rodapé em C3(a), que o PDF compilado não tem (p.69)"
+      },
+      {
+        "pdf": "",
+        "markdown": "quando emitiu a revisão de pronunciamentos técnicos no 28 em 10 de outubro de 2025 o cpc alterou o título do cpc 23 para base de preparação das demonstrações contábeis incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 91, 96, 103(c), B129, C2B e nota de rodapé em C3(a), que o PDF compilado não tem (p.69)"
+      }
+    ],
     "normas/CPCs/CPC_51.md": [
       {
         "pdf": "termos de uso",
@@ -4993,7 +5041,7 @@
     "normas/CPCs/CPC_47.md": "3d3255064de5a14e7d685906a2cdbc847fe0fcb7b4b25b7b83bb56adf3b032d4",
     "normas/CPCs/CPC_48.md": "e474574bc96ff5743c9943503d7d8ac405b7e734ab8a786de5c1ae53e5241f60",
     "normas/CPCs/CPC_49.md": "be2440643388f20186f0fd691db1c3b43533d8544ae4590de6b3343bbbb09cc7",
-    "normas/CPCs/CPC_50.md": "af6e7a29c04bd5f219d8849fcb7ff5d793ec06f34c04a513f55e9003a5b7f88a",
+    "normas/CPCs/CPC_50.md": "38337fa1e7e50f91699ede2329d79fb854df23bd9356e653202792ba2c84a8a8",
     "normas/CPCs/CPC_51.md": "2e6cc7a8a775caad175a07f65dc0c81dec2e96297440b8b7b33a298ef2acc6f2",
     "normas/CPCs/CPC_LIQUIDAÇAO.md": "1e7aae58d0c9aa5bd85fc5babd4be6c770c3d1d6749cd56f283cb33c5b1745c4",
     "normas/CPCs/CPC_PME.md": "f0f9586e65b15c4d959d10b6966b94650e004949ea4938c1b4e0dcf5078b01a9",
