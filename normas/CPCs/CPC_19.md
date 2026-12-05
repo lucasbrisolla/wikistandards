@@ -333,7 +333,9 @@ C1A. Eliminado.
 
 ### Transição
 
-C1B. Não obstante os requisitos do item 28 do Pronunciamento Técnico CPC 23, quando este Pronunciamento Técnico for aplicado pela primeira vez, a entidade somente precisa apresentar as informações quantitativas exigidas pelo item 28(f) do Pronunciamento Técnico CPC 23 para o período anual imediatamente precedente à data de aplicação inicial deste Pronunciamento Técnico (período imediatamente precedente). A entidade pode também apresentar essas informações em relação ao período atual ou a períodos comparativos anteriores, mas não está obrigada a fazê-lo. (Incluído pela Revisão CPC 03)
+C1B. Não obstante os requisitos do item 28 do Pronunciamento Técnico CPC 23<sup>*</sup>, quando este Pronunciamento Técnico for aplicado pela primeira vez, a entidade somente precisa apresentar as informações quantitativas exigidas pelo item 28(f) do Pronunciamento Técnico CPC 23 para o período anual imediatamente precedente à data de aplicação inicial deste Pronunciamento Técnico (período imediatamente precedente). A entidade pode também apresentar essas informações em relação ao período atual ou a períodos comparativos anteriores, mas não está obrigada a fazê-lo. (Incluído pela Revisão CPC 03)
+
+<sup>*</sup> Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em 10 de outubro de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 Empreendimento controlado em conjunto ( joint venture ) - transição da consolidação proporcional para o método da equivalência patrimonial
 

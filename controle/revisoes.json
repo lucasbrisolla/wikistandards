@@ -326,7 +326,7 @@
     "normas/CPCs/CPC_19.md": {
       "arquivo": "CPCs/CPC 19.pdf",
       "sha256": "7d31517d69ee3a58b9844457e1b376be44db68457d6041c64dd5791021ab0178",
-      "conferido_em": "2026-11-29",
+      "conferido_em": "2026-12-05",
       "revisao": "CPC_19(R2)_Rev_13",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
@@ -2184,6 +2184,11 @@
         "pdf": "",
         "markdown": "participação da companhia e nos ativos e passivos relacionados à operação conjunta d",
         "motivo": "tabela do IE55: cabeçalho lido em outra ordem pelo PDF (p.33)"
+      },
+      {
+        "pdf": "",
+        "markdown": "quando emitiu a revisão de pronunciamentos técnicos no 28 em 10 de outubro de 2025 o cpc alterou o título do cpc 23 para base de preparação das demonstrações contábeis incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.19)"
       }
     ],
     "normas/CPCs/CPC_21.md": [
@@ -4873,7 +4878,7 @@
     "normas/CPCs/CPC_16.md": "b450dbc34d312fa869a16c2b49654bfb60f7c37e8cd4d53f1a477e1e1117d431",
     "normas/CPCs/CPC_17.md": "410d44a61716878b2db52c18a68786f5a634ad84ee27b2016a86a085729ac199",
     "normas/CPCs/CPC_18.md": "8cbb5a7b54fcf24d33ce2e4c7248502c1a5505f26e9a7e156e7b6f801594454f",
-    "normas/CPCs/CPC_19.md": "c077b071073e0fcd3631fadb88ba63f640ba90d36508106f78937e684e113e8b",
+    "normas/CPCs/CPC_19.md": "3c28d45149a7921846a756f29137c7f01d090f2075320f51493d58a571cec9da",
     "normas/CPCs/CPC_20.md": "fa5e4100b26c8f0c2822c9042eedb66b5410b4309435bf3b875c33097b339c7e",
     "normas/CPCs/CPC_21.md": "d14d9f3abcc0684a1d9d312e69ffe2612a57fb3be69fb4ebbdce71156b931d46",
     "normas/CPCs/CPC_22.md": "880505870430a8c80c89e37e0f235c76334824019b912a3a04fbe660af9ee973",
