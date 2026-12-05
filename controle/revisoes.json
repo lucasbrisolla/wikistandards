@@ -81,7 +81,7 @@
   "tachados": {
     "normas/CPCs/CPC_01.md": 40,
     "normas/CPCs/CPC_02.md": 21,
-    "normas/CPCs/CPC_03.md": 11,
+    "normas/CPCs/CPC_03.md": 36,
     "normas/CPCs/CPC_04.md": 44,
     "normas/CPCs/CPC_05.md": 13,
     "normas/CPCs/CPC_06.md": 4,
@@ -198,10 +198,10 @@
     "normas/CPCs/CPC_03.md": {
       "arquivo": "CPCs/CPC 03.pdf",
       "sha256": "0aa75f14f80cf45e0c9de00e1d5e52f52e368c0d73ffa41ea9d67e37d277571c",
-      "conferido_em": "2026-11-29",
+      "conferido_em": "2026-12-05",
       "revisao": "CPC_03(R2)_Rev_24",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 2
+      "tachados_a_conferir": 27
     },
     "normas/CPCs/CPC_04.md": {
       "arquivo": "CPCs/CPC 04.pdf",
@@ -683,11 +683,6 @@
     ],
     "normas/CPCs/CPC_03.md": [
       {
-        "pdf": "compomentes",
-        "markdown": "componentes",
-        "motivo": "erro de digitação no PDF (p.2); o Markdown está correto"
-      },
-      {
         "pdf": "Revisão",
         "markdown": "",
         "motivo": "o PDF repete a palavra (\"Incluído pela Revisão Revisão de Pronunciamentos Técnicos nº 24\"); o Markdown está correto (p.12)"
@@ -708,11 +703,6 @@
         "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 29 incorporada, que o PDF compilado não tem (p.10)"
       },
       {
-        "pdf": "",
-        "markdown": "64 não utilizado incluído pela revisão de pronunciamentos técnicos no 29 65 a revisão de pronunciamentos técnicos no 29 aprovada pelo cpc em 6 de fevereiro de 2026 alterou o item 37 a entidade deve aplicar estas alterações para o período anual de reporte iniciado em ou após 1o de janeiro de 2026 incluído pela revisão de pronunciamentos técnicos no 29",
-        "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 29 incorporada, que o PDF compilado não tem (p.15)"
-      },
-      {
         "pdf": "compomentes",
         "markdown": "44a 44e acordos",
         "motivo": "sumário: linha 44F incluída pela Revisão de Pronunciamentos Técnicos nº 29; \"compomentes\" do PDF corrigido para \"componentes\" (aprovado pelo usuário em 29/11/2026) (p.2)"
@@ -721,6 +711,176 @@
         "pdf": "",
         "markdown": "financiamento de fornecedores 44f componentes de",
         "motivo": "sumário: linha 44F incluída pela Revisão de Pronunciamentos Técnicos nº 29; \"compomentes\" do PDF corrigido para \"componentes\" (aprovado pelo usuário em 29/11/2026) (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "investimento são as referentes à aquisição e à venda de ativos de longo prazo e de outros investimentos não incluídos nos equivalentes de caixa e o recebimento de juros e dividendos conforme descrito nos itens 34a a 34d alterada pela revisão de pronunciamentos técnicos no 28 atividades de",
+        "motivo": "Revisão nº 28 (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "10 a demonstração dos fluxos de caixa deve apresentar os fluxos de caixa do período classificados por atividades operacionais de investimento e de financiamento ao elaborar a demonstração dos fluxos de caixa uma entidade aplicará este pronunciamento e também aplicará os requisitos gerais para demonstrações contábeis nos itens de 9 a 43 113 e 114 do cpc 51 apresentação e divulgação nas demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "12 uma única transação pode incluir fluxos de caixa classificados em mais de uma atividade alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "f pagamentos ou restituições à vista referentes a impostos sobre a renda a menos que possam ser especificamente associados a atividades de financiamento e de investimento alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "h recebimentos de caixa de dividendos e recebimentos e pagamentos de caixa de juros conforme descrito nos itens 34b a 34d incluída pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "16",
+        "motivo": "Revisão nº 28 (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "apresentação em separado dos fluxos de caixa advindos das atividades de investimento é importante em função de tais fluxos de caixa representarem a extensão em que os dispêndios de recursos são feitos pela entidade com a finalidade de gerar lucros e fluxos de caixa no futuro somente desembolsos que resultam em ativo reconhecido nas demonstrações contábeis são passíveis de classificação como atividades de investimento exemplos de fluxos de caixa advindos das atividades de investimento são alterado pela revisão de pronunciamentos técnicos no 28 a",
+        "motivo": "Revisão nº 28 (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c pagamentos em caixa para aquisição de instrumentos patrimoniais ou instrumentos de dívida de outras entidades incluindo participações societárias em coligadas e joint ventures exceto aqueles pagamentos referentes a títulos considerados como equivalentes de caixa ou aqueles mantidos para negociação imediata ou futura alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "d recebimentos de caixa provenientes da venda de instrumentos patrimoniais ou instrumentos de dívida de outras entidades incluindo participações societárias em coligadas",
+        "motivo": "Revisão nº 28 (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "empreendimentos em conjunto exceto aqueles recebimentos referentes aos títulos considerados como equivalentes de caixa e aqueles mantidos para negociação imediata ou futura alterada pela revisão de pronunciamentos técnicos no 28 e",
+        "motivo": "Revisão nº 28 (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "g pagamentos à vista referentes a contratos de futuros contratos a termo contratos de opções e contratos de swap exceto quando esses contratos sejam mantidos para fins de negociação ou comercialização ou quando os pagamentos sejam classificados como atividades de financiamento alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "i recebimentos de caixa de juros e dividendos conforme descrito nos itens 34a a 34d incluída pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "17",
+        "motivo": "Revisão nº 28 (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "apresentação separada dos fluxos de",
+        "motivo": "Revisão nº 28 (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "advindos das atividades de financiamento é importante por ser útil na predição de exigências de fluxos futuros de caixa por parte de fornecedores de capital à entidade exemplos de fluxos de caixa advindos das atividades de financiamento são alterado pela revisão de pronunciamentos técnicos no 28 a caixa",
+        "motivo": "Revisão nº 28 (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "d amortização de empréstimos",
+        "motivo": "Revisão nº 28 (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "financiamentos alterada pela revisão de pronunciamentos técnicos no 28 e",
+        "motivo": "Revisão nº 28 (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "e pagamentos em caixa pelo arrendatário para redução do passivo relativo a arrendamento alterada pela revisão de pronunciamentos técnicos no 28 f pagamentos em caixa de dividendos conforme descrito no item 33a e incluída pela revisão de pronunciamentos técnicos no 28 g pagamentos em caixa de juros conforme descrito nos itens 34a a 34d incluída pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b o método indireto pelo qual o lucro ou o prejuízo operacional é ajustado para i efeitos de transações que não envolvem caixa ii efeitos de quaisquer diferimentos ou apropriações por competência sobre recebimentos de caixa ou pagamentos em caixa operacionais passados ou futuros iii receitas ou despesas classificadas na categoria operacional na demonstração do resultado para as quais os fluxos de caixa associados são classificados como fluxos de caixa de atividades de investimento ou de financiamento e iv fluxos de caixa de atividades operacionais para os quais as receitas ou despesas associadas não são classificadas na categoria operacional da demonstração do resultado alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "20 de acordo com o método indireto o fluxo de caixa líquido advindo das atividades operacionais é determinado ajustando o lucro ou prejuízo operacional quanto aos efeitos de alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b itens que não afetam o caixa como depreciação provisões e ganhos e perdas cambiais não realizados classificados na categoria operacional e alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c receitas ou despesas classificadas na categoria operacional na demonstração do resultado tratadas como fluxos de caixa advindas das atividades de investimento e de financiamento e alterada pela revisão de pronunciamentos técnicos no 28 d fluxos de caixa operacionais tais como tributos sobre o lucro de acordo com o item 35 para os quais as receitas ou despesas correspondentes não são classificadas na categoria operacional na demonstração do resultado incluída pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "alternativamente o fluxo de caixa líquido advindo das atividades operacionais pode ser apresentado pelo método indireto mostrando se as receitas e despesas classificadas na demonstração do resultado as variações ocorridas no período nos estoques e nas contas operacionais a receber e a pagar e quaisquer outros fluxos de caixa operacionais para os quais as correspondentes receitas ou despesas não são classificadas na categoria operacional alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "20a a conciliação entre o lucro ou prejuízo operacional e o fluxo de caixa líquido das atividades operacionais deve ser fornecida obrigatoriamente caso a entidade use o método direto para apurar o fluxo líquido das atividades operacionais a conciliação deve apresentar separadamente por categoria os principais itens a serem conciliados à semelhança do que deve fazer a entidade que usa o método indireto em relação aos ajustes ao lucro ou prejuízo operacional para apurar o fluxo de caixa líquido das atividades operacionais alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "31 os fluxos de caixa referentes a juros dividendos e juros sobre o capital próprio recebidos e pagos devem ser apresentados separadamente cada um deles deve ser classificado de maneira consistente de período a período aplicando os itens",
+        "motivo": "Revisão nº 28 (p.8)"
+      },
+      {
+        "pdf": "",
+        "markdown": "33a e 34a a 34d alterado pela revisão de pronunciamentos técnicos no 28 32",
+        "motivo": "Revisão nº 28 (p.8)"
+      },
+      {
+        "pdf": "",
+        "markdown": "32 o montante total dos juros pagos durante o período é incluído na demonstração dos fluxos de caixa quer tenha sido reconhecido como despesa na demonstração do resultado quer tenha sido capitalizado conforme o pronunciamento técnico cpc 20 custos de empréstimos alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.8)"
+      },
+      {
+        "pdf": "",
+        "markdown": "eliminado pela revisão de pronunciamentos técnicos no 28 33a a entidade deve classificar os dividendos pagos como fluxos de caixa das atividades de financiamento incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.9)"
+      },
+      {
+        "pdf": "",
+        "markdown": "eliminado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.9)"
+      },
+      {
+        "pdf": "",
+        "markdown": "34a a entidade que não as entidades descritas no item 34b deve classificar a juros pagos conforme descrito no item 32 como fluxos de caixa das atividades de financiamento b juros e dividendos recebidos como fluxos de caixa das atividades de investimento alterado pela revisão de pronunciamentos técnicos no 28 34b a entidade que investe em ativos ou concede financiamento a clientes como atividade de negócios principal conforme determinado pela aplicação dos itens b30 a b41 do cpc 51 determinará como classificar os dividendos recebidos os juros recebidos e os juros pagos na demonstração dos fluxos de caixa referindo se sobre como aplicando o cpc 51 classifica a receita de dividendos a receita de juros e as despesas com juros na demonstração do resultado a entidade classificará o total de cada um destes fluxos de caixa em uma única categoria na demonstração dos fluxos de caixa ou seja como atividades operacionais de investimento ou de financiamento incluído pela revisão de pronunciamentos técnicos no 28 34c ao aplicar o item 34b se a entidade classificar o total de cada uma das receitas de dividendos receitas de juros e despesas de juros em uma única categoria da demonstração do resultado a entidade classificará o total de cada um dos dividendos recebidos juros recebidos e juros pagos como fluxos de caixa decorrentes da atividade associada na demonstração dos fluxos de caixa por exemplo se uma entidade classificar todas as suas despesas de juros na categoria de financiamento da demonstração do resultado a entidade classificaria todos os seus juros pagos como fluxos de caixa das atividades de financiamento incluído pela revisão de pronunciamentos técnicos no 28 34d ao aplicar o cpc 51 a entidade pode ser obrigada a classificar cada uma das receitas de dividendos receitas de juros e despesas de juros em mais de uma categoria da demonstração do resultado nesse caso ao aplicar o item 34b a entidade fará uma escolha de política contábil para classificar os fluxos de caixa correspondentes em uma das atividades associadas na demonstração dos fluxos de caixa por exemplo se uma entidade classificar despesas com juros na categoria operacional e na categoria de financiamento da demonstração do resultado a entidade classificará todos os seus juros pagos de acordo com a sua política contábil como fluxos de caixa das atividades operacionais ou fluxos de caixa das atividades de financiamento incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.9)"
+      },
+      {
+        "pdf": "",
+        "markdown": "35 fluxos de caixa referentes a tributos sobre o lucro devem ser apresentados separadamente e devem ser classificados como fluxos de caixa das atividades operacionais a menos que possam ser identificados especificamente como atividades de financiamento e de investimento alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.9)"
+      },
+      {
+        "pdf": "",
+        "markdown": "46 em função da variedade de práticas de gestão de caixa e de produtos bancários ao redor do mundo e com vistas a atentar para o pronunciamento técnico cpc 23 base de preparação das demonstrações contábeis a entidade deve divulgar a política que adota na determinação da composição do caixa e equivalentes de caixa alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.14)"
+      },
+      {
+        "pdf": "",
+        "markdown": "47 o efeito de qualquer mudança na política para determinar os componentes de caixa e equivalentes de caixa como por exemplo a mudança na classificação dos instrumentos financeiros previamente considerados como parte da carteira de investimentos da entidade deve ser apresentado de acordo com o pronunciamento técnico cpc 23 alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.14)"
+      },
+      {
+        "pdf": "",
+        "markdown": "64 a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 6 10 12 14 16 17 18 20 20a 31 32 35 46 e 47 acrescentou os itens 33a e de 34b a 34d e excluiu os itens 33 e 34 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28 65 a revisão de pronunciamentos técnicos no 29 aprovada pelo cpc em 6 de fevereiro de 2026 alterou o item 37 a entidade deve aplicar estas alterações para o período anual de reporte iniciado em ou após 1o de janeiro de 2026 incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Revisão nº 28 (p.15)"
       }
     ],
     "normas/CPCs/CPC_04.md": [
@@ -4682,7 +4842,7 @@
     "normas/CPCs/CPC_00.md": "7fa5fb041a314c1765eef54597d9bcc41f3760c455ee415152e925666c76519d",
     "normas/CPCs/CPC_01.md": "98bdb738be0136b3060ec88f88de6ec5a53b24d112cc2151dc7578016d2d3355",
     "normas/CPCs/CPC_02.md": "2b2f12de5b88f5d37c37c5271e6d2f30a6a642fb4d2536430a0097917f4758d0",
-    "normas/CPCs/CPC_03.md": "117d88432742520feedfbfbd3dd4d91c953583c9d1e48dc8e7f78f5fc2a6b74a",
+    "normas/CPCs/CPC_03.md": "c8f575ee961d6648feebe12eff1be14be657b3d33a6849e88eae7f5af2d4027c",
     "normas/CPCs/CPC_04.md": "1b4e936a0035dcbf6758a00f6af6f72a23d1726844143d961a6848eb52b75af2",
     "normas/CPCs/CPC_05.md": "e9c35e3dbbedebd6b3052c2d2140267eb93f2e0816de63bbc6fe177ff00ff7ec",
     "normas/CPCs/CPC_06.md": "c1bd432be4caca4bdd270b17b32e2e0a2a65c6ed8de27574400965a45b15b8d1",
