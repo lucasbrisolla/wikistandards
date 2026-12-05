@@ -20,11 +20,11 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 | Família | Qtde. | Concluídos | Situação |
 |---|---:|---:|---|
 | CPCs | 53 | 53 | Concluído |
-| ICPCs | 23 | 17 | Em andamento |
+| ICPCs | 23 | 23 | Concluído |
 | NBC TA/CTA | 68 | 0 | Não iniciado |
 | NBC TG/ITG/CTG/OTG | 70 | 0 | Não iniciado |
 | NBC TI | 1 | 0 | Não iniciado |
-| **Total** | **215** | **70** | |
+| **Total** | **215** | **76** | |
 
 ## Normas CPC
 
@@ -85,16 +85,16 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 ## Normas ICPC
 
 - [x] `normas/ICPCs/ICPC_01.md` — `9.238` palavras
-- [ ] `normas/ICPCs/ICPC_02.md` — `2.397` palavras — não revisado: cabecalho, alinea-quebrada
-- [ ] `normas/ICPCs/ICPC_03.md` — `6.687` palavras — não revisado: cabecalho, alinea-quebrada
-- [ ] `normas/ICPCs/ICPC_04.md` — `1.401` palavras — não revisado: cabecalho
-- [ ] `normas/ICPCs/ICPC_05.md` — `1.489` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading
-- [ ] `normas/ICPCs/ICPC_06.md` — `4.804` palavras — não revisado: cabecalho, alinea-quebrada, sumario-sem-heading
+- [x] `normas/ICPCs/ICPC_02.md` — `2.370` palavras
+- [x] `normas/ICPCs/ICPC_03.md` — `6.580` palavras
+- [x] `normas/ICPCs/ICPC_04.md` — `1.314` palavras
+- [x] `normas/ICPCs/ICPC_05.md` — `1.475` palavras
+- [x] `normas/ICPCs/ICPC_06.md` — `4.729` palavras
 - [x] `normas/ICPCs/ICPC_07.md` — `2.071` palavras
 - [x] `normas/ICPCs/ICPC_08.md` — `2.274` palavras
 - [x] `normas/ICPCs/ICPC_09.md` — `15.525` palavras
 - [x] `normas/ICPCs/ICPC_10.md` — `5.385` palavras
-- [ ] `normas/ICPCs/ICPC_11.md` — `2.876` palavras — não revisado: cabecalho, alinea-quebrada
+- [x] `normas/ICPCs/ICPC_11.md` — `2.837` palavras
 - [x] `normas/ICPCs/ICPC_12.md` — `2.807` palavras
 - [x] `normas/ICPCs/ICPC_13.md` — `1.432` palavras
 - [x] `normas/ICPCs/ICPC_14.md` — `3.579` palavras
