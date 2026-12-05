@@ -46,6 +46,7 @@
     "normas/CPCs/CPC_45.md",
     "normas/CPCs/CPC_46.md",
     "normas/CPCs/CPC_47.md",
+    "normas/CPCs/CPC_48.md",
     "normas/CPCs/CPC_49.md",
     "normas/CPCs/CPC_50.md",
     "normas/CPCs/CPC_51.md",
@@ -106,6 +107,7 @@
     "normas/CPCs/CPC_45.md": 6,
     "normas/CPCs/CPC_46.md": 3,
     "normas/CPCs/CPC_47.md": 9,
+    "normas/CPCs/CPC_48.md": 25,
     "normas/CPCs/CPC_49.md": 1,
     "normas/ICPCs/ICPC_01.md": 14,
     "normas/ICPCs/ICPC_07.md": 4,
@@ -516,6 +518,14 @@
       "revisao": "CPC47_Rev_20",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
+    },
+    "normas/CPCs/CPC_48.md": {
+      "arquivo": "CPCs/CPC 48.pdf",
+      "sha256": "22fd4e8df8ff2c93506b80720f921c139d4c972e51617e8979addcdff1cd5be6",
+      "conferido_em": "2026-12-05",
+      "revisao": "CPC48_rev_21",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 12
     },
     "normas/CPCs/CPC_49.md": {
       "arquivo": "CPCs/CPC 49.pdf",
@@ -3656,6 +3666,188 @@
         "motivo": "Rótulos das alíneas (b) a (e) do item 38: o PDF os extrai agrupados antes do texto; no Markdown cada rótulo fica na sua alínea (conferido à vista na página 10) (p.10)"
       }
     ],
+    "normas/CPCs/CPC_48.md": [
+      {
+        "pdf": "",
+        "markdown": "ii passivos de arrendamento reconhecidos por arrendatário estão sujeitos aos requisitos de desreconhecimento dos itens 3.3.1 e 3.3.3 deste pronunciamento e alterada pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2.3a os itens 6.10.1 6.10.2 b2.7 e b2.8 se aplicam a contratos referenciados em energia elétrica dependente da natureza contratos referenciados em energia elétrica dependente da natureza são contratos que expõem a entidade à variabilidade no montante subjacente de energia elétrica uma vez que a fonte da geração da energia elétrica é dependente de condições naturais que não podem ser controladas por exemplo o clima contratos referenciados em energia elétrica dependente da natureza incluem tanto contratos de compra e venda de energia elétrica dependente da natureza quanto instrumentos financeiros que façam referência a esta energia elétrica incluído pela revisão de pronunciamentos técnicos no 29 2.3b a entidade não deve aplicar os itens 6.10.1 6.10.2 b2.7 e b2.8 por analogia a outros contratos itens ou transações incluído pela revisão de pronunciamentos técnicos no 29 contratos para adquirir ou vender itens não financeiros incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "o contrato ao qual seja aplicada a alínea b ou c não é celebrado para fins de recebimento ou entrega de item não financeiro de acordo com os requisitos de compra venda ou uso esperados da entidade e consequentemente está dentro do alcance deste pronunciamento outros contratos os quais incluem os contratos descritos no item 2.3a aos quais se aplica o item 2.4 devem ser avaliados para determinar se foram celebrados e continuam a ser mantidos para fins de recebimento ou entrega do item não financeiro de acordo com os requisitos de compra venda ou uso esperados da entidade e consequentemente se estão dentro do alcance deste pronunciamento alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2.8 a entidade deve aplicar os itens b2.7 e b2.8 para avaliar se contratos referenciados em energia elétrica dependente da natureza conforme descrito no item 2.3a são iniciados e mantidos com o propósito de recebimento da energia elétrica de acordo com os requisitos e perspectivas de uso da entidade incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5.1.3 apesar do requisito no item 5.1.1 no reconhecimento inicial a entidade deve mensurar contas a receber de clientes pelo montante determinado ao aplicar o cpc 47 se as contas a receber de clientes não contiverem componente de financiamento significativo de acordo com o cpc 47 ou quanto a entidade aplicar o expediente prático de acordo com o item 63 do cpc 47 alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5.7.2 o ganho ou a perda em ativo financeiro que seja mensurado ao custo amortizado e que não faça parte de relação de proteção ver itens 6.5.8 a 6.5.14 e se aplicável itens 89 a 94 do cpc 38 para a contabilização de cobertura de valor justo para uma cobertura de carteira de risco de taxa de juros deve ser reconhecido no resultado quando o ativo financeiro for desreconhecido reclassificado de acordo com o item 5.6.2 por meio do processo de amortização ou para reconhecer ganhos ou perdas por redução ao valor recuperável a entidade deve aplicar os itens 5.6.2 e 5.6.4 se reclassificar ativos financeiros da categoria de mensuração ao custo amortizado o ganho ou a perda em passivo financeiro que seja mensurado ao custo amortizado e que não faça parte de relação de proteção ver itens 6.5.8 a 6.5.14 e se aplicável itens 89 a 94 do cpc 38 para a contabilização de cobertura de valor justo para uma cobertura de carteira de risco de taxa de juros deve ser reconhecido no resultado quando o passivo financeiro for desreconhecido e por meio do processo de amortização ver item b5.7.2 para orientação sobre ganhos ou perdas cambiais alterado pela revisão de pronunciamentos técnicos no 26",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.22)"
+      },
+      {
+        "pdf": "",
+        "markdown": "6.10.1 alguns contratos referenciados em energia elétrica dependente da natureza são designados como instrumentos de hedge em hedges de transações envolvendo energia elétrica previstas em adição aos requisitos do item 6.3.7 para tal relação de proteção é permitido à entidade designar como item objeto de hedge um valor nominal variável de transações previstas envolvendo energia elétrica que esteja alinhado ao montante variável de energia elétrica dependente da natureza que se espera ser entregue pela geradora da energia elétrica como referenciado no instrumento de hedge os demais requisitos de contabilização de hedge deste",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.35)"
+      },
+      {
+        "pdf": "",
+        "markdown": "continuam a se aplicar a tais relações de hedge incluído pela revisão de pronunciamentos técnicos no 29 6.10.2 se os fluxos de caixa contratuais referenciados em energia elétrica dependente da natureza designados como instrumentos de hedge forem condicionais à ocorrência de uma transação prevista que é designada como item de hedge de acordo com o item 6.10.1 se presume que esta transação prevista é altamente provável como requerido pelo item 6.3.3 incluído pela revisão de pronunciamentos técnicos no 29 capítulo",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.35)"
+      },
+      {
+        "pdf": "",
+        "markdown": "7.1.10 não utilizado incluído pela revisão de pronunciamentos técnicos no 29 7.1.11 não utilizado incluído pela revisão de pronunciamentos técnicos no 29 7.1.12 a revisão de pronunciamentos técnicos no 29 aprovada pelo cpc em 6 de fevereiro de 2026 que alterou o cpc 48 e o cpc 40 adicionou os itens 7.2.47 a 7.2.49 b3.1.2a b3.3.8 a b3.3.10 b4.1.8a b4.1.8.10a b4.1.16a e b4.1.20a também alterou os itens b4.1.10 b4.1.13 b4.1.14 b4.1.16 b4.1.17 b4.1.20 b4.1.21 e b4.1.23 a entidade deve aplicar essas alterações para o período anual de reporte iniciado em ou após 1o de janeiro de 2026 incluído pela revisão de pronunciamentos técnicos no 29 7.1.13 não utilizado incluído pela revisão de pronunciamentos técnicos no 29 7.1.14 a revisão de pronunciamentos técnicos no 29 também alterou os itens 2.1 b ii 5.1.3 e o apêndice a a entidade deve aplicar essas alterações para o período anual de reporte iniciado em ou após 1o de janeiro de 2026 incluído pela revisão de pronunciamentos técnicos no 29 7.1.15 a revisão de pronunciamentos técnicos no 29 também incluiu os itens 2.3a 2.3b 2.8 6.10.1 6.10.2 7.2.51 a 7.2.53 b2.7 e b2.8 e alterou o item 2.6 a entidade deve aplicar essas alterações para o período anual de reporte iniciado em ou após 1o de janeiro de 2026 incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.36)"
+      },
+      {
+        "pdf": "",
+        "markdown": "7.2.47 a entidade deve aplicar as alterações oriundas da revisão de pronunciamentos técnicos no 29 especificamente aqueles descritos no item 7.1.12 retrospectivamente de acordo com cpc 23 exceto pelo especificado nos itens 7.2.48 e 7.2.49 para atender aos requisitos destes itens a data de adoção inicial refere se ao início do período de reporte anual no qual a entidade aplica estas alterações inicialmente incluído pela revisão de pronunciamentos técnicos no 29 7.2.48 a entidade não é requerida a reapresentar períodos anteriores para refletir a aplicação dessas alterações descritas no item 7.2.47 a entidade pode reapresentar períodos anteriores se e somente se for possível fazê lo sem o uso de uma percepção posterior se a entidade não reapresentar períodos anteriores deve reconhecer os efeitos da adoção inicial dessas alterações como um ajuste ao saldo de abertura dos ativos financeiros e passivos financeiros e o efeito acumulado se houver como um ajuste ao saldo inicial de lucros acumulados ou outro componente do patrimônio líquido caso apropriado na data de adoção inicial incluído pela revisão de pronunciamentos técnicos no 29 7.2.49 na data de adoção inicial das alterações ao guia de aplicação no capítulo 4.1 deste pronunciamento técnico classificação de ativos financeiros a entidade deve divulgar para cada classe de ativos financeiros que tenham mudado sua categoria de mensuração como resultado da aplicação destas alterações incluído pela revisão de pronunciamentos técnicos no 29 a a categoria de mensuração e o valor contábil determinado imediatamente antes da aplicação dessas alterações e b a categoria de mensuração e o valor contábil determinado imediatamente após a aplicação dessas alterações 7.2.50 a entidade deve aplicar as alterações oriundas da revisão de pronunciamentos técnicos no 29 relacionadas a passivos de arrendamento que são extintos em ou após o início do período anual de reporte no qual a entidade adota essa alteração inicialmente incluído pela revisão de pronunciamentos técnicos no 29 7.2.51 a entidade deve aplicar os itens 2.3a 2.3b b2.7 e b2.8 retrospectivamente de acordo com o cpc 23 utilizando fatos e circunstâncias na data de adoção inicial a data na qual a entidade adota inicialmente essas alterações a data de adoção inicial deve ser o início do período de reporte o qual pode ser um período de reporte que não seja anual a entidade não é requerida a reapresentar períodos anteriores para refletir a aplicação destas alterações a entidade é permitida a reapresentar períodos anteriores somente se for possível fazê lo sem o uso de uma percepção posterior se a entidade não reapresentar períodos anteriores deve reconhecer quaisquer diferenças entre o valor contábil anterior e o valor contábil na data da adoção inicial destas alterações na abertura de lucros acumulados ou outro componente de patrimônio líquido se apropriado no início daquele período de reporte incluído pela revisão de pronunciamentos técnicos no 29 7.2.52 se um contrato referenciado em energia elétrica dependente da natureza como descrito no item 2.3a estiver fora do escopo do cpc 48 como resultado da aplicação dos requisitos dos itens b2.7 e b2.8 a entidade pode na data de adoção inicial irrevogavelmente designar esse contrato como mensurado ao valor justo por meio do resultado de acordo com o item 2.5 incluído pela revisão de pronunciamentos técnicos no 29 7.2.53 a entidade deve aplicar os itens 6.10.1 e 6.10.2 prospectivamente a novas relações de hedge designados em ou após a data de adoção inicial a entidade pode na data de adoção inicial descontinuar uma relação de hedge na qual um contrato referenciado em energia elétrica dependente da natureza como descrito no item 2.3a tenha sido designado como instrumento de hedge se o mesmo instrumento de hedge for designado em uma nova relação de hedge de acordo com os itens 6.10.1 e 6.10.2 incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.42)"
+      },
+      {
+        "pdf": "",
+        "markdown": "os seguintes termos são definidos no item 11 do cpc 39 no apêndice",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.45)"
+      },
+      {
+        "pdf": "",
+        "markdown": "do cpc 40 ou no apêndice a do cpc 46 e são utilizados neste pronunciamento com os significados especificados no cpc 39 no cpc 40 ou no cpc 46 alterado pela revisão de pronunciamentos técnicos no 29 a",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.45)"
+      },
+      {
+        "pdf": "",
+        "markdown": "eliminada pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.45)"
+      },
+      {
+        "pdf": "",
+        "markdown": "contratos para aquisição de energia elétrica dependente da natureza incluído pela revisão de pronunciamentos técnicos no 29 b2.7 alguns contratos referenciados em energia elétrica dependente da natureza como descrito no item 2.3a requerem que a entidade compre e aceite o recebimento da energia elétrica gerada esses aspectos contratuais expõem a entidade ao risco de que possa ser requerido comprar energia elétrica durante um intervalo no qual a entidade não pode utilizar a energia elétrica a entidade pode também não ter a habilidade prática de evitar realizar a venda de energia elétrica não utilizada uma vez que o desenho e a operação do mercado onde a energia elétrica é transacionada pelo contrato requer que qualquer montante de energia elétrica não utilizada seja vendida em um determinado período de tempo quando a entidade aplica os requisitos do item 2.4 essas vendas não são necessariamente inconsistentes com a visão de o contrato ser mantido de acordo com as expectativas de uso esperado pela entidade a entidade iniciou e continua a manter o contrato de acordo com seu uso esperado da energia elétrica se a entidade tem sido e espera ser um comprador líquido de energia elétrica pelo período do contrato a entidade é um comprador líquido de energia elétrica se adquire energia elétrica suficiente para compensar as vendas de qualquer volume de energia elétrica não utilizada no mesmo mercado em que vendeu a energia elétrica incluído pela revisão de pronunciamentos técnicos no 29 b2.8 na determinação se a entidade é um comprador líquido de energia elétrica a entidade deve considerar informações razoáveis e suportáveis que estejam disponíveis sem custo ou esforço excessivo sobre suas transações de energia elétricas passadas presentes e esperadas para o futuro por um período de tempo razoável a entidade identifica um período de tempo razoável considerando a variabilidade do montante de energia elétrica que espera ser gerada no ciclo sazonal das condições naturais e a variabilidade da demanda de energia elétrica da entidade para seu ciclo operacional ao determinar se a entidade tem sido um comprador líquido um período de tempo razoável não deve exceder 12 meses incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.47)"
+      },
+      {
+        "pdf": "",
+        "markdown": "data de reconhecimento inicial ou desreconhecimento incluído pela revisão de pronunciamentos técnicos no 29 b3.1.2a exceto quando o item 3.1.2 se aplicar a entidade deve reconhecer um ativo financeiro ou passivo financeiro na data na qual a entidade se torna parte das disposições contratuais do instrumento vide item 3.1.1 um ativo financeiro é desreconhecido na data em que os direitos contratuais aos fluxos de caixa do ativo financeiro expiram ou o ativo é transferido vide item 3.2.3 exceto quando a entidade elege aplicar o item b3.3.8 um passivo financeiro é desreconhecido na data de liquidação que é a data na qual o passivo é extinto uma vez que a obrigação especificada no contrato é liquidada cancelada ou expira vide item 3.3.1 ou o passivo de outra forma se qualifica para desreconhecimento incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.48)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b3.3.8 independentemente do requisito do item b3.1.2a de desreconhecer um passivo financeiro na data de liquidação ao liquidar um passivo financeiro ou parte dele usando saldos de caixa por meio de um sistema de pagamentos eletrônico a entidade é permitida a considerar o passivo financeiro ou parte dele liquidado antes da data de liquidação se e somente se a entidade tiver iniciado instruções de pagamento que resultem incluído pela revisão de pronunciamentos técnicos no 29 a na entidade não possuir a habilidade prática de retirar paralisar ou cancelar a instrução de pagamento b na entidade não possuir a habilidade prática de acessar o caixa a ser utilizado para a liquidação como resultado da instrução de pagamento e c o risco de liquidação associado ao pagamento eletrônico ser avaliado como insignificante b3.3.9 para os fins da aplicação do item b3.3.8 c o risco de liquidação associado a um sistema de pagamentos eletrônico é insignificante se as suas características estabelecem que a conclusão das instruções de pagamento segue um processo administrativo padronizado e o período no qual os critérios descritos nos itens b3.3.8 a e b são atendidos e o caixa é recebido pela contraparte é curto no entanto o risco de liquidação não é insignificante se a conclusão das instruções de pagamento estiver sujeita à capacidade da entidade de entregar o caixa na data de liquidação incluído pela revisão de pronunciamentos técnicos no 29 b3.3.10 a entidade que eleger aplicar o item b3.3.8 para a liquidação de um passivo financeiro ou parte dele utilizando um sistema de pagamentos eletrônico deve aplicar este item a todas as liquidações realizadas utilizando este mesmo sistema de pagamentos eletrônico incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.58)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b4.1.8a na avaliação se os fluxos de caixa contratuais de um ativo financeiro são consistentes com os de um acordo de empréstimo básico a entidade deve considerar diferentes elementos de juros de maneira separada a avaliação dos juros é focada no que a entidade é compensada e não no montante da compensação a ser recebida pela entidade apesar disso o montante da compensação a ser recebida pela entidade pode indicar que a entidade está sendo compensada por algo em adição aos riscos e custos básicos de empréstimo fluxos de caixa contratuais são inconsistentes com um acordo de empréstimo básico se eles forem indexados a uma variável que não for um risco ou custo básico de empréstimo por exemplo o valor de um instrumento patrimonial ou o preço de uma commodity ou que represente uma parcela da receita ou lucro do devedor mesmo se tais termos contratuais foram comuns no mercado no qual a entidade opera incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.67)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b4.1.10 se o ativo financeiro contém termo contratual que possa alterar a época ou o valor de fluxos de caixa contratuais por exemplo se o ativo pode ser pago antecipadamente antes do vencimento ou seu prazo pode ser prorrogado a entidade deve determinar se os fluxos de caixa contratuais gerados ao longo da vida do instrumento devido a esse termo contratual são exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto para fazer essa determinação a entidade deve avaliar os fluxos de caixa contratuais que seriam gerados tanto antes quanto depois da alteração nos fluxos de caixa contratuais independentemente da probabilidade de ocorrência de alterações nos fluxos de caixa contratuais a entidade também pode precisar avaliar a natureza de qualquer evento contingente ou seja acionador que modifique a época ou o valor dos fluxos de caixa contratuais embora a natureza do evento contingente em si não seja fator determinante ao avaliar se os fluxos de caixa contratuais são exclusivamente pagamentos de principal e de juros ela pode ser um indicador por exemplo comparar um instrumento financeiro que possui a taxa de juros reajustada pela taxa mais elevada se o devedor não efetuar um número específico de pagamentos com o instrumento financeiro que possui a taxa de juros reajustada pela taxa mais elevada se um índice específico do patrimônio líquido atingir determinado nível é mais provável no primeiro caso que os fluxos de caixa contratuais ao longo da vida do instrumento sejam exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto devido à relação entre pagamentos não efetuados e o aumento no risco de crédito no caso anterior a natureza do evento contingente se relaciona diretamente às e a alteração dos fluxos de caixa contratuais se altera na mesma direção às mudanças em riscos e custos básicos de empréstimo ver também o item b4.1.18 alterado pela revisão de pronunciamentos técnicos no 29 b4.1.10a em alguns casos uma característica contingente origina fluxos de caixa contratuais que são consistentes com um acordo de empréstimo básico tanto antes quando depois das mudanças nos fluxos de caixa contratuais mas a natureza do evento contingente em si não se relaciona diretamente a mudanças nos riscos e custos básicos de empréstimo por exemplo a taxa de juros aplicada a um empréstimo pode ser ajustada em um montante específico se o devedor atingir uma meta de redução de emissões de carbono especificada no contrato nestes casos ao aplicar o item b4.1.10 o ativo financeiro possui fluxos de caixa contratuais que constituem exclusivamente pagamentos de principal e juros sobre o montante principal em aberto se e somente se em todos os cenários possíveis de acordo com o contrato os fluxos de caixa contratuais não seriam significativamente diferentes dos fluxos de caixa contratuais em um instrumento financeiro com termos contratuais idênticos mas que não possuem esta característica contingente em algumas circunstâncias a entidade pode ser capaz de realizar esta determinação ao efetuar uma avaliação qualitativa em outras circunstâncias pode ser necessário realizar uma avaliação quantitativa caso esteja claro com pouca ou sem qualquer análise que os fluxos de caixa contratuais não são significativamente diferentes a entidade não é requerida a realizar uma avaliação detalhada incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.68)"
+      },
+      {
+        "pdf": "",
+        "markdown": "instrumento análise instrumento ea o instrumento ea é um empréstimo com taxa de juros que é ajustada a cada período de reporte por um número fixo de pontos base caso o devedor atinja no período de reporte anterior uma redução específica em suas emissões de carbono definida contratualmente os ajustes máximos acumulados não podem alterar de maneira significativa a taxa de juros do empréstimo os fluxos de caixa contratuais constituem exclusivamente pagamentos de principal e juros sobre o montante principal em aberto a entidade considera se os fluxos de caixa contratuais que podem surgir tanto antes quanto depois de cada alteração nos fluxos de caixa contratuais constituem exclusivamente pagamentos de principal e juros vide item b4.1.10 se o evento contingente de atingir a meta de emissões de carbono ocorrer a taxa de juros é ajustada por um número fixo de pontos base resultando em fluxos de caixa contratuais que são consistentes com os de um acordo de empréstimo básico é somente por conta da natureza do evento contingente em si não se relacionar diretamente com as alterações nos riscos e custos básicos de empréstimo que a entidade não pode concluir sem análises adicionais se os fluxos de caixa dos ativos financeiros constituem exclusivamente pagamentos de principal e juros a entidade então avalia se em todos os cenários possíveis de acordo com o contrato os fluxos de caixa contratuais não seriam significativamente diferentes dos fluxos de caixa contratuais de um ativo financeiros com termos contratuais idênticos mas sem a característica contingente associada às emissões de carbono vide item b4.1.10a uma vez que quaisquer ajustes durante a vida do instrumento não resultariam em fluxos de caixa contratuais que seriam significativamente diferentes a entidade conclui que o empréstimo possui fluxos de caixa contratuais que constituem exclusivamente pagamentos de principal e juros sobre o valor do principal em aberto incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.72)"
+      },
+      {
+        "pdf": "",
+        "markdown": "instrumento análise instrumento i o instrumento i é um empréstimo com taxa de juros que é ajustada a cada período de reporte para acompanhar os movimentos de um indexador de mercado relacionado ao preço do carbono durante o período de reporte anterior os fluxos de caixa contratuais não constituem exclusivamente pagamentos de principal e juros sobre o valor do principal em aberto os fluxos de caixa contratuais são indexados a uma variável o índice de preço de carbono que não é um risco ou custo básico de empréstimo os fluxos de caixa contratuais são desta forma inconsistentes com um acordo de empréstimo básico vide item b4.1.8a incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b4.1.16 esse pode ser o caso se o ativo financeiro representar um investimento em ativos ou fluxos de caixa específicos e assim os fluxos de caixa contratuais não constituírem exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto por exemplo se os termos contratuais estipularem que os fluxos de caixa do ativo financeiro aumentam conforme mais veículos utilizarem uma rodovia específica com pedágio esses fluxos de caixa contratuais são inconsistentes com o acordo de empréstimo básico como resultado o instrumento não atende à condição descrita nos itens 4.1.2 b e 4.1.2a b alterado pela revisão de pronunciamentos técnicos no 29 b4.1.16a a situação descrita no item b4.1.15 pode ainda surgir se um ativo financeiro for da modalidade non recourse um ativo financeiro é da modalidade non recourse se o direito da entidade de receber fluxos de caixa está contratualmente limitado aos fluxos de caixa gerados por ativos especificados em outras palavras a entidade é exposta principalmente ao risco de desempenho dos ativos especificados e não ao risco de crédito do devedor por exemplo o direito de um credor de receber fluxos de caixa pode estar contratualmente limitado aos fluxos de caixa gerados por ativos especificados de uma entidade estruturada incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.74)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b4.1.17 contudo o fato de que o ativo financeiro é da modalidade non recourse não necessariamente impede por si só que esse ativo atenda à condição descrita nos itens 4.1.2 b e 4.1.2a b nessas situações o credor deve avaliar olhar além a conexão entre os ativos subjacentes ou fluxos de caixa específicos e os fluxos de caixa contratuais do ativo financeiro a ser classificado para determinar se esses fluxos de caixa contratuais constituem pagamentos de principal e de juros sobre o valor do principal em aberto a entidade deve ainda considerar como essa conexão é afetada por outros arranjos contratuais como dívida subordinada ou instrumentos patrimoniais emitidos pelo devedor se os termos do ativo financeiro derem origem a quaisquer outros fluxos de caixa ou limitarem os fluxos de caixa de forma inconsistente com os pagamentos de principal e juros o ativo financeiro não atende à condição descrita nos itens 4.1.2 b e 4.1.2a b o fato de os ativos subjacentes serem ativos financeiros ou ativos não financeiros por si só não afeta esta avaliação alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.74)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b4.1.20 em alguns tipos de transações na modalidade non recourse o emitente pode priorizar pagamentos aos titulares de ativos financeiros utilizando múltiplos instrumentos contratualmente vinculados tranches cada tranche tem uma classificação de subordinação que especifica a ordem em que quaisquer fluxos de caixa gerados pelo emitente a partir do conjunto subjacente dos instrumentos financeiros devem ser alocados à tranche a priorização dos pagamentos aos detentores destas tranches é estabelecida por meio de uma estrutura de pagamentos em cascata waterfall que cria concentrações de risco de crédito e resulta em uma alocação desproporcional de déficits de caixa do conjunto subjacente entre as tranches nessas situações os titulares da tranche têm direito a pagamentos de principal e de juros sobre o valor do principal em aberto somente se o emitente gerar fluxos de caixa suficientes para atender a tranches de classificação mais alta nesses tipos de transações os detentores de uma tranche aplicam os itens",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.74)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a b4.1.26 em vez do item b4.1.17 alterado pela revisão de pronunciamentos técnicos no 29 b4.1.20a algumas transações que podem conter múltiplos instrumentos de dívida e aparentar ter as mesmas características descritas no item b4.1.20 são de fato acordos de empréstimos que são estruturados para prover melhorias na proteção ao crédito para um credor ou grupo de credores por exemplo uma entidade estruturada pode ser estabelecida para manter os ativos subjacentes que irão gerar fluxos de caixa para realizar o pagamento ao credor a entidade estruturada emite instrumentos de dívida júnior e sênior o credor mantém os títulos de dívida sênior e a entidade patrocinadora da entidade estruturada que mantém os títulos de dívida júnior não possui a habilidade prática de vender o instrumento júnior sem tornar a liquidação do instrumento de dívida sênior exigível os detentores destes instrumentos de dívida aplicam os itens b4.1.7 q b4.1.19 ao invés dos itens incluído pela revisão de pronunciamentos técnicos no 29 b4.1.21",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.74)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b4.1.21 em transações que contêm instrumentos contratualmente vinculados como as descritas no item b4.1.20",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.74)"
+      },
+      {
+        "pdf": "",
+        "markdown": "tranche possui características de fluxo de caixa que constituem pagamentos de principal e de juros sobre o valor do principal em aberto somente se alterado pela revisão de pronunciamentos técnicos no 29 a",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.74)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b4.1.23 o conjunto subjacente deve conter um ou mais instrumentos que tenham fluxos de caixa contratuais que constituam exclusivamente pagamentos de principal e de juros sobre o valor do principal em aberto para fins desta avaliação o conjunto subjacente pode incluir instrumentos financeiros que não estejam no escopo dos requisitos de classificação vide seção 4.1 mas que possuam fluxos de caixa contratuais que constituam exclusivamente pagamento de principal e juros sobre o valor do principal em aberto por exemplo alguns recebíveis de arrendamento no entanto recebíveis de arrendamento que estejam sujeitos a risco de valor residual ou que compreendam pagamentos variáveis de arrendamento que estejam indexados a uma variável que não sejam riscos ou custos básicos de empréstimo por exemplo uma taxa de aluguel de mercado não possuem fluxos de caixa contratuais que sejam exclusivamente pagamentos de principal e juros sobre o valor do principal em aberto alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12, 21, 26 e 29 (itens novos ou alterados; a versão anterior fica em <del>) (p.75)"
+      },
+      {
+        "pdf": "consolidar todas as controladas item 3.2.1 determinar se os princípios de baixa abaixo são aplicados à totalidade ou parte do ativo ou grupo de ativos similares item 3.2.2 os direitos aos fluxos de caixa do ativo expiraram item 3.2.3 a sim desreconhecer o ativo não continuar a reconhecer o ativo sim desreconhecer o ativo sim continuar a reconhecer o ativo não desreconhecer o ativo não a entidade transferiu seus direitos de receber os fluxos de caixa do ativo item 3.2.4 a não sim a entidade assumiu a obrigação de pagar os fluxos de caixa do ativo que atende às condições do item 3.2.5 item 3.2.4 b sim a entidade transferiu substancialmente todos os riscos e benefícios item 3.2.6 a não a entidade reteve substancialmente todos os riscos e benefícios item 3.2.6 b não a entidade reteve o controle do ativo item 3.2.6 c sim continuar a reconhecer o ativo na medida do envolvimento contínuo da entidade",
+        "markdown": "",
+        "motivo": "Fluxograma do item B3.2.1 virou imagem (assets/cpc-48-b321-fluxograma.png); o texto da figura estava no PDF (p.49)"
+      },
+      {
+        "pdf": "",
+        "markdown": "análise",
+        "motivo": "Tabela de duas colunas: o PDF intercala o texto das células na leitura; mesmas palavras, outra ordem (conferido na imagem) (p.62)"
+      },
+      {
+        "pdf": "",
+        "markdown": "o objetivo do modelo de negócios da entidade é manter os ativos financeiros a fim de receber os fluxos de caixa contratuais a mesma análise seria aplicável mesmo que a entidade não esperasse receber todos os fluxos de caixa contratuais por",
+        "motivo": "Tabela de duas colunas: o PDF intercala o texto das células na leitura; mesmas palavras, outra ordem (conferido na imagem) (p.62)"
+      },
+      {
+        "pdf": "",
+        "markdown": "alguns dos ativos financeiros apresentam problemas de recuperação de crédito no reconhecimento inicial além disso o fato de que a entidade realiza transações com derivativos para modificar os fluxos de caixa da carteira não modifica por si só o modelo de negócios da entidade exemplo",
+        "motivo": "Tabela de duas colunas: o PDF intercala o texto das células na leitura; mesmas palavras, outra ordem (conferido na imagem) (p.62)"
+      },
+      {
+        "pdf": "objetivo do modelo de negócios da entidade é manter os ativos financeiros a fim de receber os fluxos de caixa contratuais a mesma análise seria aplicável mesmo que a entidade não esperasse receber todos os fluxos de caixa contratuais por exemplo alguns dos ativos financeiros apresentam problemas de recuperação de crédito no reconhecimento inicial além disso o fato de que a entidade realiza transações com derivativos para modificar os fluxos de caixa da carteira não modifica por si só o modelo de negócios da entidade o",
+        "markdown": "",
+        "motivo": "Tabela de duas colunas: o PDF intercala o texto das células na leitura; mesmas palavras, outra ordem (conferido na imagem) (p.62)"
+      },
+      {
+        "pdf": "mantêlos",
+        "markdown": "mantê los",
+        "motivo": "Tabela de duas colunas: o PDF intercala o texto das células na leitura; mesmas palavras, outra ordem (conferido na imagem) (p.62)"
+      },
+      {
+        "pdf": "protegercpc48 rev 19",
+        "markdown": "proteger",
+        "motivo": "Rodapé 'CPC48_rev_19' colado a uma palavra na leitura do PDF (p.124)"
+      },
+      {
+        "pdf": "",
+        "markdown": "análise",
+        "motivo": "Tabela Exemplo/Análise de duas colunas: o PDF intercala o texto das células na leitura; mesmas palavras, outra ordem (conferido na imagem da p.62) (p.61)"
+      },
+      {
+        "pdf": "análise",
+        "markdown": "",
+        "motivo": "Tabela Exemplo/Análise de duas colunas: o PDF intercala o texto das células na leitura; mesmas palavras, outra ordem (conferido na imagem da p.62) (p.61)"
+      }
+    ],
     "normas/CPCs/CPC_49.md": [
       {
         "pdf": "exempregados",
@@ -3799,6 +3991,7 @@
     "normas/CPCs/CPC_45.md": "2164efa3ae1179eb9c1307a16c27255834ae28bf6c182e311c67c23cdda41f66",
     "normas/CPCs/CPC_46.md": "cf30233ceace82ee964db6bc517a341514aa83609eddccebdcf50eb85d303b52",
     "normas/CPCs/CPC_47.md": "95002db32c6137c13b43299f4a54720776111bc242057f37f638479040791c3c",
+    "normas/CPCs/CPC_48.md": "e474574bc96ff5743c9943503d7d8ac405b7e734ab8a786de5c1ae53e5241f60",
     "normas/CPCs/CPC_49.md": "be2440643388f20186f0fd691db1c3b43533d8544ae4590de6b3343bbbb09cc7",
     "normas/CPCs/CPC_50.md": "af6e7a29c04bd5f219d8849fcb7ff5d793ec06f34c04a513f55e9003a5b7f88a",
     "normas/CPCs/CPC_51.md": "2e6cc7a8a775caad175a07f65dc0c81dec2e96297440b8b7b33a298ef2acc6f2",
