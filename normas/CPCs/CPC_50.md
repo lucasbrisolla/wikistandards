@@ -451,8 +451,10 @@ Receita ou despesa financeira com seguro (ver itens B128 a B136)
 - (b)  desagregar  receitas  ou  despesas  financeiras  de  seguro  do  período  para  incluir  no resultado  o  valor  que  elimina  descasamentos  contábeis  com  receitas  ou  despesas incluídas no resultado nos itens subjacentes mantidos, aplicando os itens B134 a B136.
 90. Se a entidade escolher a política contábil estabelecida no item 88(b) ou no item 89(b), ela deve incluir no resultado abrangente a diferença entre as receitas ou despesas financeiras de  seguro  mensuradas  com  base  no  previsto  nesses  itens  e  as  receitas  e  despesas financeiras de seguro totais do período.
 91. Se a entidade transfere o grupo de contratos de seguro ou desreconhece o contrato de seguro, aplicando o item 77:
-- (a)  ela  deve  reclassificar  no  resultado  como  ajuste  de  reclassificação  (ver  CPC  26 -Apresentação  das  Demonstrações  Contábeis)  quaisquer  valores  remanescentes  do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 88(b);
-- (b)  ela não deve reclassificar no resultado como ajuste de reclassificação (ver CPC 26) quaisquer valores remanescentes do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 89(b).
+- <del>(a) ela deve reclassificar no resultado como ajuste de reclassificação (ver CPC 26 -Apresentação das Demonstrações Contábeis) quaisquer valores remanescentes do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 88(b);</del>
+- ela deve reclassificar no resultado como ajuste de reclassificação (ver CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis) quaisquer valores remanescentes do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 88(b); (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
+- <del>(b) ela não deve reclassificar no resultado como ajuste de reclassificação (ver CPC 26) quaisquer valores remanescentes do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 89(b).</del>
+- ela não deve reclassificar no resultado como ajuste de reclassificação (ver CPC 51) quaisquer valores remanescentes do grupo (ou contrato) que foram anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a política contábil prevista no item 89(b). (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 92. O item 30 exige que a entidade trate o contrato de seguro como item monetário, de acordo com o CPC 02, para a finalidade de converter itens em moeda estrangeira para a moeda funcional da entidade. A entidade deve incluir diferenças de câmbio em mudanças no valor contábil de grupos  de  contratos  de  seguro  na  demonstração  do  resultado,  salvo  se  elas  se  referirem  a mudanças no valor contábil de grupos de contratos de seguro incluídos no resultado abrangente, aplicando o item 90, sendo que, nesse caso, elas devem ser incluídas no resultado abrangente.
 
 ## Divulgação
@@ -463,7 +465,10 @@ Receita ou despesa financeira com seguro (ver itens B128 a B136)
 - (c) a natureza e a extensão dos riscos de contratos dentro do alcance deste pronunciamento (ver itens 121 a 132).
 94. A entidade deve considerar o nível de detalhe necessário para atingir o objetivo de divulgação e  quanta  ênfase  deve  ser  dada  a  cada  um  dos  vários  requisitos.  Se  as  divulgações  feitas, aplicando os itens 97 a 132, forem insuficientes para atingir o objetivo do item 93, a entidade deve divulgar informações adicionais necessárias para atingir esse objetivo.
 95. A entidade deve agregar ou desagregar informações de modo que informações úteis não sejam obscurecidas,  seja  pela  inclusão  de  grande  quantidade  de  detalhes  insignificantes  ou  pela agregação de itens que possuem características diferentes.
-96. Os itens 29 a 31 do CPC 26 definem os requisitos referentes à materialidade e agregação de informações. São exemplos de bases de agregação que podem ser apropriadas para informações divulgadas sobre contratos de seguro:
+
+<del>96. Os itens 29 a 31 do CPC 26 definem os requisitos referentes à materialidade e agregação de informações. São exemplos de bases de agregação que podem ser apropriadas para informações divulgadas sobre contratos de seguro:</del>
+
+96. Os itens 41 a 43 do CPC 51 definem os requisitos referentes à agregação e desagregação de informações. São exemplos de características que podem ser apropriadas como uma base para desagregar informações divulgadas sobre contratos de seguro: (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - (a) tipo de contrato (por exemplo, principais linhas de produtos);
 - (b)  área geográfica (por exemplo, país ou região); ou
 - (c)  segmento reportável, conforme definido no CPC 22 - Informações por Segmento.
@@ -496,7 +501,8 @@ Receita ou despesa financeira com seguro (ver itens B128 a B136)
   - (ii)  amortização de fluxos de caixa de aquisições de seguro;
   - (iii) mudanças que se referem à cobertura de seguro passada, ou seja, mudanças em fluxos de caixa de cumprimento referentes ao passivo para sinistros ocorridos; e
   - (iv) mudanças que se referem  à  cobertura  de  seguro  futura,  ou  seja,  perdas  em  grupos onerosos de contratos e reversões dessas perdas;
-- (c)  componentes de investimento excluídos das receitas de seguro e das despesas de seguro (combinados com reembolsos de prêmios, a menos que os reembolsos de prêmios sejam apresentados como parte dos fluxos de caixa no período descrito no item 105(a)(i)).
+- <del>(c) componentes de investimento excluídos das receitas de seguro e das despesas de seguro (combinados com reembolsos de prêmios, a menos que os reembolsos de prêmios sejam apresentados como parte dos fluxos de caixa no período descrito no item 105(a)(i)).</del>
+- componentes de investimento excluídos das receitas de seguro e das despesas de seguro (combinados com reembolsos de prêmios, a menos que os reembolsos de prêmios sejam divulgados como parte dos fluxos de caixa no período descrito no item 105(a)(i)). (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 104.  A entidade deve divulgar, separadamente, nas conciliações requeridas no item 101 cada um dos seguintes valores referentes a seguro, se aplicável:
 - (a)  mudanças que se referem à cobertura de seguro futura, aplicando os itens B96 a B118, indicando separadamente:
   - (i) mudanças em estimativas que ajustam a margem contratual de seguro;
@@ -1315,7 +1321,9 @@ B128.  O item 87 exige que a entidade inclua em receitas ou despesas financeiras
 - (b)  premissas  sobre  inflação  com  base  na  expectativa  da  entidade  de  mudanças  de  preço específicas não são premissas que se referem a risco financeiro; e
 - (c)   as mudanças na mensuração de um grupo de contratos de seguro causadas por mudanças no valor dos itens subjacentes (excluindo adições e retiradas) são mudanças decorrentes do efeito do valor do dinheiro no tempo e do risco financeiro e mudanças nele.
 
-B129.  Os itens 88 e 89 exigem que a entidade faça a escolha da política contábil quanto a se deve desagregar  receitas  ou  despesas  financeiras  de  seguro  para  o  período  entre  o  resultado  e  o resultado abrangente. A entidade deve aplicar sua escolha de política contábil a carteiras de contratos de seguro. Ao avaliar a política contábil apropriada para a carteira de contratos de seguro,  aplicando  o  item  13  do  CPC  23  -  Políticas  Contábeis,  Mudança  de  Estimativa  e Retificação de Erro, a entidade deve considerar para cada carteira os ativos que a entidade mantém e como contabiliza esses ativos.
+<del>B129. Os itens 88 e 89 exigem que a entidade faça a escolha da política contábil quanto a se deve desagregar receitas ou despesas financeiras de seguro para o período entre o resultado e o resultado abrangente. A entidade deve aplicar sua escolha de política contábil a carteiras de contratos de seguro. Ao avaliar a política contábil apropriada para a carteira de contratos de seguro, aplicando o item 13 do CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, a entidade deve considerar para cada carteira os ativos que a entidade mantém e como contabiliza esses ativos.</del>
+
+B129. Os itens 88 e 89 exigem que a entidade faça a escolha da política contábil quanto a se deve desagregar receitas ou despesas financeiras de seguro para o período entre o resultado e o resultado abrangente. A entidade deve aplicar sua escolha de política contábil a carteiras de contratos de seguro. Ao avaliar a política contábil apropriada para a carteira de contratos de seguro, aplicando o item 13 do CPC 23 – Base de Preparação das Demonstrações Contábeis, a entidade deve considerar para cada carteira os ativos que a entidade mantém e como contabiliza esses ativos. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 B130.  Se o item 88(b) for aplicável, a entidade deve incluir no resultado o valor determinado por uma alocação sistemática das receitas  ou  despesas  financeiras  totais  esperadas  ao  longo  da duração do grupo de contratos de seguro. Nesse contexto, a alocação sistemática é a alocação das receitas ou despesas financeiras esperadas totais de grupo de contratos de seguro ao longo da duração do grupo que:
 - (a) baseia-se  em  características  dos  contratos,  sem  referência  a  fatores  que  não  afetam  os fluxos de caixa que se espera que resultem de acordo com os contratos. Por exemplo, a alocação das receitas ou despesas financeiras não deve se basear em retornos reconhecidos esperados sobre ativos se esses retornos reconhecidos esperados não afetam os fluxos de caixa dos contratos no grupo;
@@ -1360,11 +1368,15 @@ C2. Para as finalidades dos requisitos de transição dos itens C1 e C3 a C33:
 - (a) a data da aplicação inicial é o início do período de relatório anual em que a entidade deve aplicar este pronunciamento pela primeira vez; e
 - (b)  a data de transição é o início do período de relatório anual imediatamente precedente à data de aplicação inicial.
 
+C2B. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 91, 96, 103 e B129. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
+
 ### Transição
 
 C3. Exceto quando for impraticável, ou quando for aplicado o item C5A, a entidade deve aplicar este pronunciamento retrospectivamente, a não ser que:
-- (a) a entidade não está obrigada a apresentar as informações quantitativas requeridas pelo item 28(f) do CPC 23; e
+- (a) a entidade não está obrigada a apresentar as informações quantitativas requeridas pelo item 28(f) do CPC 23<sup>*</sup>; e
 - (b)  a  entidade  não  deve  aplicar  a  opção  no  item  B115  para  períodos  anteriores  à  data  de transição. A entidade pode aplicar a opção do item B115 prospectivamente na ou após a data de transição se, e somente se, a entidade designar relações de mitigação de risco na data ou antes da data em que aplica a opção.
+
+<sup>*</sup> Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em 10 de outubro de 2025, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 C4. Para aplicar este pronunciamento retrospectivamente, a entidade deve, na data de transição:
 - (a) identificar,  reconhecer  e  mensurar  cada  grupo  de  contratos  de  seguro  como  se  este pronunciamento sempre tivesse sido aplicado;
