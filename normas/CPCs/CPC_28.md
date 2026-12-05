@@ -152,7 +152,10 @@ Para a finalidade de determinar se a transação de troca tem natureza comercial
 <del>30. Com as exceções indicadas nos itens 32A a 34, a entidade deve escolher como sua política contábil ou o método do valor justo nos itens 33 a 55 ou o método do custo no item 56 e deve aplicar essa política a todas as suas propriedades para investimento.</del>
 
 30. Com as exceções indicadas no item 32A, a entidade deve escolher como sua política contábil o método do valor justo, descrito nos itens 33 a 55, ou o método do custo, descrito no item 56, e deve aplicar essa política a todas as suas propriedades para investimento. (Alterado pela Revisão CPC 13)
-31. O Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro afirma que uma alteração voluntária na política contábil deve ser feita apenas se a alteração resultar numa apresentação mais apropriada das operações, de outros acontecimentos ou de condições nas demonstrações contábeis da entidade. É altamente improvável que uma alteração do método do valor justo para o método do custo resulte numa apresentação mais apropriada.
+
+<del>31. O Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro afirma que uma alteração voluntária na política contábil deve ser feita apenas se a alteração resultar numa apresentação mais apropriada das operações, de outros acontecimentos ou de condições nas demonstrações contábeis da entidade. É altamente improvável que uma alteração do método do valor justo para o método do custo resulte numa apresentação mais apropriada.</del>
+
+31. O Pronunciamento Técnico CPC 23 – Base de Preparação das Demonstrações Contábeis afirma que uma alteração voluntária na política contábil deve ser feita apenas se a alteração resultar numa apresentação mais apropriada das operações, de outros acontecimentos ou de condições nas demonstrações contábeis da entidade. É altamente improvável que uma alteração do método do valor justo para o método do custo resulte numa apresentação mais apropriada. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 <del>32. Este Pronunciamento exige que todas as entidades determinem o valor justo de propriedades para investimento para a finalidade de mensuração (se a entidade usar o método do valor justo) ou de divulgação (se usar o método do custo). Incentiva-se a entidade, mas não se exige dela, a determinar o valor justo das propriedades para investimento tendo por base a avaliação de avaliador independente que tenha qualificação profissional relevante e reconhecida e que tenha experiência recente no local e na categoria da propriedade para investimento que esteja sendo avaliada.</del>
 
@@ -430,3 +433,5 @@ Para a finalidade de determinar se a transação de troca tem natureza comercial
 ### Data de vigência
 
 85H A Revisão de Pronunciamentos Técnicos nº 21, aprovada pelo CPC em 4 de novembro de 2022, alterou o item 32B. A entidade deve aplicar essas alterações quando aplicar o CPC 50. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)
+
+85I A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 31. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
