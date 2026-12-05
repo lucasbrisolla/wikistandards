@@ -1446,6 +1446,16 @@
         "pdf": "de z $ 660.000 660.000",
         "markdown": "",
         "motivo": "tabela do Exemplo reconstruída e conferida na imagem da página: o PDF intercala as células (p.65)"
+      },
+      {
+        "pdf": "",
+        "markdown": "9.000",
+        "motivo": "diário do Exemplo 1: o PDF intercala as células; data 19/02/20X2 preenchida com aprovação do usuário (p.32)"
+      },
+      {
+        "pdf": "9.000 3.825",
+        "markdown": "19/02/20x2",
+        "motivo": "diário do Exemplo 1: o PDF intercala as células; data 19/02/20X2 preenchida com aprovação do usuário (p.32)"
       }
     ],
     "normas/CPCs/CPC_15.md": [
@@ -4493,7 +4503,7 @@
     "normas/CPCs/CPC_11.md": "f9034de3ec0e3982fdd4288510fed4142a227397cc6f643f2940db707144c869",
     "normas/CPCs/CPC_12.md": "58138015d0243f081b98866744824d6e38e289f488ba7d5bf987bfcb773a7465",
     "normas/CPCs/CPC_13.md": "244531348181883518f05be92cae4747586dbce8f07588dedfcd93a40f4cb28b",
-    "normas/CPCs/CPC_14.md": "aa574496c7c9c1b80c04671213783a423c306f54b603dddbdebda22fc951a35c",
+    "normas/CPCs/CPC_14.md": "a7298f6f3aac42fc30ddd52109be1e2a965e231b8a1f27d1f0b1b1f21fef320a",
     "normas/CPCs/CPC_15.md": "c5714f0e601437d9199710703f29586e13b8e73b61ff4dcd5972cc41095afb26",
     "normas/CPCs/CPC_16.md": "b450dbc34d312fa869a16c2b49654bfb60f7c37e8cd4d53f1a477e1e1117d431",
     "normas/CPCs/CPC_17.md": "410d44a61716878b2db52c18a68786f5a634ad84ee27b2016a86a085729ac199",

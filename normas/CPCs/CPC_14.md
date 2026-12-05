@@ -438,7 +438,7 @@ Desde que todas as condições para a contabilização do hedge foram reconhecid
 <tr><td>Estoque de Cobre</td><td>9.000</td><td></td></tr>
 <tr><td>Resultado</td><td></td><td>9.000</td></tr>
 <tr><td>(ajustar o valor de custo do estoque no montante devido à mudança do preço à vista de cobre na região da empresa ABC, de $ 0,80 para $ 0,84)</td><td></td><td></td></tr>
-<tr><td rowspan="12"></td><td>Conta de commodities</td><td>3.825</td><td></td></tr>
+<tr><td rowspan="12">19/02/20X2</td><td>Conta de commodities</td><td>3.825</td><td></td></tr>
 <tr><td>Caixa</td><td></td><td>3.825</td></tr>
 <tr><td>(referente aos pagamentos adicionais ao Comex para cobrir perdas adicionais de 25.000 x ($0,853 - $0,836) = $ 425 por contrato)</td><td></td><td></td></tr>
 <tr><td>Resultado</td><td>3.825</td><td></td></tr>
