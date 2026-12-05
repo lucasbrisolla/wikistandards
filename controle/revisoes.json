@@ -89,7 +89,7 @@
     "normas/CPCs/CPC_10.md": 12,
     "normas/CPCs/CPC_11.md": 44,
     "normas/CPCs/CPC_12.md": 2,
-    "normas/CPCs/CPC_15.md": 72,
+    "normas/CPCs/CPC_15.md": 74,
     "normas/CPCs/CPC_16.md": 13,
     "normas/CPCs/CPC_18.md": 1,
     "normas/CPCs/CPC_19.md": 11,
@@ -294,10 +294,10 @@
     "normas/CPCs/CPC_15.md": {
       "arquivo": "CPCs/CPC 15.pdf",
       "sha256": "d074e6d773a800e7fa9116af34e98453412238a3c4ccc74cfca3e9d3551f5472",
-      "conferido_em": "2026-11-29",
+      "conferido_em": "2026-12-05",
       "revisao": "CPC_15(R1)_Rev_22",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 6
+      "tachados_a_conferir": 8
     },
     "normas/CPCs/CPC_16.md": {
       "arquivo": "CPCs/CPC 16.pdf",
@@ -1896,6 +1896,21 @@
         "pdf": "",
         "markdown": "b64 f iii b64 g b67 b",
         "motivo": "tabela da nota explicativa do C72 (refeita em HTML): as mesmas palavras e valores do PDF, em outra ordem de leitura (p.73)"
+      },
+      {
+        "pdf": "",
+        "markdown": "50 após o encerramento do período de mensuração o adquirente deve revisar os registros contábeis da combinação de negócios somente para corrigir erros em conformidade com o disposto no pronunciamento técnico cpc 23 base de preparação das demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.18)"
+      },
+      {
+        "pdf": "",
+        "markdown": "64r a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 50 e b64 a entidade deve aplicar essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.23)"
+      },
+      {
+        "pdf": "",
+        "markdown": "para o caso de ser impraticável a divulgação de qualquer das informações exigidas pela alínea q o adquirente deve divulgar esse fato e explicar por que sua divulgação é impraticável este pronunciamento utiliza o termo impraticável com o mesmo significado do pronunciamento técnico cpc 23 base de preparação das demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.51)"
       }
     ],
     "normas/CPCs/CPC_16.md": [
@@ -4854,7 +4869,7 @@
     "normas/CPCs/CPC_12.md": "58138015d0243f081b98866744824d6e38e289f488ba7d5bf987bfcb773a7465",
     "normas/CPCs/CPC_13.md": "244531348181883518f05be92cae4747586dbce8f07588dedfcd93a40f4cb28b",
     "normas/CPCs/CPC_14.md": "a7298f6f3aac42fc30ddd52109be1e2a965e231b8a1f27d1f0b1b1f21fef320a",
-    "normas/CPCs/CPC_15.md": "c5714f0e601437d9199710703f29586e13b8e73b61ff4dcd5972cc41095afb26",
+    "normas/CPCs/CPC_15.md": "e14dbf0ccb745fb4784b1b40e1e9355514f5f76af811c2853a64fa7828ae08b6",
     "normas/CPCs/CPC_16.md": "b450dbc34d312fa869a16c2b49654bfb60f7c37e8cd4d53f1a477e1e1117d431",
     "normas/CPCs/CPC_17.md": "410d44a61716878b2db52c18a68786f5a634ad84ee27b2016a86a085729ac199",
     "normas/CPCs/CPC_18.md": "8cbb5a7b54fcf24d33ce2e4c7248502c1a5505f26e9a7e156e7b6f801594454f",
