@@ -53,6 +53,7 @@
     "normas/CPCs/CPC_50.md",
     "normas/CPCs/CPC_51.md",
     "normas/CPCs/CPC_LIQUIDAÇAO.md",
+    "normas/CPCs/CPC_PME.md",
     "normas/ICPCs/ICPC_01.md",
     "normas/ICPCs/ICPC_07.md",
     "normas/ICPCs/ICPC_08.md",
@@ -112,6 +113,7 @@
     "normas/CPCs/CPC_47.md": 9,
     "normas/CPCs/CPC_48.md": 25,
     "normas/CPCs/CPC_49.md": 1,
+    "normas/CPCs/CPC_PME.md": 255,
     "normas/ICPCs/ICPC_01.md": 14,
     "normas/ICPCs/ICPC_07.md": 4,
     "normas/ICPCs/ICPC_12.md": 1,
@@ -577,6 +579,14 @@
       "revisao": "CPC LIQUIDAÇAO",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
+    },
+    "normas/CPCs/CPC_PME.md": {
+      "arquivo": "CPCs/CPC PME.pdf",
+      "sha256": "47929786b81dd5bd179501667d55d2b91f912d2e4e7576f90f40c9b4c111fefc",
+      "conferido_em": "2026-12-05",
+      "revisao": "CPC_PME_R1_rev 25",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 9
     },
     "normas/ICPCs/ICPC_01.md": "sem fonte",
     "normas/ICPCs/ICPC_07.md": "sem fonte",
@@ -4486,6 +4496,128 @@
         "markdown": "10.000,00",
         "motivo": "o PDF corta a palavra pela largura da coluna na tabela A.1 (p.11)"
       }
+    ],
+    "normas/CPCs/CPC_PME.md": [
+      {
+        "pdf": "comitê de pronunciamentos contábeis pronunciamento técnico",
+        "markdown": "cpc",
+        "motivo": "capa: título do PDF (cabeçalho do CPC e R1) em outra ordem; o cabeçalho padrão do wiki o substitui (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "r1",
+        "motivo": "capa: título do PDF (cabeçalho do CPC e R1) em outra ordem; o cabeçalho padrão do wiki o substitui (p.1)"
+      },
+      {
+        "pdf": "permitido por lei ver item 17.15b incluída pela revisão cpc 11",
+        "markdown": "",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.15)"
+      },
+      {
+        "pdf": "",
+        "markdown": "permitido por lei ver item 17.15b incluída pela revisão cpc 11",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "alcance desta seção",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.25)"
+      },
+      {
+        "pdf": "alcance desta seção",
+        "markdown": "",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.25)"
+      },
+      {
+        "pdf": "revisados regularmente e se necessário corrigidos à luz das condições atuais o método de varejo mensura custo por meio da redução do valor de venda do estoque pela percentagem apropriada da margem bruta",
+        "markdown": "",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.64)"
+      },
+      {
+        "pdf": "",
+        "markdown": "revisados regularmente e se necessário corrigidos à luz das condições atuais o método de varejo mensura custo por meio da redução do valor de venda do estoque pela percentagem apropriada da margem bruta",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.65)"
+      },
+      {
+        "pdf": "",
+        "markdown": "mensuração no reconhecimento inicial",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.71)"
+      },
+      {
+        "pdf": "mensuração no reconhecimento inicial",
+        "markdown": "",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.71)"
+      },
+      {
+        "pdf": "ativo for reconhecido ao valor reavaliado de acordo com o método de reavaliação no item 17.15b qualquer reversão de perda por redução ao valor recuperável de ativo reavaliado deve ser tratada como aumento na reavaliação de acordo com o item 17.15c alterada pela revisão cpc 11 c ao alocar a reversão da perda por desvalorização para a unidade geradora de caixa a reversão não deve aumentar o valor contábil de quaisquer ativos acima do menor valor entre i seu valor recuperável e ii o valor contábil que teria sido determinado líquido de depreciação ou amortização se não tivesse sido reconhecida a perda por desvalorização em anos anteriores d qualquer valor excedente da perda por desvalorização que não puder ser alocado para um ativo em razão da restrição mencionada em c acima deve ser alocado de maneira proporcional para os outros ativos da unidade geradora de caixa exceto para o ágio por expectativa de rentabilidade futura e após a reversão da perda por desvalorização ser reconhecida se aplicável a entidade deve ajustar a despesa de depreciação amortização para quaisquer ativos da unidade geradora de caixa em períodos futuros de modo a alocar os valores contábeis revisados dos ativos menos seus valores residuais se houver em base sistemática sobre suas vidas úteis remanescentes",
+        "markdown": "",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.134)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ativo for reconhecido ao valor reavaliado de acordo com o método de reavaliação no item 17.15b qualquer reversão de perda por redução ao valor recuperável de ativo reavaliado deve ser tratada como aumento na reavaliação de acordo com o item 17.15c alterada pela revisão cpc 11 c ao alocar a reversão da perda por desvalorização para a unidade geradora de caixa a reversão não deve aumentar o valor contábil de quaisquer ativos acima do menor valor entre i seu valor recuperável e ii o valor contábil que teria sido determinado líquido de depreciação ou amortização se não tivesse sido reconhecida a perda por desvalorização em anos anteriores d qualquer valor excedente da perda por desvalorização que não puder ser alocado para um ativo em razão da restrição mencionada em c acima deve ser alocado de maneira proporcional para os outros ativos da unidade geradora de caixa exceto para o ágio por expectativa de rentabilidade futura e após a reversão da perda por desvalorização ser reconhecida se aplicável a entidade deve ajustar a despesa de depreciação amortização para quaisquer ativos da unidade geradora de caixa em períodos futuros de modo a alocar os valores contábeis revisados dos ativos menos seus valores residuais se houver em base sistemática sobre suas vidas úteis remanescentes",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.135)"
+      },
+      {
+        "pdf": "revisão desta seção pela revisão cpc 11",
+        "markdown": "",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.144)"
+      },
+      {
+        "pdf": "",
+        "markdown": "revisão desta seção pela revisão cpc 11",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.145)"
+      },
+      {
+        "pdf": "h o valor da despesa receita tributária relacionado às mudanças nas políticas e nos erros contábeis ver seção 10 políticas contábeis mudança de estimativa e retificação de erro 29.32 a entidade deve divulgar as seguintes informações separadamente a o tributo corrente e diferido agregados relacionados com os itens que são reconhecidos como itens do resultado abrangente b explicação das diferenças significativas entre os valores apresentados nas demonstrações do resultado e do resultado abrangente e os valores reportados às autoridades fiscais c explicação sobre as alterações na alíquota aplicável comparadas com os períodos de divulgação anteriores d para cada tipo de diferença temporária e para cada tipo de prejuízos fiscais e créditos fiscais não utilizados i o valor dos passivos fiscais diferidos ativos fiscais diferidos e provisões de redução de ativos diferidos ao final do período de divulgação data do balanço e ii uma análise da alteração nos passivos fiscais diferidos ativos fiscais diferidos e provisões durante o período e a data de expiração caso exista de diferenças temporárias prejuízos fiscais não utilizados e créditos fiscais não utilizados f nas circunstâncias descritas no item 29.25 uma explicação da natureza dos potenciais efeitos do tributo sobre os lucros que resultariam do pagamento de dividendos ou distribuição de lucros aos seus acionistas ou sócios seção 29 tributos sobre o lucro revisão desta seção pela revisão cpc 11",
+        "markdown": "",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.149)"
+      },
+      {
+        "pdf": "",
+        "markdown": "h o valor da despesa receita tributária relacionado às mudanças nas políticas e nos erros contábeis ver seção 10 políticas contábeis mudança de estimativa e retificação de erro 29.32 a entidade deve divulgar as seguintes informações separadamente a o tributo corrente e diferido agregados relacionados com os itens que são reconhecidos como itens do resultado abrangente b explicação das diferenças significativas entre os valores apresentados nas demonstrações do resultado e do resultado abrangente e os valores reportados às autoridades fiscais c explicação sobre as alterações na alíquota aplicável comparadas com os períodos de divulgação anteriores d para cada tipo de diferença temporária e para cada tipo de prejuízos fiscais e créditos fiscais não utilizados i o valor dos passivos fiscais diferidos ativos fiscais diferidos e provisões de redução de ativos diferidos ao final do período de divulgação data do balanço e ii uma análise da alteração nos passivos fiscais diferidos ativos fiscais diferidos e provisões durante o período e a data de expiração caso exista de diferenças temporárias prejuízos fiscais não utilizados e créditos fiscais não utilizados f nas circunstâncias descritas no item 29.25 uma explicação da natureza dos potenciais efeitos do tributo sobre os lucros que resultariam do pagamento de dividendos ou distribuição de lucros aos seus acionistas ou sócios seção 29 tributos sobre o lucro revisão desta seção pela revisão cpc 11",
+        "motivo": "texto da mesma passagem em página vizinha: o PDF e o Markdown quebram a página em pontos diferentes (p.150)"
+      },
+      {
+        "pdf": "i j",
+        "markdown": "",
+        "motivo": "rótulos (i) e (j) das alíneas em outra ordem de leitura no PDF (p.67)"
+      },
+      {
+        "pdf": "",
+        "markdown": "i",
+        "motivo": "rótulos (i) e (j) das alíneas em outra ordem de leitura no PDF (p.67)"
+      },
+      {
+        "pdf": "",
+        "markdown": "j",
+        "motivo": "rótulos (i) e (j) das alíneas em outra ordem de leitura no PDF (p.67)"
+      },
+      {
+        "pdf": "",
+        "markdown": "$ 50.000",
+        "motivo": "tabelas do Apêndice da Seção 22: o PDF intercala as células (símbolo $ solto) (p.108)"
+      },
+      {
+        "pdf": "",
+        "markdown": "$ 45.788",
+        "motivo": "tabelas do Apêndice da Seção 22: o PDF intercala as células (símbolo $ solto) (p.108)"
+      },
+      {
+        "pdf": "50.000 $ 45.788 $",
+        "markdown": "",
+        "motivo": "tabelas do Apêndice da Seção 22: o PDF intercala as células (símbolo $ solto) (p.108)"
+      },
+      {
+        "pdf": "",
+        "markdown": "$ 747",
+        "motivo": "tabelas do Apêndice da Seção 22: o PDF intercala as células (símbolo $ solto) (p.109)"
+      },
+      {
+        "pdf": "747 $",
+        "markdown": "",
+        "motivo": "tabelas do Apêndice da Seção 22: o PDF intercala as células (símbolo $ solto) (p.109)"
+      }
     ]
   },
   "texto_conferido": {
@@ -4541,6 +4673,7 @@
     "normas/CPCs/CPC_50.md": "af6e7a29c04bd5f219d8849fcb7ff5d793ec06f34c04a513f55e9003a5b7f88a",
     "normas/CPCs/CPC_51.md": "2e6cc7a8a775caad175a07f65dc0c81dec2e96297440b8b7b33a298ef2acc6f2",
     "normas/CPCs/CPC_LIQUIDAÇAO.md": "1e7aae58d0c9aa5bd85fc5babd4be6c770c3d1d6749cd56f283cb33c5b1745c4",
+    "normas/CPCs/CPC_PME.md": "f0f9586e65b15c4d959d10b6966b94650e004949ea4938c1b4e0dcf5078b01a9",
     "normas/ICPCs/ICPC_01.md": "f6f77c38581e9132963379b8cca98770fa1464a98b8ed1d6e555e2594bc24de9",
     "normas/ICPCs/ICPC_07.md": "ca92e30e237959b52d719af6f400a442753fd7e507ac7e4bafb151d66fe0ba56",
     "normas/ICPCs/ICPC_08.md": "66358b3cf0dadfe5f44d665554dea702112dbbf7cf8a73dab3cd81dded1c7db3",
