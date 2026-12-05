@@ -84,7 +84,7 @@
     "normas/CPCs/CPC_03.md": 11,
     "normas/CPCs/CPC_04.md": 44,
     "normas/CPCs/CPC_05.md": 13,
-    "normas/CPCs/CPC_06.md": 3,
+    "normas/CPCs/CPC_06.md": 4,
     "normas/CPCs/CPC_07.md": 2,
     "normas/CPCs/CPC_10.md": 12,
     "normas/CPCs/CPC_11.md": 44,
@@ -222,10 +222,10 @@
     "normas/CPCs/CPC_06.md": {
       "arquivo": "CPCs/CPC 06.pdf",
       "sha256": "ecbb32461fc09034dfab902226816851723cac6e7066a1e46210d4e321c1f25a",
-      "conferido_em": "2026-11-29",
+      "conferido_em": "2026-12-05",
       "revisao": "CPC06(R2)_rev 23",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 1
     },
     "normas/CPCs/CPC_07.md": {
       "arquivo": "CPCs/CPC 07.pdf",
@@ -829,14 +829,29 @@
         "motivo": "índice do PDF diz \"Mensuração 23 – 46\", mas a linha \"Mensuração subsequente 29 – 46B\" vai até 46B; decisão do usuário em 2026-11-27: o Markdown mantém a correção"
       },
       {
-        "pdf": "contém arrendamento não existe ativo identificado considere os itens b13 a b20 sim o cliente tem o direito de obter substancialmente todos os benefícios econômicos do uso do ativo durante todo o período de uso considere os itens b21 a b23 não sim cliente o cliente o fornecedor ou nenhuma das partes têm o direito de direcionar como e para qual finalidade o ativo é usado durante todo o período de uso considere os itens b25 a b30 fornecedor ninguém a forma como e para qual finalidade o ativo será usado é predeterminada sim o cliente tem o direito de operar o ativo durante todo o período de uso sem o fornecedor ter o direito de alterar essas instruções operacionais considere o item b24 b i não o cliente projetou o ativo de modo que predetermina como e para qual finalidade o ativo será usado durante todo o período de uso considere o item b24 b ii não sim o contrato contém arrendamento o contrato não",
-        "markdown": "",
-        "motivo": "texto do fluxograma do item B31 (p.25), que já é imagem (assets/cpc-06-b31-fluxograma.png)"
-      },
-      {
         "pdf": "cpc 06 r2",
         "markdown": "correlação às normas internacionais de contabilidade ifrs 16",
         "motivo": "cabeçalho reordenado: no PDF a Correlação vem depois do título (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "49 na demonstração do resultado e de outros resultados abrangentes o arrendatário deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de depreciação para o ativo de direito de uso o item 61 do cpc 51 apresentação e divulgação nas demonstrações contábeis exige que uma entidade classifique na categoria de financiamento da demonstração do resultado as despesas de juros sobre o passivo de arrendamento identificado pela entidade que aplica o item 36 a é alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.9)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c1e a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item 49 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.32)"
+      },
+      {
+        "pdf": "",
+        "markdown": "quando emitiu a revisão de pronunciamentos técnicos no 28 em 10 de outubro de 2025 o cpc alterou o título do cpc 23 para base de preparação das demonstrações contábeis incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.33)"
+      },
+      {
+        "pdf": "não existe ativo identificado considere os itens b13 a b20 sim o cliente tem o direito de obter substancialmente todos os benefícios econômicos do uso do ativo durante todo o período de uso considere os itens b21 a b23 não sim cliente o cliente o fornecedor ou nenhuma das partes têm o direito de direcionar como e para qual finalidade o ativo é usado durante todo o período de uso considere os itens b25 a b30 fornecedor ninguém a forma como e para qual finalidade o ativo será usado é predeterminada sim o cliente tem o direito de operar o ativo durante todo o período de uso sem o fornecedor ter o direito de alterar essas instruções operacionais considere o item b24 b i não o cliente projetou o ativo de modo que predetermina como e para qual finalidade o ativo será usado durante todo o período de uso considere o item b24 b ii não sim o contrato contém arrendamento o contrato não contém arrendamento",
+        "markdown": "",
+        "motivo": "fluxograma do item B9 (ativo identificado) em outra ordem de leitura no PDF; mesma divergência já aceita antes, com a fronteira deslocada (p.26)"
       }
     ],
     "normas/CPCs/CPC_07.md": [
@@ -4640,7 +4655,7 @@
     "normas/CPCs/CPC_03.md": "117d88432742520feedfbfbd3dd4d91c953583c9d1e48dc8e7f78f5fc2a6b74a",
     "normas/CPCs/CPC_04.md": "1b4e936a0035dcbf6758a00f6af6f72a23d1726844143d961a6848eb52b75af2",
     "normas/CPCs/CPC_05.md": "e9c35e3dbbedebd6b3052c2d2140267eb93f2e0816de63bbc6fe177ff00ff7ec",
-    "normas/CPCs/CPC_06.md": "a240f4d4258d4afdb745433add8a731c09f7cbea8d99e20650b78ec997938ee6",
+    "normas/CPCs/CPC_06.md": "3e45dfa39b28fc6adc01aa83a2a8bb16d75989089b6a832b595959570854f600",
     "normas/CPCs/CPC_07.md": "f961dea50db9aac0ffa1c1100ef2575ab278a25f8504d6bb1379969352a0a172",
     "normas/CPCs/CPC_08.md": "e31575d271814a2cca9b150f13c1d682b9b0f96a29b752e1d2e391e8ae5a3a95",
     "normas/CPCs/CPC_09.md": "7cd94703fcfc00b7cad88bd1aea18a57fc55c0c72c22dcb98cc913140ec4f808",
