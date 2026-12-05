@@ -34,6 +34,7 @@
     "normas/CPCs/CPC_32.md",
     "normas/CPCs/CPC_33.md",
     "normas/CPCs/CPC_35.md",
+    "normas/CPCs/CPC_36.md",
     "normas/CPCs/CPC_38.md",
     "normas/CPCs/CPC_39.md",
     "normas/CPCs/CPC_41.md",
@@ -93,6 +94,7 @@
     "normas/CPCs/CPC_32.md": 48,
     "normas/CPCs/CPC_33.md": 13,
     "normas/CPCs/CPC_35.md": 36,
+    "normas/CPCs/CPC_36.md": 34,
     "normas/CPCs/CPC_38.md": 72,
     "normas/CPCs/CPC_39.md": 43,
     "normas/CPCs/CPC_41.md": 9,
@@ -411,6 +413,14 @@
       "revisao": "CPC 35",
       "sem_explicacao": 0,
       "tachados_a_conferir": 0
+    },
+    "normas/CPCs/CPC_36.md": {
+      "arquivo": "CPCs/CPC 36.pdf",
+      "sha256": "3a368fc673b5fbb70b78325eda80e42e3b128b81d54f9cd40ab307fd0c3f11a1",
+      "conferido_em": "2026-12-05",
+      "revisao": "CPC_36(R3)",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 15
     },
     "normas/CPCs/CPC_38.md": {
       "arquivo": "CPCs/CPC 38.pdf",
@@ -2120,6 +2130,58 @@
         "motivo": "texto da Revisão de Pronunciamentos Técnicos nº 28 incorporada, que o PDF compilado não tem (p.8)"
       }
     ],
+    "normas/CPCs/CPC_36.md": [
+      {
+        "pdf": "",
+        "markdown": "9 dois ou mais investidores controlam coletivamente a investida quando devem agir em conjunto para dirigir as atividades relevantes nesses casos como nenhum investidor pode dirigir as atividades sem a cooperação dos demais nenhum investidor individualmente controla a investida cada investidor deve contabilizar sua participação na investida de acordo com os pronunciamentos técnicos orientações e interpretações do cpc relevantes como por exemplo os pronunciamentos técnicos cpc 19 negócios em conjunto cpc 18 investimento em coligada e em empreendimento controlado em conjunto ou cpc 48 instrumentos financeiros alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto vindo das Revisões de Pronunciamentos Técnicos nº 8, 4 e 29 (item novo ou alterado; o PDF compilado traz a versão anterior) (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b reconhecer o investimento remanescente na ex controlada se houver e subsequentemente contabilizar esse investimento e quaisquer montantes a pagar ou a receber da ex controlada de acordo com os pronunciamentos técnicos orientações e interpretações aplicáveis do cpc essa participação mantida deve ser remensurada conforme descrito nos itens b98 b iii e b99a o valor remensurado no momento que esse controle é perdido deve ser considerado como o valor justo no reconhecimento inicial de ativo financeiro de acordo com o pronunciamento técnico cpc 48 instrumentos financeiros ou quando apropriado como custo no reconhecimento inicial de investimento em coligada ou empreendimento controlado em conjunto se for o caso alterada pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto vindo das Revisões de Pronunciamentos Técnicos nº 8, 4 e 29 (item novo ou alterado; o PDF compilado traz a versão anterior) (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "31 salvo conforme descrito no item",
+        "motivo": "Texto vindo das Revisões de Pronunciamentos Técnicos nº 8, 4 e 29 (item novo ou alterado; o PDF compilado traz a versão anterior) (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a entidade de investimento",
+        "motivo": "Texto vindo das Revisões de Pronunciamentos Técnicos nº 8, 4 e 29 (item novo ou alterado; o PDF compilado traz a versão anterior) (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "deve consolidar as suas controladas nem deve aplicar o pronunciamento técnico cpc 15 quando obtiver o controle de outra entidade em vez disso a entidade de investimento deve mensurar esse investimento em controlada ao valor justo por meio do resultado de acordo com o pronunciamento técnico cpc 48 alterado pela revisão de pronunciamentos técnicos no 29 32 não",
+        "motivo": "Texto vindo das Revisões de Pronunciamentos Técnicos nº 8, 4 e 29 (item novo ou alterado; o PDF compilado traz a versão anterior) (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b74 esse relacionamento não precisa envolver um acordo contratual uma parte é agente de fato quando o investidor possui a capacidade de instruir essa parte a agir em nome do investidor a parte pode ainda ser um agente de fato quando aqueles que dirigem as atividades do investidor tem a habilidade de dirigir aquela parte a atuar em nome do investidor o investidor deve considerar os direitos de tomada de decisões de seu agente de fato e a sua exposição indireta a ou direitos sobre retornos variáveis por meio do agente de fato juntamente com os seus próprios ao avaliar o controle da investida alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto vindo das Revisões de Pronunciamentos Técnicos nº 8, 4 e 29 (item novo ou alterado; o PDF compilado traz a versão anterior) (p.31)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c mensurar seus ativos financeiros ao valor justo utilizando os requisitos do pronunciamento técnico cpc 48 alterada pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto vindo das Revisões de Pronunciamentos Técnicos nº 8, 4 e 29 (item novo ou alterado; o PDF compilado traz a versão anterior) (p.36)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b91 o pronunciamento técnico cpc 48 não se aplica a participações em controladas que sejam consolidadas quando instrumentos contendo direitos de voto potenciais em essência concedem atualmente acesso aos retornos associados à participação societária em controlada esses instrumentos não estão sujeitos aos requisitos do pronunciamento técnico cpc 48 em todos os outros casos instrumentos contendo direitos de voto potencial em controlada são contabilizados de acordo com o pronunciamento técnico cpc 48 alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto vindo das Revisões de Pronunciamentos Técnicos nº 8, 4 e 29 (item novo ou alterado; o PDF compilado traz a versão anterior) (p.39)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b99a se a controladora perder o controle de controlada que não contém um negócio tal como definido no pronunciamento técnico cpc 15 como resultado de transação envolvendo coligada ou empreendimento controlado em conjunto que é contabilizado utilizando o método da equivalência patrimonial a controladora deve contabilizar o ganho ou a perda de acordo com os itens b98 e b99 o ganho ou a perda resultante da operação incluindo os valores previamente reconhecidos em outros resultados abrangentes que seriam reclassificados para o resultado de acordo com o item b99 deve ser reconhecido no resultado da controladora apenas na extensão das participações dos investidores não relacionados nessa coligada ou empreendimento controlado em conjunto a parte restante do ganho deve ser eliminada contra o valor contábil do investimento nessa coligada ou empreendimento controlado em conjunto além disso se a controladora mantém investimento na antiga controlada e essa ex controlada é agora uma coligada ou empreendimento controlado em conjunto que é contabilizado utilizando o método da equivalência patrimonial a controladora deve reconhecer parte do ganho ou da perda resultante da remensuração do valor justo do investimento mantido na ex controlada no resultado apenas na extensão das participações dos investidores não relacionados na nova coligada ou empreendimento controlado em conjunto a parte restante desse ganho ou perda deve ser eliminada contra o valor contábil do investimento mantido na ex controlada se a controladora mantém investimento na antiga controlada que agora é contabilizado de acordo com o pronunciamento técnico cpc 48 a parte do ganho ou da perda resultante da remensuração ao valor justo do investimento mantido na ex controlada deve ser reconhecida integralmente no resultado da controladora incluído pela revisão cpc 08 alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto vindo das Revisões de Pronunciamentos Técnicos nº 8, 4 e 29 (item novo ou alterado; o PDF compilado traz a versão anterior) (p.41)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c1b a revisão de pronunciamentos técnicos no 29 aprovada pelo cpc em 6 de fevereiro de 2026 alterou o item b74 a entidade deve aplicar essas alterações para o período anual de reporte iniciado em ou após 1o de janeiro de 2026 incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto vindo das Revisões de Pronunciamentos Técnicos nº 8, 4 e 29 (item novo ou alterado; o PDF compilado traz a versão anterior) (p.42)"
+      }
+    ],
     "normas/CPCs/CPC_38.md": [
       {
         "pdf": "",
@@ -3233,6 +3295,7 @@
     "normas/CPCs/CPC_32.md": "094e8101966f28a202836975af0856bc9dc27404a253b6fdfa69cfa04f3cf540",
     "normas/CPCs/CPC_33.md": "ac6abb0cbbb9a643885bc91a89c63d71d64f4e5bd5bd234c9f7a69b1548b5722",
     "normas/CPCs/CPC_35.md": "5b1d2827645be69d889dfbe2854209fa9237f49c6bc26af37d8b2378ca56c8dd",
+    "normas/CPCs/CPC_36.md": "490e51ec21c3b667062e91976bb27352031f3db0ee6ff96f142fb84181249874",
     "normas/CPCs/CPC_38.md": "17cd5a599236bc86548a92f0bf381d421577d514ae73f528a7386bfdde9ea5e1",
     "normas/CPCs/CPC_39.md": "46299c59dac3889fa122917ff398e46c5eb2ab53e0ddf413c49b0f0bf6d38d78",
     "normas/CPCs/CPC_41.md": "627677934d7a4f5308383e01ec520f6abba413d82a057c1dd4495dd34ddd733d",
