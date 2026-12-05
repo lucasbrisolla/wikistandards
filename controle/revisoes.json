@@ -38,6 +38,7 @@
     "normas/CPCs/CPC_37.md",
     "normas/CPCs/CPC_38.md",
     "normas/CPCs/CPC_39.md",
+    "normas/CPCs/CPC_40.md",
     "normas/CPCs/CPC_41.md",
     "normas/CPCs/CPC_42.md",
     "normas/CPCs/CPC_43.md",
@@ -99,6 +100,7 @@
     "normas/CPCs/CPC_37.md": 54,
     "normas/CPCs/CPC_38.md": 72,
     "normas/CPCs/CPC_39.md": 43,
+    "normas/CPCs/CPC_40.md": 160,
     "normas/CPCs/CPC_41.md": 9,
     "normas/CPCs/CPC_42.md": 2,
     "normas/CPCs/CPC_45.md": 6,
@@ -450,6 +452,14 @@
       "revisao": "CPC_39_rev 21",
       "sem_explicacao": 0,
       "tachados_a_conferir": 7
+    },
+    "normas/CPCs/CPC_40.md": {
+      "arquivo": "CPCs/CPC 40.pdf",
+      "sha256": "adc2405ef66915d91d26dffd0986f2267a731552cad007cb47cff343ffbba8fa",
+      "conferido_em": "2026-12-05",
+      "revisao": "CPC_40_R1_rev 24",
+      "sem_explicacao": 0,
+      "tachados_a_conferir": 12
     },
     "normas/CPCs/CPC_41.md": {
       "arquivo": "CPCs/CPC 41.pdf",
@@ -2444,6 +2454,253 @@
         "motivo": "Aprovado: o PDF tem o erro de digitação \"porterior\" no título; corrigido para \"posterior\" (p.21)"
       }
     ],
+    "normas/CPCs/CPC_40.md": [
+      {
+        "pdf": "embutid os",
+        "markdown": "embutidos",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "21 30",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.1)"
+      },
+      {
+        "pdf": "30 21",
+        "markdown": "",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.1)"
+      },
+      {
+        "pdf": "d eve",
+        "markdown": "deve",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.7)"
+      },
+      {
+        "pdf": "d o",
+        "markdown": "do",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.8)"
+      },
+      {
+        "pdf": "acumulad a",
+        "markdown": "acumulada",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.9)"
+      },
+      {
+        "pdf": "liquid ação",
+        "markdown": "liquidação",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.12)"
+      },
+      {
+        "pdf": "d o",
+        "markdown": "do",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.23)"
+      },
+      {
+        "pdf": "mercad o",
+        "markdown": "mercado",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.24)"
+      },
+      {
+        "pdf": "elimina da",
+        "markdown": "eliminada",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.24)"
+      },
+      {
+        "pdf": "d e",
+        "markdown": "de",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.27)"
+      },
+      {
+        "pdf": "acord o",
+        "markdown": "acordo",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.32)"
+      },
+      {
+        "pdf": "distinguind o",
+        "markdown": "distinguindo",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.35)"
+      },
+      {
+        "pdf": "revisã o",
+        "markdown": "revisão",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.36)"
+      },
+      {
+        "pdf": "d e",
+        "markdown": "de",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.37)"
+      },
+      {
+        "pdf": "entid ade",
+        "markdown": "entidade",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.37)"
+      },
+      {
+        "pdf": "revisã o",
+        "markdown": "revisão",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.38)"
+      },
+      {
+        "pdf": "entid ade",
+        "markdown": "entidade",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.38)"
+      },
+      {
+        "pdf": "d o",
+        "markdown": "do",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.41)"
+      },
+      {
+        "pdf": "usad a",
+        "markdown": "usada",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.42)"
+      },
+      {
+        "pdf": "designad os",
+        "markdown": "designados",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.42)"
+      },
+      {
+        "pdf": "respeit o",
+        "markdown": "respeito",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.43)"
+      },
+      {
+        "pdf": "entidad e",
+        "markdown": "entidade",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.43)"
+      },
+      {
+        "pdf": "d e",
+        "markdown": "de",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.44)"
+      },
+      {
+        "pdf": "entid ade",
+        "markdown": "entidade",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.45)"
+      },
+      {
+        "pdf": "d os",
+        "markdown": "dos",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.51)"
+      },
+      {
+        "pdf": "entid ade",
+        "markdown": "entidade",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.52)"
+      },
+      {
+        "pdf": "d os",
+        "markdown": "dos",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.52)"
+      },
+      {
+        "pdf": "d os",
+        "markdown": "dos",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.52)"
+      },
+      {
+        "pdf": "d isso",
+        "markdown": "disso",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.55)"
+      },
+      {
+        "pdf": "ind ividualmente",
+        "markdown": "individualmente",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.57)"
+      },
+      {
+        "pdf": "d e",
+        "markdown": "de",
+        "motivo": "Palavra partida pelo próprio PDF (a extração do PDF traz 'd eve', 'entid ade' etc.; o Markdown tem a palavra inteira) e ordem de itens do sumário (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5b o item 30a se aplica somente a contratos para adquirir energia elétrica que seja dependente da natureza e que satisfaçam aos requisitos do item 2.3a do cpc 48 e que estejam fora do escopo daquele pronunciamento técnico de acordo com os itens b2.7 e b2.8 do cpc 48 incluído pela revisão de pronunciamentos técnicos no 29 5c o item 30b se aplica somente a contratos que satisfaçam os requisitos do item 2.3a do cpc 48 e que tenham sido designados para hedge de fluxo de caixa de acordo com o item 6.10.1 do cpc 48 incluído pela revisão de pronunciamentos técnicos no 29 5d o item 30c se aplica somente a contratos que satisfaçam os requisitos do item 2.3a do cpc 48 e que tenham sido iniciados pela entidade em vistas de aquisição de energia elétrica esses contratos incluem aqueles que estão incluído pela revisão de pronunciamentos técnicos no 29 a no escopo do cpc 48 e b fora do escopo do cpc 48 de acordo com o item 2.4 daquele pronunciamento técnico incluindo aqueles excluídos pelos itens b2.7 e b2.8 daquele pronunciamento técnico",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "11a se",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "entidade tiver designado investimentos em instrumentos patrimoniais para serem mensurados ao valor justo por meio de outros resultados abrangentes conforme permitido pelo item 5.7.5 do cpc 48 ela deve divulgar para cada classe de investimento alterado pela revisão de pronunciamentos técnicos no 29 a",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c o valor justo ao fim do período de relatório alterada pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "d os dividendos reconhecidos durante o período apresentando separadamente aqueles relativos a investimentos desreconhecidos durante o período de relatório",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "aqueles relativos a investimentos mantidos ao fim do período de relatório alterada pela revisão de pronunciamentos técnicos no 29 e",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "e quaisquer transferências de ganho ou perda acumulada dentro do patrimônio líquido durante o período incluindo as razões dessas transferências alterada pela revisão de pronunciamentos técnicos no 29 f o ganho ou perda na mensuração do valor justo apresentada em outros resultados abrangentes durante o período demonstrando separadamente o ganho ou perda na mensuração do valor justo relacionado a investimentos desreconhecidos durante o período e o ganho ou perda na mensuração do valor justo relacionado a investimentos mantidos na data do balanço incluída pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c o ganho ou a perda acumulada na alienação alterada pela revisão de pronunciamentos técnicos no 29 d quaisquer transferências de ganho ou perda acumulada dentro do patrimônio líquido durante o período relacionado aos investimentos que foram desreconhecidos durante o período de reporte incluída pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "20b a entidade deve divulgar a informação requerida pelo item 20c por classe de ativos financeiros mensurados ao custo amortizado ou ao valor justo por meio de outros resultados abrangentes e por classe de passivos financeiros mensurados ao custo amortizado a entidade deve avaliar o nível de detalhe a divulgar o nível apropriado de agregação e desagregação e se os usuários das demonstrações contábeis necessitam de explicações adicionais para analisar quaisquer informações quantitativas divulgadas incluído pela revisão de pronunciamentos técnicos no 29 20c para permitir a compreensão pelos usuários das demonstrações contábeis dos efeitos de termos contratuais que possam alterar o montante dos fluxos de caixa contratuais baseados na ocorrência ou não ocorrência de um evento contingente que não se relacione diretamente a mudanças em riscos e custos básicos de empréstimo como o valor do dinheiro no tempo ou risco de crédito a entidade deve divulgar incluído pela revisão de pronunciamentos técnicos no 29 a uma descrição qualitativa da natureza do evento contingente b informações quantitativas sobre possíveis alterações nos fluxos de caixa contratuais que poderiam resultar desses termos contratuais por exemplo a dispersão range de alterações possíveis e c o valor contábil bruto dos ativos financeiros e o custo amortizado dos passivos financeiros sujeitos a esses termos contratuais 20d por exemplo a entidade deve divulgar a informação requerida pelo item 20c para uma classe de passivos financeiros mensurados ao custo amortizado para os quais os fluxos de caixa contratuais se alteram se a entidade alcança reduções em emissões de gases de efeito estufa incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.15)"
+      },
+      {
+        "pdf": "",
+        "markdown": "contratos referenciados em energia elétrica dependente da",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.25)"
+      },
+      {
+        "pdf": "",
+        "markdown": "incluído pela revisão de pronunciamentos técnicos no 29 30a a entidade deve divulgar em uma única nota explicativa em suas demonstrações contábeis informações sobre contratos que cumpram com o critério estabelecido no item 5b especificamente a entidade deve divulgar informações que permitam aos usuários das suas demonstrações contábeis compreender os efeitos que estes contratos possuem no montante momento",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.25)"
+      },
+      {
+        "pdf": "",
+        "markdown": "incerteza de seus fluxos de caixa futuros e no seu desempenho financeiro para alcançar esses objetivos a entidade deve divulgar incluído pela revisão de pronunciamentos técnicos no 29 a informações sobre aspectos contratuais que exponham a entidade a i variabilidade no montante subjacente de energia elétrica vide item 2.3a do cpc 48 e ii o risco de que a entidade seja requerida a adquirir energia elétrica durante um intervalo de tempo no qual a entidade não possa utilizar a energia elétrica vide item b2.7 do cpc 48 b informação sobre compromissos não reconhecidos que surjam destes contratos na data do balanço incluindo i fluxos de caixa futuros estimados para a aquisição de energia elétrica destes contratos a entidade deve aplicar julgamento na identificação do número apropriado de intervalos de tempo a ser utilizado na divulgação desses fluxos de caixa futuros estimados e ii informação qualitativa sobre como a entidade avalia se um contrato pode se tornar oneroso vide pronunciamento técnico cpc 25 provisões passivos contingentes e ativos contingentes incluindo as premissas que a entidade utiliza ao realizar essa avaliação c informações qualitativas e quantitativas sobre os efeitos no desempenho financeiro da entidade no período de reporte a divulgação baseia se na informação que é aplicável ao período de reporte que a entidade utilizou para avaliar se realizou a compra líquida de energia elétrica vide item b2.8 do cpc 48 a entidade deve divulgar informações para o período de reporte sobre i os custos oriundos da aquisição de energia elétrica a partir dos contratos divulgando separadamente quanto da energia elétrica adquirida não foi utilizada quando de sua entrega ii os recebimentos oriundos da revenda da energia elétrica que não fora utilizada e iii os custos oriundos das compras de energia elétrica realizadas para compensar as revendas de energia elétrica não utilizada 30b a entidade deve desagregar para seus contratos que cumpram com os critérios estabelecidos no item 5c a informação que divulga sobre termos e condições de instrumentos de hedge por categoria de risco incluído pela revisão de pronunciamentos técnicos no 29 30c se a entidade divulga informação sobre outros contratos referenciados em energia elétrica dependente da natureza conforme descrito no item 5d incluindo aqueles contratos descritos no item 30b em outras notas explicativas em suas demonstrações contábeis a entidade deve incluir referências cruzadas para essas notas na nota explicativa única requerida pelo item 30a incluído pela revisão de pronunciamentos técnicos no 29 natureza e",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.25)"
+      },
+      {
+        "pdf": "",
+        "markdown": "44kk não utilizado incluído pela revisão de pronunciamentos técnicos no 29 44ll a revisão de pronunciamentos técnicos no 29 aprovada pelo cpc em 6 de fevereiro de 2026 adicionou os itens 20b 20c e 20d e alterou os itens 11a e 11b a entidade deve aplicar essas alterações quando aplicar as alterações ao cpc 48 de acordo com os itens 7.1.12 e 7.1.13 do cpc 48 incluído pela revisão de pronunciamentos técnicos no 29 44mm no período de reporte em que a entidade aplica pela primeira vez as alterações do item 44ll da revisão de pronunciamentos técnicos no 29 a entidade não é requerida a divulgar a informação que seria de outra forma requerida pelo item 28 f do cpc 23 incluído pela revisão de pronunciamentos técnicos no 29 44nn a revisão de pronunciamentos técnicos no 29 também alterou o item b38 a entidade deve aplicar estas alterações para o período anual de reporte iniciado em ou após 1o de janeiro de 2026 incluído pela revisão de pronunciamentos técnicos no 29 44oo a revisão de pronunciamentos técnicos no 29 que também alterou o cpc 48 adicionou os itens 5b a 5d 30a a 30c e 44pp a entidade deve aplicar esses itens quando aplicar as alterações ao cpc 48 se a entidade não reapresenta a informação comparativa quando aplicar inicialmente as alterações ao cpc 48 de acordo com o item 7.2.51 daquele pronunciamento técnico a entidade não deve divulgar informação comparativa para as divulgações requeridas pelos itens 30a a 30c incluído pela revisão de pronunciamentos técnicos no 29 44pp no período de reporte que a entidade aplica pela primeira vez os itens descritos no item 44oo da revisão de pronunciamentos técnicos no 29 a entidade não é requerida a divulgar a informação quantitativa que seria de outra forma requerida pelo item 28 f do cpc 23 incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.39)"
+      },
+      {
+        "pdf": "d os",
+        "markdown": "dos",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.54)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b38 o item 42g a requer que a entidade divulgue o ganho ou a perda no desreconhecimento dos ativos financeiros em que a entidade tiver envolvimento contínuo a entidade deve divulgar se o ganho ou a perda no desreconhecimento ocorreu porque os valores justos dos componentes do ativo anteriormente reconhecido ou seja os juros no ativo desreconhecido e os juros retidos pela entidade eram diferentes do valor justo do ativo anteriormente reconhecido como um todo nessa situação a entidade também deve divulgar se as mensurações do valor justo incluíram dados significativos não observáveis conforme descrito nos itens 72 e 73 do cpc 46 alterado pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.54)"
+      },
+      {
+        "pdf": "inst rumentos",
+        "markdown": "instrumentos",
+        "motivo": "Texto das Revisões de Pronunciamentos Técnicos nº 12 e 29 (itens novos ou alterados 5B, 11A, 20B, 30A, 44KK, B38; a versão anterior fica em <del>) (p.54)"
+      },
+      {
+        "pdf": "d e",
+        "markdown": "de",
+        "motivo": "Palavra partida pelo próprio PDF ('d e'); o Markdown tem 'de' (p.57)"
+      }
+    ],
     "normas/CPCs/CPC_41.md": [
       {
         "pdf": "",
@@ -3534,6 +3791,7 @@
     "normas/CPCs/CPC_37.md": "72805252050c6ea652b7d3f4d62e81ff35a0bc2781d876becb9352d15d20bccb",
     "normas/CPCs/CPC_38.md": "17cd5a599236bc86548a92f0bf381d421577d514ae73f528a7386bfdde9ea5e1",
     "normas/CPCs/CPC_39.md": "46299c59dac3889fa122917ff398e46c5eb2ab53e0ddf413c49b0f0bf6d38d78",
+    "normas/CPCs/CPC_40.md": "1ea243285f60934ffaec83ed734e09f39c547a7870d51edf750b2a26ddba36b4",
     "normas/CPCs/CPC_41.md": "627677934d7a4f5308383e01ec520f6abba413d82a057c1dd4495dd34ddd733d",
     "normas/CPCs/CPC_42.md": "31469d1c555da688eb4d876700d7d8164335fceb87ab64a41d1e865efbc433a8",
     "normas/CPCs/CPC_43.md": "1c3e94ce54cd47563bfa4d4b143948404438dd14088d40cde264336e353ac1ec",
