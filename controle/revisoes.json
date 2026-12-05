@@ -115,7 +115,7 @@
     "normas/CPCs/CPC_41.md": 9,
     "normas/CPCs/CPC_42.md": 2,
     "normas/CPCs/CPC_45.md": 6,
-    "normas/CPCs/CPC_46.md": 3,
+    "normas/CPCs/CPC_46.md": 4,
     "normas/CPCs/CPC_47.md": 9,
     "normas/CPCs/CPC_48.md": 25,
     "normas/CPCs/CPC_49.md": 1,
@@ -534,10 +534,10 @@
     "normas/CPCs/CPC_46.md": {
       "arquivo": "CPCs/CPC 46.pdf",
       "sha256": "462ed34845f0b12b7b6a0df14a2bef51da193d9c89e34113c5de76193ba80d8a",
-      "conferido_em": "2026-12-04",
+      "conferido_em": "2026-12-05",
       "revisao": "CPC_46_rev 14",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 1
     },
     "normas/CPCs/CPC_47.md": {
       "arquivo": "CPCs/CPC 47.pdf",
@@ -4443,6 +4443,16 @@
         "pdf": "",
         "markdown": "10 % 20 % 12 % empresas comparáveis do mercado",
         "motivo": "Tabela do Exemplo 17 refeita pela imagem: mesmas palavras e números do PDF, em outra ordem de leitura (valores conferidos à vista nas páginas 52 e 53) (p.52)"
+      },
+      {
+        "pdf": "",
+        "markdown": "51 para utilizar a exceção do item 48 a entidade deve tomar uma decisão sobre a política contábil de acordo com o pronunciamento cpc 23 base de preparação das demonstrações contábeis a entidade que utilizar a exceção deve aplicar essa política contábil incluindo sua política para alocação de ajustes para refletir o spread entre os preços de compra e de venda vide itens 53 a 55 e de ajustes de crédito vide item 56 se for o caso de forma consistente de período a período para uma carteira específica alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: item 51 alterado (título do CPC 23), que o PDF compilado não tem (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c7 a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item 51 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: novo item C7, que o PDF compilado não tem (p.35)"
       }
     ],
     "normas/CPCs/CPC_47.md": [
@@ -4919,7 +4929,7 @@
     "normas/CPCs/CPC_43.md": "1c3e94ce54cd47563bfa4d4b143948404438dd14088d40cde264336e353ac1ec",
     "normas/CPCs/CPC_44.md": "57526b1462a7f8b173aa9447e8c89babfdf1a98906228dc515506a34c678edab",
     "normas/CPCs/CPC_45.md": "2164efa3ae1179eb9c1307a16c27255834ae28bf6c182e311c67c23cdda41f66",
-    "normas/CPCs/CPC_46.md": "cf30233ceace82ee964db6bc517a341514aa83609eddccebdcf50eb85d303b52",
+    "normas/CPCs/CPC_46.md": "abca008c2e339df9e34657a8ce4a14ce5bf257f84d773f9731f2f029685f6d98",
     "normas/CPCs/CPC_47.md": "95002db32c6137c13b43299f4a54720776111bc242057f37f638479040791c3c",
     "normas/CPCs/CPC_48.md": "e474574bc96ff5743c9943503d7d8ac405b7e734ab8a786de5c1ae53e5241f60",
     "normas/CPCs/CPC_49.md": "be2440643388f20186f0fd691db1c3b43533d8544ae4590de6b3343bbbb09cc7",

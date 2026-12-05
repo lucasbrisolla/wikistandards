@@ -180,7 +180,9 @@ Restrição que impede a transferência de um passivo ou de um instrumento patri
 - (c) for obrigada a, ou tiver optado por, mensurar esses ativos financeiros e passivos financeiros ao valor justo no balanço patrimonial ao final de cada período de relatório.
 50. A exceção do item 48 não está relacionada à apresentação de demonstrações contábeis. Em alguns casos, a base para a apresentação de demonstrações contábeis no balanço patrimonial difere da base para a mensuração de instrumentos financeiros, como, por exemplo, caso um Pronunciamento não exija ou permita que instrumentos financeiros sejam apresentados em base líquida. Nesses casos, a entidade pode precisar alocar os ajustes no nível de carteira (vide itens 53 a 56) aos ativos ou passivos individuais que formam o grupo de ativos financeiros e passivos financeiros gerenciados com base na exposição líquida a risco da entidade. A entidade deve realizar essas alocações de forma razoável e consistente, utilizando metodologia adequada às circunstâncias.
 
-51. Para utilizar a exceção do item 48, a entidade deve tomar uma decisão sobre a política contábil de acordo com o Pronunciamento CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro. A entidade que utilizar a exceção deve aplicar essa política contábil, incluindo sua política para alocação de ajustes para refletir o spread entre os preços de compra e de venda (vide itens 53 a 55) e de ajustes de crédito (vide item 56), se for o caso, de forma consistente de período a período para uma carteira específica.
+<del>51. Para utilizar a exceção do item 48, a entidade deve tomar uma decisão sobre a política contábil de acordo com o Pronunciamento CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro. A entidade que utilizar a exceção deve aplicar essa política contábil, incluindo sua política para alocação de ajustes para refletir o spread entre os preços de compra e de venda (vide itens 53 a 55) e de ajustes de crédito (vide item 56), se for o caso, de forma consistente de período a período para uma carteira específica.</del>
+
+51. Para utilizar a exceção do item 48, a entidade deve tomar uma decisão sobre a política contábil de acordo com o Pronunciamento CPC 23 – Base de Preparação das Demonstrações Contábeis. A entidade que utilizar a exceção deve aplicar essa política contábil, incluindo sua política para alocação de ajustes para refletir o spread entre os preços de compra e de venda (vide itens 53 a 55) e de ajustes de crédito (vide item 56), se for o caso, de forma consistente de período a período para uma carteira específica. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 <del>52. A exceção do item 48 se aplica somente a ativos financeiros e passivos financeiros incluídos no alcance do Pronunciamento CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração.</del>
 
@@ -622,6 +624,8 @@ C1. (Eliminado).
 C2. Este Pronunciamento deve ser aplicado prospectivamente a partir do início de vigência.
 
 C3. Os requerimentos de divulgação deste Pronunciamento não precisam ser aplicados em informações comparativas fornecidas para períodos anteriores à aplicação inicial deste Pronunciamento.
+
+C7. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o item 51. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Exemplos ilustrativos do Pronunciamento Técnico CPC 46 - Mensuração do Valor Justo
 
