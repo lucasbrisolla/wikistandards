@@ -835,11 +835,6 @@
       },
       {
         "pdf": "",
-        "markdown": "49 na demonstração do resultado e de outros resultados abrangentes o arrendatário deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de depreciação para o ativo de direito de uso o item 61 do cpc 51 apresentação e divulgação nas demonstrações contábeis exige que uma entidade classifique na categoria de financiamento da demonstração do resultado as despesas de juros sobre o passivo de arrendamento identificado pela entidade que aplica o item 36 a é alterado pela revisão de pronunciamentos técnicos no 28",
-        "motivo": "Revisão nº 28 (p.9)"
-      },
-      {
-        "pdf": "",
         "markdown": "c1e a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o item 49 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
         "motivo": "Revisão nº 28 (p.32)"
       },
@@ -852,6 +847,11 @@
         "pdf": "não existe ativo identificado considere os itens b13 a b20 sim o cliente tem o direito de obter substancialmente todos os benefícios econômicos do uso do ativo durante todo o período de uso considere os itens b21 a b23 não sim cliente o cliente o fornecedor ou nenhuma das partes têm o direito de direcionar como e para qual finalidade o ativo é usado durante todo o período de uso considere os itens b25 a b30 fornecedor ninguém a forma como e para qual finalidade o ativo será usado é predeterminada sim o cliente tem o direito de operar o ativo durante todo o período de uso sem o fornecedor ter o direito de alterar essas instruções operacionais considere o item b24 b i não o cliente projetou o ativo de modo que predetermina como e para qual finalidade o ativo será usado durante todo o período de uso considere o item b24 b ii não sim o contrato contém arrendamento o contrato não contém arrendamento",
         "markdown": "",
         "motivo": "fluxograma do item B9 (ativo identificado) em outra ordem de leitura no PDF; mesma divergência já aceita antes, com a fronteira deslocada (p.26)"
+      },
+      {
+        "pdf": "",
+        "markdown": "49 na demonstração do resultado e de outros resultados abrangentes o arrendatário deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de depreciação para o ativo de direito de uso o item 61 do cpc 51 apresentação e divulgação nas demonstrações contábeis exige que uma entidade classifique na categoria de financiamento da demonstração do resultado as despesas de juros sobre o passivo de arrendamento identificado pela entidade que aplica o item 36 a alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (item 49; o \"é\" solto do documento foi retirado por decisão do usuário) (p.9)"
       }
     ],
     "normas/CPCs/CPC_07.md": [
@@ -4655,7 +4655,7 @@
     "normas/CPCs/CPC_03.md": "117d88432742520feedfbfbd3dd4d91c953583c9d1e48dc8e7f78f5fc2a6b74a",
     "normas/CPCs/CPC_04.md": "1b4e936a0035dcbf6758a00f6af6f72a23d1726844143d961a6848eb52b75af2",
     "normas/CPCs/CPC_05.md": "e9c35e3dbbedebd6b3052c2d2140267eb93f2e0816de63bbc6fe177ff00ff7ec",
-    "normas/CPCs/CPC_06.md": "3e45dfa39b28fc6adc01aa83a2a8bb16d75989089b6a832b595959570854f600",
+    "normas/CPCs/CPC_06.md": "c1bd432be4caca4bdd270b17b32e2e0a2a65c6ed8de27574400965a45b15b8d1",
     "normas/CPCs/CPC_07.md": "f961dea50db9aac0ffa1c1100ef2575ab278a25f8504d6bb1379969352a0a172",
     "normas/CPCs/CPC_08.md": "e31575d271814a2cca9b150f13c1d682b9b0f96a29b752e1d2e391e8ae5a3a95",
     "normas/CPCs/CPC_09.md": "7cd94703fcfc00b7cad88bd1aea18a57fc55c0c72c22dcb98cc913140ec4f808",
