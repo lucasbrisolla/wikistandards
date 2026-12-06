@@ -1,0 +1,192 @@
+{
+  "comando": [
+    "node",
+    "--test",
+    "../explicacoes.test.mjs",
+    "../integracao-cpc29.test.mjs",
+    "../fidelidade.test.mjs",
+    "../integracao-cpc08.test.mjs"
+  ],
+  "mutacoes": [
+    {
+      "nome": "tabela sem conferir contagem",
+      "arquivo": "../fidelidade.mjs",
+      "de": "return mesmaContagem(limpar(pdf), limpar(md)) ? { usadas } : null;",
+      "para": "return { usadas };"
+    },
+    {
+      "nome": "tabela pega divergência fora da faixa",
+      "arquivo": "../fidelidade.mjs",
+      "de": "d.posicaoDepois >= f.inicio && d.posicaoDepois + d.depois.length <= f.fim",
+      "para": "true"
+    },
+    {
+      "nome": "aceita na tabela sem exigir as palavras",
+      "arquivo": "../fidelidade.mjs",
+      "de": "if (!Number.isFinite(vezes) || vezes < 1) continue;",
+      "para": ""
+    },
+    {
+      "nome": "sobrescrito colado mesmo no começo da linha",
+      "arquivo": "../fidelidade.mjs",
+      "de": "/(\\S)<sup>([^<\\s]{1,8})<\\/sup>/g, '$1$2'",
+      "para": "/<sup>([^<\\s]{1,8})<\\/sup>/g, '$1'"
+    },
+    {
+      "nome": "movido sem limite de distância",
+      "arquivo": "../fidelidade.mjs",
+      "de": "Math.abs(d.posicaoAntes - sai.posicaoAntes) <= limite",
+      "para": "true"
+    },
+    {
+      "nome": "trecho curto com limite de longo",
+      "arquivo": "../fidelidade.mjs",
+      "de": "palavras.length >= 5 ||",
+      "para": "palavras.length >= 1 ||"
+    },
+    {
+      "nome": "movido sem conferir as palavras",
+      "arquivo": "../fidelidade.mjs",
+      "de": "if (fila[j].p !== sai.antes[k]) break;",
+      "para": ""
+    },
+    {
+      "nome": "acréscimo explicado com sobra",
+      "arquivo": "../fidelidade.mjs",
+      "de": "const ladoMd = !d.depois.length || !livre.get(d).some(Boolean);",
+      "para": "const ladoMd = true;"
+    },
+    {
+      "nome": "pula palavra no meio de acréscimo",
+      "arquivo": "../fidelidade.mjs",
+      "de": "if (j > i && fila[j].d === fila[j - 1].d && fila[j].k !== fila[j - 1].k + 1) break;",
+      "para": ""
+    },
+    {
+      "nome": "número da página sai em qualquer lugar",
+      "arquivo": "../fidelidade.mjs",
+      "de": "(limpa === String(numero) && bordas.has(i))",
+      "para": "(limpa === String(numero))"
+    },
+    {
+      "nome": "troca explicada só pelo lado do PDF",
+      "arquivo": "../fidelidade.mjs",
+      "de": "if (!ladoPdf || !ladoMd) continue;",
+      "para": "if (!ladoPdf) continue;"
+    },
+    {
+      "nome": "tabela Markdown ignorada",
+      "arquivo": "../fidelidade.mjs",
+      "de": ", /^(?:\\|.*(?:\\n|$))+/gm]",
+      "para": "]"
+    },
+    {
+      "nome": "bloco não se separa do prefixo",
+      "arquivo": "../fidelidade.mjs",
+      "de": "r.diferencas.flatMap(separarBlocoDeTermos)",
+      "para": "r.diferencas"
+    },
+    {
+      "nome": "prefixo sem limite",
+      "arquivo": "../fidelidade.mjs",
+      "de": "k <= MAX_PREFIXO_DO_BLOCO && ",
+      "para": ""
+    },
+    {
+      "nome": "separa também em troca",
+      "arquivo": "../fidelidade.mjs",
+      "de": "if (d.tipo !== 'removido') return [d];",
+      "para": ""
+    },
+    {
+      "nome": "tabela sem a segunda passada",
+      "arquivo": "../fidelidade.mjs",
+      "de": "  // conta da tabela de fechar na primeira passada\n  explicarTabelas(divergencias, faixas, pendentes);\n",
+      "para": "  // conta da tabela de fechar na primeira passada\n"
+    },
+    {
+      "nome": "número truncado aceita qualquer resto",
+      "arquivo": "../fidelidade.mjs",
+      "de": "&& /^0+$/.test(noPdf.slice(noMd.length))",
+      "para": ""
+    },
+    {
+      "nome": "número truncado sem exigir prefixo",
+      "arquivo": "../fidelidade.mjs",
+      "de": "&& noPdf.startsWith(noMd) ",
+      "para": ""
+    },
+    {
+      "nome": "rodapé sem exigir a borda",
+      "arquivo": "../fidelidade.mjs",
+      "de": " && (naBorda.get(linha) ?? 0) * 2 > n",
+      "para": ""
+    },
+    {
+      "nome": "rodapé só sai da borda",
+      "arquivo": "../fidelidade.mjs",
+      "de": "const descartar = repetidas.has(limpa) || (limpa === String(numero) && bordas.has(i));",
+      "para": "const descartar = bordas.has(i) && (repetidas.has(limpa) || limpa === String(numero));"
+    },
+    {
+      "nome": "número de página fora da borda",
+      "arquivo": "../fidelidade.mjs",
+      "de": "(limpa === String(numero) && bordas.has(i))",
+      "para": "limpa === String(numero)"
+    },
+    {
+      "nome": "número de item sem alcance longo",
+      "arquivo": "../fidelidade.mjs",
+      "de": " || palavras.every((p) => NUMERO_DE_ITEM.test(p))",
+      "para": ""
+    },
+    {
+      "nome": "número de item aceita número sem letra",
+      "arquivo": "../fidelidade.mjs",
+      "de": "/^[a-z]{1,2}\\d+[a-z]?$/",
+      "para": "/^[a-z]{0,2}\\d+[a-z]?$/"
+    },
+    {
+      "nome": "tabela sem folga",
+      "arquivo": "../fidelidade.mjs",
+      "de": ", abertas.filter((d) => estrito(d) || perto(d))]",
+      "para": "]"
+    },
+    {
+      "nome": "folga sem limite",
+      "arquivo": "../fidelidade.mjs",
+      "de": "export const FOLGA_DA_TABELA = 15;",
+      "para": "export const FOLGA_DA_TABELA = 100000;"
+    },
+    {
+      "nome": "tabelas vizinhas não se somam",
+      "arquivo": "../fidelidade.mjs",
+      "de": "if (juntas.length) explicarPorFaixa(divergencias, juntas, aceitas);",
+      "para": ""
+    },
+    {
+      "nome": "rodapé sempre com metade",
+      "arquivo": "../fidelidade.mjs",
+      "de": "total >= 12 ? Math.ceil(total / 3) :",
+      "para": "total >= 12 ? Math.ceil(total / 2) :"
+    },
+    {
+      "nome": "rodapé com um terço também nas curtas",
+      "arquivo": "../fidelidade.mjs",
+      "de": "const minimo = total >= 12 ?",
+      "para": "const minimo = total >= 1 ?"
+    },
+    {
+      "nome": "truncada também se explica por tabela",
+      "arquivo": "../fidelidade.mjs",
+      "de": "const faixas = r.truncado ? [] : faixasDeTabelas(md);",
+      "para": "const faixas = faixasDeTabelas(md);"
+    },
+    {
+      "nome": "folga sem limite de tamanho",
+      "arquivo": "../fidelidade.mjs",
+      "de": "export const MAXIMO_NA_FOLGA = 60;",
+      "para": "export const MAXIMO_NA_FOLGA = 1e9;"
+    }
+  ]
+}

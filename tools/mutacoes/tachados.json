@@ -1,0 +1,81 @@
+{
+  "comando": [
+    "node",
+    "--test",
+    "../tachados.test.mjs"
+  ],
+  "mutacoes": [
+    {
+      "nome": "tachado em qualquer altura",
+      "arquivo": "../tachados.mjs",
+      "de": "(caixa.y1 - caixa.y0) * 0.35",
+      "para": "(caixa.y1 - caixa.y0) * 0"
+    },
+    {
+      "nome": "tachado sem pedir cobertura",
+      "arquivo": "../tachados.mjs",
+      "de": "if (n / larg >= cobertura) return true;",
+      "para": "if (n > 0) return true;"
+    },
+    {
+      "nome": "palavra curta conta",
+      "arquivo": "../conferir-tachados.mjs",
+      "de": "const neutra = (w) => w.length <= 2;",
+      "para": "const neutra = () => false;"
+    },
+    {
+      "nome": "del fora de linha não fecha",
+      "arquivo": "../conferir-tachados.mjs",
+      "de": "else if (parte === '</del>') dentro = false;",
+      "para": "else if (parte === '</del>') dentro = true;"
+    },
+    {
+      "nome": "falta-del mesmo com <del> parcial",
+      "arquivo": "../conferir-tachados.mjs",
+      "de": "l.semDel === l.total && !l.del",
+      "para": "l.semDel > 0"
+    },
+    {
+      "nome": "del-a-mais vira misto",
+      "arquivo": "../conferir-tachados.mjs",
+      "de": "l.aMais === l.del && !l.tachadas",
+      "para": "false"
+    },
+    {
+      "nome": "item numerado com número fora do del",
+      "arquivo": "../conferir-tachados.mjs",
+      "de": "if (/^\\s*\\d+\\. $/.test(marcador)) return `<del>${linha.trim()}</del>`;",
+      "para": ""
+    },
+    {
+      "nome": "alinhamento perde o casamento",
+      "arquivo": "../conferir-tachados.mjs",
+      "de": "while (ia < d.posicaoAntes && ib < d.posicaoDepois) mapa[ib++] = ia++;",
+      "para": "while (ia < d.posicaoAntes && ib < d.posicaoDepois) { ia++; ib++; }"
+    },
+    {
+      "nome": "sublinhado sem conferir as pontas do traço",
+      "arquivo": "../tachados.mjs",
+      "de": "if (perto(ini + vao, 'ini') && perto(fim - vao, 'fim')) return true;",
+      "para": "return true;"
+    },
+    {
+      "nome": "sublinhado no meio da caixa",
+      "arquivo": "../tachados.mjs",
+      "de": "Math.round(caixa.y0 + h * 0.78)",
+      "para": "Math.round(caixa.y0 + h * 0.3)"
+    },
+    {
+      "nome": "sublinhado sem pedir cobertura",
+      "arquivo": "../tachados.mjs",
+      "de": "if (escuroNaLinha(img, y, caixa.x0, caixa.x1, escuro) < cobertura) continue;",
+      "para": "if (escuroNaLinha(img, y, caixa.x0, caixa.x1, escuro) <= 0) continue;"
+    },
+    {
+      "nome": "marcas vizinhas não se juntam",
+      "arquivo": "../marcas-revisao.mjs",
+      "de": "if (ultima && ultima.marca === marcas[i] && marcas[i])",
+      "para": "if (false)"
+    }
+  ]
+}

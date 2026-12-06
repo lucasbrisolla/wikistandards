@@ -1,0 +1,13 @@
+#!/bin/sh
+# Hooks locais do mantenedor. Ativados (na raiz do repositório) com:
+#   git config core.hooksPath tools/githooks
+# Desfazer: git config core.hooksPath .githooks
+# 1) commit comum na main é recusado (trabalho vai num branch e entra com merge --no-ff, que não passa por aqui);
+#    para passar mesmo assim: PERMITIR_MAIN=1 git commit …
+# 2) depois, o pre-commit do repositório (npm run check).
+ramo=$(git symbolic-ref --short HEAD 2>/dev/null)
+if [ "$ramo" = "main" ] && [ -z "$PERMITIR_MAIN" ]; then
+  echo "Commit direto na main recusado (hook local). Crie um branch: git switch -c <nome>. Para forçar: PERMITIR_MAIN=1 git commit …" >&2
+  exit 1
+fi
+exec "$(git rev-parse --show-toplevel)/.githooks/pre-commit"

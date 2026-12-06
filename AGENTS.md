@@ -11,6 +11,7 @@ Quando o usuário indicar `wikistandards`, use diretamente a raiz deste reposit�
 - `normas/`: fonte normativa em Markdown.
 - `catalogo/` e `families/`: navegação e material auxiliar.
 - `skills/`: fluxos especializados para tarefas editoriais e de documentação.
+- `tools/`: ferramentas do mantenedor (conferência contra PDF, aplicação de Revisões do CPC), com instalação própria; leia `tools/README.md` e `tools/HANDOFF.md` antes de usá-las.
 
 Preserve o conteúdo normativo. O material auxiliar pode organizar a consulta, mas não reescreve nem substitui a fonte.
 
