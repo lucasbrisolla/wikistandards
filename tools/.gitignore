@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+
+# gerados ou rascunhos locais
+fotos/
+.scratch/
+*.tmp.mjs
