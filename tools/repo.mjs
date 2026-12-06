@@ -3,7 +3,7 @@
 // saber que elas existem.
 //
 // Ordem de busca do repositório: variável SITE_DIR; o repositório que contém esta pasta (tools/);
-// a pasta irmã `wikistandards-t01` (worktree de desenvolvimento). Vale a primeira que tiver
+// Vale a primeira que tiver
 // todos os módulos necessários.
 
 import { existsSync } from 'node:fs';
@@ -13,7 +13,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const MODULOS = [join('scripts', 'lib', 'palavras.mjs'), join('scripts', 'lib', 'normalizador.mjs'), join('scripts', 'lib', 'estado.mjs')];
 
-const candidatos = [process.env.SITE_DIR, resolve(AQUI, '..'), resolve(AQUI, '..', 'wikistandards-t01')]
+const candidatos = [process.env.SITE_DIR, resolve(AQUI, '..')]
   .filter(Boolean)
   .map((c) => resolve(c));
 

@@ -50,7 +50,7 @@ npm install
 npx playwright install chromium     # uma vez
 ```
 
-Variáveis: `SITE_DIR` (repositório; padrão a pasta acima de `tools/`, depois `../wikistandards-t01`),
+Variáveis: `SITE_DIR` (repositório; padrão a pasta acima de `tools/`),
 `PDF_DIR` (PDFs; padrão a pasta do Vault), `CHROMIUM_PATH` (Chromium já instalado).
 Specs e tickets: `specs/` e `.scratch/`.
 
