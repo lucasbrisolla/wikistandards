@@ -96,7 +96,7 @@
     "normas/CPCs/CPC_20.md": 7,
     "normas/CPCs/CPC_21.md": 35,
     "normas/CPCs/CPC_22.md": 5,
-    "normas/CPCs/CPC_23.md": 18,
+    "normas/CPCs/CPC_23.md": 23,
     "normas/CPCs/CPC_24.md": 5,
     "normas/CPCs/CPC_25.md": 28,
     "normas/CPCs/CPC_26.md": 119,
@@ -360,10 +360,10 @@
     "normas/CPCs/CPC_23.md": {
       "arquivo": "CPCs/CPC 23.pdf",
       "sha256": "d76e50342da47bb3a284b235adc6e3d5fb3a4c0b54d5b76802c2e9f0f67b6634",
-      "conferido_em": "2026-12-05",
+      "conferido_em": "2026-12-06",
       "revisao": "CPC_23_rev 20",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 5
     },
     "normas/CPCs/CPC_24.md": {
       "arquivo": "CPCs/CPC 24.pdf",
@@ -2352,6 +2352,171 @@
         "pdf": "cpc27",
         "markdown": "cpc 27",
         "motivo": "o PDF cola \"CPC27\"; o Markdown mantém o espaço (p.9)"
+      },
+      {
+        "pdf": "",
+        "markdown": "cpc 23 base de preparação das demonstrações contábeis",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "cpc 23 políticas contábeis mudança de estimativa e retificação de erro",
+        "markdown": "",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "termos de uso os pronunciamentos interpretações e orientações do cpc inclusive o cpc pme contém material que está sujeito a direitos autorais da ifrs foundation fundação ifrs todos esses direitos são reservados este material é reproduzido e distribuído",
+        "markdown": "título alterado",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "fundação",
+        "markdown": "revisão",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "apoio aos comitês de",
+        "markdown": "",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "técnicos no 28 antes políticas",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "e",
+        "markdown": "mudança",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "sustentabilidade facpcs somente para a república federativa do brasil com a autorização da fundação ifrs os direitos de outras partes com relação à utilização deste material estão definidos nos termos de uso link",
+        "markdown": "estimativa",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "qualquer utilização não prevista nos termos",
+        "markdown": "retificação",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "uso deverá ser previamente autorizada por escrito pela facpcs e fundação ifrs os pronunciamentos interpretações e orientações do cpc inclusive o cpc pme são emitidos pelo comitê de pronunciamentos contábeis e de sustentabilidade organismo técnico apoiado pela facpcs para sua aplicação na república federativa do brasil e não foram preparados ou endossados pelo international accounting standards board iasb os pronunciamentos interpretações e orientações do cpc inclusive o cpc pme não devem ser distribuídos para fora da república federativa do brasil notice cpc cpc pme contain copyright material of the ifrs foundation foundation in respect of which all rights are reserved reproduced and distributed by the accounting and sustainability pronouncements committee support foundation with the permission of the foundation within the federal republic of brazil only no rights granted to third parties other than as permitted by the terms of use link without the prior written permission of accounting and sustainability pronouncements committee support foundation and the foundation cpc cpc pme are issued by accounting and sustainability pronouncements committee support foundation in respect of their application in federal republic of brail and have not been prepared or endorsed by the international accounting standards board cpc cpc pme are not to be distributed outside of federal republic of brazil",
+        "markdown": "erro",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "base de preparação assuntos gerais 6a 6n apresentação apropriada e conformidade com os pronunciamentos interpretações e orientações do cpc 6a 6j continuidade 6k 6l regime de competência 6m 6n",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "31",
+        "markdown": "31i",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "13",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "14 31",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "aplicação retrospectiva 13 14 31",
+        "markdown": "",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "aplicação retrospectiva",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "27a 31i divulgação de seleção e aplicação de política contábil 27a 27i divulgação de mudanças na política contábil",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "divulgação de fontes de incerteza na estimativa 31a 31i",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "data de vigência e transição 54i 54j",
+        "motivo": "Revisão nº 28 (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "1 o objetivo deste pronunciamento é melhorar a relevância e confiabilidade das demonstrações contábeis da entidade e a comparabilidade dessas demonstrações contábeis ao longo do tempo e com demonstrações contábeis de outras entidades prescrevendo a base de elaboração das demonstrações contábeis que inclui alterado pela revisão de pronunciamentos técnicos no 28 a assuntos gerais b os critérios para seleção mudança e divulgação das políticas contábeis e c o tratamento contábil e divulgação de mudanças nas políticas contábeis mudanças nas estimativas contábeis e a retificação de erro",
+        "motivo": "Revisão nº 28 (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "eliminado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3 este pronunciamento deve ser aplicado na determinação da base de preparação das demonstrações contábeis incluindo seleção e na aplicação de políticas contábeis bem como na contabilização de mudança nas políticas contábeis de mudança nas estimativas contábeis e de retificação de erros de períodos anteriores alterado pela revisão de pronunciamentos técnicos no 28 3a o cpc 21 demonstração intermediária estabelece os requisitos para a apresentação e divulgação das demonstrações contábeis intermediárias condensadas os itens de 6a a 6n deste pronunciamento também se aplicam a essas demonstrações contábeis intermediárias incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "informação material é definida no apêndice a do cpc 51 apresentação e divulgação nas demonstrações contábeis material é utilizado neste pronunciamento com o mesmo significado alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "base de preparação assuntos gerais apresentação apropriada e conformidade com os pronunciamentos interpretações e orientações do cpc 6a as demonstrações contábeis devem apresentar adequadamente a posição financeira e patrimonial o desempenho e os fluxos de caixa da entidade para apresentação adequada é necessária a representação fidedigna dos efeitos das transações outros eventos e condições de acordo com as definições e critérios de reconhecimento para ativos passivos receitas e despesas como estabelecidos no cpc 00 estrutura conceitual para relatório financeiro presume se que a aplicação dos pronunciamentos técnicos interpretações e orientações do cpc com divulgação adicional quando necessária resulta em demonstrações contábeis que se enquadram como representação apropriada incluído pela revisão de pronunciamentos técnicos no 28 6b a entidade cujas demonstrações contábeis estão em conformidade com os pronunciamentos técnicos interpretações e orientações do cpc deve declarar de forma explícita e sem reservas essa conformidade nas notas explicativas a entidade não deve afirmar que suas demonstrações contábeis estão de acordo com esses pronunciamentos técnicos interpretações e orientações a menos que cumpra todos os seus requisitos incluído pela revisão de pronunciamentos técnicos no 28 6c em praticamente todas as circunstâncias a representação apropriada é obtida pela conformidade com os pronunciamentos técnicos interpretações e orientações do cpc aplicáveis a representação apropriada também exige que a entidade incluído pela revisão de pronunciamentos técnicos no 28 a escolha e aplique",
+        "motivo": "Revisão nº 28 (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "de acordo com este pronunciamento este pronunciamento estabelece uma hierarquia na orientação que a administração deve seguir na ausência de pronunciamento técnico interpretação e orientação que se aplique especificamente a um item b apresente informação incluindo suas políticas contábeis de forma que proporcione informação relevante confiável comparável e compreensível c proporcione divulgações adicionais quando o cumprimento dos requisitos específicos contidos nos pronunciamentos técnicos interpretações e orientações do cpc for insuficiente para permitir que os usuários compreendam o impacto de determinadas transações outros eventos e condições sobre a posição financeira e patrimonial e o desempenho da entidade 6d a entidade não pode retificar políticas contábeis inadequadas por meio da divulgação das políticas contábeis utilizadas ou por meio de notas explicativas ou qualquer outra divulgação explicativa incluído pela revisão de pronunciamentos técnicos no 28 6e em circunstâncias extremamente raras nas quais a administração vier a concluir que a conformidade com um requisito de pronunciamento técnico interpretação ou orientação do cpc conduziria a uma apresentação tão enganosa que entraria em conflito com o objetivo das demonstrações contábeis estabelecido no cpc 00 a entidade não deve aplicar esse requisito e deve seguir o disposto no item 6f a não ser que esse procedimento seja terminantemente vedado do ponto de vista legal e regulatório incluído pela revisão de pronunciamentos técnicos no 28 6f quando a entidade não aplicar um requisito de pronunciamento técnico interpretação ou orientação do cpc de acordo com o item 6e deve divulgar incluído pela revisão de pronunciamentos técnicos no 28 a que a administração concluiu que as demonstrações contábeis apresentam de forma apropriada a posição financeira e patrimonial o desempenho e os fluxos de caixa da entidade b que aplicou os pronunciamentos técnicos interpretações e orientações do cpc exceto pela não aplicação de um requisito específico com o propósito de obter representação adequada c o título do pronunciamento técnico interpretação ou orientação do cpc que a entidade não aplicou a natureza dessa exceção incluindo o tratamento que o pronunciamento técnico interpretação e orientação do cpc exigiria a razão pela qual esse tratamento seria tão enganoso que entraria em conflito com o objetivo das demonstrações contábeis estabelecido no cpc 00 e o tratamento efetivamente adotado e d para cada período apresentado o impacto financeiro da não aplicação do pronunciamento técnico interpretação ou orientação do cpc vigente em cada item nas demonstrações contábeis que teria sido informado caso tivesse sido cumprido o requisito não aplicado 6g quando a entidade não aplicar um requisito de um pronunciamento técnico interpretação ou orientação do cpc em período anterior e esse procedimento afetar os montantes reconhecidos nas demonstrações contábeis do período corrente ela deve proceder à divulgação estabelecida nos itens 6f c e 6f d incluído pela revisão de pronunciamentos técnicos no 28 6h o item 6g se aplica por exemplo quando a entidade deixa de adotar em um período anterior determinado requisito para a mensuração de ativos ou passivos contido em um pronunciamento técnico interpretação ou orientação do cpc e esse procedimento tem impactos na mensuração de alterações de ativos e passivos reconhecidos nas demonstrações contábeis do período corrente incluído pela revisão de pronunciamentos técnicos no 28 6i em circunstâncias extremamente raras nas quais a administração vier a concluir que a conformidade com requisito de pronunciamento técnico interpretação ou orientação do cpc conduziria a uma apresentação tão enganosa que entraria em conflito com o objetivo das demonstrações contábeis estabelecido no cpc 00 mas a estrutura regulatória vigente proibir a não aplicação do requisito a entidade deve na maior extensão possível reduzir os aspectos inadequados identificados no cumprimento estrito do pronunciamento técnico interpretação ou orientação do cpc divulgando incluído pela revisão de pronunciamentos técnicos no 28 a o título do pronunciamento técnico interpretação ou orientação do cpc em questão a natureza do requisito e as razões que levaram a administração a concluir que o cumprimento desse requisito tornaria as demonstrações contábeis tão enganosas que entraria em conflito com o objetivo das demonstrações contábeis estabelecido no cpc 00 e b para cada período apresentado os ajustes de cada item nas demonstrações contábeis que a administração concluiu serem necessários para se obter uma representação apropriada 6j para a finalidade dos itens de 6e a 6i um item de informação entra em conflito com o objetivo das demonstrações contábeis quando não representa fidedignamente as transações outros eventos e condições a que se propõe representar ou que se poderia esperar razoavelmente que representasse e consequentemente seria provável que influenciasse as decisões econômicas tomadas pelos usuários das demonstrações contábeis ao avaliar se o cumprimento de requisito específico de pronunciamento técnico interpretação ou orientação do cpc resultaria em divulgação tão distorcida a ponto de entrar em conflito com o objetivo das demonstrações contábeis estabelecido no cpc 00 a administração deve considerar incluído pela revisão de pronunciamentos técnicos no 28 a a razão pela qual o objetivo das demonstrações contábeis não é alcançado nessa circunstância particular e b como as circunstâncias da entidade diferem das circunstâncias de outras entidades que cumprem o requisito se outras entidades em circunstâncias similares cumprem o requisito há um pressuposto refutável de que o cumprimento do requisito por parte da entidade não resultaria em divulgação tão enganosa e portanto não entraria em conflito com o objetivo das demonstrações contábeis estabelecido no cpc 00 continuidade 6k quando da elaboração das demonstrações contábeis a administração deve fazer a avaliação da capacidade da entidade continuar em operação no futuro previsível as demonstrações contábeis devem ser elaboradas no pressuposto da continuidade a menos que a administração tenha intenção de liquidar a entidade ou cessar seus negócios ou ainda não possua uma alternativa realista senão a descontinuidade de suas atividades quando a administração tiver ciência ao fazer a sua avaliação de incertezas relevantes relacionadas com eventos ou condições que possam lançar dúvidas significativas acerca da capacidade da entidade continuar em operação no futuro previsível essas incertezas devem ser divulgadas quando as demonstrações contábeis não forem elaboradas no pressuposto da continuidade esse fato deve ser divulgado juntamente com as bases sobre as quais as demonstrações contábeis foram elaboradas e a razão pela qual não se pressupõe a continuidade da entidade incluído pela revisão de pronunciamentos técnicos no 28 6l ao avaliar se o pressuposto de continuidade é apropriado a administração deve levar em consideração toda a informação disponível sobre o futuro que é o período mínimo mas não limitado a esse período de doze meses a partir da data do balanço o grau de consideração depende dos fatos de cada caso quando a entidade tiver histórico de operações lucrativas e pronto acesso a recursos financeiros a conclusão acerca da adequação do pressuposto da continuidade pode ser atingida sem análise pormenorizada em outros casos a administração pode necessitar da análise de vasto conjunto de fatores relacionados com a rentabilidade corrente e esperada cronogramas de liquidação de dívidas e potenciais fontes alternativas de financiamentos para que possa suportar sua conclusão de que o pressuposto de continuidade no futuro previsível é adequado para essa entidade incluído pela revisão de pronunciamentos técnicos no 28 regime de competência 6m a entidade deve elaborar as suas demonstrações contábeis exceto para as informações de fluxos de caixa utilizando se do regime de competência incluído pela revisão de pronunciamentos técnicos no 28 6n quando o regime de competência é utilizado os itens devem ser reconhecidos como ativos passivos patrimônio líquido receitas e despesas elementos das demonstrações contábeis quando satisfazem às definições e aos critérios de reconhecimento para esses elementos contidos no cpc 00 incluído pela revisão de pronunciamentos técnicos no 28 políticas contábeis",
+        "motivo": "Revisão nº 28 (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b as definições os critérios de reconhecimento e os conceitos de mensuração para ativos passivos receitas e despesas contidos na estrutura conceitual alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "divulgação de seleção e aplicação de política contábil 27a a entidade deve divulgar informações materiais da política contábil ver item 7 as informações de política contábil são materiais se quando consideradas em conjunto com outras informações incluídas nas demonstrações contábeis da entidade pode se razoavelmente esperar que influenciem as decisões que os principais usuários das demonstrações contábeis para fins gerais tomam com base nessas demonstrações contábeis incluído pela revisão de pronunciamentos técnicos no",
+        "motivo": "Revisão nº 28 (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "27b as informações de política contábil que se relacionam com transações outros eventos ou condições imateriais e não precisam ser divulgadas as informações de política contábil podem no entanto ser materiais devido à natureza das transações relacionadas outros eventos ou condições mesmo que os valores sejam imateriais no entanto nem todas as informações de política contábil relacionadas a transações materiais outros eventos ou condições são em si materiais incluído pela revisão de pronunciamentos técnicos no 28 27c espera se que as informações de política contábil sejam materiais se os usuários das demonstrações contábeis da entidade precisarem delas para compreender outras informações relevantes nas demonstrações contábeis por exemplo é provável que a entidade considere as informações da política contábil como materiais para suas demonstrações contábeis se essas informações se relacionarem as transações outros eventos ou condições materiais e incluído pela revisão de pronunciamentos técnicos no 28 a a entidade alterou a sua política contábil durante o período das demonstrações contábeis e esta mudança resultou numa alteração material da informação nas demonstrações contábeis b a entidade escolheu a política contábil de uma ou mais opções permitidas pelos pronunciamentos interpretações e orientações do cpc tal situação poderia surgir se a entidade optasse por mensurar a propriedade para investimento pelo custo histórico em vez do valor justo c a política contábil foi desenvolvida de acordo com este pronunciamento na ausência de pronunciamento interpretação ou orientação do cpc que se aplique especificamente d a política contábil refere se a uma área para a qual a entidade deve fazer julgamentos ou pressupostos significativos ao aplicar uma política contábil e a entidade divulga esses julgamentos ou pressupostos de acordo com os itens 27g e 31a ou e a o reconhecimento contábil requerido para eles é complexo e os usuários das demonstrações contábeis da entidade não entenderiam essas transações materiais outros eventos ou condições tal situação poderia surgir se a entidade aplicar mais de um cpc a uma classe de transações materiais 27d as informações de política contábil que se concentram em como a entidade aplicou os requisitos de outros pronunciamentos técnicos do cpc às suas próprias circunstâncias fornecem informações específicas da entidade que são mais úteis para os usuários das demonstrações contábeis do que as informações padronizadas ou informações que apenas duplicam ou resumem os requisitos dos pronunciamentos técnicos do cpc incluído pela revisão de pronunciamentos técnicos no 28 27e se a entidade divulgar informações de política contábil imateriais tais informações não devem obscurecer informações de política contábil materiais incluído pela revisão de pronunciamentos técnicos no 28 27f a conclusão da entidade de que as informações de política contábil são imateriais não afeta os requisitos de divulgação relacionados estabelecidos em outros pronunciamentos interpretações e orientações do cpc incluído pela revisão de pronunciamentos técnicos no 28 27g a entidade deve divulgar juntamente com sua informação de política contábil material ou em outras notas explicativas os julgamentos realizados com a exceção dos que envolvem estimativas ver item 31a que a administração fez no processo de aplicação das políticas contábeis da entidade e que têm efeito mais significativo nos montantes reconhecidos nas demonstrações contábeis incluído pela revisão de pronunciamentos técnicos no 28 27h no processo de aplicação das políticas contábeis da entidade a administração exerce diversos julgamentos além dos que envolvem estimativas que podem afetar significativamente os montantes reconhecidos nas demonstrações contábeis por exemplo a administração exerce julgamento ao definir incluído pela revisão de pronunciamentos técnicos no 28 a",
+        "motivo": "Revisão nº 28 (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "substancialmente todos os riscos e benefícios significativos da propriedade de ativos financeiros e para arrendadores os ativos sujeitos",
+        "motivo": "Revisão nº 28 (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "arrendamento são transferidos para outras entidades b se em essência determinadas vendas de bens decorrem de acordos de financiamento e portanto não dão origem a receitas de venda e c se os termos contratuais de ativo financeiro derem origem em datas especificadas a fluxos de caixa que constituam exclusivamente pagamentos de principal e juros sobre o valor do principal em aberto 27i algumas divulgações feitas de acordo com o item 27g são requeridas por outros pronunciamentos interpretações ou orientações emitidas pelo cpc por exemplo o pronunciamento técnico cpc 45 divulgação de participações em outras entidades requer que a entidade divulgue os julgamentos que foram feitos ao determinar se a entidade controla outra entidade o pronunciamento técnico cpc 28 propriedade para investimento requer a divulgação dos critérios utilizados pela entidade para distinguir a propriedade de investimento da propriedade ocupada pelo proprietário e da propriedade mantida para venda no curso ordinário dos negócios nas situações em que a classificação das propriedades é difícil incluído pela revisão de pronunciamentos técnicos no 28 divulgação de mudanças na política contábil 28 quando a",
+        "motivo": "Revisão nº 28 (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "divulgação de fontes de incerteza na estimativa 31a a entidade deve divulgar nas notas explicativas informação acerca dos pressupostos relativos ao futuro e outras fontes principais de incerteza nas estimativas ao término do período de reporte que possuam risco significativo de provocar ajuste material nos valores contábeis de ativos e passivos ao longo do próximo exercício social com respeito a esses ativos e passivos as notas explicativas devem incluir detalhes elucidativos acerca incluído pela revisão de pronunciamentos técnicos no 28 a da sua natureza e b do seu valor contábil ao término do período de reporte 31b definir os montantes de alguns ativos e passivos exige a estimativa dos efeitos de eventos futuros incertos sobre esses ativos e passivos ao término do período de reporte por exemplo na ausência de preços de mercado recentemente observados passam a ser necessárias estimativas orientadas para o futuro para mensurar o valor recuperável de ativos do imobilizado o efeito da obsolescência tecnológica nos estoques provisões sujeitas ao futuro resultado de litígio em curso e passivos de longo prazo de benefícios a empregados tais como obrigações de pensão essas estimativas envolvem pressupostos sobre esses assuntos como o risco associado aos fluxos de caixa ou taxas de desconto futuras alterações em salários e futuras alterações nos preços que afetam outros custos incluído pela revisão de pronunciamentos técnicos no 28 31c os pressupostos e outras fontes da incerteza das estimativas divulgados de acordo com o item 31a relacionam se com as estimativas que exigem os julgamentos mais difíceis subjetivos ou complexos da administração à medida em que o número de variáveis e pressupostos que afetam a possível futura solução das incertezas aumenta esses julgamentos tornam se mais subjetivos e complexos aumentando por consequência a probabilidade de ajuste material nos valores contábeis de ativos e passivos incluído pela revisão de pronunciamentos técnicos no 28 31d as divulgações descritas no item 31a não são requeridas para ativos e passivos que tenham risco significativo de que seus valores contábeis possam sofrer alteração significativa ao longo do próximo exercício social se ao término do período das demonstrações contábeis forem mensurados pelo valor justo com base em preço cotado em mercado ativo para ativo ou passivo idêntico nesse caso os valores justos podem alterar se materialmente ao longo do próximo exercício social mas essas alterações não serão fruto de pressupostos ou de outras fontes da incerteza das estimativas ao término do período das demonstrações contábeis incluído pela revisão de pronunciamentos técnicos no 28 31e as divulgações descritas no item 31a devem ser apresentadas de forma a ajudar os usuários das demonstrações contábeis a compreender os julgamentos que a administração fez acerca do futuro e sobre outras principais fontes de incerteza das estimativas a natureza e a extensão da informação a ser divulgada variam de acordo com a natureza dos pressupostos e outras circunstâncias exemplos desses tipos de divulgação são os que seguem incluído pela revisão de pronunciamentos técnicos no 28 a a natureza dos pressupostos ou de outras incertezas nas estimativas b a sensibilidade dos valores contábeis aos métodos pressupostos e estimativas subjacentes ao respectivo cálculo incluindo as razões para essa sensibilidade c a solução esperada de incerteza e a variedade de desfechos razoavelmente possíveis ao longo do próximo exercício social em relação aos valores contábeis dos ativos e passivos impactados e d uma explicação de alterações feitas nos pressupostos adotados no passado no tocante a esses ativos e passivos caso a incerteza permaneça sem solução 31f este pronunciamento não requer a divulgação de projeções ou orçamentos ao fazer as divulgações descritas no item 31a incluído pela revisão de pronunciamentos técnicos no 28 31g por vezes é impraticável divulgar a extensão dos possíveis efeitos de um pressuposto ou de outra fonte principal de incerteza das estimativas ao término do período de reporte nessas circunstâncias a entidade deve divulgar que é razoavelmente possível com base no conhecimento existente que os valores dos respectivos ativos ou passivos ao longo do próximo exercício social tenham que sofrer ajustes materiais em função da observação de uma realidade distinta em relação àqueles pressupostos assumidos em todos os casos a entidade deve divulgar a natureza e o valor contábil do ativo ou passivo específico ou classe de ativos ou passivos afetado por esses pressupostos incluído pela revisão de pronunciamentos técnicos no 28 31h as divulgações descritas no item 27g acerca de julgamentos específicos feitos pela administração no processo de aplicação das políticas contábeis da entidade não se relacionam com as divulgações das principais fontes da incerteza das estimativas descritas no item 31a incluído pela revisão de pronunciamentos técnicos no 28 31i a divulgação de alguns dos pressupostos do item 31a é requerida por outros pronunciamentos técnicos interpretações ou orientações técnicas emitidos pelo cpc por exemplo o pronunciamento técnico cpc 25 provisões passivos contingentes e ativos contingentes requer a divulgação em circunstâncias específicas de pressupostos importantes relativos a futuros eventos que afetem determinadas provisões o pronunciamento técnico cpc 46 mensuração do valor justo requer a divulgação de pressupostos significativos incluindo as técnicas de avaliação e as informações que a entidade aplica na mensuração do valor justo de ativos e de passivos que sejam avaliados pelo valor justo incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.8)"
+      },
+      {
+        "pdf": "",
+        "markdown": "data de vigência e transição",
+        "motivo": "Revisão nº 28 (p.13)"
+      },
+      {
+        "pdf": "",
+        "markdown": "54j a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 1 3 5 e 11 acrescentou os itens 3a 6a 6n 27a 27i e 31a 31i e títulos e subtítulos relacionados acrescentou um subtítulo acima do item 28 e excluiu o item 2 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28 (p.14)"
       }
     ],
     "normas/CPCs/CPC_24.md": [
@@ -5843,7 +6008,7 @@
     "normas/CPCs/CPC_20.md": "fa5e4100b26c8f0c2822c9042eedb66b5410b4309435bf3b875c33097b339c7e",
     "normas/CPCs/CPC_21.md": "4a8dab849bc8d3d3e7ba8f282eecd8720a6a7bba3d4e9388446f5659cd6f56fd",
     "normas/CPCs/CPC_22.md": "880505870430a8c80c89e37e0f235c76334824019b912a3a04fbe660af9ee973",
-    "normas/CPCs/CPC_23.md": "221e4c09a0554ab345da28c0c226d7e7d4469df4c4b1bb63b1de2811881918bc",
+    "normas/CPCs/CPC_23.md": "73a58e1d3c8ec2acf59ef003bc19da7244712d3d28f87319c932f84b9b32a1b5",
     "normas/CPCs/CPC_24.md": "1c4eb22a679b17267d2389edf3f36fb6253f8462e90783c74379403e44714c7f",
     "normas/CPCs/CPC_25.md": "1975caf97a451afe4d923d4ebd23824db61591ad42650d2e6c0a8f27aeb9fa5a",
     "normas/CPCs/CPC_26.md": "2221ef1aca81bb6e21fe5bb86d14d28c789c64e8687cc0ba4c26fa57af9455e3",
