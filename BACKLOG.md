@@ -1,64 +1,36 @@
 # Backlog
 
-Backlog do site `Wiki Standards`, com foco na experiência de consulta, na clareza editorial e na curadoria visível do acervo publicado.
+Ideias em aberto para o site `Wiki Standards`: consulta, catálogo e fontes. Não há ordem nem prazo; o trabalho em andamento fica em outros lugares:
 
-Além dos ajustes de navegação e edição, este backlog também registra melhorias de operabilidade do produto, como verificações de links, navegação e drift.
+- formatação e revisão norma a norma: [`LISTA-MESTRA-ESCOPO-EDITORIAL.md`](LISTA-MESTRA-ESCOPO-EDITORIAL.md) (o padrão e o planejamento por família estão em [`CONTROLE-EDITORIAL.md`](CONTROLE-EDITORIAL.md));
+- verificações automáticas: `npm run check` ([`CONTRIBUTING.md`](CONTRIBUTING.md)).
 
-## Operação do produto
+## Busca e navegação
 
-- [ ] Definir verificações automáticas mínimas para links, navegação e páginas-chave.
-- [ ] Documentar o fluxo de atualização do índice de busca e a validação cruzada com `_sidebar.md`.
-- [ ] Estudar referências de UX como `MDN`, `LII Cornell`, `EUR-Lex` e `NIST` para padronizar status, vigência, histórico e topo editorial.
-
-## Consistência do catálogo
-
-- [ ] Normalizar a indicação de revisão no `cpc-map.md` e nas equivalências, para que a versão vigente apareça de modo consistente em toda a navegação.
-- [ ] Explicitar o `CPC 34` como norma `a emitir` nos mapas e índices, se a intenção for manter essa ausência visível no catálogo.
-- [ ] Revisar o papel das páginas de família (`families/*.md`) versus os mapas do catálogo, para deixar clara a diferença entre entrada simples e consulta rica.
-- [ ] Avaliar se o `standards-index.md` deve ganhar uma coluna simples de `status` ou `escopo` para destacar famílias históricas, revogadas ou pendentes.
-- [ ] Avaliar se `ey-good-group-regulacao-contabil-brasileira.md` deve migrar para uma área de apoio mais explícita, separada do índice principal.
-
-## Expansão de fontes
-
-- [ ] Definir uma taxonomia explícita de `tipo de fonte` para orientar futuras expansões: `norma`, `interpretação`, `equivalência`, `regulação setorial` e `apoio editorial`.
-- [ ] Avaliar a inclusão de `IFRS Accounting Standards` como família ou trilha separada, se houver interesse em ampliar o acervo para a fonte internacional primária.
-- [ ] Avaliar a inclusão de materiais da `IFRS Foundation` como `IFRS Sustainability Disclosure Standards` e `Management Commentary`, deixando claro se entram como normas, apoio ou consulta externa.
-- [ ] Avaliar a inclusão de reguladores e fontes setoriais brasileiras, como `CVM` e outros órgãos, apenas se houver separação clara entre norma, ato regulatório e material de apoio.
-
-## Agora
-
-- [ ] Padronizar o topo das normas com um modelo editorial consistente em todo o acervo.
-  Referência atual: piloto aplicado no `CPC 51` com código da norma, título legível e linha curta de apoio.
 - [ ] Revisar a barra de busca no tema escuro para garantir aderência completa à paleta da página.
-- [ ] Refinar o comportamento da busca para priorizar melhor código exato, título e equivalências.
-- [ ] Criar um atalho de teclado `"/"` para focar a busca do catálogo e documentar esse fluxo.
-- [ ] Deixar os resultados da busca mais contextuais, no estilo `DocSearch`, com tipo, trecho e página de origem mais visíveis.
-- [ ] Validar a home e os cards em telas pequenas para evitar overflow e desalinhamentos.
-- [ ] Aplicar o padrão editorial do `CPC 51` nas normas mais acessadas.
-- [ ] Corrigir headings, sumários e listas corrompidos por conversão nas normas prioritárias.
+- [ ] Refinar a busca para priorizar código exato, título e equivalências.
+- [ ] Deixar os resultados mais contextuais, no estilo `DocSearch`, com tipo, trecho e página de origem.
+- [ ] Estados vazios melhores na busca, com sugestões quando não houver correspondência direta.
+- [ ] Considerar uma versão móvel própria da busca.
 - [ ] Definir uma profundidade-padrão da TOC da direita para normas longas.
-- [ ] Automatizar ou documentar a atualização do `cacheBuster` do `index.html` a cada publicação.
+- [ ] Documentar o fluxo de atualização do índice de busca e a validação cruzada com `_sidebar.md`.
 
-## Próximo
+## Páginas e catálogo
 
-- [ ] Criar uma página de siglas (`CPC`, `ICPC`, `NBC TG`, `NBC TA`, `ITG`, `CTG`, `IFRS`).
-- [ ] Adicionar metadados discretos em páginas-chave, como `Família`, `IFRS correlata` e `Atualizado em`.
-- [ ] Inserir links relacionados ao fim das consultas e páginas de curadoria.
-- [ ] Revisar títulos em caixa alta nas normas mais acessadas e alinhar a hierarquia com o sumário original.
-- [ ] Tratar notices, termos de uso e notas finais com uma regra editorial consistente de legibilidade.
-- [ ] Testar um fluxo reutilizável de reconstrução editorial com apoio de `PDF` e `DOCX`.
-- [ ] Avaliar um piloto com `pdf-inspector` para classificar PDFs e gerar Markdown preliminar localmente, mantendo OCR, conferência visual e revisão humana para os casos de baixa confiabilidade.
-
-## Depois
-
+- [ ] Página de siglas (`CPC`, `ICPC`, `NBC TG`, `NBC TA`, `ITG`, `CTG`, `IFRS`).
+- [ ] Metadados discretos em páginas-chave (`Família`, `IFRS correlata`, `Atualizado em`) e links relacionados ao fim das consultas.
+- [ ] Página curta de metodologia sobre como as equivalências foram organizadas.
 - [ ] Destacar normas mais procuradas na home ou nas consultas por família.
-- [ ] Criar uma página curta de metodologia explicando como as equivalências foram organizadas.
-- [ ] Adicionar estados vazios melhores na busca, com sugestões quando não houver correspondência direta.
-- [ ] Considerar uma versão móvel própria da busca, em vez de depender do mesmo comportamento do desktop.
-- [ ] Avaliar se vale mostrar `Última atualização` por página de catálogo.
+- [ ] Normalizar a indicação de revisão no `cpc-map.md` e nas equivalências, para a versão vigente aparecer de modo consistente.
+- [ ] Esclarecer o papel das páginas de família (`families/*.md`) frente aos mapas do catálogo.
+- [ ] Avaliar uma coluna de `status` ou `escopo` no `standards-index.md` para famílias históricas, revogadas ou pendentes.
+- [ ] Avaliar mover `ey-good-group-regulacao-contabil-brasileira.md` para uma área de apoio, fora do índice principal.
+- [ ] Estudar referências de UX (`MDN`, `LII Cornell`, `EUR-Lex`, `NIST`) para status, vigência, histórico e topo editorial.
 
-## Observações
+## Fontes
 
-- O backlog do repositório publicado deve permanecer mais enxuto e voltado ao uso do site.
-- O backlog arquitetural e de expansão do acervo maior pode continuar separado no vault principal.
-- O acompanhamento de formatação arquivo por arquivo fica na [`LISTA-MESTRA-ESCOPO-EDITORIAL.md`](LISTA-MESTRA-ESCOPO-EDITORIAL.md); o [`CONTROLE-EDITORIAL.md`](CONTROLE-EDITORIAL.md) mantém o padrão e o planejamento por família.
+- [ ] Taxonomia explícita de `tipo de fonte`: `norma`, `interpretação`, `equivalência`, `regulação setorial`, `apoio editorial`.
+- [ ] Avaliar `IFRS Accounting Standards` como família ou trilha separada.
+- [ ] Avaliar materiais da `IFRS Foundation` (`IFRS Sustainability Disclosure Standards`, `Management Commentary`), definindo se entram como norma, apoio ou consulta externa.
+- [ ] Avaliar reguladores brasileiros (`CVM` e outros), só com separação clara entre norma, ato regulatório e apoio.
+- [ ] Avaliar `pdf-inspector` para classificar PDFs e gerar Markdown preliminar, mantendo conferência visual e revisão humana nos casos de baixa confiabilidade.
