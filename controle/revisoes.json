@@ -94,7 +94,7 @@
     "normas/CPCs/CPC_18.md": 1,
     "normas/CPCs/CPC_19.md": 11,
     "normas/CPCs/CPC_20.md": 7,
-    "normas/CPCs/CPC_21.md": 13,
+    "normas/CPCs/CPC_21.md": 35,
     "normas/CPCs/CPC_22.md": 5,
     "normas/CPCs/CPC_23.md": 18,
     "normas/CPCs/CPC_24.md": 5,
@@ -343,10 +343,10 @@
     "normas/CPCs/CPC_21.md": {
       "arquivo": "CPCs/CPC 21.pdf",
       "sha256": "8a8bb7c6f69e27070372509e40637f741fc017696bf393682cb47e30fcc376f2",
-      "conferido_em": "2026-11-29",
+      "conferido_em": "2026-12-06",
       "revisao": "CPC21_R1_rev 20",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 22
     },
     "normas/CPCs/CPC_22.md": {
       "arquivo": "CPCs/CPC 22.pdf",
@@ -2197,6 +2197,126 @@
         "pdf": "cpc21 r1 rev 20",
         "markdown": "",
         "motivo": "rodapé da p.1 (CPC21_R1_rev 20), que o verificador não reconhece por estar só nesta página com o sumário (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "demonstração contábil intermediária significa uma demonstração contábil contendo um conjunto completo de demonstrações contábeis assim como descrito no pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis ou um conjunto de demonstrações contábeis condensadas assim como descrito neste pronunciamento de período intermediário alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5 o cpc 51 define um conjunto completo de demonstrações contábeis como incluindo os seguintes componentes alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a demonstração ou demonstrações de desempenho financeiro do período alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b balanço patrimonial ao final do período alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "e notas explicativas referentes ao período de reporte alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ea informações comparativas relativas ao período anterior conforme especificado nos itens 31 e 32 do cpc 51 alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "f balanço patrimonial no início do período anterior se exigido pelo item 37 do cpc 51 e alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "g demonstração do valor adicionado do período conforme pronunciamento técnico cpc 09 demonstração do valor adicionado se exigido legalmente ou por algum órgão regulador ou mesmo se apresentada voluntariamente alterada pela revisão de pronunciamentos técnicos no 28 a entidade pode usar títulos para as demonstrações diferentes daqueles usados neste pronunciamento por exemplo uma entidade pode utilizar o título demonstração da posição financeira em vez de balanço patrimonial incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "7 este pronunciamento não proíbe ou desencoraja as entidades de divulgarem ou publicarem o conjunto completo de demonstrações contábeis como descrito no cpc 51 nos seus relatórios intermediários em vez das demonstrações contábeis condensadas e das notas explicativas selecionadas este pronunciamento também não proíbe ou desencoraja as entidades de incluírem nas demonstrações contábeis condensadas mais do que os itens mínimos ou notas explicativas selecionadas de acordo com este pronunciamento as orientações de reconhecimento e mensuração deste pronunciamento também se aplicam às demonstrações contábeis completas que sejam apresentadas para os períodos intermediários e tais demonstrações devem incluir todas as divulgações requeridas por este pronunciamento particularmente as notas explicativas selecionadas do item 16a assim como também aquelas requeridas por outros pronunciamentos alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a demonstração condensada ou demonstrações condensadas de desempenho financeiro alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b balanço patrimonial condensado alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "8a se a entidade apresentar itens de resultado em uma demonstração do resultado separada de uma demonstração do resultado abrangente conforme descrito no item 12 b do cpc 51 ela deve apresentar as informações condensadas intermediárias a partir da demonstração do resultado alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "9 caso a entidade divulgue ou publique o conjunto completo de demonstrações contábeis no seu relatório intermediário a forma e o conteúdo dessas demonstrações devem estar em conformidade com os requisitos do cpc 51 para o conjunto completo de demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "10 se a entidade divulga ou publica o conjunto de demonstrações contábeis condensadas nos seus relatórios intermediários tais demonstrações condensadas devem incluir no mínimo cada um dos grupos ou subgrupos de contas e seus totais que foram apresentados nas demonstrações contábeis anuais mais recentes e as notas explicativas selecionadas como requeridas por este pronunciamento ao elaborar demonstrações contábeis condensadas a entidade deverá aplicar este pronunciamento e também os requisitos dos itens 41 a 45 do cpc 51 e dos itens 6a a 6n do cpc 23 base de preparação das demonstrações contábeis linhas de itens adicionais devem ser incluídas caso suas omissões façam com que a demonstração contábil intermediária fique enganosa alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "11a se a entidade apresentar itens de resultado em uma demonstração do resultado separada de uma demonstração do resultado abrangente conforme descrito no item",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b do cpc 51 ela apresentará",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "lucro básico por ação e o lucro diluído por ação na demonstração do resultado incluído pela revisão de pronunciamentos técnicos no 28 12 o",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "12 o cpc 51 proporciona orientação para a estrutura das demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "m as divulgações sobre as medidas de desempenho definidas pela administração exigidas pelos itens 121 a 125 do cpc 51 incluída pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b demonstração ou demonstrações de desempenho financeiro do período intermediário corrente e acumulado no exercício social corrente comparadas com as dos períodos intermediários do exercício social anterior corrente e acumulado no ano conforme permitido no cpc 51 o relatório intermediário pode apresentar para cada período a demonstração ou demonstrações de desempenho financeiro alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "24 o cpc 51 define informações materiais e exige divulgação separada de itens materiais inclusive por exemplo operações descontinuadas e o pronunciamento técnico cpc 23 base de apresentação das demonstrações contábeis requer divulgações separadas de itens materiais erros e alterações de políticas contábeis os dois pronunciamentos não contêm orientações quantitativas com relação à materialidade alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.8)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a por reapresentação das demonstrações contábeis de períodos intermediários anteriores do exercício social corrente e das demonstrações contábeis comparáveis de períodos intermediários de qualquer exercício social anterior que serão reapresentadas nas demonstrações contábeis anuais de acordo com o pronunciamento técnico cpc 23 ou alterada pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.12)"
+      },
+      {
+        "pdf": "",
+        "markdown": "61 a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 4 5 7 8 8a 9 10 11a 12 20 24 e 43 e acrescentou o item 16a m a entidade aplicará essas alterações quando aplicar o cpc 51 nas demonstrações contábeis intermediárias no primeiro ano de aplicação do cpc 51 uma entidade aplicará os itens c4 a c6 do",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.12)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c do cpc 51 incluído pela revisão de pronunciamentos técnicos no 28 apêndice",
+        "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.12)"
       }
     ],
     "normas/CPCs/CPC_22.md": [
@@ -5715,7 +5835,7 @@
     "normas/CPCs/CPC_18.md": "8cbb5a7b54fcf24d33ce2e4c7248502c1a5505f26e9a7e156e7b6f801594454f",
     "normas/CPCs/CPC_19.md": "3c28d45149a7921846a756f29137c7f01d090f2075320f51493d58a571cec9da",
     "normas/CPCs/CPC_20.md": "fa5e4100b26c8f0c2822c9042eedb66b5410b4309435bf3b875c33097b339c7e",
-    "normas/CPCs/CPC_21.md": "d14d9f3abcc0684a1d9d312e69ffe2612a57fb3be69fb4ebbdce71156b931d46",
+    "normas/CPCs/CPC_21.md": "5c48a2ec0e97d9d816859d87281941bd063deaf9dbcdf85ad7d3ffcfb547c7e4",
     "normas/CPCs/CPC_22.md": "880505870430a8c80c89e37e0f235c76334824019b912a3a04fbe660af9ee973",
     "normas/CPCs/CPC_23.md": "221e4c09a0554ab345da28c0c226d7e7d4469df4c4b1bb63b1de2811881918bc",
     "normas/CPCs/CPC_24.md": "1c4eb22a679b17267d2389edf3f36fb6253f8462e90783c74379403e44714c7f",

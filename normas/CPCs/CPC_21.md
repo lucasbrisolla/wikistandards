@@ -48,47 +48,76 @@ O objetivo deste Pronunciamento é estabelecer o conteúdo mínimo de uma demons
 
 Período intermediário é um período inferior àquele do exercício social completo.
 
-Demonstração contábil intermediária significa uma demonstração contábil contendo um conjunto completo de demonstrações contábeis (assim como descrito no Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis) ou um conjunto de demonstrações contábeis condensadas (assim como descrito neste Pronunciamento) de período intermediário.
+<del>Demonstração contábil intermediária significa uma demonstração contábil contendo um conjunto completo de demonstrações contábeis (assim como descrito no Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis) ou um conjunto de demonstrações contábeis condensadas (assim como descrito neste Pronunciamento) de período intermediário.</del>
+
+Demonstração contábil intermediária significa uma demonstração contábil contendo um conjunto completo de demonstrações contábeis (assim como descrito no Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis) ou um conjunto de demonstrações contábeis condensadas (assim como descrito neste Pronunciamento) de período intermediário. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Conteúdo da demonstração contábil intermediária
 
-5. O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis define um conjunto completo de demonstrações contábeis como incluindo os seguintes componentes:
-- (a) balanço patrimonial ao final do período;
-- (b) demonstrações do resultado:
-  - (i) do período;
-  - (ii) abrangente do período;
+<del>5. O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis define um conjunto completo de demonstrações contábeis como incluindo os seguintes componentes:</del>
+
+5. O CPC 51 define um conjunto completo de demonstrações contábeis como incluindo os seguintes componentes: (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
+- <del>(a) balanço patrimonial ao final do período;</del>
+- (a) demonstração (ou demonstrações) de desempenho financeiro do período; (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
+- <del>(b) demonstrações do resultado:</del>
+  - <del>(i) do período;</del>
+  - <del>(ii) abrangente do período;</del>
+- (b) balanço patrimonial ao final do período; (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
 - (c) demonstração das mutações do patrimônio líquido do período;
 - (d) demonstração dos fluxos de caixa do período;
 - <del>(e) notas explicativas, compreendendo um resumo das políticas contábeis significativas e outras informações explicativas;</del>
 - <del>(e) notas explicativas, compreendendo as políticas contábeis significativas e outras informações explicativas; (Alterada pela Revisão CPC 08)</del>
-- (e) notas explicativas, informação de política contábil material e outras informações explicativas; (Alterada pela Revisão de Pronunciamentos Técnicos n.º 20)
-- (ea) informações comparativas com o período anterior, conforme especificado nos itens 38 e 38A do Pronunciamento Técnico CPC 26; (Incluída pela Revisão CPC 03)
-- (f) o balanço patrimonial do início do período mais antigo, comparativamente apresentado, quando a entidade aplica uma política contábil retrospectivamente ou procede à republicação ou à reapresentação retrospectiva de itens das demonstrações contábeis, ou ainda quando procede à reclassificação de itens de suas demonstrações contábeis; e
-- (g) demonstração do valor adicionado do período, conforme Pronunciamento Técnico CPC 09, se exigido legalmente ou por algum órgão regulador ou mesmo se apresentada voluntariamente.
+- <del>(e) notas explicativas, informação de política contábil material e outras informações explicativas;</del> (Alterada pela Revisão de Pronunciamentos Técnicos n.º 20)
+- (e) notas explicativas referentes ao período de reporte; (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
+- <del>(ea) informações comparativas com o período anterior, conforme especificado nos itens 38 e 38A do Pronunciamento Técnico CPC 26;</del> (Incluída pela Revisão CPC 03)
+- (ea) informações comparativas relativas ao período anterior, conforme especificado nos itens 31 e 32 do CPC 51; (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
+- <del>(f) o balanço patrimonial do início do período mais antigo, comparativamente apresentado, quando a entidade aplica uma política contábil retrospectivamente ou procede à republicação ou à reapresentação retrospectiva de itens das demonstrações contábeis, ou ainda quando procede à reclassificação de itens de suas demonstrações contábeis; e</del>
+- (f) balanço patrimonial no início do período anterior, se exigido pelo item 37 do CPC 51; e (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
+- <del>(g) demonstração do valor adicionado do período, conforme Pronunciamento Técnico CPC 09, se exigido legalmente ou por algum órgão regulador ou mesmo se apresentada voluntariamente.</del>
+- (g) demonstração do valor adicionado do período, conforme Pronunciamento Técnico CPC 09 – Demonstração do Valor Adicionado, se exigido legalmente ou por algum órgão regulador ou mesmo se apresentada voluntariamente. (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
+
+A entidade pode usar títulos para as demonstrações diferentes daqueles usados neste Pronunciamento. Por exemplo, uma entidade pode utilizar o título “demonstração da posição financeira” em vez de “balanço patrimonial”. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
+
 6. No interesse da tempestividade e por considerações de custos, bem como para evitar repetições de informações previamente divulgadas, a entidade pode ser requerida a divulgar menos informações nos períodos intermediários do que em suas demonstrações contábeis anuais. Este Pronunciamento define o conteúdo mínimo da demonstração contábil intermediária como sendo as demonstrações contábeis condensadas e as notas explicativas selecionadas. A demonstração contábil intermediária tem como objetivo prover atualização com base nas últimas demonstrações contábeis anuais completas. Portanto, elas focam em novas atividades, eventos e circunstâncias e não duplicam informações previamente reportadas.
-7. Este Pronunciamento não proíbe ou desencoraja as entidades de divulgarem ou publicarem o conjunto completo de demonstrações contábeis (como descrito no Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis) nos seus relatórios intermediários, em vez das demonstrações contábeis condensadas e das notas explicativas selecionadas. Este Pronunciamento também não proíbe ou desencoraja as entidades de incluírem nas demonstrações contábeis condensadas mais do que os itens mínimos ou notas explicativas selecionadas de acordo com este Pronunciamento. As orientações de reconhecimento e mensuração deste Pronunciamento também se aplicam às demonstrações contábeis completas que sejam apresentadas para os períodos intermediários, e tais demonstrações devem incluir todas as divulgações requeridas por este Pronunciamento (particularmente as notas explicativas selecionadas do item 16A), assim como também aquelas requeridas por outros pronunciamentos.
+
+<del>7. Este Pronunciamento não proíbe ou desencoraja as entidades de divulgarem ou publicarem o conjunto completo de demonstrações contábeis (como descrito no Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis) nos seus relatórios intermediários, em vez das demonstrações contábeis condensadas e das notas explicativas selecionadas. Este Pronunciamento também não proíbe ou desencoraja as entidades de incluírem nas demonstrações contábeis condensadas mais do que os itens mínimos ou notas explicativas selecionadas de acordo com este Pronunciamento. As orientações de reconhecimento e mensuração deste Pronunciamento também se aplicam às demonstrações contábeis completas que sejam apresentadas para os períodos intermediários, e tais demonstrações devem incluir todas as divulgações requeridas por este Pronunciamento (particularmente as notas explicativas selecionadas do item 16A), assim como também aquelas requeridas por outros pronunciamentos.</del>
+
+7. Este Pronunciamento não proíbe ou desencoraja as entidades de divulgarem ou publicarem o conjunto completo de demonstrações contábeis (como descrito no CPC 51) nos seus relatórios intermediários, em vez das demonstrações contábeis condensadas e das notas explicativas selecionadas. Este Pronunciamento também não proíbe ou desencoraja as entidades de incluírem nas demonstrações contábeis condensadas mais do que os itens mínimos ou notas explicativas selecionadas de acordo com este Pronunciamento. As orientações de reconhecimento e mensuração deste Pronunciamento também se aplicam às demonstrações contábeis completas que sejam apresentadas para os períodos intermediários, e tais demonstrações devem incluir todas as divulgações requeridas por este Pronunciamento (particularmente as notas explicativas selecionadas do item 16A), assim como também aquelas requeridas por outros pronunciamentos. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Componentes mínimos da demonstração contábil intermediária
 
 8. A demonstração contábil intermediária deve incluir, pelo menos, os seguintes componentes:
-- (a) balanço patrimonial condensado;
-- (b1) demonstração condensada do resultado do exercício;
-- (b2) demonstração condensada do resultado abrangente;
+- <del>(a) balanço patrimonial condensado;</del>
+- (a) demonstração condensada (ou demonstrações condensadas) de desempenho financeiro; (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
+- <del>(b1) demonstração condensada do resultado do exercício;</del>
+- <del>(b2) demonstração condensada do resultado abrangente;</del>
+- (b) balanço patrimonial condensado; (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
 - (c) demonstração condensada das mutações do patrimônio líquido;
 - (d) demonstração condensada dos fluxos de caixa; e
 - (e) notas explicativas selecionadas.
 
-8A. A demonstração do resultado abrangente pode ser apresentada como parte da demonstração das mutações do patrimônio líquido. Ver o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis.
+<del>8A. A demonstração do resultado abrangente pode ser apresentada como parte da demonstração das mutações do patrimônio líquido. Ver o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis.</del>
+
+8A. Se a entidade apresentar itens de resultado em uma demonstração do resultado separada de uma demonstração do resultado abrangente, conforme descrito no item 12(b) do CPC 51, ela deve apresentar as informações condensadas intermediárias a partir da demonstração do resultado. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Forma e conteúdo da demonstração contábil intermediária
 
-9. Caso a entidade divulgue ou publique o conjunto completo de demonstrações contábeis no seu relatório intermediário, a forma e o conteúdo dessas demonstrações devem estar em conformidade com os requisitos do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, para o conjunto completo de demonstrações contábeis.
-10. Se a entidade divulga ou publica o conjunto de demonstrações contábeis condensadas nos seus relatórios intermediários, tais demonstrações condensadas devem incluir, no mínimo, cada um dos grupos ou subgrupos de contas e seus totais que foram apresentados nas demonstrações contábeis anuais mais recentes e as notas explicativas selecionadas como requeridas por este Pronunciamento. Linhas de itens adicionais devem ser incluídas caso suas omissões façam com que a demonstração contábil intermediária fique enganosa.
+<del>9. Caso a entidade divulgue ou publique o conjunto completo de demonstrações contábeis no seu relatório intermediário, a forma e o conteúdo dessas demonstrações devem estar em conformidade com os requisitos do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, para o conjunto completo de demonstrações contábeis.</del>
+
+9. Caso a entidade divulgue ou publique o conjunto completo de demonstrações contábeis no seu relatório intermediário, a forma e o conteúdo dessas demonstrações devem estar em conformidade com os requisitos do CPC 51 para o conjunto completo de demonstrações contábeis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
+
+<del>10. Se a entidade divulga ou publica o conjunto de demonstrações contábeis condensadas nos seus relatórios intermediários, tais demonstrações condensadas devem incluir, no mínimo, cada um dos grupos ou subgrupos de contas e seus totais que foram apresentados nas demonstrações contábeis anuais mais recentes e as notas explicativas selecionadas como requeridas por este Pronunciamento. Linhas de itens adicionais devem ser incluídas caso suas omissões façam com que a demonstração contábil intermediária fique enganosa.</del>
+
+10. Se a entidade divulga ou publica o conjunto de demonstrações contábeis condensadas nos seus relatórios intermediários, tais demonstrações condensadas devem incluir, no mínimo, cada um dos grupos ou subgrupos de contas e seus totais que foram apresentados nas demonstrações contábeis anuais mais recentes e as notas explicativas selecionadas como requeridas por este Pronunciamento. Ao elaborar demonstrações contábeis condensadas, a entidade deverá aplicar este Pronunciamento e também os requisitos dos itens 41 a 45 do CPC 51 e dos itens 6A a 6N do CPC 23 – Base de Preparação das Demonstrações Contábeis. Linhas de itens adicionais devem ser incluídas caso suas omissões façam com que a demonstração contábil intermediária fique enganosa. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 11. Na demonstração que apresenta os componentes do resultado de período intermediário, a entidade deve apresentar o lucro por ação básico e diluído para esse período quando a entidade está dentro do alcance do Pronunciamento Técnico CPC 41 - Resultado por Ação.
 
-11A. (Eliminado).
+<del>11A. (Eliminado).</del>
 
-12. O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis proporciona orientação para a estrutura das demonstrações contábeis. O Guia de Implementação do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis ilustra modos pelos quais o balanço patrimonial, a demonstração do resultado abrangente e a demonstração das mutações do patrimônio líquido devem ser apresentadas.
+11A. Se a entidade apresentar itens de resultado em uma demonstração do resultado separada de uma demonstração do resultado abrangente, conforme descrito no item 12(b) do CPC 51, ela apresentará o lucro básico por ação e o lucro diluído por ação na demonstração do resultado. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
+
+<del>12. O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis proporciona orientação para a estrutura das demonstrações contábeis. O Guia de Implementação do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis ilustra modos pelos quais o balanço patrimonial, a demonstração do resultado abrangente e a demonstração das mutações do patrimônio líquido devem ser apresentadas.</del>
+
+12. O CPC 51 proporciona orientação para a estrutura das demonstrações contábeis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 13. (Eliminado).
 14. A demonstração contábil intermediária deve ser elaborada em bases consolidadas se as demonstrações contábeis anuais mais recentes da entidade forem consolidadas. As demonstrações contábeis separadas ou individuais da controladora não são consistentes ou comparáveis com as demonstrações contábeis consolidadas anuais mais recentes. Se as demonstrações contábeis da entidade incluírem as demonstrações contábeis separadas ou individuais da controladora em adição às demonstrações contábeis consolidadas, este Pronunciamento não requer nem proíbe a inclusão das demonstrações contábeis separadas ou individuais da controladora no seu relatório intermediário.
 
@@ -142,6 +171,7 @@ Demonstração contábil intermediária significa uma demonstração contábil c
 - (j) para instrumentos financeiros, as divulgações sobre valor justo exigidas pelos itens 91 a 93(h), 94 a 96, 98 e 99 do CPC 46 - Mensuração do Valor Justo e pelos itens 25, 26 e 28 a 30 do CPC 40 - Instrumentos Financeiros: Evidenciação; (Incluída pela Revisão CPC 03)
 - (k) para entidades que se tornarem ou que deixarem de ser entidades de investimento, conforme definido no CPC 36 - Demonstrações Consolidadas, as divulgações do item 9B do CPC 45; (Incluída pela Revisão CPC 04)
 - (l) a desagregação da receita de contratos com clientes, requerida pelos itens 114 e 115 do CPC 47 - Receita de Contrato com Cliente. (Incluída pela Revisão CPC 12)
+- (m) as divulgações sobre as medidas de desempenho definidas pela administração exigidas pelos itens 121 a 125 do CPC 51. (Incluída pela Revisão de Pronunciamentos Técnicos nº 28)
 
 17 e 18. (Eliminados).
 
@@ -153,7 +183,8 @@ Demonstração contábil intermediária significa uma demonstração contábil c
 
 20. Demonstrações contábeis intermediárias devem incluir as demonstrações contábeis (condensadas ou completas) para os seguintes períodos:
 - (a) balanço patrimonial ao fim do período intermediário corrente e o balanço patrimonial comparativo do final do exercício social imediatamente anterior;
-- (b) demonstração do resultado e demonstração do resultado abrangente do período intermediário corrente e acumulado no exercício social corrente, comparadas com as dos períodos intermediários do exercício social anterior (corrente e acumulado no ano). Conforme permitido no Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis, a demonstração do resultado abrangente pode ser apresentada em quadro demonstrativo próprio ou incluída dentro das mutações do patrimônio líquido;
+- <del>(b) demonstração do resultado e demonstração do resultado abrangente do período intermediário corrente e acumulado no exercício social corrente, comparadas com as dos períodos intermediários do exercício social anterior (corrente e acumulado no ano). Conforme permitido no Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis, a demonstração do resultado abrangente pode ser apresentada em quadro demonstrativo próprio ou incluída dentro das mutações do patrimônio líquido;</del>
+- (b) demonstração (ou demonstrações) de desempenho financeiro do período intermediário corrente e acumulado no exercício social corrente, comparadas com as dos períodos intermediários do exercício social anterior (corrente e acumulado no ano). Conforme permitido no CPC 51, o relatório intermediário pode apresentar para cada período a demonstração (ou demonstrações) de desempenho financeiro; (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
 - (c) demonstração das mutações do patrimônio líquido acumuladas no ano, com demonstração comparativa também acumulada do exercício social anterior;
 - (d) demonstração dos fluxos de caixa acumulados no ano, com demonstração comparativa também acumulada do exercício social anterior.
 21. Para a entidade cujos negócios sejam altamente sazonais, podem ser úteis informações financeiras para os últimos doze meses terminados no final do período intermediário e para os doze meses anteriores comparáveis. Portanto, entidades cujos negócios são altamente sazonais são encorajadas a considerar a divulgação de tais informações em adição às informações referidas no item anterior.
@@ -163,7 +194,10 @@ Demonstração contábil intermediária significa uma demonstração contábil c
 ### Materialidade
 
 23. Ao decidir como reconhecer, mensurar, classificar ou evidenciar um item na demonstração contábil intermediária, a materialidade deve ser avaliada com relação às informações do período intermediário. Ao serem feitas tais avaliações de materialidade, deve ser reconhecido que as mensurações intermediárias podem estar assentadas em estimativas de maneira mais extensa do que as mensurações que são feitas nas demonstrações contábeis anuais.
-24. O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis e o Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro definem como material um item se a sua omissão ou incorreção puder influenciar decisões econômicas dos usuários das demonstrações contábeis. O Pronunciamento Técnico CPC 26 requer divulgações separadas de itens materiais, incluindo (por exemplo) operações descontinuadas, e o Pronunciamento Técnico CPC 23 requer divulgação de alterações de estimativas contábeis, erros e alterações de políticas contábeis. Os dois Pronunciamentos não contêm orientações quantitativas com relação à materialidade.
+
+<del>24. O Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis e o Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro definem como material um item se a sua omissão ou incorreção puder influenciar decisões econômicas dos usuários das demonstrações contábeis. O Pronunciamento Técnico CPC 26 requer divulgações separadas de itens materiais, incluindo (por exemplo) operações descontinuadas, e o Pronunciamento Técnico CPC 23 requer divulgação de alterações de estimativas contábeis, erros e alterações de políticas contábeis. Os dois Pronunciamentos não contêm orientações quantitativas com relação à materialidade.</del>
+
+24. O CPC 51 define informações materiais e exige divulgação separada de itens materiais, inclusive (por exemplo) operações descontinuadas, e o Pronunciamento Técnico CPC 23 – Base de Apresentação das Demonstrações Contábeis requer divulgações separadas de itens materiais, erros e alterações de políticas contábeis. Os dois Pronunciamentos não contêm orientações quantitativas com relação à materialidade. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 25. Enquanto o julgamento é sempre requerido na avaliação de materialidade, as decisões de reconhecimento e divulgação deste Pronunciamento se baseiam nas informações do próprio período intermediário por razões de compreensibilidade dos números intermediários. Assim, por exemplo, itens não usuais, mudanças de políticas contábeis ou de estimativas e erros são reconhecidos e divulgados com base na materialidade com relação às informações do período intermediário para evitar inferências enganosas que podem resultar da não divulgação. O objetivo principal é assegurar que a demonstração contábil intermediária inclua todas as informações que são relevantes para a compreensão das mudanças patrimoniais, econômicas e financeiras da entidade e seu desempenho durante o período intermediário.
 
 ## Divulgação nas demonstrações contábeis anuais
@@ -219,7 +253,8 @@ Demonstração contábil intermediária significa uma demonstração contábil c
 
 43. A alteração de política contábil, que não seja por especificação de novo Pronunciamento Técnico do CPC, deve ser refletida:
 
-- (a) por reapresentação das demonstrações contábeis de períodos intermediários anteriores do exercício social corrente e das demonstrações contábeis comparáveis de períodos intermediários de qualquer exercício social anterior que serão reapresentadas nas demonstrações contábeis anuais de acordo com o Pronunciamento Técnico CPC 23 Políticas Contábeis, Mudança de Estimativa e Retificação de Erro; ou
+- <del>(a) por reapresentação das demonstrações contábeis de períodos intermediários anteriores do exercício social corrente e das demonstrações contábeis comparáveis de períodos intermediários de qualquer exercício social anterior que serão reapresentadas nas demonstrações contábeis anuais de acordo com o Pronunciamento Técnico CPC 23 Políticas Contábeis, Mudança de Estimativa e Retificação de Erro; ou</del>
+- (a) por reapresentação das demonstrações contábeis de períodos intermediários anteriores do exercício social corrente e das demonstrações contábeis comparáveis de períodos intermediários de qualquer exercício social anterior que serão reapresentadas nas demonstrações contábeis anuais de acordo com o Pronunciamento Técnico CPC 23; ou (Alterada pela Revisão de Pronunciamentos Técnicos nº 28)
 - (b) quando for impraticável determinar os efeitos cumulativos no início do exercício social da aplicação da nova política contábil a todos os períodos anteriores, mediante ajuste das demonstrações contábeis de períodos intermediários anteriores do exercício social corrente e das demonstrações intermediárias comparáveis dos exercícios sociais anteriores, por aplicação da nova política contábil prospectivamente a partir da data mais antiga que for praticável.
 44. O objetivo do princípio precedente é assegurar que uma única política contábil seja aplicada a uma classe particular de transações ao longo de todo o exercício social. Pelo Pronunciamento Técnico CPC 23, a mudança de política contábil deve ser refletida pela aplicação retrospectiva, para o máximo de períodos anteriores possível, com a reapresentação das demonstrações contábeis desses períodos anteriores. Entretanto, se o montante acumulado do ajuste referente aos exercícios sociais anteriores for impraticável de ser determinado, então, pelo Pronunciamento Técnico CPC 23, a nova política contábil deve ser aplicada prospectivamente a partir da data mais antiga que for praticável. O efeito do princípio no item 43 é requerer que, dentro do exercício social corrente, qualquer mudança de política contábil seja aplicada retrospectivamente ou, se isso não for praticável, prospectivamente, desde, no máximo, o início do exercício social.
 45. Permitir que mudanças contábeis sejam refletidas em uma data intermediária dentro do exercício social seria permitir que duas políticas contábeis distintas fossem aplicadas a uma classe particular de transações dentro de um único exercício social. O resultado implicaria em dificuldades de alocações intermediárias, resultados operacionais obscuros e análise e compreensibilidade prejudicadas para as informações do período intermediário.
@@ -231,6 +266,8 @@ Demonstração contábil intermediária significa uma demonstração contábil c
 47 a 53. (Eliminados).
 
 60. A Revisão de Pronunciamentos Técnicos n.º 20, aprovada pelo CPC em 11 de março de 2022, alterou a letra e do item 5. A vigência desta Revisão será estabelecida pelos órgãos reguladores que a aprovarem, sendo que para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar esta revisão para períodos anuais com início em ou após 1º de janeiro de 2023. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 20)
+
+61. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 20, 24 e 43 e acrescentou o item 16A(m). A entidade aplicará essas alterações quando aplicar o CPC 51. Nas demonstrações contábeis intermediárias no primeiro ano de aplicação do CPC 51, uma entidade aplicará os itens C4 a C6 do Apêndice C do CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Apêndice A - Ilustração de períodos requeridos a serem apresentados
 
