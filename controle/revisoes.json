@@ -199,7 +199,7 @@
     "normas/CPCs/CPC_03.md": {
       "arquivo": "CPCs/CPC 03.pdf",
       "sha256": "0aa75f14f80cf45e0c9de00e1d5e52f52e368c0d73ffa41ea9d67e37d277571c",
-      "conferido_em": "2026-12-05",
+      "conferido_em": "2026-12-06",
       "revisao": "CPC_03(R2)_Rev_24",
       "sem_explicacao": 0,
       "tachados_a_conferir": 27
@@ -5822,7 +5822,7 @@
     "normas/CPCs/CPC_00.md": "7fa5fb041a314c1765eef54597d9bcc41f3760c455ee415152e925666c76519d",
     "normas/CPCs/CPC_01.md": "98bdb738be0136b3060ec88f88de6ec5a53b24d112cc2151dc7578016d2d3355",
     "normas/CPCs/CPC_02.md": "2b2f12de5b88f5d37c37c5271e6d2f30a6a642fb4d2536430a0097917f4758d0",
-    "normas/CPCs/CPC_03.md": "c8f575ee961d6648feebe12eff1be14be657b3d33a6849e88eae7f5af2d4027c",
+    "normas/CPCs/CPC_03.md": "9537eeccf193ed26653e68672200afcfc0fdb2b7d61c276a7904502850f8315f",
     "normas/CPCs/CPC_04.md": "1b4e936a0035dcbf6758a00f6af6f72a23d1726844143d961a6848eb52b75af2",
     "normas/CPCs/CPC_05.md": "e9c35e3dbbedebd6b3052c2d2140267eb93f2e0816de63bbc6fe177ff00ff7ec",
     "normas/CPCs/CPC_06.md": "c1bd432be4caca4bdd270b17b32e2e0a2a65c6ed8de27574400965a45b15b8d1",
