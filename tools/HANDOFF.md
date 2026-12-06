@@ -26,7 +26,6 @@ Escrito em 2026-11-24 e atualizado em 2026-12-04, fim do dia (CPC 38, 31, 25, 39
 | Pasta | O que é | Estado |
 | --- | --- | --- |
 | `wikistandards/` | repositório principal, **na `main`** | confira com `git status`; commits sem push: `git rev-list --count origin/main..main` (nada empurrado desde 27/11); branches abertas: `editorial/cpc-pme` (trabalho parcial, ver seção 4), `editorial/cpc-14` (parcial, antiga, precisa de rebase) e as de ticket já mescladas |
-| `wikistandards-t01/` | **worktree** antigo, na branch `feat/marcadores-de-imagem` (`a58680a`) | já mesclado; pode ser removido junto com as 4 branches dos tickets, quando o usuário quiser |
 | `tools/` | ferramentas locais, **sem git** | ver `README.md` ali (tabela de comandos); tem `package.json` e `node_modules` próprios (`npm install` dentro de `tools/`), com Playwright 1.65.1; `acervo-base.json` é a base do acervo para mudanças no verificador |
 | `/home/lucas/Dropbox/Obsidian Vault/3. Arquivos/Wiki Standards/PDF/<família>/` | os PDFs originais (192) | `<NORMA com espaço>.pdf`, ex.: `CPCs/CPC 02.pdf` (o da liquidação é `CPC LIQUIDAÇAO.pdf`, sem til no A). **Não existe pasta de PDFs para ICPCs** (23 normas sem fonte). |
 | `/home/lucas/Dropbox/Obsidian Vault/3. Arquivos/Wiki Standards/PDF/Revisoes/` | os PDFs das 30 Revisões do CPC (90 arquivos: documento, termo de aprovação, relatório de audiência; errata da 28) | uma subpasta por Revisão + `indice.json`; baixados com `node scripts/baixar-revisoes-cpc.mjs <pasta>` do repositório (rodar de novo só baixa as que faltam) |
