@@ -22,6 +22,8 @@
 
 O catálogo e as páginas de família ajudam a encontrar o conteúdo. Eles não substituem nem reescrevem o texto normativo.
 
+Quem vai ler ou citar as normas (pessoa ou agente) deve ver antes [`docs/consulta-por-agentes.md`](docs/consulta-por-agentes.md): quais normas foram revisadas, como ler o texto revogado e como citar.
+
 ## Licenciamento
 
 A infraestrutura do projeto usa a [licença MIT](LICENSE). Os textos normativos e outros materiais de terceiros mantêm seus próprios direitos autorais e termos de uso.

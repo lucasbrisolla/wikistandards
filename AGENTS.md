@@ -2,6 +2,8 @@
 
 Instruções canônicas para agentes que trabalham neste repositório.
 
+Para **consultar** as normas, leia `docs/consulta-por-agentes.md`. Tudo abaixo é para quem edita.
+
 ## Escopo e operação
 
 Quando o usuário indicar `wikistandards`, use diretamente a raiz deste repositório. Não procure clones, espelhos ou cópias fora dele, salvo pedido explícito. Preserve alterações locais e mantenha as mudanças focadas no pedido atual.
