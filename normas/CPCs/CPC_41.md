@@ -24,7 +24,8 @@
 | Opções put subscritas                                               | 63      |
 | AJUSTE RETROSPECTIVO                                                | 64 - 65 |
 | APRESENTAÇÃO                                                        | 66 - 69 |
-| DIVULGAÇÃO                                                    | 70 - 73A   |
+| DIVULGAÇÃO                                                    | 70 - 73C   |
+| DATA DE VIGÊNCIA                                              | 74F        |
 | APÊNDICE A1 - Guia de aplicação                               |            |
 | APÊNDICE A2 - Orientações específicas e guia de implementação |            |
 | APÊNDICE B - Exemplos ilustrativos                            |            |
@@ -49,7 +50,9 @@
 
 4. Quando a entidade apresentar tanto demonstrações consolidadas quanto demonstrações separadas elaboradas de acordo com o Pronunciamento Técnico CPC 36 -Demonstrações Consolidadas e com o Pronunciamento Técnico CPC 35 -Demonstrações Separadas, respectivamente, as divulgações exigidas por este Pronunciamento Técnico devem ser apresentadas somente com base nas informações consolidadas. A entidade que escolher divulgar o lucro por ação com base em suas demonstrações separadas deve apresentar essas informações do lucro por ação somente em sua demonstração do resultado abrangente. A entidade não deve apresentar essas informações do lucro por ação nas demonstrações consolidadas. (Alterado pela Revisão CPC 03)
 
-4A. Como a companhia apresenta, conforme os itens 81 e 82 do Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis, os componentes do lucro ou prejuízo na demonstração do resultado em separado, ela deve apresentar o resultado por ação somente na demonstração do resultado do período.
+<del>4A. Como a companhia apresenta, conforme os itens 81 e 82 do Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis, os componentes do lucro ou prejuízo na demonstração do resultado em separado, ela deve apresentar o resultado por ação somente na demonstração do resultado do período.</del>
+
+4A. Se a entidade apresentar os itens de resultado em uma demonstração de resultado separada de uma demonstração do resultado abrangente, conforme o item 12(b) do Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis, ela deve apresentar o resultado por ação somente na demonstração de resultado. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Definições
 
@@ -97,7 +100,9 @@ Opções put sobre ações ordinárias são contratos que dão ao seu titular o 
 
 No caso de balanço consolidado, o lucro ou prejuízo atribuível à companhia se refere à parcela da companhia controladora. Portanto, devem ser excluídas as participações dos não controladores.
 
-13. Todos os itens de receitas e despesas atribuíveis aos titulares de ações ordinárias da companhia que forem reconhecidos no período, incluindo despesas com tributos e dividendos de ações preferenciais classificadas como passivos, devem ser incluídos na determinação de lucro ou prejuízo para o período atribuível aos titulares de ações ordinárias (ver Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis).
+<del>13. Todos os itens de receitas e despesas atribuíveis aos titulares de ações ordinárias da companhia que forem reconhecidos no período, incluindo despesas com tributos e dividendos de ações preferenciais classificadas como passivos, devem ser incluídos na determinação de lucro ou prejuízo para o período atribuível aos titulares de ações ordinárias (ver Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis).</del>
+
+13. Todos os itens de receitas e despesas atribuíveis aos titulares de ações ordinárias da entidade que forem reconhecidos no período, incluindo despesas com tributos e dividendos de ações preferenciais classificadas como passivos, devem ser incluídos na determinação de lucro ou prejuízo para o período atribuível aos titulares de ações ordinárias (ver CPC 51). (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 14. O valor, após tributos dos dividendos preferenciais, que é deduzido dos resultados corresponde:
 - (a) à quantia, após tributos, de quaisquer dividendos preferenciais de ações preferenciais não cumulativas declaradas relativas ao período; e
 - (b) à quantia, após tributos, dos dividendos preferenciais de ações preferenciais cumulativas exigidas para o período, quer os dividendos tenham, ou não, sido declarados. O valor de dividendos preferenciais do período não inclui a quantia de quaisquer dividendos preferenciais de ações preferenciais cumulativas pagas ou declaradas durante o período corrente relativo a períodos anteriores.
@@ -245,11 +250,17 @@ Contudo, o exercício ou a conversão não deve ser presumido para fins de cálc
 66. A companhia deve apresentar os resultados por ação básico e diluído na demonstração do resultado para o lucro ou prejuízo das operações continuadas atribuível aos titulares de capital próprio ordinário da companhia e, relativamente, ao lucro ou prejuízo atribuível aos titulares de capital próprio ordinário da companhia durante o período para cada classe de ações ordinárias que tenha direito diferente de participação no lucro durante o período. A companhia deve apresentar os resultados por ação básicos e diluídos com igual destaque para todos os períodos apresentados.
 67. Os resultados por ação devem ser apresentados para cada período para o qual seja apresentada demonstração do resultado. Se os resultados diluídos por ação forem reportados para pelo menos um período, devem ser reportados para todos os períodos apresentados, mesmo que sejam iguais aos resultados básicos por ação. Se os resultados básicos e diluídos por ação forem iguais, pode ser feita apresentação dupla em uma única linha da demonstração do resultado.
 
-67A. Como a companhia apresenta os componentes do lucro ou prejuízo na demonstração à parte (itens 81 e 82 do Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis), ela deve apresentar resultados por ação básicos e diluídos, como requerido nos itens 66 e 67 naquela demonstração separada.
+<del>67A. Como a companhia apresenta os componentes do lucro ou prejuízo na demonstração à parte (itens 81 e 82 do Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis), ela deve apresentar resultados por ação básicos e diluídos, como requerido nos itens 66 e 67 naquela demonstração separada.</del>
 
-68. A companhia que reportar operação descontinuada deve divulgar os resultados por ação básicos e diluídos relativamente à operação descontinuada, seja na própria demonstração do resultado ou em notas explicativas.
+67A. Se a entidade apresentar itens de resultado em uma demonstração do resultado separada de uma demonstração do resultado abrangente, conforme descrito no item 12(b) do CPC 51, ela apresentará o lucro básico e o diluído por ação, conforme exigido nos itens 66 e 67, na demonstração do resultado. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
-68A. Como a companhia apresenta os componentes do lucro ou prejuízo na demonstração à parte (itens 81 e 82 do Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis), ela deve apresentar os resultados por ação básicos e diluídos para a operação descontinuada, como requerido no item 68, naquela demonstração separada ou em notas explicativas.
+<del>68. A companhia que reportar operação descontinuada deve divulgar os resultados por ação básicos e diluídos relativamente à operação descontinuada, seja na própria demonstração do resultado ou em notas explicativas.</del>
+
+68. A entidade que reportar operação descontinuada deve apresentar os resultados por ação básicos e diluídos relativamente à operação descontinuada, demonstração do resultado ou deve divulgar essas informações em notas explicativas. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
+
+<del>68A. Como a companhia apresenta os componentes do lucro ou prejuízo na demonstração à parte (itens 81 e 82 do Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis), ela deve apresentar os resultados por ação básicos e diluídos para a operação descontinuada, como requerido no item 68, naquela demonstração separada ou em notas explicativas.</del>
+
+68A. Se a entidade apresentar itens de resultado em uma demonstração do resultado separada de uma demonstração do resultado abrangente, conforme descrito no item 12(b) do CPC 51, ela apresentará o lucro básico e o diluído por ação para a operação descontinuada, conforme exigido no item 68, na demonstração do resultado ou divulgar essas informações nas notas explicativas. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 69. A companhia deve apresentar os resultados por ação básico e diluído, mesmo que os valores divulgados sejam negativos (por exemplo, prejuízo por ação).
 
@@ -271,9 +282,24 @@ Contudo, o exercício ou a conversão não deve ser presumido para fins de cálc
 Os valores dos resultados por ação não devem ser ajustados por tais transações que ocorrem após a data do balanço porque tais transações não afetam a quantidade de capital usada para produzir o resultado do período.
 
 72. Os instrumentos financeiros e outros contratos que geram ações ordinárias potenciais podem incorporar termos e condições que afetam a mensuração de resultados por ação básicos e diluídos. Esses termos e condições podem determinar se quaisquer ações ordinárias potenciais são diluidoras e, em caso afirmativo, o efeito sobre o número médio ponderado de ações com os acionistas, bem como quaisquer consequentes ajustes no lucro ou prejuízo atribuível aos titulares de capital próprio ordinário. A divulgação dos termos e condições desses instrumentos financeiros e outros contratos é encorajada, se não for exigida (ver Pronunciamento Técnico CPC 40 - Instrumentos Financeiros: Evidenciação).
-73. Se a companhia divulgar, além dos resultados por ação básico e diluído, valores por ação usando um componente relatado na demonstração do resultado diferente do exigido por este Pronunciamento, tais valores devem ser calculados usando o número médio ponderado de ações ordinárias determinado de acordo com este Pronunciamento. Os valores básico e diluído por ação relativamente a esse componente devem ser divulgados com igual destaque e apresentados em notas explicativas. A companhia deve indicar a base segundo a qual o numerador é determinado, incluindo se os valores por ação são antes ou depois dos tributos. Se um componente da demonstração do resultado for usado e esse não for apresentado como item de linha na demonstração do resultado, deve ser fornecida conciliação entre o componente usado e o item de linha que esteja constando da demonstração do resultado.
 
-73A. O item 73 também se aplica a companhias que divulgam, além do resultado por ação básico e diluído, valores por ação usando um componente apresentado na demonstração do resultado (como descrito nos itens 81 e 82 do Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis), que não o requerido por este Pronunciamento.
+<del>73. Se a companhia divulgar, além dos resultados por ação básico e diluído, valores por ação usando um componente relatado na demonstração do resultado diferente do exigido por este Pronunciamento, tais valores devem ser calculados usando o número médio ponderado de ações ordinárias determinado de acordo com este Pronunciamento. Os valores básico e diluído por ação relativamente a esse componente devem ser divulgados com igual destaque e apresentados em notas explicativas. A companhia deve indicar a base segundo a qual o numerador é determinado, incluindo se os valores por ação são antes ou depois dos tributos. Se um componente da demonstração do resultado for usado e esse não for apresentado como item de linha na demonstração do resultado, deve ser fornecida conciliação entre o componente usado e o item de linha que esteja constando da demonstração do resultado.</del> (Eliminado pela Revisão de Pronunciamentos Técnicos nº 28)
+
+<del>73A. O item 73 também se aplica a companhias que divulgam, além do resultado por ação básico e diluído, valores por ação usando um componente apresentado na demonstração do resultado (como descrito nos itens 81 e 82 do Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis), que não o requerido por este Pronunciamento.</del> (Eliminado pela Revisão de Pronunciamentos Técnicos nº 28)
+
+73B. Além de apresentar o lucro básico por ação e o lucro diluído por ação exigidos por este Pronunciamento, a entidade está autorizada a divulgar nas notas explicativas os valores adicionais por ação usando uma medida de desempenho como numerador diferente daquele exigido pelos itens 12 a 18 e 33 a 35. Contudo, esse(s) numerador(es) será(ão) o(s) valor(es) atribuível(s) aos titulares de ações ordinárias da controladora de: (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
+- (a) um total ou subtotal nos itens 69, 86 e 118 do CPC 51; ou
+- (b) uma medida de desempenho definida pela administração, conforme definido no item 117 do CPC 51.
+
+73C. Se, ao aplicar o item 73B, uma entidade divulga um valor adicional por ação, a entidade: (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
+- (a) divulgará os valores básicos e diluídos adicionais por ação com igual destaque.
+- (b) calculará o valor adicional por ação utilizando o número médio ponderado de ações ordinárias determinado de acordo com este Pronunciamento.
+- (c) divulgará o valor adicional por ação nas notas explicativas. Essas informações não podem ser apresentadas nas demonstrações contábeis primárias.
+- (d) divulgará as informações exigidas pelos itens 121 a 125 do CPC 51 para os numeradores que são medidas de desempenho definidas pela administração.
+
+## Data de vigência
+
+74F. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 4A, 13, 67A, 68, 68A, acrescentou os itens 73B e 73C e excluiu os itens 73 e 73A. A entidade deve aplicar essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Apêndice A1 -Guia de aplicação
 

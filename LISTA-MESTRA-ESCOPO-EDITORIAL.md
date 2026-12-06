@@ -68,7 +68,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/CPCs/CPC_38.md` — `52.223` palavras
 - [x] `normas/CPCs/CPC_39.md` — `19.800` palavras
 - [x] `normas/CPCs/CPC_40.md` — `30.344` palavras
-- [x] `normas/CPCs/CPC_41.md` — `23.806` palavras
+- [x] `normas/CPCs/CPC_41.md` — `24.386` palavras
 - [x] `normas/CPCs/CPC_42.md` — `3.226` palavras
 - [x] `normas/CPCs/CPC_43.md` — `2.665` palavras
 - [x] `normas/CPCs/CPC_44.md` — `1.558` palavras
