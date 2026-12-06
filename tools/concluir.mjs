@@ -55,6 +55,7 @@ function main(argv) {
     return 1;
   }
   execFileSync(process.execPath, ['scripts/gerar-lista-mestra.mjs'], { cwd: RAIZ_DO_SITE, stdio: 'ignore' });
+  execFileSync(process.execPath, ['scripts/gerar-indice.mjs'], { cwd: RAIZ_DO_SITE, stdio: 'ignore' });
   const conf = r.registro === SEM_FONTE ? 'sem fonte (sem PDF)' : `${r.registro.arquivo} (${r.registro.revisao}), ${r.registro.tachados_a_conferir} linha(s) de tachado a conferir`;
   console.log(`${norma} concluída: ${r.dels} <del>; conferência: ${conf}. Lista-mestra regenerada; falta o commit.`);
   return 0;

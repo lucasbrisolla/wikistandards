@@ -21,6 +21,7 @@ git config core.hooksPath .githooks      # roda o `check` a cada commit
 | `npm test` | Testes de `scripts/` (regra de palavras, normalizador, guarda, lint das normas) | dentro do `check` |
 | `npm run lint:normas` | Lint editorial das normas (`normas/`), com erros e avisos | o `check` roda só os erros (`--erros`) |
 | `npm run lista` | Gera a lista-mestra; com `-- --check` só confere se está em dia | o `check` usa a conferência |
+| `npm run indice` | Gera `normas/INDEX.json` (estado de cada norma, Revisões incorporadas); com `-- --check` só confere | o `check` usa a conferência; rode depois de `concluir` ou de `incorporar-revisao` |
 
 ## Mudando a interface
 
@@ -62,4 +63,4 @@ O documento da Revisão marca o que sai (tachado) e o que entra (sublinhado). Na
 - **Nota de rodapé:** `<sup>*</sup>` no ponto citado e o texto da nota logo depois do item, nunca no meio de uma lista.
 - **Seção de vigência que a norma não tem:** crie o título com o nome que a Revisão usa.
 - **Depois de aplicar o texto: mudou o texto, reconfira.** Numa norma já conferida, qualquer mudança de texto deixa a conferência velha, e o lint acusa `conferencia-velha` (erro em norma concluída). O texto da Revisão não está no PDF compilado, então o verificador acusa divergência: confira cada uma e aceite com o motivo "texto da Revisão … incorporada" (`aceitar --gravar`, nas ferramentas do mantenedor, já registra a conferência de novo). Todo `<del>` novo entra em `tachados`: `node scripts/estado.mjs registrar-tachados <norma>`.
-- **Por último, marque a Revisão:** `node scripts/estado.mjs incorporar-revisao <número> <norma>`. O comando recusa enquanto a conferência da norma estiver velha. `node scripts/estado.mjs conferencia-velha` lista as que faltam reconferir.
+- **Por último, marque a Revisão:** `node scripts/estado.mjs incorporar-revisao <número> <norma>` e, em seguida, `npm run indice` (o `aplicar.py` já faz isso ao chamar `incorporar`). O comando recusa enquanto a conferência da norma estiver velha. `node scripts/estado.mjs conferencia-velha` lista as que faltam reconferir.

@@ -1,0 +1,2450 @@
+{
+  "_leia": "Gerado por scripts/gerar-indice.mjs; não edite à mão. Só estado \"concluida\" foi conferido contra o PDF; \"bruta\" é extração sem revisão. Como ler: docs/consulta-por-agentes.md.",
+  "familias": [
+    {
+      "nome": "CPCs",
+      "total": 53,
+      "concluidas": 53
+    },
+    {
+      "nome": "ICPCs",
+      "total": 23,
+      "concluidas": 23
+    },
+    {
+      "nome": "NBC TA/CTA",
+      "total": 68,
+      "concluidas": 0
+    },
+    {
+      "nome": "NBC TG/ITG/CTG/OTG",
+      "total": 70,
+      "concluidas": 0
+    },
+    {
+      "nome": "NBC TI",
+      "total": 1,
+      "concluidas": 0
+    }
+  ],
+  "normas": [
+    {
+      "arquivo": "normas/CPCs/CPC_00.md",
+      "familia": "CPCs",
+      "codigo": "CPC 00 (R2)",
+      "titulo": "Estrutura Conceitual para Relatório Financeiro",
+      "estado": "concluida",
+      "palavras": 30172,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_01.md",
+      "familia": "CPCs",
+      "codigo": "CPC 01 (R1)",
+      "titulo": "Redução ao Valor Recuperável de Ativos",
+      "estado": "concluida",
+      "palavras": 21711,
+      "trechos_revogados": 40,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_02.md",
+      "familia": "CPCs",
+      "codigo": "CPC 02 (R2)",
+      "titulo": "Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis",
+      "estado": "concluida",
+      "palavras": 11575,
+      "trechos_revogados": 21,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_03.md",
+      "familia": "CPCs",
+      "codigo": "CPC 03 (R2)",
+      "titulo": "Demonstração dos fluxos de caixa",
+      "estado": "concluida",
+      "palavras": 11774,
+      "trechos_revogados": 36,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        },
+        {
+          "numero": 29,
+          "vigencia": "a definir pelos órgãos reguladores"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_04.md",
+      "familia": "CPCs",
+      "codigo": "CPC 04 (R1)",
+      "titulo": "Ativo Intangível",
+      "estado": "concluida",
+      "palavras": 18685,
+      "trechos_revogados": 44,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_05.md",
+      "familia": "CPCs",
+      "codigo": "CPC 05 (R1)",
+      "titulo": "Divulgação sobre Partes Relacionadas",
+      "estado": "concluida",
+      "palavras": 5891,
+      "trechos_revogados": 13,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_06.md",
+      "familia": "CPCs",
+      "codigo": "CPC 06 (R2)",
+      "titulo": "Arrendamentos",
+      "estado": "concluida",
+      "palavras": 18442,
+      "trechos_revogados": 4,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_07.md",
+      "familia": "CPCs",
+      "codigo": "CPC 07 (R1)",
+      "titulo": "Subvenção e Assistência Governamentais",
+      "estado": "concluida",
+      "palavras": 4532,
+      "trechos_revogados": 5,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_08.md",
+      "familia": "CPCs",
+      "codigo": "CPC 08 (R1)",
+      "titulo": "Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários",
+      "estado": "concluida",
+      "palavras": 6017,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_09.md",
+      "familia": "CPCs",
+      "codigo": "CPC 09 (R1)",
+      "titulo": "Demonstração do Valor Adicionado",
+      "estado": "concluida",
+      "palavras": 11701,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_10.md",
+      "familia": "CPCs",
+      "codigo": "CPC 10 (R1)",
+      "titulo": "Pagamento Baseado em Ações",
+      "estado": "concluida",
+      "palavras": 19539,
+      "trechos_revogados": 12,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_11.md",
+      "familia": "CPCs",
+      "codigo": "CPC 11",
+      "titulo": "Contratos de Seguro",
+      "estado": "concluida",
+      "palavras": 18563,
+      "trechos_revogados": 44,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_12.md",
+      "familia": "CPCs",
+      "codigo": "CPC 12 (R1)",
+      "titulo": "Ajuste a Valor Presente",
+      "estado": "concluida",
+      "palavras": 10849,
+      "trechos_revogados": 2,
+      "revisoes_do_cpc": [
+        {
+          "numero": 29,
+          "vigencia": "a definir pelos órgãos reguladores"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_13.md",
+      "familia": "CPCs",
+      "codigo": "CPC 13",
+      "titulo": "Adoção Inicial da Lei nº 11.638/07 e da Medida Provisória nº 449/08",
+      "estado": "concluida",
+      "palavras": 5810,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_14.md",
+      "familia": "CPCs",
+      "codigo": "CPC 14",
+      "titulo": "Instrumentos Financeiros: Reconhecimento, Mensuração e Evidenciação",
+      "estado": "concluida",
+      "palavras": 23796,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_15.md",
+      "familia": "CPCs",
+      "codigo": "CPC 15 (R1)",
+      "titulo": "Combinação de Negócios",
+      "estado": "concluida",
+      "palavras": 36874,
+      "trechos_revogados": 74,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_16.md",
+      "familia": "CPCs",
+      "codigo": "CPC 16 (R1)",
+      "titulo": "Estoques",
+      "estado": "concluida",
+      "palavras": 4925,
+      "trechos_revogados": 13,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_17.md",
+      "familia": "CPCs",
+      "codigo": "CPC 17 (R1)",
+      "titulo": "Contratos de Construção",
+      "estado": "concluida",
+      "palavras": 5507,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_18.md",
+      "familia": "CPCs",
+      "codigo": "CPC 18 (R3)",
+      "titulo": "Investimento em Coligada e em Empreendimento Controlado em Conjunto",
+      "estado": "concluida",
+      "palavras": 6335,
+      "trechos_revogados": 1,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_19.md",
+      "familia": "CPCs",
+      "codigo": "CPC 19 (R2)",
+      "titulo": "Negócios em Conjunto",
+      "estado": "concluida",
+      "palavras": 16421,
+      "trechos_revogados": 11,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_20.md",
+      "familia": "CPCs",
+      "codigo": "CPC 20 (R1)",
+      "titulo": "Custos de Empréstimos",
+      "estado": "concluida",
+      "palavras": 2389,
+      "trechos_revogados": 7,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_21.md",
+      "familia": "CPCs",
+      "codigo": "CPC 21 (R1)",
+      "titulo": "Demonstração Intermediária",
+      "estado": "concluida",
+      "palavras": 12209,
+      "trechos_revogados": 35,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_22.md",
+      "familia": "CPCs",
+      "codigo": "CPC 22",
+      "titulo": "Informações por Segmento",
+      "estado": "concluida",
+      "palavras": 6182,
+      "trechos_revogados": 5,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_23.md",
+      "familia": "CPCs",
+      "codigo": "CPC 23",
+      "titulo": "Base de Preparação das Demonstrações Contábeis",
+      "estado": "concluida",
+      "palavras": 9619,
+      "trechos_revogados": 23,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_24.md",
+      "familia": "CPCs",
+      "codigo": "CPC 24",
+      "titulo": "Evento Subsequente",
+      "estado": "concluida",
+      "palavras": 2898,
+      "trechos_revogados": 5,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_25.md",
+      "familia": "CPCs",
+      "codigo": "CPC 25",
+      "titulo": "Provisões, Passivos Contingentes e Ativos Contingentes",
+      "estado": "concluida",
+      "palavras": 11692,
+      "trechos_revogados": 28,
+      "revisoes_do_cpc": [
+        {
+          "numero": 29,
+          "vigencia": "a definir pelos órgãos reguladores"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_26.md",
+      "familia": "CPCs",
+      "codigo": "CPC 26 (R1)",
+      "titulo": "Apresentação das Demonstrações Contábeis",
+      "estado": "concluida",
+      "palavras": 23555,
+      "trechos_revogados": 119,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_27.md",
+      "familia": "CPCs",
+      "codigo": "CPC 27",
+      "titulo": "Ativo Imobilizado",
+      "estado": "concluida",
+      "palavras": 9369,
+      "trechos_revogados": 26,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_28.md",
+      "familia": "CPCs",
+      "codigo": "CPC 28",
+      "titulo": "Propriedade para Investimento",
+      "estado": "concluida",
+      "palavras": 12627,
+      "trechos_revogados": 72,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_29.md",
+      "familia": "CPCs",
+      "codigo": "CPC 29",
+      "titulo": "Ativo Biológico e Produto Agrícola",
+      "estado": "concluida",
+      "palavras": 7058,
+      "trechos_revogados": 63,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_30.md",
+      "familia": "CPCs",
+      "codigo": "CPC 30 (R1)",
+      "titulo": "Receitas",
+      "estado": "concluida",
+      "palavras": 10189,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_31.md",
+      "familia": "CPCs",
+      "codigo": "CPC 31",
+      "titulo": "Ativo Não Circulante Mantido para Venda e Operação Descontinuada",
+      "estado": "concluida",
+      "palavras": 11877,
+      "trechos_revogados": 34,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_32.md",
+      "familia": "CPCs",
+      "codigo": "CPC 32",
+      "titulo": "Tributos sobre o Lucro",
+      "estado": "concluida",
+      "palavras": 29412,
+      "trechos_revogados": 54,
+      "revisoes_do_cpc": [
+        {
+          "numero": 26,
+          "vigencia": "a definir pelos órgãos reguladores"
+        },
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_33.md",
+      "familia": "CPCs",
+      "codigo": "CPC 33 (R1)",
+      "titulo": "Benefícios a Empregados",
+      "estado": "concluida",
+      "palavras": 20902,
+      "trechos_revogados": 17,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_35.md",
+      "familia": "CPCs",
+      "codigo": "CPC 35 (R2)",
+      "titulo": "Demonstrações Separadas",
+      "estado": "concluida",
+      "palavras": 3635,
+      "trechos_revogados": 36,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_36.md",
+      "familia": "CPCs",
+      "codigo": "CPC 36 (R3)",
+      "titulo": "Demonstrações Consolidadas",
+      "estado": "concluida",
+      "palavras": 24846,
+      "trechos_revogados": 34,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        },
+        {
+          "numero": 29,
+          "vigencia": "a definir pelos órgãos reguladores"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_37.md",
+      "familia": "CPCs",
+      "codigo": "CPC 37 (R1)",
+      "titulo": "Adoção Inicial das Normas Internacionais de Contabilidade",
+      "estado": "concluida",
+      "palavras": 31266,
+      "trechos_revogados": 70,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        },
+        {
+          "numero": 29,
+          "vigencia": "a definir pelos órgãos reguladores"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_38.md",
+      "familia": "CPCs",
+      "codigo": "CPC 38",
+      "titulo": "Instrumentos Financeiros: Reconhecimento e Mensuração",
+      "estado": "concluida",
+      "palavras": 52223,
+      "trechos_revogados": 72,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_39.md",
+      "familia": "CPCs",
+      "codigo": "CPC 39",
+      "titulo": "Instrumentos Financeiros: Apresentação",
+      "estado": "concluida",
+      "palavras": 19800,
+      "trechos_revogados": 48,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_40.md",
+      "familia": "CPCs",
+      "codigo": "CPC 40 (R1)",
+      "titulo": "Instrumentos Financeiros: Evidenciação",
+      "estado": "concluida",
+      "palavras": 30344,
+      "trechos_revogados": 172,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        },
+        {
+          "numero": 29,
+          "vigencia": "a definir pelos órgãos reguladores"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_41.md",
+      "familia": "CPCs",
+      "codigo": "CPC 41",
+      "titulo": "Resultado por Ação",
+      "estado": "concluida",
+      "palavras": 24387,
+      "trechos_revogados": 16,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_42.md",
+      "familia": "CPCs",
+      "codigo": "CPC 42",
+      "titulo": "Contabilidade em Economia Hiperinflacionária",
+      "estado": "concluida",
+      "palavras": 3226,
+      "trechos_revogados": 2,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_43.md",
+      "familia": "CPCs",
+      "codigo": "CPC 43 (R1)",
+      "titulo": "Adoção Inicial dos Pronunciamentos Técnicos CPC 15 a 41",
+      "estado": "concluida",
+      "palavras": 2665,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_44.md",
+      "familia": "CPCs",
+      "codigo": "CPC 44",
+      "titulo": "Demonstrações Combinadas",
+      "estado": "concluida",
+      "palavras": 1558,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_45.md",
+      "familia": "CPCs",
+      "codigo": "CPC 45",
+      "titulo": "Divulgação de Participações em Outras Entidades",
+      "estado": "concluida",
+      "palavras": 7843,
+      "trechos_revogados": 6,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_46.md",
+      "familia": "CPCs",
+      "codigo": "CPC 46",
+      "titulo": "Mensuração do Valor Justo",
+      "estado": "concluida",
+      "palavras": 29514,
+      "trechos_revogados": 4,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_47.md",
+      "familia": "CPCs",
+      "codigo": "CPC 47",
+      "titulo": "Receita de Contrato com Cliente",
+      "estado": "concluida",
+      "palavras": 25451,
+      "trechos_revogados": 10,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_48.md",
+      "familia": "CPCs",
+      "codigo": "CPC 48",
+      "titulo": "Instrumentos Financeiros",
+      "estado": "concluida",
+      "palavras": 83443,
+      "trechos_revogados": 39,
+      "revisoes_do_cpc": [
+        {
+          "numero": 26,
+          "vigencia": "a definir pelos órgãos reguladores"
+        },
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        },
+        {
+          "numero": 29,
+          "vigencia": "a definir pelos órgãos reguladores"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_49.md",
+      "familia": "CPCs",
+      "codigo": "CPC 49",
+      "titulo": "Contabilização e Relatório Contábil de Planos de Benefícios de Aposentadoria",
+      "estado": "concluida",
+      "palavras": 3854,
+      "trechos_revogados": 1,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_50.md",
+      "familia": "CPCs",
+      "codigo": "CPC 50",
+      "titulo": "Contratos de Seguro",
+      "estado": "concluida",
+      "palavras": 40298,
+      "trechos_revogados": 5,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_51.md",
+      "familia": "CPCs",
+      "codigo": "CPC 51",
+      "titulo": "Apresentação e divulgação nas demonstrações contábeis",
+      "estado": "concluida",
+      "palavras": 28328,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_LIQUIDAÇAO.md",
+      "familia": "CPCs",
+      "codigo": "CPC_LIQUIDAÇAO",
+      "titulo": null,
+      "estado": "concluida",
+      "palavras": 8427,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/CPCs/CPC_PME.md",
+      "familia": "CPCs",
+      "codigo": "CPC PME (R1)",
+      "titulo": "Contabilidade para Pequenas e Médias Empresas",
+      "estado": "concluida",
+      "palavras": 102843,
+      "trechos_revogados": 255,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_01.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 01 (R1)",
+      "titulo": "Contratos de Concessão",
+      "estado": "concluida",
+      "palavras": 9238,
+      "trechos_revogados": 14,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_02.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 02",
+      "titulo": "Contrato de Construção do Setor Imobiliário",
+      "estado": "concluida",
+      "palavras": 2370,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_03.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 03",
+      "titulo": "Aspectos Complementares das Operações de Arrendamento Mercantil",
+      "estado": "concluida",
+      "palavras": 6580,
+      "trechos_revogados": 3,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_04.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 04",
+      "titulo": "Alcance do Pronunciamento Técnico CPC 10 - Pagamento Baseado em Ações",
+      "estado": "concluida",
+      "palavras": 1314,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_05.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 05",
+      "titulo": "Pronunciamento Técnico CPC 10 - Pagamento Baseado em Ações - Transações de Ações do Grupo e em Tesouraria",
+      "estado": "concluida",
+      "palavras": 1475,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_06.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 06",
+      "titulo": "Hedge de Investimento Líquido em Operação no Exterior",
+      "estado": "concluida",
+      "palavras": 4729,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_07.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 07",
+      "titulo": "Distribuição de Lucros In Natura",
+      "estado": "concluida",
+      "palavras": 2071,
+      "trechos_revogados": 4,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_08.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 08 (R1)",
+      "titulo": "Contabilização da Proposta de Pagamento de Dividendos (BV 2011)",
+      "estado": "concluida",
+      "palavras": 2274,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_09.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 09 (R3)",
+      "titulo": "Demonstrações Contábeis Individuais, Demonstrações Separadas, Demonstrações Consolidadas e Aplicação do Método da Equivalência Patrimonial",
+      "estado": "concluida",
+      "palavras": 16148,
+      "trechos_revogados": 6,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_10.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 10",
+      "titulo": "Interpretação Sobre a Aplicação Inicial ao Ativo Imobilizado e à Propriedade para Investimento dos Pronunciamentos Técnicos CPCs 27, 28, 37 e 43",
+      "estado": "concluida",
+      "palavras": 5385,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_11.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 11",
+      "titulo": "Recebimento em Transferência de Ativos dos Clientes",
+      "estado": "concluida",
+      "palavras": 2837,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_12.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 12",
+      "titulo": "Mudanças em passivos por desativação, restauração e outros passivos similares",
+      "estado": "concluida",
+      "palavras": 3109,
+      "trechos_revogados": 3,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_13.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 13",
+      "titulo": "Direitos a Participações Decorrentes de Fundos de Desativação, Restauração e Reabilitação Ambiental",
+      "estado": "concluida",
+      "palavras": 1432,
+      "trechos_revogados": 4,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_14.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 14",
+      "titulo": "Cotas de cooperados em entidades cooperativas e instrumentos similares",
+      "estado": "concluida",
+      "palavras": 3579,
+      "trechos_revogados": 1,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_15.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 15",
+      "titulo": "Passivo decorrente de participação em mercado específico - resíduos de equipamentos eletroeletrônicos",
+      "estado": "concluida",
+      "palavras": 932,
+      "trechos_revogados": 1,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_16.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 16",
+      "titulo": "Extinção de passivos financeiros com instrumentos patrimoniais",
+      "estado": "concluida",
+      "palavras": 1330,
+      "trechos_revogados": 10,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_17.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 17",
+      "titulo": "Contratos de Concessão: Evidenciação",
+      "estado": "concluida",
+      "palavras": 963,
+      "trechos_revogados": 2,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_18.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 18",
+      "titulo": "Custos de Remoção de Estéril (Stripping) de Mina de Superfície na Fase de Produção",
+      "estado": "concluida",
+      "palavras": 2111,
+      "trechos_revogados": 1,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_19.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 19",
+      "titulo": "Tributos",
+      "estado": "concluida",
+      "palavras": 2339,
+      "trechos_revogados": 2,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_20.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 20",
+      "titulo": "Limite de ativo de benefício definido, requisitos de custeio (funding) mínimo e sua interação",
+      "estado": "concluida",
+      "palavras": 4111,
+      "trechos_revogados": 3,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_21.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 21",
+      "titulo": "Transação em moeda estrangeira e adiantamento",
+      "estado": "concluida",
+      "palavras": 1062,
+      "trechos_revogados": 2,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_22.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 22",
+      "titulo": "Incerteza sobre Tratamento de Tributos sobre o Lucro",
+      "estado": "concluida",
+      "palavras": 2054,
+      "trechos_revogados": 5,
+      "revisoes_do_cpc": [
+        {
+          "numero": 28,
+          "vigencia": "quando a entidade aplicar o CPC 51"
+        }
+      ]
+    },
+    {
+      "arquivo": "normas/ICPCs/ICPC_23.md",
+      "familia": "ICPCs",
+      "codigo": "ICPC 23",
+      "titulo": "Aplicação da Abordagem de Atualização Monetária Prevista no CPC 42",
+      "estado": "concluida",
+      "palavras": 628,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA02.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA02",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 6500,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA03.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA03",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 6955,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA04.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA04",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 5832,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA05.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA05",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1669,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA06.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA06",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 990,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA07.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA07",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1564,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA08.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA08",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2999,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA11.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA11",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 420,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA12.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA12",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3984,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA13.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA13",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2452,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA14.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA14",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1110,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA15.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA15",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1489,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA16.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA16",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 4073,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA17.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA17",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1362,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA18.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA18",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 11571,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA19.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA19",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1793,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA21.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA21",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 8038,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA22.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA22",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2319,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA23.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA23",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 10699,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA24.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA24",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2731,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA25.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA25",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 18182,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA26.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA26",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2601,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA27.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA27",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 4354,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA28.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA28",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2293,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA29.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA29",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 5278,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA30.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA30",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 16640,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA31.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA31",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 6381,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA32.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA32",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 4526,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA33.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA33",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 10177,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA34.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA34",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 10199,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCCTA35.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCCTA35",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3447,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA200(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA200(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 12762,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA210(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA210(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 12221,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA220(R3).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA220(R3)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 19645,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA230(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA230(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 6076,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA240(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA240(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 17013,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA250.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA250",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 7900,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA260(R2).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA260(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 12193,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA265.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA265",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 4616,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA300(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA300(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 6233,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA315(R2).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA315(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 46097,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA320(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA320(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 4988,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA330(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA330(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 14464,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA402.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA402",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 11275,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA450(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA450(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 7740,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA500(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA500(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 11320,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA501.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA501",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3939,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA505.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA505",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 4242,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA510(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA510(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 8859,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA520.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA520",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3006,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA530.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA530",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 5462,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA540(R2).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA540(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 27635,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA550.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA550",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 10513,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA560(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA560(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 5292,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA570.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA570",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 9936,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA580(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA580(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 7242,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA600(R2).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA600(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 30610,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA610.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA610",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 8772,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA620.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA620",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 7099,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA700.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA700",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 22720,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA701.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA701",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 9991,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA705.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA705",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 10209,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA706.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA706",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 5791,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA710(R1).md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA710(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 15170,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA720.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA720",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 17060,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA800.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA800",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 8360,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA805.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA805",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 10129,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TA_CTA/NBCTA810.md",
+      "familia": "NBC TA/CTA",
+      "codigo": "NBCTA810",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 9360,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/CTG01.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "CTG01",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 4062,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/CTG04.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "CTG04",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 5012,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/CTG05.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "CTG05",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 15375,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/CTG06.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "CTG06",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 6278,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/CTG07(R1).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "CTG07(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 5952,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/CTG08.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "CTG08",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3038,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/CTG09.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "CTG09",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 14880,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/CTG10.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "CTG10",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 12074,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG01(R1).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG01(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 17529,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG07(R1).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG07(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2335,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG08.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG08",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2344,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG09(R1).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG09(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 16949,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG10.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG10",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 5688,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG12.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG12",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3079,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG13(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG13(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2153,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG15.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG15",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1089,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG16(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG16(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2208,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG17.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG17",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1050,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG18.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG18",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2241,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG19.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG19",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2383,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG20.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG20",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 4243,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG21.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG21",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1128,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG22.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG22",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1970,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/ITG23.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "ITG23",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 748,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG01(R4).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG01(R4)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 24476,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG02(R3).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG02(R3)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 11795,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG03(R3).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG03(R3)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 10201,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG04(R4).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG04(R4)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 18648,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG05(R3).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG05(R3)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 6801,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG06(R3).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG06(R3)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 18260,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG07(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG07(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 4788,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG09(R1).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG09(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 11880,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG10(R3).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG10(R3)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 23273,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG12(R1).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG12(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3986,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG15(R4).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG15(R4)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 36782,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG16(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG16(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 5090,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG18(R4).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG18(R4)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 6303,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG19(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG19(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 18909,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG20(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG20(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3769,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG21(R4).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG21(R4)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 20725,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG22(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG22(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 6735,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG23(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG23(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 5864,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG24(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG24(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3403,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG25(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG25(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 11895,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG26(R5).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG26(R5)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 31367,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG27(R4).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG27(R4)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 9861,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG28(R4).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG28(R4)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 13423,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG29(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG29(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 7902,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG31(R4).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG31(R4)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 12493,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG32(R4).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG32(R4)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 28459,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG33(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG33(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 20687,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG35(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG35(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 5855,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG36(R3).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG36(R3)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 31522,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG37(R5).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG37(R5)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 31710,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG39(R5).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG39(R5)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 20789,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG40(R3).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG40(R3)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 40779,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG41(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG41(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 24939,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG42.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG42",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3099,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG43.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG43",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 2868,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG44.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG44",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1643,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG45(R3).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG45(R3)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 9643,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG46(R2).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG46(R2)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 31063,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG47.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG47",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 25118,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG48.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG48",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 75631,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG49.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG49",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3880,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG50.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG50",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 40378,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG51.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG51",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 28979,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTG900.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTG900",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 9737,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/NBCTGEC.md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "NBCTGEC",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 30666,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TG_ITG_CTG_OTG/OTG2003(R1).md",
+      "familia": "NBC TG/ITG/CTG/OTG",
+      "codigo": "OTG2003(R1)",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 3588,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    },
+    {
+      "arquivo": "normas/NBC_TI/RES_986.md",
+      "familia": "NBC TI",
+      "codigo": "RES_986",
+      "titulo": null,
+      "estado": "bruta",
+      "palavras": 1984,
+      "trechos_revogados": 0,
+      "revisoes_do_cpc": []
+    }
+  ]
+}
