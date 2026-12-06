@@ -1,7 +1,7 @@
 import json,re,sys
 nome=sys.argv[1]
-d=json.load(open('/tmp/claude-1000/-home-lucas-Dropbox-Obsidian-Vault/c113b8f2-059d-4877-95b1-4f5547f7bbd5/scratchpad/div.json'))
-f=f'/mnt/9618ecad-f1b2-4372-998c-efd159046c22/home/lucas/wikistandards/normas/CPCs/{nome}.md'
+d=json.load(open('/tmp/div.json'))
+f=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..', 'normas', 'CPCs')+'/'+f'{nome}.md'
 s=open(f,encoding='utf8').read()
 cur=0;n=0
 for x in d:

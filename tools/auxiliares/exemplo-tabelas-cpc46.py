@@ -1,5 +1,5 @@
 import re
-f='/mnt/9618ecad-f1b2-4372-998c-efd159046c22/home/lucas/wikistandards/normas/CPCs/CPC_46.md'
+f=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..', 'normas', 'CPCs')+'/'+'CPC_46.md'
 L=open(f,encoding='utf8').read().split('\n')
 def idx(pred,ini=0): return next(k for k in range(ini,len(L)) if pred(L[k]))
 def tr(cells,tag='td',attrs=None):

@@ -1,5 +1,5 @@
 import re
-F='/mnt/9618ecad-f1b2-4372-998c-efd159046c22/home/lucas/wikistandards/normas/CPCs/'
+F=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..', 'normas', 'CPCs')+'/'
 def load(n): return open(F+n+'.md',encoding='utf8').read().split('\n')
 def save(n,L): open(F+n+'.md','w',encoding='utf8').write('\n'.join(L))
 def blocos(L):

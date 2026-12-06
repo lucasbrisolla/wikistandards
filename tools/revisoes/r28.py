@@ -1,6 +1,6 @@
 import re, difflib
 TUDO=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), 'r28-tudo.txt')
-REPO='/mnt/9618ecad-f1b2-4372-998c-efd159046c22/home/lucas/wikistandards/'
+REPO=__import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..')) + '/'
 R28='Revisão de Pronunciamentos Técnicos nº 28'
 DATA='10 de outubro de 2025'
 sp=lambda s: re.sub(r'\s+',' ',s).strip()

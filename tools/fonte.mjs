@@ -6,10 +6,11 @@
 // nome igual ao do Markdown): normas/CPCs/CPC_02.md -> CPCs/CPC 02.pdf.
 
 import { existsSync } from 'node:fs';
+import { homedir } from 'node:os';
 import { basename, dirname, isAbsolute, join, relative, resolve } from 'node:path';
 import { RAIZ_DO_SITE } from './repo.mjs';
 
-export const PDF_DIR_PADRAO = '/home/lucas/Dropbox/Obsidian Vault/3. Arquivos/Wiki Standards/PDF';
+export const PDF_DIR_PADRAO = join(homedir(), 'Dropbox', 'Obsidian Vault', '3. Arquivos', 'Wiki Standards', 'PDF');
 
 const valorDe = (argv, opcao) => (argv.includes(opcao) ? argv[argv.indexOf(opcao) + 1] : undefined);
 
