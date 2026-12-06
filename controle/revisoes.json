@@ -111,7 +111,7 @@
     "normas/CPCs/CPC_37.md": 70,
     "normas/CPCs/CPC_38.md": 72,
     "normas/CPCs/CPC_39.md": 48,
-    "normas/CPCs/CPC_40.md": 160,
+    "normas/CPCs/CPC_40.md": 172,
     "normas/CPCs/CPC_41.md": 9,
     "normas/CPCs/CPC_42.md": 2,
     "normas/CPCs/CPC_45.md": 6,
@@ -487,10 +487,10 @@
     "normas/CPCs/CPC_40.md": {
       "arquivo": "CPCs/CPC 40.pdf",
       "sha256": "adc2405ef66915d91d26dffd0986f2267a731552cad007cb47cff343ffbba8fa",
-      "conferido_em": "2026-12-05",
+      "conferido_em": "2026-12-06",
       "revisao": "CPC_40_R1_rev 24",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 12
+      "tachados_a_conferir": 24
     },
     "normas/CPCs/CPC_41.md": {
       "arquivo": "CPCs/CPC 41.pdf",
@@ -4013,6 +4013,111 @@
         "pdf": "d e",
         "markdown": "de",
         "motivo": "Palavra partida pelo próprio PDF ('d e'); o Markdown tem 'de' (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "18 19 instrumentos financeiros classificados como patrimônio líquido de acordo com os itens 16a e 16b ou itens 16c e 16d do cpc 39 19a 19b",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "20",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "20",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "18 19 20 20",
+        "markdown": "",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "f instrumentos que são necessariamente classificados como instrumentos patrimoniais de acordo com os itens 16a e 16b ou itens 16c e 16d do cpc 39 contudo as divulgações requeridas pelos itens 19a e 19b são requeridas para esses instrumentos alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "8 o valor contábil de cada categoria",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "seguir como especificado no cpc 48 deve ser apresentado no balanço patrimonial ou divulgado nas notas explicativas alterado pela revisão de pronunciamentos técnicos no 28 a",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.7)"
+      },
+      {
+        "pdf": "",
+        "markdown": "instrumentos financeiros classificados como patrimônio líquido de acordo com os itens 16a e 16b ou itens 16c e 16d do cpc 39 19a para instrumentos financeiros com opção de venda classificados como instrumentos patrimoniais de acordo com os itens 16a e 16b do cpc 39 uma entidade divulgará na medida em que não tenha divulgado em outro lugar incluído pela revisão de pronunciamentos técnicos no 28 a dados quantitativos resumidos sobre o valor classificado como patrimônio líquido b seus objetivos políticas e processos para gerenciar a sua obrigação de recomprar ou resgatar os instrumentos quando for obrigada a fazê lo pelos titulares desses instrumentos incluindo quaisquer alterações em relação ao período anterior c a saída de caixa esperada por ocasião do resgate ou recompra dessa classe de instrumentos financeiros e d informações sobre como a saída de caixa esperada por ocasião do resgate ou recompra foi determinada 19b se uma entidade tiver reclassificado quaisquer dos seguintes instrumentos financeiros entre passivos financeiros e patrimônio líquido ela divulgará o valor reclassificado para de cada categoria passivos financeiros ou patrimônio líquido e a época e o motivo dessa reclassificação incluído pela revisão de pronunciamentos técnicos no 28 a um instrumento financeiro com opção de venda classificado como um instrumento patrimonial aplicando os itens 16a e 16b do cpc 39 ou b um instrumento que impõe à entidade uma obrigação de entregar a uma outra parte uma parcela pro rata dos ativos líquidos da entidade apenas por ocasião da liquidação da entidade e que é classificado como um instrumento patrimonial aplicando os itens 16c e 16d do cpc 39",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.14)"
+      },
+      {
+        "pdf": "",
+        "markdown": "entidade deve apresentar observados os requisitos de apresentação do cpc 51 apresentação e divulgação nas demonstrações contábeis os seguintes itens de receita despesa ganho e perda quer na demonstração do resultado abrangente ou divulgá las nas notas explicativas alterado pela revisão de pronunciamentos técnicos no 28 a",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.14)"
+      },
+      {
+        "pdf": "",
+        "markdown": "21 de acordo com o item 27a do cpc 23 base de preparação das demonstrações contábeis a entidade deve divulgar a informação de política contábil material espera se que as informações sobre a base ou bases de mensuração para instrumentos financeiros usados na preparação das demonstrações contábeis sejam informações materiais de política contábil alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.15)"
+      },
+      {
+        "pdf": "",
+        "markdown": "iv o valor reclassificado da reserva de hedge de fluxo de caixa ou da reserva de conversão de moeda estrangeira para o resultado como ajuste de reclassificação ver cpc 51 diferenciando entre os valores para os quais a contabilização de hedge tinha sido anteriormente utilizada mas para os quais os fluxos de caixa futuros protegidos não devem mais ocorrer e os valores que foram transferidos porque o item protegido afetou o resultado alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.20)"
+      },
+      {
+        "pdf": "",
+        "markdown": "v a rubrica na demonstração do resultado abrangente que inclui o ajuste de reclassificação ver cpc 51 e alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.20)"
+      },
+      {
+        "pdf": "",
+        "markdown": "24e",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.20)"
+      },
+      {
+        "pdf": "",
+        "markdown": "entidade deve fornecer a conciliação de cada componente do patrimônio líquido e a análise de outros resultados abrangentes de acordo com o cpc 51 que consideradas em conjunto alterado pela revisão de pronunciamentos técnicos no 28 a",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.20)"
+      },
+      {
+        "pdf": "",
+        "markdown": "24f a entidade deve fornecer as informações exigidas no item 24e separadamente por categoria de risco essa desagregação por risco pode ser divulgada nas notas explicativas às demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.20)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c ao descontinuar a mensuração do instrumento financeiro ou de parte desse instrumento como ao valor justo por meio do resultado o valor justo desse instrumento financeiro que se tornou o novo valor contábil de acordo com o item 6.7.4 do cpc 48 e o respectivo valor nominal ou principal exceto para fornecer informações comparativas de acordo com o cpc 51 a entidade não precisa continuar essa divulgação em períodos subsequentes alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.21)"
+      },
+      {
+        "pdf": "",
+        "markdown": "quando emitiu a revisão de pronunciamentos técnicos no 28 o cpc transferiu os requisitos de divulgar informação de política contábil material do cpc 26 para o cpc 23 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.38)"
+      },
+      {
+        "pdf": "",
+        "markdown": "44kk a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 3 8 20 21 24c 24e 24f 24g b5 b7 e b46 e acrescentou os itens 19a e 19b e um subtítulo correspondente a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28 44ll a revisão de pronunciamentos técnicos no 29 aprovada pelo cpc em 6 de fevereiro de 2026 adicionou os itens 20b 20c e 20d e alterou os itens 11a e 11b a entidade deve aplicar essas alterações quando aplicar as alterações ao cpc 48 de acordo com os itens 7.1.12 e 7.1.13 do cpc 48 incluído pela revisão de pronunciamentos técnicos no 29 44mm no período de reporte em que a entidade aplica pela primeira vez as alterações do item 44ll da revisão de pronunciamentos técnicos no 29 a entidade não é requerida a divulgar a informação que seria de outra forma requerida pelo item 28 f do cpc 23 incluído pela revisão de pronunciamentos técnicos no 29 44nn a revisão de pronunciamentos técnicos no 29 também alterou o item b38 a entidade deve aplicar estas alterações para o período anual de reporte iniciado em ou após 1o de janeiro de 2026 incluído pela revisão de pronunciamentos técnicos no 29 44oo a revisão de pronunciamentos técnicos no 29 que também alterou o cpc 48 adicionou os itens 5b a 5d 30a a 30c e 44pp a entidade deve aplicar esses itens quando aplicar as alterações ao cpc 48 se a entidade não reapresenta a informação comparativa quando aplicar inicialmente as alterações ao cpc 48 de acordo com o item 7.2.51 daquele pronunciamento técnico a entidade não deve divulgar informação comparativa para as divulgações requeridas pelos itens 30a a 30c incluído pela revisão de pronunciamentos técnicos no 29 44pp no período de reporte que a entidade aplica pela primeira vez os itens descritos no item 44oo da revisão de pronunciamentos técnicos no 29 a entidade não é requerida a divulgar a informação quantitativa que seria de outra forma requerida pelo item 28 f do cpc 23 incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.39)"
+      },
+      {
+        "pdf": "",
+        "markdown": "o item 27g do cpc 23 base de preparação das demonstrações contábeis também requer que as entidades evidenciem na nota explicativa sobre as políticas contábeis significativas ou outras notas explicativas os julgamentos excetuando aqueles envolvendo estimativas que a administração realizou no processo de aplicar as políticas contábeis da entidade e que possuem impacto mais significativo nos montantes reconhecidos nas demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.43)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b7 o item 34 a requer a divulgação de informações quantitativas sumarizadas a respeito da exposição da entidade baseada na informação fornecida internamente para o pessoal administrativo chave da entidade quando a entidade usa vários métodos para administrar sua exposição de risco deve evidenciar informações que forneçam a informação mais relevante e confiável o cpc 23 discute os termos relevância e confiabilidade alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.44)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b46 os valores que devem ser divulgados pelo item 13c c devem ser conciliados com os valores de rubricas individuais apresentados no balanço patrimonial por exemplo se a entidade que aplica os requisitos do cpc 51 agrega ou desagrega os valores apresentados em rubricas de demonstrações contábeis individuais quando a entidade fornece os valores requeridos pelo item 13c c ela deve conciliar esses valores agregados ou desagregados para os valores de rubricas individuais apresentados no balanço patrimonial alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 3(f), 8, 19A, 19B, 20, 21, 24C, 24E, 24F, 24G, 44KK, B5, B7, B46, subtítulo e nota de rodapé em 44II, que o PDF compilado não tem (p.56)"
       }
     ],
     "normas/CPCs/CPC_41.md": [
@@ -5583,7 +5688,7 @@
     "normas/CPCs/CPC_37.md": "035ccefc22df0878f1b6008a28c79b66a30cb97588d88dace3dbd0895373738e",
     "normas/CPCs/CPC_38.md": "17cd5a599236bc86548a92f0bf381d421577d514ae73f528a7386bfdde9ea5e1",
     "normas/CPCs/CPC_39.md": "9d57f2b4e7131498b7ef60948d524dadfc1b9d79f711b8dd8990c177c25b9d88",
-    "normas/CPCs/CPC_40.md": "1ea243285f60934ffaec83ed734e09f39c547a7870d51edf750b2a26ddba36b4",
+    "normas/CPCs/CPC_40.md": "a98810b36c16c487dc6dd1c50a2c5bd39ab4c3d0f7e1d51cfdeb66c6e95684fd",
     "normas/CPCs/CPC_41.md": "627677934d7a4f5308383e01ec520f6abba413d82a057c1dd4495dd34ddd733d",
     "normas/CPCs/CPC_42.md": "31469d1c555da688eb4d876700d7d8164335fceb87ab64a41d1e865efbc433a8",
     "normas/CPCs/CPC_43.md": "1c3e94ce54cd47563bfa4d4b143948404438dd14088d40cde264336e353ac1ec",

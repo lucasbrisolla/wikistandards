@@ -18,6 +18,7 @@
 | Provisão para perda com crédito                                                                                 | 16         |
 | Instrumentos financeiros compostos com múltiplos derivativos embutidos                                          | 17         |
 | Descumprimento de compromisso contratual                                                                        | 18 - 19    |
+| Instrumentos financeiros classificados como patrimônio líquido de acordo com os itens 16A e 16B ou itens 16C e 16D do CPC 39 | 19A - 19B  |
 | Demonstrações do resultado e do resultado abrangente                                                            | 20         |
 | Itens de receita, despesa, ganho ou perda                                                                       | 20         |
 | Outras divulgações                                                                                              | 21 - 30    |
@@ -94,7 +95,8 @@ IN5B. Divulgação - Transferência de Ativos Financeiros, itens 42A a 42H e B29
   - (v) direitos e obrigações de uma entidade que são instrumentos financeiros decorrentes de contratos de seguro que uma entidade emite que limitam a compensação por eventos segurados ao valor de outra forma exigido para liquidar a obrigação do titular da apólice criada pelo contrato, se a entidade decidir, de acordo com o item 8A do CPC 50, aplicar o CPC 48 em vez do CPC 50 a esses contratos. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 21)
 - <del>(e) instrumentos financeiros, contratos e obrigações decorrentes de operações de pagamento com base em ações aos quais o Pronunciamento Técnico CPC 10 - Pagamento Baseado em Ações se aplica, exceto que este Pronunciamento se aplica aos contratos dentro do âmbito dos itens 5 a 7 do Pronunciamento Técnico CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração;</del>
 - (e) instrumentos financeiros, contratos e obrigações decorrentes de operações de pagamento com base em ações aos quais o CPC 10 - Pagamento Baseado em Ações se aplica, exceto que este pronunciamento deve ser aplicado aos contratos dentro do âmbito do CPC 48; (Alterada pela Revisão CPC 12)
-- (f) instrumentos que são necessariamente classificados como instrumentos patrimoniais de acordo com os itens 16A e 16B ou itens 16C e 16D do CPC 39 - Instrumentos Financeiros: Apresentação.
+- <del>(f) instrumentos que são necessariamente classificados como instrumentos patrimoniais de acordo com os itens 16A e 16B ou itens 16C e 16D do CPC 39 - Instrumentos Financeiros: Apresentação.</del>
+- (f) instrumentos que são necessariamente classificados como instrumentos patrimoniais de acordo com os itens 16A e 16B ou itens 16C e 16D do CPC 39. Contudo, as divulgações requeridas pelos itens 19A e 19B são requeridas para esses instrumentos. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 <del>4. Este Pronunciamento se aplica a instrumentos financeiros reconhecidos e não reconhecidos. Instrumentos financeiros reconhecidos incluem ativos financeiros e passivos financeiros que estão dentro do âmbito do Pronunciamento Técnico CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração. Instrumentos financeiros não reconhecidos incluem alguns instrumentos financeiros que, embora fora do âmbito do Pronunciamento Técnico CPC 38 Instrumentos Financeiros: Reconhecimento e Mensuração, estão dentro do âmbito deste Pronunciamento (tais como alguns compromissos de empréstimo).</del>
 
@@ -128,7 +130,9 @@ IN5B. Divulgação - Transferência de Ativos Financeiros, itens 42A a 42H e B29
 
 <del>8. O valor contábil de cada categoria a seguir, tal como definido no Pronunciamento Técnico CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração, deve ser divulgado no balanço patrimonial ou nas notas explicativas:</del>
 
-8. O valor contábil de cada categoria a seguir, como especificado no CPC 48, deve ser divulgado no balanço patrimonial ou nas notas explicativas: (Alterado pela Revisão CPC 12)
+<del>8. O valor contábil de cada categoria a seguir, como especificado no CPC 48, deve ser divulgado no balanço patrimonial ou nas notas explicativas:</del> (Alterado pela Revisão CPC 12)
+
+8. O valor contábil de cada categoria a seguir, como especificado no CPC 48, deve ser apresentado no balanço patrimonial ou divulgado nas notas explicativas: (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - <del>(a) ativos financeiros pelo valor justo por meio do resultado, mostrando separadamente (i) aqueles designados dessa forma no reconhecimento inicial e (ii) os classificados como mantidos para negociação, de acordo com o Pronunciamento Técnico CPC 38 Instrumentos Financeiros: Reconhecimento e Mensuração;</del>
 - <del>(a) ativos financeiros pelo valor justo por meio do resultado, mostrando separadamente (i) aqueles designados dessa forma no reconhecimento inicial ou subsequentemente de acordo com o item 6.7.1 do CPC 48 e (ii) aqueles obrigatoriamente mensurados ao valor justo por meio do resultado, de acordo com o CPC 48;</del> (Alterada pela Revisão CPC 12)
 - (a) ativos financeiros pelo valor justo por meio do resultado, mostrando separadamente (i) aqueles designados dessa forma no reconhecimento inicial ou subsequentemente de acordo com o item 6.7.1 do CPC 48; (ii) aqueles mensurados dessa forma de acordo com a escolha no item 3.3.5 do CPC 48; (iii) aqueles mensurados dessa forma de acordo com a escolha no item 33A do CPC 39; e (iv) aqueles obrigatoriamente mensurados ao valor justo por meio do resultado, de acordo com o CPC 48; (Alterada pela Revisão de Pronunciamentos Técnicos n.º 21)
@@ -301,11 +305,25 @@ As informações requeridas por este item devem ser apresentadas em formato tabu
 - (c) no caso de renegociação dos termos contratuais antes das demonstrações contábeis serem autorizadas para emissão, os termos dessa renegociação.
 19. Se, durante o período, tiver havido descumprimentos ou violações dos acordos contratuais diferentes das descritas no item 18, a entidade deve divulgar a mesma informação exigida no item 18 se os descumprimentos ou violações permitirem que o credor exija pagamento antecipado (salvo se os descumprimentos ou violações tiverem sido sanadas, ou os termos do empréstimo tiverem sido renegociados, até a data ou antes da data das demonstrações contábeis).
 
+#### Instrumentos financeiros classificados como patrimônio líquido de acordo com os itens 16A e 16B ou itens 16C e 16D do CPC 39
+
+19A. Para instrumentos financeiros com opção de venda classificados como instrumentos patrimoniais de acordo com os itens 16A e 16B do CPC 39, uma entidade divulgará (na medida em que não tenha divulgado em outro lugar): (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
+- (a) dados quantitativos resumidos sobre o valor classificado como patrimônio líquido;
+- (b) seus objetivos, políticas e processos para gerenciar a sua obrigação de recomprar ou resgatar os instrumentos, quando for obrigada a fazê-lo pelos titulares desses instrumentos, incluindo quaisquer alterações em relação ao período anterior;
+- (c) a saída de caixa esperada por ocasião do resgate ou recompra dessa classe de instrumentos financeiros; e
+- (d) informações sobre como a saída de caixa esperada por ocasião do resgate ou recompra foi determinada.
+
+19B. Se uma entidade tiver reclassificado quaisquer dos seguintes instrumentos financeiros entre passivos financeiros e patrimônio líquido, ela divulgará o valor reclassificado para/de cada categoria (passivos financeiros ou patrimônio líquido) e a época e o motivo dessa reclassificação: (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
+- (a) um instrumento financeiro com opção de venda classificado como um instrumento patrimonial aplicando os itens 16A e 16B do CPC 39, ou
+- (b) um instrumento que impõe à entidade uma obrigação de entregar a uma outra parte uma parcela pro rata dos ativos líquidos da entidade apenas por ocasião da liquidação da entidade e que é classificado como um instrumento patrimonial aplicando os itens 16C e 16D do CPC 39.
+
 ### Demonstrações do resultado e do resultado abrangente
 
 #### Itens de receita, despesa, ganho e perda
 
-20. A entidade deve divulgar os seguintes itens de receita, despesa, ganho e perda, quer na demonstração do resultado abrangente, na demonstração do resultado ou nas notas explicativas:
+<del>20. A entidade deve divulgar os seguintes itens de receita, despesa, ganho e perda, quer na demonstração do resultado abrangente, na demonstração do resultado ou nas notas explicativas:</del>
+
+20. A entidade deve apresentar, observados os requisitos de apresentação do CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis, os seguintes itens de receita, despesa, ganho e perda, quer na demonstração do resultado abrangente ou divulgá-las nas notas explicativas: (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - (a) ganhos líquidos ou perdas líquidas em:
   - <del>(i) ativos financeiros ou passivos financeiros pelo valor justo por meio do resultado, mostrando separadamente aqueles ativos financeiros ou passivos financeiros designados como tais no reconhecimento inicial, e aqueles ativos financeiros ou passivos financeiros que são classificados como mantidos para negociação de acordo com o CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração;</del>
   - (i) ativos financeiros ou passivos financeiros pelo valor justo por meio do resultado, mostrando separadamente aqueles ativos financeiros ou passivos financeiros designados como tais no reconhecimento inicial, ou subsequentemente de acordo com o item 6.7.1 do CPC 48, e aqueles ativos financeiros ou passivos financeiros que sejam, obrigatoriamente, mensurados ao valor justo por meio do resultado de acordo com o CPC 48 (por exemplo, passivos financeiros que atendam à definição de mantidos para negociação no CPC 48). Para passivos financeiros designados como ao valor justo por meio do resultado, a entidade deve apresentar, separadamente, o valor do ganho ou da perda reconhecido em outros resultados abrangentes e o valor reconhecido no resultado; (Alterado pela Revisão CPC 12)
@@ -345,7 +363,9 @@ As informações requeridas por este item devem ser apresentadas em formato tabu
 
 <del>21. De acordo com o item 117 do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, a entidade deve divulgar, na nota explicativa sobre as políticas contábeis, as bases de mensuração usadas na elaboração das demonstrações contábeis e as outras políticas contábeis usadas que sejam relevantes para o entendimento dessas demonstrações contábeis.</del>
 
-21. De acordo com o item 117 do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, a entidade deve divulgar a informação de política contábil material. Espera-se que as informações sobre a base (ou bases) de mensuração para instrumentos financeiros usados na preparação das demonstrações contábeis sejam informações materiais de política contábil. (Alterado pela Revisão de Pronunciamentos Técnicos n.º 20)
+<del>21. De acordo com o item 117 do Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis, a entidade deve divulgar a informação de política contábil material. Espera-se que as informações sobre a base (ou bases) de mensuração para instrumentos financeiros usados na preparação das demonstrações contábeis sejam informações materiais de política contábil.</del> (Alterado pela Revisão de Pronunciamentos Técnicos n.º 20)
+
+21. De acordo com o item 27A do CPC 23 – Base de Preparação das Demonstrações Contábeis, a entidade deve divulgar a informação de política contábil material. Espera-se que as informações sobre a base (ou bases) de mensuração para instrumentos financeiros usados na preparação das demonstrações contábeis sejam informações materiais de política contábil. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 #### Contabilidade de hedge
 
@@ -451,18 +471,24 @@ As informações requeridas por este item devem ser apresentadas em formato tabu
   - (i) os ganhos ou as perdas de hedge do período do relatório, que foram reconhecidos em outros resultados abrangentes;
   - (ii) a inefetividade de hedge reconhecida no resultado;
   - (iii) a rubrica na demonstração do resultado abrangente que inclui a inefetividade de hedge reconhecida;
-  - (iv) o valor reclassificado da reserva de hedge de fluxo de caixa ou da reserva de conversão de moeda estrangeira para o resultado como ajuste de reclassificação (ver CPC 26) (diferenciando entre os valores para os quais a contabilização de hedge tinha sido anteriormente utilizada, mas para os quais os fluxos de caixa futuros protegidos não devem mais ocorrer, e os valores que foram transferidos porque o item protegido afetou o resultado);
-  - (v) a rubrica na demonstração do resultado abrangente que inclui o ajuste de reclassificação (ver CPC 26); e
+  - <del>(iv) o valor reclassificado da reserva de hedge de fluxo de caixa ou da reserva de conversão de moeda estrangeira para o resultado como ajuste de reclassificação (ver CPC 26) (diferenciando entre os valores para os quais a contabilização de hedge tinha sido anteriormente utilizada, mas para os quais os fluxos de caixa futuros protegidos não devem mais ocorrer, e os valores que foram transferidos porque o item protegido afetou o resultado);</del>
+  - (iv) o valor reclassificado da reserva de hedge de fluxo de caixa ou da reserva de conversão de moeda estrangeira para o resultado como ajuste de reclassificação (ver CPC 51) (diferenciando entre os valores para os quais a contabilização de hedge tinha sido anteriormente utilizada, mas para os quais os fluxos de caixa futuros protegidos não devem mais ocorrer, e os valores que foram transferidos porque o item protegido afetou o resultado); (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
+  - <del>(v) a rubrica na demonstração do resultado abrangente que inclui o ajuste de reclassificação (ver CPC 26); e</del>
+  - (v) a rubrica na demonstração do resultado abrangente que inclui o ajuste de reclassificação (ver CPC 51); e (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
   - (vi) para hedges de posição líquida, os ganhos ou as perdas de hedge reconhecidos em rubrica separada na demonstração do resultado abrangente (ver item 6.6.4 do CPC 48). (Incluído pela Revisão CPC 12)
 
 24D. Quando o volume de relações de hedge , às quais a isenção do item 23C se aplica, não representa os volumes normais durante o período (ou seja, o volume na data do relatório não reflete os volumes durante o período), a entidade deve divulgar esse fato e a razão pela qual ela acredita que os volumes não são representativos. (Incluído pela Revisão CPC 12)
 
-24E. A entidade deve fornecer a conciliação de cada componente do patrimônio líquido e a análise de outros resultados abrangentes de acordo com o CPC 26, que, consideradas em conjunto:
+<del>24E. A entidade deve fornecer a conciliação de cada componente do patrimônio líquido e a análise de outros resultados abrangentes de acordo com o CPC 26, que, consideradas em conjunto:</del>
+
+24E. A entidade deve fornecer a conciliação de cada componente do patrimônio líquido e a análise de outros resultados abrangentes de acordo com o CPC 51, que, consideradas em conjunto: (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - (a) diferenciam, no mínimo, entre os valores referentes às divulgações no item 24C(b)(i) e (b)(iv) e os valores contabilizados de acordo com o item 6.5.11(d)(i) e (d)(iii) do CPC 48;
 - (b) diferenciam entre os valores associados ao valor temporal das opções, que protegem os itens protegidos relativos a transações e os valores associados ao valor temporal das opções que protegem os itens protegidos relativos ao período de tempo, quando a entidade contabiliza o valor temporal da opção de acordo com o item 6.5.15 do CPC 48; e
 - (c) diferenciam entre os valores associados aos elementos a termo dos contratos a termo e os spreads da base da moeda estrangeira dos instrumentos financeiros, que protegem itens protegidos relativos a transações, e os valores associados aos elementos a termo dos contratos a termo e os spreads da base da moeda estrangeira dos instrumentos financeiros, que protegem itens protegidos relativos ao período de tempo, quando a entidade deve contabilizar esses valores de acordo com o item 6.5.16 do CPC 48. (Incluído pela Revisão CPC 12)
 
-24F. A entidade deve divulgar as informações exigidas no item 24E, separadamente, por categoria de risco. Essa desagregação por risco pode ser fornecida nas notas explicativas às demonstrações contábeis. (Incluído pela Revisão CPC 12)
+<del>24F. A entidade deve divulgar as informações exigidas no item 24E, separadamente, por categoria de risco. Essa desagregação por risco pode ser fornecida nas notas explicativas às demonstrações contábeis.</del> (Incluído pela Revisão CPC 12)
+
+24F. A entidade deve fornecer as informações exigidas no item 24E, separadamente, por categoria de risco. Essa desagregação por risco pode ser divulgada nas notas explicativas às demonstrações contábeis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Opção para designar a exposição de crédito como mensurada ao valor justo por meio do resultado
 
@@ -470,7 +496,8 @@ As informações requeridas por este item devem ser apresentadas em formato tabu
 
 - (a) para derivativos de crédito, que foram utilizados para gerenciar o risco de crédito de instrumentos financeiros designados como mensurados ao valor justo por meio do resultado, de acordo com o item 6.7.1 do CPC 48, a conciliação de cada valor nominal e o valor justo no início e no final do período;
 - (b) o ganho ou a perda reconhecido no resultado na designação de instrumento financeiro, ou de parte desse instrumento, como mensurado ao valor justo por meio do resultado, de acordo com o item 6.7.1 do CPC 48; e
-- (c) ao descontinuar a mensuração do instrumento financeiro, ou de parte desse instrumento, como ao valor justo por meio do resultado, o valor justo desse instrumento financeiro que se tornou o novo valor contábil de acordo com o item 6.7.4 do CPC 48 e o respectivo valor nominal ou principal (exceto para fornecer informações comparativas de acordo com o CPC 26, a entidade não precisa continuar essa divulgação em períodos subsequentes). (Incluído pela Revisão CPC 12)
+- <del>(c) ao descontinuar a mensuração do instrumento financeiro, ou de parte desse instrumento, como ao valor justo por meio do resultado, o valor justo desse instrumento financeiro que se tornou o novo valor contábil de acordo com o item 6.7.4 do CPC 48 e o respectivo valor nominal ou principal (exceto para fornecer informações comparativas de acordo com o CPC 26, a entidade não precisa continuar essa divulgação em períodos subsequentes).</del> (Incluído pela Revisão CPC 12)
+- (c) ao descontinuar a mensuração do instrumento financeiro, ou de parte desse instrumento, como ao valor justo por meio do resultado, o valor justo desse instrumento financeiro que se tornou o novo valor contábil de acordo com o item 6.7.4 do CPC 48 e o respectivo valor nominal ou principal (exceto para fornecer informações comparativas de acordo com o CPC 51, a entidade não precisa continuar essa divulgação em períodos subsequentes). (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Incerteza decorrente da reforma da taxa de juros de referência (Incluído pela Revisão CPC 15)
 
@@ -838,13 +865,15 @@ Se a entidade tratar o valor justo de ativo financeiro ou passivo financeiro com
 
 44HH.No período das demonstrações em que a entidade aplica pela primeira vez a Revisão CPC 17, a entidade não é obrigada a divulgar as informações que seriam de outra forma exigido pelo item 28 (f) da CPC 23. (Incluído pela Revisão CPC 17)
 
-44II. A Revisão de Pronunciamentos Técnicos n.º 20, aprovada pelo CPC em 11 de março de 2022, alterou o item 21. A vigência desta Revisão será estabelecida pelos órgãos reguladores que a aprovarem, sendo que para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar esta revisão para períodos anuais com início em ou após 1º de janeiro de 2023. (Incluído pela Revisão de Pronunciamentos técnicos n. º20)
+44II. A Revisão de Pronunciamentos Técnicos n.º 20, aprovada pelo CPC em 11 de março de 2022, alterou o item 21. A vigência desta Revisão será estabelecida pelos órgãos reguladores que a aprovarem, sendo que para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar esta revisão para períodos anuais com início em ou após 1º de janeiro de 2023.<sup>*</sup> (Incluído pela Revisão de Pronunciamentos técnicos n. º20)
+
+<sup>*</sup> Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28, o CPC transferiu os requisitos de divulgar informação de política contábil material do CPC 26 para o CPC 23. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Data de vigência e transição (Incluído pela Revisão de Pronunciamentos técnicos n. º24)
 
 44JJ A Revisão de Pronunciamentos Técnicos nº 24, aprovada pelo CPC em 1º de dezembro de 2023, que também alterou o CPC 03 (R2), alterou o item B11F. A entidade deverá aplicar essa alteração quando aplicar as alterações ao CPC 03 (R2). (Incluído pela Revisão de Pronunciamentos técnicos n. º24)
 
-44KK. Não utilizado. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
+44KK. A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou os itens 3, 8, 20, 21, 24C, 24E, 24F, 24G, B5, B7 e B46, e acrescentou os itens 19A e 19B e um subtítulo correspondente. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 44LL. A Revisão de Pronunciamentos Técnicos nº 29, aprovada pelo CPC em 6 de fevereiro de 2026, adicionou os itens 20B, 20C e 20D e alterou os itens 11A e 11B. A entidade deve aplicar essas alterações quando aplicar as alterações ao CPC 48, de acordo com os itens 7.1.12 e 7.1.13 do CPC 48. (Incluído pela Revisão de Pronunciamentos Técnicos nº 29)
 
@@ -983,7 +1012,9 @@ B5. O item 21 requer a divulgação da informação de política contábil mater
 - <del>(f) os critérios que a entidade utiliza para determinar que existe evidência objetiva de que perda do valor recuperável tenha ocorrido (ver item 20(e));</del> (Eliminda pela Revisão CPC 12)
 - <del>(g) quando os termos do instrumento financeiro ativo que de outra forma seriam vencidos ou sofreriam perda do valor recuperável tiverem sido renegociados, a política contábil para as condições a que estão sujeitos os ativos renegociados (ver item 36(d)).</del> (Eliminda pela Revisão CPC 12)
 
-O item 122 do CPC 26 - Apresentação das Demonstrações Contábeis também requer que as entidades evidenciem, na nota explicativa sobre as políticas contábeis significativas ou outras notas explicativas, os julgamentos, excetuando aqueles envolvendo estimativas, que a administração realizou no processo de aplicar as políticas contábeis da entidade e que possuem impacto mais significativo nos montantes reconhecidos nas demonstrações contábeis.
+<del>O item 122 do CPC 26 - Apresentação das Demonstrações Contábeis também requer que as entidades evidenciem, na nota explicativa sobre as políticas contábeis significativas ou outras notas explicativas, os julgamentos, excetuando aqueles envolvendo estimativas, que a administração realizou no processo de aplicar as políticas contábeis da entidade e que possuem impacto mais significativo nos montantes reconhecidos nas demonstrações contábeis.</del>
+
+O item 27G do CPC 23 – Base de Preparação das Demonstrações Contábeis também requer que as entidades evidenciem, na nota explicativa sobre as políticas contábeis significativas ou outras notas explicativas, os julgamentos, excetuando aqueles envolvendo estimativas, que a administração realizou no processo de aplicar as políticas contábeis da entidade e que possuem impacto mais significativo nos montantes reconhecidos nas demonstrações contábeis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Natureza e extensão dos riscos oriundos de instrumentos financeiros (itens 31 a 42)
 
@@ -991,7 +1022,9 @@ B6. As divulgações requeridas pelos itens 31 a 42 devem ser feitas nas demonst
 
 ### Divulgação quantitativa (item 34)
 
-B7. O item 34(a) requer a divulgação de informações quantitativas sumarizadas a respeito da exposição da entidade baseada na informação fornecida internamente para o pessoal administrativo chave da entidade. Quando a entidade usa vários métodos para administrar sua exposição de risco, deve evidenciar informações que forneçam a informação mais relevante e confiável. O Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro discute os termos relevância e confiabilidade.
+<del>B7. O item 34(a) requer a divulgação de informações quantitativas sumarizadas a respeito da exposição da entidade baseada na informação fornecida internamente para o pessoal administrativo chave da entidade. Quando a entidade usa vários métodos para administrar sua exposição de risco, deve evidenciar informações que forneçam a informação mais relevante e confiável. O Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro discute os termos relevância e confiabilidade.</del>
+
+B7. O item 34(a) requer a divulgação de informações quantitativas sumarizadas a respeito da exposição da entidade baseada na informação fornecida internamente para o pessoal administrativo chave da entidade. Quando a entidade usa vários métodos para administrar sua exposição de risco, deve evidenciar informações que forneçam a informação mais relevante e confiável. O CPC 23 discute os termos relevância e confiabilidade. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 B8. O item 34(c) requer divulgação acerca de concentrações de risco. Concentrações de risco decorrem de instrumentos financeiros que possuem características similares e que são afetados de forma similar por variações nas condições econômicas. A identificação da concentração dos riscos requer julgamento levando em consideração as circunstâncias da entidade. Divulgações sobre concentrações de risco devem incluir:
 - (a) descrição de como a administração determina essas concentrações;
@@ -1228,7 +1261,9 @@ B44. O item 13C(b) exige que a entidade divulgue os valores compensados de acord
 
 B45. Se a entidade tem instrumentos que atendem ao alcance dessas divulgações (conforme especificado no item 13A), mas que não atendem aos critérios de compensação descritos no item 42 do CPC 39, os valores que devem ser divulgados pelo item 13C(c) equivalem aos valores que devem ser divulgados pelo item 13C(a). (Incluído pela Revisão CPC 12)
 
-B46. Os valores que devem ser divulgados pelo item 13C(c) devem ser conciliados com os valores de rubricas individuais apresentados no balanço patrimonial. Por exemplo, se a entidade determina que a agregação ou desagregação de valores de rubricas de demonstrações contábeis individuais fornece informações mais relevantes, ela deve conciliar os valores agregados ou desagregados divulgados no item 13C(c) para os valores de rubricas individuais apresentados no balanço patrimonial. (Incluído pela Revisão CPC 12)
+<del>B46. Os valores que devem ser divulgados pelo item 13C(c) devem ser conciliados com os valores de rubricas individuais apresentados no balanço patrimonial. Por exemplo, se a entidade determina que a agregação ou desagregação de valores de rubricas de demonstrações contábeis individuais fornece informações mais relevantes, ela deve conciliar os valores agregados ou desagregados divulgados no item 13C(c) para os valores de rubricas individuais apresentados no balanço patrimonial.</del> (Incluído pela Revisão CPC 12)
+
+B46. Os valores que devem ser divulgados pelo item 13C(c) devem ser conciliados com os valores de rubricas individuais apresentados no balanço patrimonial. Por exemplo, se a entidade que aplica os requisitos do CPC 51 agrega ou desagrega os valores apresentados em rubricas de demonstrações contábeis individuais quando a entidade fornece os valores requeridos pelo item 13C(c), ela deve conciliar esses valores agregados ou desagregados para os valores de rubricas individuais apresentados no balanço patrimonial. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ### Divulgação dos valores sujeitos a acordo principal de liquidação executável ou acordo similar que não estão de outro modo incluídos no item 13C(b) (item 13C(d))
 
