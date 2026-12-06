@@ -1,0 +1,3122 @@
+p.1  COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
+p.1  REVISÃO DE PRONUNCIAMENTOS TÉCNICOS – N.º 28/2025
+p.1  * Termos de uso
+p.1  Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME,
+p.1  contém material que está sujeito a direitos autorais da IFRS® Foundation
+p.1  (Fundação IFRS). Todos esses direitos são reservados.
+p.1  Este material é reproduzido e distribuído pela Fundação de Apoio aos Comitês de
+p.1  Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) somente para a
+p.1  República Federativa do Brasil com a autorização da Fundação IFRS. Os direitos
+p.1  de outras partes com relação à utilização deste material estão definidos nos
+p.1  Termos de Uso (link) e qualquer utilização não prevista nos Termos de Uso deverá
+p.1  ser previamente autorizada por escrito pela FACPCS e Fundação IFRS.
+p.1  Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME,
+p.1  são emitidos pelo Comitê de Pronunciamentos Contábeis e de Sustentabilidade,
+p.1  organismo técnico apoiado pela FACPCS, para sua aplicação na República
+p.1  Federativa do Brasil e não foram preparados ou endossados pelo International
+p.1  Accounting Standards Board (IASB).
+p.1  Os pronunciamentos, interpretações e orientações do CPC, inclusive o CPC-PME,
+p.1  não devem ser distribuídos para fora da República Federativa do Brasil.
+p.1  * Notice
+p.1  CPC/CPC PME contain copyright material of the IFRS® Foundation
+p.1  (Foundation) in respect of which all rights are reserved.
+p.1  Reproduced and distributed by the Accounting and Sustainability
+p.1  Pronouncements Committee Support Foundation with the
+p.1  permission of the Foundation within the Federal Republic of Brazil
+p.1  only. No rights granted to third parties other than as permitted by
+p.1  the Terms of Use [link] without the prior written permission of
+p.1  Accounting and Sustainability Pronouncements Committee Support
+p.1  Foundation and the Foundation.
+p.1  CPC/CPC PME are issued by Accounting and Sustainability
+p.1  Pronouncements Committee Support Foundation in respect of their
+p.1  application in Federal Republic of Brazil and have not been
+p.1  prepared or endorsed by the International Accounting Standards
+p.1  Board.
+p.1  CPC/CPC PME are not to be distributed outside of Federal Republic
+p.1  of Brazil.
+p.1  Este documento de revisão apresenta alterações nos Pronunciamentos Técnicos CPC 37
+p.1  (R1), CPC 10(R1), CPC 15 (R1), CPC 31, CPC 40 (R1), CPC 22, CPC 48, CPC 36 (R3), CPC 19
+p.1  (R2), CPC 45, CPC 46, CPC 47, CPC 06 (R2), CPC 50, CPC 16 (R1), CPC 03 (R2), CPC 23, CPC
+p.1  24, CPC 32, CPC 27, CPC 33 (R1), CPC 07 (R1), CPC 02 (R2), CPC 05 (R1), CPC 35 (R2), CPC
+p.1  18 (R3), CPC 42, CPC 39, CPC 41, CPC 21 (R1), CPC 04 (R1), CPC 28, CPC 29, ICPC 12, ICPC
+p.1  13, ICPC 15, ICPC 01 (R1), ICPC 09 (R3), ICPC 20, ICPC 07, ICPC 16, ICPC 18, ICPC 19, ICPC
+p.1  21, ICPC 22 e ICPC 17.
+p.1  1.
+p.1  Inclui os itens 32(za) e 39AI e altera os itens IN9, 1, 3, 4, 4A, 5, 22, 32 e D30 e os
+p.1  Apêndices A e D no CPC 37 (R1) - Adoção Inicial das Normas Internacionais de
+p.1  Contabilidade, que passam a vigorar com as seguintes redações:
+p.1  Introdução
+p.1  IN9.
+p.1  Finalmente, este Comitê relembra o conteúdo do Pronunciamento Conceitual Básico
+p.1  Estrutura Conceitual para a Elaboração e Apresentação das Demonstrações Contábeis e
+p.1  do Pronunciamento Técnico [-CPC 26 – Apresentação das Demonstrações Contábeis-] {+CPC+}
+p.1  {+23 – Base de Preparação das Demonstrações+} Contábeis. Eles correspondem ao contido
+p.1  nos documentos do IASB Framework for the Preparation and Presentation of Financial
+p.1  Statements e [-IAS 1 – Presentation of Financial-] StatementsIAS {+8 – Basis of Preparation of+}
+p.1  {+Financial Statements,+} onde é expressa e repetidamente exigida a contínua obediência da
+p.1  prevalência da essência sobre a forma. E isso a ponto de, caso a adoção de qualquer
+p.1  Pronunciamento, Interpretação ou Orientação provoque deformação das demonstrações
+p.1  contábeis de tal maneira que a efetiva realidade não seja devidamente apresentada, a
+p.1  entidade não deve aplicar esse documento, no seu todo ou em parte, substituindo-o pelo
+p.1  procedimento julgado mais apropriado à situação para que as demonstrações contábeis
+p.1  atinjam seu objetivo. Os procedimentos, inclusive de fundamentação e evidenciação,
+p.1  relativos a essa situação que se espera seja extremamente rara, devem ser devidamente
+p.1  divulgados como citado no item [-19 do Pronunciamento Técnico CPC 26-] {+6E do CPC+} 23.
+p.2  Objetivo
+p.2  1
+p.2  O objetivo deste Pronunciamento é garantir que as primeiras demonstrações contábeis de
+p.2  uma entidade de acordo com as Normas Internacionais de Contabilidade emitidas pelo IASB
+p.2  – International Accounting Standards Board, doravante referenciadas como IFRSs –
+p.2  International Financial Reporting Standards, e as demonstrações contábeis intermediárias
+p.2  para os períodos parciais cobertos por essas demonstrações contábeis contenham
+p.2  informações
+p.2  de
+p.2  alta
+p.2  qualidade
+p.2  que:
+p.2  (a)
+p.2  sejam transparentes para os usuários e comparáveis em relação a todos os
+p.2  períodos apresentados;
+p.2  (b)
+p.2  proporcionem um ponto de partida adequado para as contabilizações de acordo
+p.2  com as {+Normas de Contabilidade IFRS+} IFRSs; e
+p.2  (c)
+p.2  possam ser geradas a um custo que não supere os benefícios.
+p.2  Alcance
+p.2  ...
+p.2  3
+p.2  As primeiras demonstrações contábeis de uma entidade em IFRSs são as primeiras
+p.2  demonstrações anuais em que a entidade adota as IFRSs, declarando de forma explícita e
+p.2  sem ressalvas, que essas demonstrações estão em conformidade com tais {+Normas de+}
+p.2  {+Contabilidade+} IFRSIFRSs. As demonstrações contábeis de acordo com as IFRSs são as
+p.2  primeiras demonstrações contábeis da entidade em IFRSs quando, por exemplo, a
+p.2  entidade:
+p.2  (a)
+p.2  tiver apresentado suas demonstrações contábeis anteriores mais recentes:
+p.2  ...
+p.2  (ii)
+p.2  em conformidade com as IFRSs em todos os aspectos, exceto pelo fato de
+p.2  que nessas demonstrações não está contida uma declaração explícita e
+p.2  sem ressalvas de que elas estão de acordo com as {+Normas de+}
+p.2  {+Contabilidade+} IFRSIFRSs;
+p.2  (iii)
+p.2  contenham uma declaração explícita de cumprimento de algumas, porém
+p.2  não com todas as {+Normas de Contabilidade IFRS+} IFRSs;
+p.2  ...
+p.2  (c)
+p.2  tiver elaborado um conjunto de demonstrações contábeis de acordo com as IFRSs
+p.2  para fins de consolidação, mas que não é o conjunto completo de demonstrações
+p.2  contábeis elaboradas de acordo com a {+IFRS 18 (Pronunciamento Técnico CPC 51+}
+p.2  {+– Apresentação e Divulgação nas Demonstrações Contábeis)+} [-a IAS 1-] –
+p.2  [-Presentation of Financial Statements (Pronunciamento Técnico CPC 26-] –
+p.2  [-Apresentação das Demonstrações Contábeis);-]
+p.2  ...
+p.2  4
+p.2  Este Pronunciamento deve ser aplicado quando a entidade adota pela primeira vez as
+p.2  IFRSs. Este Pronunciamento não deve ser aplicado, por exemplo, quando a entidade:
+p.2  (a)
+p.2  tenha interrompido a apresentação de demonstrações contábeis de acordo com
+p.2  requisitos societários, tendo antes apresentado-as bem como outro conjunto de
+p.2  demonstrações contábeis que continha uma declaração explícita e sem ressalvas
+p.2  de conformidade com as {+Normas de Contabilidade+} IFRSIFRSs;
+p.2  (b)
+p.2  tenha apresentado demonstrações contábeis em anos anteriores de acordo com os
+p.2  requerimentos societários nas quais estava contida uma declaração explícita e sem
+p.2  ressalvas de conformidade com as {+Normas de Contabilidade+} IFRSIFRSs; ou
+p.2  (c)
+p.2  tenha apresentado demonstrações contábeis em anos anteriores nas quais estava
+p.2  contida uma declaração explícita e sem ressalvas de conformidade com as {+Normas+}
+p.3  {+de Contabilidade+} IFRSIFRSs, independentemente de os auditores terem
+p.3  ressalvado as demonstrações auditadas.
+p.3  4A
+p.3  Independente dos requerimentos dos itens 2 e 3, a entidade que tenha aplicado as IFRSs
+p.3  em suas demonstrações contábeis anteriores, mas que a sua mais recente demonstração
+p.3  contábil não contém declaração explícita e sem ressalvas de que essas demonstrações
+p.3  estão em conformidade com as {+Normas de Contabilidade+} IFRSIFRSs, deve aplicar este
+p.3  Pronunciamento Técnico ou, ainda, aplicar as IFRSs retrospectivamente de acordo com IAS
+p.3  8 – {+Accounting Policies, Changes in Accounting Estimates and Errors+} [-Basis of Preparation-]
+p.3  [-of Financial Statements-] {+(Pronunciamento Técnico CPC 23 – Base de Preparação das+}
+p.3  {+Demonstrações Contábeis+} [-Políticas Contábeis, Mudança de Estimativa e Retificação de-]
+p.3  Erro).
+p.3  ...
+p.3  5
+p.3  Este Pronunciamento não é aplicável às mudanças de políticas contábeis feitas por
+p.3  entidade que já aplica as IFRSs. Nesse caso, tais mudanças estão sujeitas às:
+p.3  (a)
+p.3  exigências relativas às mudanças nas políticas contábeis conforme IAS 8 –
+p.3  [-Accounting Policies, Changes in Accounting Estimates and Errors-] (Pronunciamento
+p.3  Técnico CPC 23 [-– Políticas Contábeis, Mudança de Estimativa e Retificação de-]
+p.3  Erro); e
+p.3  ...
+p.3  Apresentação e evidenciação
+p.3  ...
+p.3  Informação comparativa
+p.3  ...
+p.3  Informação comparativa e resumo histórico divergente das IFRSs
+p.3  22
+p.3  Algumas entidades apresentam resumos históricos de dados específicos para períodos
+p.3  anteriores àquele em que, pela primeira vez, apresentaram informação comparativa integral
+p.3  de acordo com as IFRSs. Este Pronunciamento não exige tais resumos para cumprir as
+p.3  exigências de reconhecimento e mensuração das IFRSs. Além disso, algumas entidades
+p.3  apresentam informação comparativa de acordo com os critérios contábeis anteriores assim
+p.3  como a informação comparativa exigida pela {+IFRS 18 (CPC 51)+} [-IAS 1 (Pronunciamento-]
+p.3  [-Técnico CPC 26 – Apresentação das Demonstrações Contábeis).-] Nas demonstrações
+p.3  contábeis que contiverem resumos históricos ou informações comparativas de acordo com
+p.3  os critérios contábeis anteriores, a entidade deve:
+p.3  ...
+p.3  Explicação da transição para as IFRSs
+p.3  ...
+p.3  Demonstrações contábeis intermediárias
+p.3  32
+p.3  Para cumprir com o disposto no item 23, quando a entidade apresenta suas demonstrações
+p.3  contábeis intermediárias, de acordo com a IAS 34 – Interim Financial Reporting
+p.3  (Pronunciamento Técnico CPC 21 – Demonstração Intermediária) para a parte do período
+p.3  coberto pelas suas primeiras demonstrações contábeis em IFRSs, a entidade deve atender,
+p.3  [-adicionalmente ao exigido pela-] {+aos requisitos da+} IAS 34 (Pronunciamento Técnico CPC 21),
+p.3  [-as seguintes exigências-] {+salvo se de outro modo declarado, bem como os seguintes+}
+p.3  {+requisitos:+}
+p.4  {+(za)+}
+p.4  {+A entidade deve apresentar cada título que espera utilizar na aplicação da IFRS+} 18
+p.4  {+(CPC 51) e os subtotais exigidos pelos itens de 69 a 74 desta norma, não obstante+}
+p.4  {+os requisitos do item 10 da IAS 34 (CPC 21). A entidade deve aplicar os requisitos+}
+p.4  {+do item 10 da IAS 34 (CPC 21) para títulos e subtotais nas demonstrações+}
+p.4  {+contábeis condensadas depois de ter emitido as suas primeiras demonstrações+}
+p.4  {+contábeis de acordo com a IFRS 18 (CPC 51).+}
+p.4  ...
+p.4  Início de vigência
+p.4  ...
+p.4  {+39AJ+}
+p.4  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.4  {+alterou os itens IN9, 1, 3, 4, 4A, 5, 22, 32, D30 e E2, alterou o Apêndice A e incluiu a letra+}
+p.4  {+(za) ao item 32. A entidade deve aplicar essas alterações quando aplicar o CPC+} 51.
+p.4  ...
+p.4  Apêndice A – Glossário de termos utilizados no Pronunciamento
+p.4  ...
+p.4  Primeiras demonstrações contábeis em IFRSs são as primeiras demonstrações contábeis anuais
+p.4  nas quais a entidade adota as {+Normas de Contabilidade+} IFRSIFRSs por meio de declaração
+p.4  explícita e sem ressalvas de conformidade com as {+Normas de Contabilidade+} IFRSIFRSs.
+p.4  ...
+p.4  Normas [-Internacionais-] de Contabilidade IFRS [-(IFRSs)-] são normas {+contábeis+} [-e interpretações-]
+p.4  adotadas pelo IASB (International Accounting Standards Board) e elas compreendem as
+p.4  International Financial Reporting Standards (IFRSs) emitidas pelo IASB, as International Accounting
+p.4  Standards (IASs) emitidas pelo seu antecessor, o IASC (International Accounting Standards
+p.4  Committee) e as Interpretações desenvolvidas pelo IFRIC (International Financial Reporting
+p.4  Interpretations Committee) e pelo seu antecessor, o SIC (Standing Interpretations Committee). {+As+}
+p.4  {+Normas de Contabilidade IFRS eram anteriormente conhecidas como Normas Internacionais de+}
+p.4  {+Relatório Financeiro, IFRS, IFRSs e Normas IFRS.+}
+p.4  ...
+p.4  Apêndice D - Isenções de outras IFRS
+p.4  ...
+p.4  Hiperinflação severa
+p.4  ...
+p.4  D30
+p.4  Quando a data de normalização da moeda funcional se encontrar dentro do período
+p.4  comparativo de 12 meses, o período comparativo pode ser inferior a 12 meses, desde que
+p.4  um conjunto completo de demonstrações contábeis (conforme requerido pelo item 10 da
+p.4  {+IFRS 18 (CPC 51)+} [-IAS 1, (Pronunciamento Técnico CPC 26 – Apresentação das-]
+p.4  [-Demonstrações Contábeis)-] seja fornecido para esse período mais curto.
+p.4  ...
+p.5  2.
+p.5  inclui uma nota de rodapé ao item 59B no CPC 10 (R1) - Pagamento Baseado em Ações,
+p.5  que passa a vigorar com as seguintes redações:
+p.5  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.5  Retificação de Erro” no item 59B. O novo texto está sublinhado.
+p.5  *
+p.5  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.5  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.5  3.
+p.5  Altera os itens 50 e B64. inclui o item 64R no CPC 15 (R1) – Combinação de Negócios,
+p.5  que passam a vigorar com as seguintes redações:
+p.5  Método de aquisição
+p.5  ...
+p.5  Período de Mensuração
+p.5  ...
+p.5  50
+p.5  Após o encerramento do período de mensuração, o adquirente deve revisar os registros
+p.5  contábeis da combinação de negócios somente para corrigir erros, em conformidade com
+p.5  o disposto no Pronunciamento Técnico CPC 23 – {+Base de Preparação das Demonstrações+}
+p.5  {+Contábeis+} [-Políticas Contábeis, Mudança de Estimativa e Retificação de-] Erro.
+p.5  ...
+p.5  Vigência e transição
+p.5  Vigência
+p.5  ...
+p.5  {+64R+}
+p.5  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.5  {+alterou os itens 50 e B64. A entidade deve aplicar essas alterações quando aplicar o CPC+}
+p.5  {+51.+}
+p.5  ...
+p.5  Apêndice B
+p.5  Orientação de aplicação
+p.5  ...
+p.5  Divulgações (aplicação dos itens 59 e 61)
+p.5  B64
+p.5  Para cumprir os objetivos do item 59, o adquirente deve divulgar as informações a seguir
+p.5  para cada combinação de negócios que ocorrer ao longo do período de reporte:
+p.5  ...
+p.5  (q)
+p.5  as seguintes informações:
+p.5  ...
+p.6  Para o caso de ser impraticável a divulgação de qualquer das informações exigidas pela
+p.6  alínea (q), o adquirente deve divulgar esse fato e explicar por que sua divulgação é
+p.6  impraticável. Este Pronunciamento utiliza o termo “impraticável” com o mesmo
+p.6  significado do Pronunciamento Técnico CPC 23 – {+Base de Preparação das+}
+p.6  {+Demonstrações Contábeis+} [-Políticas Contábeis, Mudança de Estimativas-] e
+p.6  [-Retificação de-] Erro.
+p.6  4.
+p.6  Altera os itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38 e 39, os títulos antes dos itens 31 e
+p.6  38 e inclui o item 44N no CPC 31 – Ativo Não Circulante Mantido para Venda e Operação
+p.6  Descontinuada, que passam a vigorar com as seguintes redações:
+p.6  Alcance
+p.6  2
+p.6  Os requisitos de classificação, [-e de-] apresentação {+e divulgação+} deste Pronunciamento
+p.6  Técnico aplicam-se a todos os ativos não circulantes reconhecidos e a todos os grupos de
+p.6  ativos mantidos para venda da entidade. Os requisitos de mensuração deste
+p.6  Pronunciamento aplicam-se a todos os ativos não circulantes reconhecidos e aos grupos
+p.6  de ativos mantidos para venda (tal como definido no item 4), com exceção dos ativos
+p.6  listados no item 5, que devem continuar a ser mensurados de acordo com os
+p.6  pronunciamentos específicos aplicáveis.
+p.6  3
+p.6  Os ativos classificados como não circulantes, de acordo com o Pronunciamento Técnico
+p.6  CPC 51 {+– Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26–-]
+p.6  [-Apresentação das Demonstrações-] Contábeis, não devem ser reclassificados para ativos
+p.6  circulantes enquanto não satisfizerem aos critérios de classificação como mantidos para
+p.6  venda de acordo com este Pronunciamento. Os ativos de uma classe que a entidade
+p.6  normalmente consideraria como não circulante, e que sejam adquiridos para revenda, não
+p.6  devem ser classificados como circulantes, a não ser que satisfaçam aos critérios de
+p.6  classificação como mantidos para venda de acordo com este Pronunciamento Técnico.
+p.6  ...
+p.6  5A
+p.6  A classificação, apresentação, [-e-] a mensuração {+e divulgação+} requeridas neste
+p.6  Pronunciamento Técnico aplicáveis a ativo não circulante (ou grupo de ativos) classificado
+p.6  como mantido para venda também se aplicam a ativo não circulante (ou grupo de ativos)
+p.6  que seja classificado como destinado a ser distribuído aos sócios na sua condição de
+p.6  proprietários (mantido para distribuição aos proprietários).
+p.6  5B
+p.6  Este Pronunciamento especifica as divulgações requeridas sobre ativos não circulantes (ou
+p.6  grupos de ativos) classificados como mantidos para venda ou operações descontinuadas.
+p.6  Divulgações exigidas por outros Pronunciamentos Técnicos não se aplicam a esses ativos
+p.6  (ou grupos de ativos) a menos que esses Pronunciamentos exijam:
+p.6  (a)
+p.6  divulgação específica a respeito dos ativos não circulantes (ou grupos de ativos)
+p.6  classificados como mantidos para venda ou operações descontinuadas; ou
+p.6  (b)
+p.6  divulgação sobre mensuração de ativos e passivos de grupo de ativos mantidos
+p.6  para venda que não estejam dentro do alcance das exigências de mensuração
+p.6  deste Pronunciamento Técnico e que essas divulgações não estejam já disponíveis
+p.6  em outras notas às demonstrações contábeis.
+p.6  Divulgações adicionais sobre ativos não circulantes (ou grupos de ativos) classificados
+p.6  como mantidos para venda ou operações descontinuadas podem ser necessárias para o
+p.6  atendimento aos requisitos [-gerais-] {+de divulgação+} do CPC 51 {+e os requisitos do CPC 23+} –
+p.7  {+Base de Preparação das Demonstrações Contábeis+} [-CPC-] 26, em particular os itens 6A e
+p.7  31A do CPC 2315 [-e 125 dessa-] Norma.
+p.7  [-Classificação de ativo não circulante como mantido para venda-] {+Classificação de ativo não+}
+p.7  {+circulante (ou grupos de ativos) como mantido para venda ou mantido para distribuição+} a
+p.7  {+sócios+}
+p.7  ...
+p.7  Ativo não circulante a ser baixado
+p.7  13
+p.7  A entidade não deve classificar como mantido para venda o ativo não circulante ou o grupo
+p.7  de ativos destinado a ser baixado. Isso se deve ao fato de o seu valor contábil ser
+p.7  recuperado principalmente por meio do uso contínuo. Contudo, se o grupo de ativos
+p.7  classificado como mantido para venda que será baixado satisfizer aos critérios do item 32(a)
+p.7  a (c), a entidade deve apresentar {+ou divulgar+} os resultados e os fluxos de caixa do ativo
+p.7  mantido para venda como operações descontinuadas, de acordo com os itens 33 e 34, na
+p.7  data na qual ele deixar de ser usado. Os ativos não circulantes a serem baixados incluem
+p.7  ativos que devem ser usados até o final da sua vida econômica e ativos não circulantes que
+p.7  devem ser fechados em vez de vendidos.
+p.7  ...
+p.7  [-Mensuração de ativo não circulante classificado como mantido para venda-] {+Mensuração de+}
+p.7  {+ativo não circulante (ou grupos de ativos) classificado como mantidos para venda+}
+p.7  [-Mensuração de ativo não circulante mantido para venda-] {+Mensuração de ativo não+}
+p.7  {+circulante (ou grupos de ativos)+}
+p.7  ...
+p.7  17
+p.7  Quando se espera que a venda ocorra após um ano, a entidade deve mensurar as despesas
+p.7  de venda pelo valor presente. Qualquer aumento no valor presente das despesas de venda
+p.7  que resulte da passagem do tempo deve ser {+classificado+} [-apresentado-] nos resultados [-como-]
+p.7  [-despesa financeira, aplicando-se no que couber as disposições do Pronunciamento Técnico-]
+p.7  [-CPC 12 – Ajuste a Valor Presente-] {+aplicando os requisitos do CPC 51 relativos a receitas+} e
+p.7  {+despesas decorrentes da remensuração de um ativo não circulante (ou grupo de ativos)+}
+p.7  {+classificado como mantido para+} venda.
+p.7  ...
+p.7  Alteração em plano de venda ou em plano de distribuição aos proprietários
+p.7  ...
+p.7  26A
+p.7  Se a entidade reclassificar um ativo (ou grupo de ativos) diretamente de mantido para venda
+p.7  para mantido para distribuição aos proprietários, ou diretamente de mantido para
+p.7  distribuição aos proprietários para mantido para venda, então, a mudança na classificação
+p.7  deve ser considerada como continuação do plano original de alienação. A entidade:
+p.7  (a)
+p.7  não deve seguir a orientação dos itens 27 a 29 para contabilizar essa mudança. A
+p.7  entidade deve aplicar os requisitos de classificação, apresentação, e mensuração
+p.7  {+e divulgação+} deste pronunciamento aplicáveis ao novo método de alienação;
+p.7  ...
+p.7  ...
+p.7  Apresentação e divulgação
+p.7  ...
+p.8  [-Apresentação de operação-] {+Operação+} descontinuada
+p.8  31
+p.8  Um componente da entidade compreende operações e fluxos de caixa que podem ser
+p.8  claramente distinguidos, operacionalmente e para fins de divulgação nas demonstrações
+p.8  contábeis, do resto da entidade. Em outras palavras, um componente da entidade terá sido
+p.8  uma unidade geradora de caixa ou um grupo de unidades geradoras de caixa enquanto
+p.8  mantido em uso.
+p.8  ...
+p.8  33
+p.8  A entidade deve {+apresentar ou+} evidenciar:
+p.8  ...
+p.8  (b)
+p.8  análise da quantia única referida na alínea (a) com:
+p.8  (i)
+p.8  as receitas, as despesas e o resultado antes dos tributos das operações
+p.8  descontinuadas;
+p.8  (ii)
+p.8  as despesas com os tributos sobre o lucro relacionadas conforme exigido
+p.8  pelo item 81(h) do Pronunciamento Técnico CPC 32 – Tributos sobre o
+p.8  Lucro;
+p.8  (iii)
+p.8  os ganhos ou as perdas reconhecidas na mensuração pelo valor justo
+p.8  menos as despesas de venda ou na alienação de ativos ou de grupo de
+p.8  ativos mantidos para venda que constitua a operação descontinuada; e
+p.8  (iv)
+p.8  as despesas de [-imposto de renda-] {+tributos sobre o lucro+} relacionadas
+p.8  conforme exigido pelo item 81(h) do Pronunciamento Técnico CPC 32.
+p.8  A análise pode ser apresentada {+na demonstração do resultado ou divulgada+} nas
+p.8  notas explicativas [-ou na demonstração do resultado.-] Se for {+apresentada+} na
+p.8  demonstração do resultado, deve ser {+classificada+} [-apresentada-] {+na categoria de+}
+p.8  {+operações descontinuadas+} [-em seção identificada e que esteja relacionada com as-]
+p.8  [-operações descontinuadas,-] isto é, separadamente das operações em continuidade.
+p.8  A análise não é exigida para grupos de ativos mantidos para venda que sejam
+p.8  controladas recém-adquiridas que satisfaçam aos critérios de classificação como
+p.8  destinadas à venda no momento da aquisição (ver item 11).
+p.8  (c)
+p.8  os fluxos de caixa líquidos atribuíveis às atividades operacionais, de investimento e
+p.8  de financiamento de operações descontinuadas. {+Essas informações+} [-Essas-]
+p.8  [-evidenciações-] podem ser apresentadas {+na demonstração dos fluxos de caixa ou+}
+p.8  {+divulgadas+} nas notas explicativas [-ou nos quadros das demonstrações contábeis.-]
+p.8  Essas evidenciações não são exigidas para grupos de alienação que sejam
+p.8  subsidiárias recém-adquiridas que atendam aos critérios para serem classificadas
+p.8  como mantidas para venda na aquisição (ver item 11).
+p.8  (d)
+p.8  o montante do resultado das operações continuadas e o das operações
+p.8  descontinuadas atribuível aos acionistas controladores. {+Essas informações podem+}
+p.8  [-Essa evidenciação pode-] {+ser apresentadas na demonstração do resultado ou+}
+p.8  {+divulgadas+} [-ser apresentada alternativamente-] nas notas explicativas [-que tratam do-]
+p.8  resultado.
+p.8  33A
+p.8  Se a entidade apresentar a demonstração do resultado [-do período-] como uma demonstração
+p.8  separada, conforme descrito no item {+12(b) do CPC+} 5110A [-do Pronunciamento Técnico CPC-]
+p.8  26, uma {+categoria+} [-seção-] identificada como relacionada às operações descontinuadas deve
+p.8  ser apresentada {+na+} [-nessa-] demonstração {+do+} resultado.
+p.8  34
+p.8  A entidade deve {+reapresentar+} [-apresentar novamente-] as {+apresentações+} e divulgações do
+p.8  item 33 para períodos anteriores apresentados nas demonstrações contábeis, de forma que
+p.8  as {+apresentações+} e divulgações se relacionem com todas as operações que tenham sido
+p.8  descontinuadas à data do balanço do último período apresentado.
+p.8  35
+p.8  Os ajustes efetuados no período corrente nos montantes anteriormente {+classificados+}
+p.8  [-apresentados-] {+na categoria de operações descontinuadas+} [-em operações descontinuadas,-]
+p.8  que estejam diretamente relacionados com a baixa de operação descontinuada em período
+p.9  anterior {+também+} devem ser classificados separadamente {+na categoria de operações+}
+p.9  {+descontinuadas+} [-nas operações descontinuadas.-] A natureza e o montante desses ajustes
+p.9  devem ser divulgados. Exemplos de circunstâncias em que esses ajustes podem ocorrer
+p.9  incluem o seguinte:
+p.9  ...
+p.9  36
+p.9  Se a entidade deixar de classificar um componente como mantido para venda, os resultados
+p.9  das operações do componente anteriormente {+classificado+} [-apresentado-] {+na categoria+} de
+p.9  {+operações descontinuadas+} [-em operações descontinuadas,-] de acordo com os itens 33 a 35,
+p.9  devem ser reclassificados e incluídos no resultado das operações em continuidade em
+p.9  todos os períodos apresentados. Os montantes relativos a períodos anteriores devem ser
+p.9  descritos como tendo sido novamente apresentados.
+p.9  36A
+p.9  A entidade que esteja compromissada com plano de venda do controle de uma controlada
+p.9  deve {+apresentar ou+} divulgar as informações requeridas nos itens 33 a 36 quando a
+p.9  controlada for um grupo de ativos e passivos mantidos para venda dentro da definição de
+p.9  operação descontinuada conforme o item 32.
+p.9  ...
+p.9  {+Ativo+} [-Apresentação de ativo-] não circulante {+ou grupo de ativos+} classificado como
+p.9  mantido para venda
+p.9  38
+p.9  A entidade deve apresentar o ativo não circulante classificado como mantido para venda
+p.9  separadamente dos outros ativos no balanço patrimonial. Os passivos de grupo de ativos
+p.9  classificado como mantido para venda devem ser apresentados separadamente dos outros
+p.9  passivos no balanço patrimonial. Esses ativos e passivos não devem ser compensados nem
+p.9  apresentados em um único montante. As principais classes de ativos e passivos
+p.9  classificados como mantidos para venda devem ser {+apresentadas+} [-divulgadas-]
+p.9  separadamente no balanço patrimonial ou {+divulgadas+} nas notas explicativas, exceto
+p.9  conforme permitido pelo item 39. A entidade deve apresentar separadamente qualquer
+p.9  receita ou despesa acumulada reconhecida diretamente no patrimônio líquido (outros
+p.9  resultados abrangentes) relacionada a um ativo não circulante ou a um grupo de ativos
+p.9  classificado como mantido para venda.
+p.9  39
+p.9  Se o grupo de ativos mantido para venda for controlada recém-adquirida que satisfaça aos
+p.9  critérios de classificação como destinada à venda no momento da aquisição (ver item 11),
+p.9  não é exigida a {+apresentação ou+} divulgação das principais classes de ativos e passivos.
+p.9  ...
+p.9  Data de vigência
+p.9  ...
+p.9  {+44N+}
+p.9  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.9  {+alterou os itens 2, 3, 5A, 5B, 13, 17, 26A, 33–36A, 38 e 39, e os títulos antes dos itens 31+} e
+p.9  {+38. A entidade deverá aplicar essas alterações quando aplicar o CPC 51.+}
+p.9  5.
+p.9  Altera os itens 3, 8, 20, 21, 24C, 24E, 24F, 24G, B5, B7 e B46 e inclui os itens 19A, 19B e
+p.9  44KK no CPC 40 (R1) - Instrumentos Financeiros: Evidenciação, que passam a vigorar
+p.9  com as seguintes redações:
+p.10  Alcance
+p.10  3
+p.10  Este Pronunciamento deve ser aplicado por todas as entidades a todos os instrumentos
+p.10  financeiros, exceto:
+p.10  ...
+p.10  (f)
+p.10  instrumentos que são necessariamente classificados como instrumentos
+p.10  patrimoniais de acordo com os itens 16A e 16B ou itens 16C e 16D do CPC 39 –
+p.10  [-Instrumentos Financeiros: Apresentação.-] {+Contudo, as divulgações requeridas pelos+}
+p.10  {+itens 19A e 19B são requeridas para esses instrumentos.+}
+p.10  ...
+p.10  Significância de instrumentos financeiros para a posição patrimonial e financeira e para a
+p.10  análise do desempenho
+p.10  ...
+p.10  Balanço Patrimonial
+p.10  Categorias de ativos financeiros e passivos financeiros
+p.10  8
+p.10  O valor contábil de cada categoria a seguir, como especificado no CPC 48, deve ser
+p.10  {+apresentado+} [-divulgado-] no balanço patrimonial ou {+divulgado+} nas notas explicativas:
+p.10  ...
+p.10  {+Instrumentos financeiros classificados como patrimônio líquido de acordo com os+}
+p.10  {+itens 16A e 16B ou itens 16C e 16D do CPC 39+}
+p.10  {+19A+}
+p.10  {+19B+}
+p.10  {+Para instrumentos financeiros com opção de venda classificados como instrumentos+}
+p.10  {+patrimoniais de acordo com os itens 16A e 16B do CPC 39, uma entidade divulgará (na+}
+p.10  {+medida em que não tenha divulgado em outro lugar):+}
+p.10  {+(a)+}
+p.10  {+dados quantitativos resumidos sobre o valor classificado como patrimônio líquido;+}
+p.10  {+(b)+}
+p.10  {+seus objetivos, políticas e processos para gerenciar a sua obrigação de recomprar+}
+p.10  {+ou resgatar os instrumentos, quando for obrigada a fazê-lo pelos titulares desses+}
+p.10  {+instrumentos, incluindo quaisquer alterações em relação ao período anterior;+}
+p.10  {+(c)+}
+p.10  {+a saída de caixa esperada por ocasião do resgate ou recompra dessa classe de+}
+p.10  {+instrumentos financeiros;+} e
+p.10  {+(d)+}
+p.10  {+informações sobre como a saída de caixa esperada por ocasião do resgate ou+}
+p.10  {+recompra foi determinada.+}
+p.10  {+Se uma entidade tiver reclassificado quaisquer dos seguintes instrumentos financeiros entre+}
+p.10  {+passivos financeiros e patrimônio líquido, ela divulgará o valor reclassificado para/de cada+}
+p.10  {+categoria (passivos financeiros ou patrimônio líquido) e a época e o motivo dessa+}
+p.10  {+reclassificação:+}
+p.10  {+(a)+}
+p.10  {+um instrumento financeiro com opção de venda classificado como um instrumento+}
+p.10  {+patrimonial aplicando os itens 16A e 16B do CPC 39, ou+}
+p.10  {+(b)+}
+p.10  {+um instrumento que impõe à entidade uma obrigação de entregar a uma outra parte+}
+p.10  {+uma parcela pro rata dos ativos líquidos da entidade apenas por ocasião da+}
+p.10  {+liquidação da entidade e que é classificado como um instrumento patrimonial+}
+p.10  {+aplicando os itens 16C e 16D do CPC 39.+}
+p.11  Demonstrações do resultado e do resultado abrangente
+p.11  Itens de receita, despesa, ganho e perda
+p.11  20
+p.11  A entidade deve {+apresentar, observados os requisitos de apresentação do CPC 51+} –
+p.11  {+Apresentação e Divulgação nas Demonstrações Contábeis,+} [-divulgar-] os seguintes itens de
+p.11  receita, despesa, ganho e perda, quer na demonstração do resultado abrangente ou
+p.11  {+divulgá-las+} nas notas explicativas:
+p.11  ...
+p.11  Outras divulgações
+p.11  Políticas contábeis
+p.11  21
+p.11  De acordo com o item {+27A do CPC 23 – Base de Preparação das Demonstrações Contábeis+}
+p.11  [-117 do CPC 26 – Apresentação das Demonstrações Contábeis,-] a entidade deve divulgar a
+p.11  informação de política contábil material. Espera-se que as informações sobre a base (ou
+p.11  bases) de mensuração para instrumentos financeiros usados na preparação das
+p.11  demonstrações contábeis sejam informações materiais de política contábil.
+p.11  Contabilidade de hedge
+p.11  ...
+p.11  Efeitos da contabilização de hedge sobre a posição financeira e sobre o desempenho
+p.11  ...
+p.11  24C
+p.11  A entidade deve divulgar, em forma de tabela, os seguintes valores separadamente por
+p.11  categoria de risco para os tipos de hedge:
+p.11  ...
+p.11  (b)
+p.11  para hedges de fluxo de caixa e hedges de investimento líquido em operação no
+p.11  exterior:
+p.11  ...
+p.11  (iv)
+p.11  o valor reclassificado da reserva de hedge de fluxo de caixa ou da reserva
+p.11  de conversão de moeda estrangeira para o resultado como ajuste de
+p.11  reclassificação (ver {+CPC 51+} [-CPC-] 26) (diferenciando entre os valores para
+p.11  os quais a contabilização de hedge tinha sido anteriormente utilizada, mas
+p.11  para os quais os fluxos de caixa futuros protegidos não devem mais ocorrer,
+p.11  e os valores que foram transferidos porque o item protegido afetou o
+p.11  resultado);
+p.11  (v)
+p.11  a rubrica na demonstração do resultado abrangente que inclui o ajuste de
+p.11  reclassificação (ver {+CPC 51+} [-CPC-] 26); e
+p.11  ...
+p.11  24E
+p.11  A entidade deve fornecer a conciliação de cada componente do patrimônio líquido e a
+p.11  análise de outros resultados abrangentes de acordo com o {+CPC 51+} [-CPC-] 26, que,
+p.11  consideradas em conjunto:
+p.11  ...
+p.11  24F
+p.11  A entidade deve {+fornecer+} [-divulgar-] as informações exigidas no item 24E, separadamente,
+p.11  por categoria de risco. Essa desagregação por risco pode ser {+divulgada+} [-fornecida-] nas notas
+p.11  explicativas às demonstrações contábeis.
+p.12  Opção para designar a exposição de crédito como mensurada ao valor justo por meio do
+p.12  resultado
+p.12  24G
+p.12  Se a entidade designou o instrumento financeiro, ou parte desse instrumento, como
+p.12  mensurado ao valor justo por meio do resultado porque utiliza derivativo de crédito para
+p.12  gerenciar o risco de crédito desse instrumento financeiro, a entidade deve divulgar:
+p.12  ...
+p.12  (c)
+p.12  ao descontinuar a mensuração do instrumento financeiro, ou de parte desse
+p.12  instrumento, como ao valor justo por meio do resultado, o valor justo desse
+p.12  instrumento financeiro que se tornou o novo valor contábil de acordo com o item
+p.12  6.7.4 do CPC 48 e o respectivo valor nominal ou principal (exceto para fornecer
+p.12  informações comparativas de acordo com o CPC 51 [-CPC-] 26, a entidade não
+p.12  precisa continuar essa divulgação em períodos subsequentes).
+p.12  ...
+p.12  Data de vigência e transição
+p.12  ...
+p.12  {+44KK+}
+p.12  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.12  {+alterou os itens 3, 8, 20, 21, 24C, 24E, 24F, 24G, B5, B7 e B46, e acrescentou os itens 19A+}
+p.12  {+e 19B e um subtítulo correspondente. A entidade aplicará essas alterações quando aplicar+}
+p.12  {+o CPC 51.+}
+p.12  ...
+p.12  Apêndice B
+p.12  Guia de aplicação
+p.12  Classes de instrumentos financeiros e nível de divulgação (item 6)
+p.12  ...
+p.12  Outras divulgações – políticas contábeis (item 21)
+p.12  B5
+p.12  O item 21 requer que a divulgação de informação de política contábil material, que espera
+p.12  incluir informações sobre a base de mensuração para instrumentos financeiros usada na
+p.12  elaboração das demonstrações contábeis. Para instrumentos financeiros, essa
+p.12  evidenciação inclui:
+p.12  ...
+p.12  O item {+27G do CPC 23 – Base de Preparação das Demonstrações Contábeis+} [-122 do CPC-]
+p.12  [-26-] também requer que as entidades evidenciem, na nota explicativa sobre as políticas
+p.12  contábeis significativas ou outras notas explicativas, os julgamentos, excetuando aqueles
+p.12  envolvendo estimativas, que a administração realizou no processo de aplicar as políticas
+p.12  contábeis da entidade e que possuem impacto mais significativo nos montantes
+p.12  reconhecidos nas demonstrações contábeis.
+p.12  Natureza e extensão dos riscos oriundos de instrumentos financeiros
+p.12  (itens 31 a 42)
+p.12  ...
+p.12  Divulgação quantitativa (item 34)
+p.12  B7
+p.12  O item 34(a) requer a divulgação de informações quantitativas sumarizadas a respeito da
+p.12  exposição da entidade baseada na informação fornecida internamente para o pessoal
+p.13  administrativo chave da entidade. Quando a entidade usa vários métodos para administrar
+p.13  sua exposição de risco, deve evidenciar informações que forneçam a informação mais
+p.13  relevante e confiável. O CPC 23 [-– Políticas Contábeis, Mudança de Estimativa e Retificação-]
+p.13  [-de Erro-] discute os termos relevância e confiabilidade.
+p.13  ...
+p.13  Desreconhecimento (itens 42C a 42H)
+p.13  ...
+p.13  Compensação de ativos financeiros e passivos financeiros (itens 13A a 13F)
+p.13  ...
+p.13  Divulgação dos valores líquidos apresentados no balanço patrimonial (item 13C(c))
+p.13  ...
+p.13  B46
+p.13  Os valores que devem ser divulgados pelo item 13C(c) devem ser conciliados com os
+p.13  valores de rubricas individuais apresentados no balanço patrimonial. Por exemplo, se a
+p.13  entidade que {+aplica os requisitos do CPC 51 agrega ou desagrega os valores apresentados+}
+p.13  {+em+} [-determina que a agregação ou desagregação de valores de-] rubricas de demonstrações
+p.13  contábeis individuais {+quando a entidade fornece os valores requeridos pelo item 13C(c)+}
+p.13  [-fornece informações mais relevantes,-] ela deve conciliar {+esses+} [-os-] valores agregados ou
+p.13  desagregados [-divulgados no item 13C(c)-] para os valores de rubricas individuais
+p.13  apresentados no balanço patrimonial.
+p.13  Uma nota de rodapé é acrescentada ao final do item 44II. O novo texto está sublinhado.
+p.13  *
+p.13  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28, o CPC transferiu os+}
+p.13  {+requisitos de divulgar informação de política contábil material do CPC 26 para o CPC+} 23.
+p.13  6.
+p.13  Altera o item 23 e inclui o item 36D no CPC 22 – Informações por Segmento, que passam
+p.13  a vigorar com as seguintes redações:
+p.13  Divulgação
+p.13  ...
+p.13  Informações sobre lucro ou prejuízo, ativo e passivo
+p.13  23
+p.13  A entidade deve divulgar o valor do lucro ou prejuízo de cada segmento divulgável. A
+p.13  entidade deve divulgar o valor total dos ativos e passivos de cada segmento divulgável se
+p.13  esse valor for apresentado regularmente ao principal gestor das operações. A entidade deve
+p.13  divulgar também as seguintes informações sobre cada segmento se os montantes
+p.13  especificados estiverem incluídos no valor do lucro ou prejuízo do segmento revisado pelo
+p.13  principal gestor das operações, ou for regularmente apresentado a este, ainda que não
+p.13  incluído no valor do lucro ou prejuízo do segmento:
+p.13  ...
+p.14  (f)
+p.14  itens materiais de receita e despesa divulgados de acordo com o {+item 42 do CPC+}
+p.14  {+51 – Apresentação e Divulgação nas Demonstrações Contábeis+} [-item 42 do CPC 26-]
+p.14  [-– Apresentação das Demonstrações Contábeis;-]
+p.14  ...
+p.14  Transição e data de vigência
+p.14  ...
+p.14  {+36D+}
+p.14  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.14  {+alterou o item 23. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.14  7.
+p.14  Altera os itens 5.6.5, 5.6.7, 5.7.10, 6.5.11, 6.5.12, 6.5.14, 6.5.15, 6.7.2 e B4.1.2A e inclui o
+p.14  item 7.1.11 no CPC 48 – Instrumentos Financeiros, que passam a vigorar com as
+p.14  seguintes redações:
+p.14  Capítulo 5 – Mensuração
+p.14  ...
+p.14  5.6 Reclassificação de ativo financeiro
+p.14  ...
+p.14  5.6.5
+p.14  Se a entidade reclassificar o ativo financeiro da categoria de mensuração ao valor justo por
+p.14  meio de outros resultados abrangentes para a categoria de mensuração ao custo
+p.14  amortizado, o ativo financeiro deve ser reclassificado ao seu valor justo na data da
+p.14  reclassificação. Entretanto, o ganho ou a perda acumulada anteriormente reconhecida em
+p.14  outros resultados abrangentes deve ser transferido do patrimônio líquido e ajustado contra
+p.14  o valor justo do ativo financeiro na data da reclassificação. Como resultado, o ativo
+p.14  financeiro deve ser mensurado na data da reclassificação como se tivesse sempre sido
+p.14  mensurado ao custo amortizado. Esse ajuste afetará outros resultados abrangentes, mas
+p.14  não afetará o resultado e, portanto, não deve ser ajuste de reclassificação (ver {+CPC 51+} –
+p.14  {+Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26 – Apresentação das-]
+p.14  [-Demonstrações-] Contábeis). A taxa de juros efetiva e a mensuração de perdas de crédito
+p.14  esperadas não devem ser ajustadas como resultado da reclassificação (ver item B5.6.1).
+p.14  ...
+p.14  5.6.7
+p.14  Se a entidade reclassificar o ativo financeiro da categoria de mensuração ao valor justo, por
+p.14  meio de outros resultados abrangentes para a categoria de mensuração ao valor justo por
+p.14  meio do resultado o ativo financeiro deve continuar a ser mensurado ao valor justo. O ganho
+p.14  ou a perda acumulada, anteriormente reconhecido em outros resultados abrangentes, deve
+p.14  ser reclassificado do patrimônio líquido para o resultado como ajuste de reclassificação (ver
+p.14  {+CPC 51+} [-CPC-] 26) na data da reclassificação.
+p.14  5.7 Ganhos e perdas
+p.14  ...
+p.14  Ativo mensurado ao valor justo por meio de outros resultados abrangentes
+p.14  5.7.10 O ganho ou a perda em ativo financeiro mensurado ao valor justo por meio de outros
+p.14  resultados abrangentes, de acordo com o item 4.1.2A, deve ser reconhecido em outros
+p.14  resultados abrangentes, exceto ganhos ou perdas por redução ao valor recuperável (ver
+p.15  Seção 5.5) e ganhos e perdas de câmbio (ver itens B5.7.2 e B5.7.2A), até que o ativo
+p.15  financeiro seja desreconhecido ou reclassificado. Quando o ativo financeiro for
+p.15  desreconhecido, o ganho ou a perda acumulado, anteriormente reconhecido em outros
+p.15  resultados abrangentes, deve ser reclassificado do patrimônio líquido para o resultado como
+p.15  ajuste de reclassificação (ver {+CPC 51+} [-CPC-] 26). Se o ativo financeiro for reclassificado da
+p.15  categoria de mensuração ao valor justo por meio de outros resultados abrangentes, a
+p.15  entidade deve contabilizar o ganho ou a perda acumulado, reconhecido anteriormente em
+p.15  outros resultados abrangentes, de acordo com os itens 5.6.5 e 5.6.7. Os juros calculados
+p.15  utilizando o método de juros efetivos devem ser reconhecidos no resultado.
+p.15  ...
+p.15  Capítulo 6 – Contabilização de Hedge
+p.15  ...
+p.15  6.5 Contabilização de relação de proteção que se qualifica
+p.15  ...
+p.15  Hedge de fluxo de caixa
+p.15  6.5.11 Enquanto o hedge de fluxo de caixa atender aos critérios de qualificação do item 6.4.1, a
+p.15  relação de proteção deve ser contabilizada da seguinte forma:
+p.15  ...
+p.15  (d)
+p.15  o valor acumulado na reserva de hedge de fluxo de caixa, de acordo com a alínea
+p.15  (a), deve ser contabilizado, conforme segue:
+p.15  (i)
+p.15  se a transação prevista protegida resultar subsequentemente no
+p.15  reconhecimento de ativo não financeiro ou passivo não financeiro, ou a
+p.15  transação prevista protegida para ativo não financeiro ou passivo não
+p.15  financeiro tornar-se um compromisso firme para o qual a contabilização de
+p.15  hedge do valor justo deve ser aplicada, a entidade deve transferir esse valor
+p.15  da reserva de hedge de fluxo de caixa e deve incluí-la diretamente no custo
+p.15  inicial ou em outro valor contábil do ativo ou do passivo. Isso não é ajuste
+p.15  de reclassificação (ver {+CPC 51+} [-CPC-] 26) e, portanto, não afeta outros
+p.15  resultados abrangentes;
+p.15  (ii)
+p.15  para hedges de fluxo de caixa que não sejam aqueles cobertos pelo inciso
+p.15  (i), esse valor deve ser reclassificado da reserva de hedge de fluxo de caixa
+p.15  para o resultado como ajuste de reclassificação (ver {+CPC 51+} [-CPC-] 26) no
+p.15  mesmo período ou períodos durante os quais os fluxos de caixa futuros
+p.15  esperados protegidos afetam o resultado (por exemplo, nos períodos em
+p.15  que a despesa ou a receita de juros é reconhecida ou quando ocorre a
+p.15  venda prevista);
+p.15  (iii)
+p.15  contudo, se esse valor for uma perda e a entidade espera que a totalidade
+p.15  ou qualquer parcela dessa perda não deva ser recuperada em um ou mais
+p.15  períodos futuros, ela imediatamente deve reclassificar o valor, que não se
+p.15  espera que seja recuperado, no resultado como ajuste de reclassificação
+p.15  (ver {+CPC 51+} [-CPC-] 26).
+p.15  6.5.12 Quando a entidade descontinuar a contabilização de hedge para hedge de fluxo de caixa
+p.15  (ver itens 6.5.6 e 6.5.7(b)), ela deve contabilizar o valor acumulado na reserva de hedge de
+p.15  fluxo de caixa, de acordo com o item 6.5.11(a), conforme abaixo:
+p.15  ...
+p.16  (b)
+p.16  se não se espera mais que ocorram fluxos de caixa futuros protegidos, esse valor
+p.16  deve ser imediatamente reclassificado da reserva de hedge de fluxo de caixa para
+p.16  o resultado como um ajuste de reclassificação (ver {+CPC 51+} [-CPC-] 26). Ainda se
+p.16  espera que um fluxo de caixa futuro protegido, que deixou de ser altamente
+p.16  provável, ocorra.
+p.16  Hedges de investimento líquido em operação no exterior
+p.16  ...
+p.16  6.5.14 O ganho ou perda acumulada no instrumento de hedge, relacionado à parcela efetiva do
+p.16  hedge que tiver sido acumulado na reserva de conversão de moeda estrangeira, deve ser
+p.16  reclassificado do patrimônio líquido para o resultado como ajuste de reclassificação (ver
+p.16  {+CPC 51+} [-CPC-] 26), de acordo com os itens 48 e 49 do CPC 02, na alienação ou alienação
+p.16  parcial da operação no exterior.
+p.16  Contabilização do valor de opção no tempo
+p.16  6.5.15 Quando a entidade separar o valor intrínseco e o valor do contrato de opção no tempo e
+p.16  designar como instrumento de hedge somente a alteração no valor intrínseco da opção (ver
+p.16  item 6.2.4(a)), ela deve contabilizar o valor da opção no tempo, conforme abaixo
+p.16  especificado (ver itens B6.5.29 a B6.5.33):
+p.16  ...
+p.16  (b)
+p.16  (c)
+p.16  a alteração no valor justo do valor da opção, no tempo que cobre o item protegido
+p.16  relativo à transação, deve ser reconhecida em outros resultados abrangentes na
+p.16  medida em que se relacione com o item protegido e deve ser acumulada em
+p.16  componente separado do patrimônio líquido. A alteração acumulada no valor justo
+p.16  decorrente do valor da opção, no tempo que tem sido acumulado em componente
+p.16  separado de patrimônio líquido (“valor”), deve ser contabilizada da seguinte forma:
+p.16  (i)
+p.16  se o item protegido resultar, subsequentemente, no reconhecimento de
+p.16  ativo não financeiro ou passivo não financeiro, ou compromisso firme para
+p.16  ativo não financeiro ou passivo não financeiro, para o qual a contabilização
+p.16  de hedge do valor justo deve ser aplicada, a entidade deve transferir o valor
+p.16  do componente separado do patrimônio líquido e deve incluí-lo diretamente
+p.16  no custo inicial ou em outro valor contábil do ativo ou do passivo. Isso não
+p.16  é ajuste de reclassificação (ver {+CPC 51+} [-CPC-] 26) e, portanto, não afeta
+p.16  outros resultados abrangentes;
+p.16  (ii)
+p.16  para relação de proteção que não sejam aquelas cobertas pelo inciso (i),
+p.16  esse valor deve ser reclassificado do componente separado do patrimônio
+p.16  líquido para o resultado, como ajuste de reclassificação (ver {+CPC 51+} [-CPC-]
+p.16  26) no mesmo período ou períodos durante os quais os fluxos de caixa
+p.16  futuros esperados protegidos afetam o resultado (por exemplo, quando
+p.16  ocorre uma venda prevista);
+p.16  (iii)
+p.16  entretanto, se não se espera que a totalidade ou parte desse valor seja
+p.16  recuperada em um ou mais períodos futuros, o valor que não se espera que
+p.16  seja recuperado deve ser imediatamente reclassificado para o resultado,
+p.16  como ajuste de reclassificação (ver {+CPC 51+} [-CPC-] 26);
+p.16  a alteração no valor justo do valor de opção no tempo que cobre item protegido,
+p.16  relativo a período de tempo, deve ser reconhecida em outros resultados
+p.16  abrangentes na medida em que se relacione com o item protegido e deve ser
+p.16  acumulada em componente separado do patrimônio líquido. O valor no tempo na
+p.16  data de designação da opção como instrumento de hedge, na medida em que se
+p.16  relaciona com o item protegido, deve ser amortizado de forma sistemática e racional
+p.16  ao longo do período durante o qual o instrumento de hedge para o valor intrínseco
+p.16  da opção possa afetar o resultado (ou outros resultados abrangentes, se o item
+p.16  protegido for instrumento patrimonial para o qual a entidade escolheu apresentar
+p.17  alterações no valor justo em outros resultados abrangentes, de acordo com o item
+p.17  5.7.5). Portanto, em cada período contábil, o valor da amortização deve ser
+p.17  reclassificado do componente separado do patrimônio líquido para o resultado,
+p.17  como ajuste de reclassificação (ver {+CPC 51+} [-CPC-] 26). Entretanto, se a
+p.17  contabilização de um hedge for descontinuada para a relação de hedge que inclui
+p.17  a mudança no valor intrínseco da opção como o instrumento de hedge, o valor
+p.17  líquido (ou seja, incluindo amortização acumulada) que tem sido acumulado no
+p.17  componente separado do patrimônio líquido deve ser imediatamente reclassificado
+p.17  para o resultado, como ajuste de reclassificação (vide {+CPC 51+} [-CPC-] 26).
+p.17  ...
+p.17  6.7 Opção de designar a exposição de crédito como mensurada ao valor justo por meio do
+p.17  resultado
+p.17  ...
+p.17  Contabilização de exposição de crédito designada ao valor justo por meio do
+p.17  resultado
+p.17  6.7.2
+p.17  Se o instrumento financeiro for designado de acordo com o item 6.7.1 como mensurado ao
+p.17  valor justo por meio do resultado após seu reconhecimento inicial, ou não tiver sido
+p.17  anteriormente reconhecido, a diferença no momento da designação entre o valor contábil,
+p.17  se houver, e o valor justo deve ser imediatamente reconhecida no resultado. Para ativos
+p.17  financeiros mensurados ao valor justo por meio de outros resultados abrangentes, de
+p.17  acordo com o item 4.1.2A, o ganho ou a perda acumulada, reconhecido anteriormente em
+p.17  outros resultados abrangentes, deve ser imediatamente reclassificado do patrimônio líquido
+p.17  para o resultado, como ajuste de reclassificação (ver {+CPC+} 51 [-CPC-] 26).
+p.17  ...
+p.17  Capítulo 7 – Data de vigência e transição
+p.17  7.1 Data de vigência
+p.17  ...
+p.17  {+7.1.11 A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.17  {+alterou os itens 5.6.5, 5.6.7, 5.7.10, 6.5.11, 6.5.12, 6.5.14, 6.5.15, 6.7.2 e B4.1.2A.+} A
+p.17  {+entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.17  ...
+p.17  Apêndice B
+p.17  Orientação de aplicação
+p.17  ...
+p.17  Classificação (Capítulo 4)
+p.17  Classificação de ativo financeiro (Seção 4.1)
+p.17  Modelo de negócio da entidade para gestão de ativo financeiro
+p.17  ...
+p.17  B4.1.2A
+p.17  O modelo de negócios da entidade refere-se a como a entidade gerencia seus ativos
+p.17  financeiros para gerar fluxos de caixa. Ou seja, o modelo de negócios da entidade determina
+p.17  se os fluxos de caixa resultam do recebimento de fluxos de caixa contratuais, venda de
+p.18  ativos financeiros ou ambos. Consequentemente, essa avaliação não é realizada com base
+p.18  em cenários que a entidade não espera razoavelmente que ocorram, tal como os
+p.18  denominados “cenários de estresse” ou “piores hipóteses”. Por exemplo, se a entidade
+p.18  espera vender determinada carteira de ativos financeiros somente em cenário de estresse,
+p.18  esse cenário não afeta a avaliação da entidade do modelo de negócios para esses ativos
+p.18  se a entidade, razoavelmente, espera que esse cenário não ocorra. Se os fluxos de caixa
+p.18  são realizados de forma diferente das expectativas da entidade na data em que a entidade
+p.18  avaliou o modelo de negócios (por exemplo, se a entidade vende mais ou menos ativos
+p.18  financeiros do que esperava quando classificou os ativos), isso não origina erro de período
+p.18  anterior nas demonstrações contábeis da entidade (ver CPC 23 – {+Base de Preparação das+}
+p.18  {+Demonstrações+} ContábeisPolíticas [-Contábeis, Mudança de Estimativa e Retificação-] de
+p.18  Erro) nem altera a classificação dos ativos financeiros remanescentes mantidos nesse
+p.18  modelo de negócios (ou seja, aqueles ativos que a entidade reconheceu em períodos
+p.18  anteriores e ainda mantém), uma vez que a entidade considerou todas as informações
+p.18  relevantes disponíveis na época em que realizou a avaliação do modelo de negócios.
+p.18  Contudo, quando a entidade avaliar o modelo de negócios para ativos financeiros
+p.18  recentemente concedidos ou comprados, ela deve considerar informações sobre como os
+p.18  fluxos de caixa foram realizados no passado, juntamente com todas as demais informações
+p.18  relevantes.
+p.18  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.18  Retificação de Erro” no item 7.2.1. O novo texto está sublinhado.
+p.18  *
+p.18  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.18  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.18  8.
+p.18  Inclui uma nota de rodapé no item C2 no CPC 36 (R3) - Demonstrações Consolidadas,
+p.18  que passam a vigorar com as seguintes redações:
+p.18  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.18  Retificação de Erro” no item C2. O novo texto está sublinhado.
+p.18  *
+p.18  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.18  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.18  9.
+p.18  Inclui uma nota de rodapé no item C1B no CPC 19 (R2) – Negócios em Conjunto, que
+p.18  passam a vigorar com as seguintes redações:
+p.18  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.18  Retificação de Erro” no item C1B. O novo texto está sublinhado.
+p.18  *
+p.18  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.18  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.19  10.
+p.19  Altera o item B14 e inclui o item C1E no CPC 45 - Divulgação de Participações em Outras
+p.19  Entidades, que passam a vigorar com as seguintes redações:
+p.19  Apêndice B
+p.19  Guia de aplicação
+p.19  ...
+p.19  Informações financeiras resumidas para controladas, empreendimentos controlados em
+p.19  conjunto (joint ventures) e coligadas (itens 12 e 21)
+p.19  ...
+p.19  B14
+p.19  As informações financeiras resumidas, {+divulgadas+} [-apresentadas-] de acordo com os itens
+p.19  B12 e B13, devem ser os valores incluídos nas demonstrações contábeis, elaboradas em
+p.19  conformidade com os Pronunciamentos, Interpretações e Orientações do CPC, do
+p.19  empreendimento controlado em conjunto (joint venture) ou da coligada (e não a parcela da
+p.19  entidade sobre esses valores). Se a entidade contabilizar sua participação no
+p.19  empreendimento controlado em conjunto (joint venture) ou na coligada usando o método
+p.19  da equivalência patrimonial:
+p.19  (a)
+p.19  os valores incluídos nas demonstrações contábeis, elaboradas em conformidade
+p.19  com os Pronunciamentos, Interpretações e Orientações do CPC, do
+p.19  empreendimento controlado em conjunto (joint venture) ou da coligada devem ser
+p.19  ajustados para refletir ajustes feitos pela entidade ao utilizar o método da
+p.19  equivalência patrimonial, como, por exemplo, ajustes ao valor justo feitos por
+p.19  ocasião da aquisição e ajustes para refletir diferenças nas políticas contábeis;
+p.19  (b)
+p.19  a entidade deve fornecer uma conciliação das informações financeiras resumidas
+p.19  {+divulgadas+} [-apresentadas-] com o valor contábil de sua participação no
+p.19  empreendimento controlado em conjunto (joint venture) ou na coligada.
+p.19  ...
+p.19  Apêndice C
+p.19  Data de vigência e transição
+p.19  ...
+p.19  {+C1E+}
+p.19  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.19  {+alterou o item B14. A entidade deve aplicar essas alterações quando aplicar o CPC+} 51.
+p.19  11.
+p.19  Altera o item 51 e inclui o item C7 no CPC 46 - Mensuração do Valor Justo, que passam
+p.19  a vigorar com as seguintes redações:
+p.19  Mensuração
+p.19  ...
+p.19  Aplicação a ativos financeiros e passivos financeiros com posições de
+p.19  compensação em riscos de mercado ou risco de crédito da contraparte
+p.19  ...
+p.19  51
+p.19  Para utilizar a exceção do item 48, a entidade deve tomar uma decisão sobre a política
+p.19  contábil de acordo com o Pronunciamento CPC 23 – {+Base de Preparação das+}
+p.19  {+Demonstrações Contábeis+} [-Políticas Contábeis, Mudança de Estimativa e Retificação-] de
+p.20  Erro. A entidade que utilizar a exceção deve aplicar essa política contábil, incluindo sua
+p.20  política para alocação de ajustes para refletir o spread entre os preços de compra e de
+p.20  venda (vide itens 53 a 55) e de ajustes de crédito (vide item 56), se for o caso, de forma
+p.20  consistente de período a período para uma carteira específica.
+p.20  ...
+p.20  Apêndice C
+p.20  Disposições Transitórias
+p.20  ...
+p.20  {+C7+}
+p.20  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.20  {+alterou o item 51. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.20  12.
+p.20  Altera o item 43 e inclui o item C1D no CPC 47 - Receita de Contrato com Cliente, que
+p.20  passam a vigorar com as seguintes redações:
+p.20  Reconhecimento
+p.20  ...
+p.20  Satisfação de obrigação de performance
+p.20  ...
+p.20  Mensuração do progresso para a satisfação completa de obrigação de performance
+p.20  ...
+p.20  Métodos para a mensuração do progresso
+p.20  ...43 À medida que as circunstâncias se modifiquem ao longo do tempo, a entidade deve
+p.20  atualizar a sua mensuração do progresso para refletir quaisquer alterações no resultado da
+p.20  obrigação de performance. Essas alterações na mensuração do progresso da entidade
+p.20  devem ser contabilizadas como mudança na estimativa contábil de acordo com o CPC 23
+p.20  – {+Base de Preparação das Demonstrações+} ContábeisPolíticas [-Contábeis, Mudança de-]
+p.20  [-Estimativa e Retificação de-] Erro.
+p.20  ...
+p.20  Apêndice C
+p.20  Data de vigência e transição
+p.20  Data de vigência
+p.20  ...
+p.20  {+C1D+}
+p.20  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.20  {+alterou o item 43. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.20  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.20  Retificação de Erro” no item C3(a). O novo texto está sublinhado.
+p.21  *
+p.21  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.21  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.21  13.
+p.21  Altera o item 49 e inclui o item C1E no CPC 06 (R2) - Arrendamentos, que passam a
+p.21  vigorar com as seguintes redações:
+p.21  Arrendatário
+p.21  ...
+p.21  Apresentação
+p.21  ...
+p.21  49
+p.21  Na demonstração do resultado e de outros resultados abrangentes, o arrendatário deve
+p.21  apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo
+p.21  de depreciação para o ativo de direito de uso. {+O item 61 do CPC 51 – Apresentação+} e
+p.21  {+Divulgação nas Demonstrações Contábeis exige que uma entidade classifique na categoria+}
+p.21  {+de financiamento da demonstração do resultado as despesas+} [-Despesas-] de juros sobre o
+p.21  passivo de arrendamento, {+identificado pela entidade que aplica o item+} 36(a)é [-um-]
+p.21  [-componente de despesas financeiras, que o item 82(b) do CPC 26 – Apresentação das-]
+p.21  [-Demonstrações Contábeis requer que seja apresentado separadamente na demonstração-]
+p.21  [-de lucro ou prejuízo e outros resultados abrangentes.-]
+p.21  ...
+p.21  Apêndice C
+p.21  Data de vigência e transição
+p.21  Data de vigência
+p.21  ...
+p.21  {+C1E+}
+p.21  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.21  {+alterou o item 49. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.21  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.21  Retificação de Erro” no item C5(a). O novo texto está sublinhado.
+p.21  *
+p.21  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.21  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.21  14.
+p.21  Altera os itens 91, 96, 103 e B129 e inclui o item C2B no CPC 50 - Contratos de Seguro,
+p.21  que passam a vigorar com as seguintes redações:
+p.21  Reconhecimento e apresentação da demonstração do resultado (itens B120 a B136)
+p.21  ...
+p.22  Receita ou despesa financeira com seguro (ver itens B128 a B136)
+p.22  ...
+p.22  91
+p.22  Se a entidade transfere o grupo de contratos de seguro ou desreconhece o contrato de
+p.22  seguro, aplicando o item 77:
+p.22  (a)
+p.22  ela deve reclassificar no resultado como ajuste de reclassificação (ver {+CPC 51+} –
+p.22  {+Apresentação e Divulgação nas Demonstrações+} ContábeisCPC [-26– Apresentação-]
+p.22  [-das Demonstrações Contábeis)-] quaisquer valores remanescentes do grupo (ou
+p.22  contrato) que foram anteriormente reconhecidos no resultado abrangente porque a
+p.22  entidade escolheu a política contábil prevista no item 88(b);
+p.22  (b)
+p.22  ela não deve reclassificar no resultado como ajuste de reclassificação (ver {+CPC+} 51
+p.22  [-CPC-] 26) quaisquer valores remanescentes do grupo (ou contrato) que foram
+p.22  anteriormente reconhecidos no resultado abrangente porque a entidade escolheu a
+p.22  política contábil prevista no item 89(b).
+p.22  ...
+p.22  Divulgação
+p.22  ...
+p.22  96
+p.22  {+Os itens 41 a 43 do CPC 51+} [-Os itens 29 a 31 do CPC 26-] definem os requisitos referentes à
+p.22  [-materialidade e-] agregação {+e desagregação+} de informações. São exemplos de
+p.22  {+características+} [-bases de agregação-] que podem ser apropriadas {+como uma base para+}
+p.22  {+desagregar+} [-para-] informações divulgadas sobre contratos de seguro:
+p.22  (a)
+p.22  tipo de contrato (por exemplo, importantes linhas de produtos);
+p.22  (b)
+p.22  área geográfica (por exemplo, país ou região); ou
+p.22  (c)
+p.22  segmento reportável, conforme definido no CPC 22 – Informações por Segmento.
+p.22  Explicação de valores reconhecidos
+p.22  ...
+p.22  103
+p.22  A entidade deve divulgar, separadamente, nas conciliações requeridas no item 100 cada
+p.22  um dos seguintes valores referentes a seguro, se aplicável:
+p.22  ...
+p.22  (c)
+p.22  componentes de investimento excluídos das receitas de seguro e das despesas de
+p.22  seguro (combinados com reembolsos de prêmios, a menos que os reembolsos de
+p.22  prêmios sejam {+divulgados+} [-apresentados-] como parte dos fluxos de caixa no período
+p.22  descrito no item 105(a)(i)).
+p.22  ...
+p.22  Apêndice B
+p.22  Orientação de aplicação
+p.22  ...
+p.22  Receita ou despesa financeira com seguro (itens 87 a 92)
+p.22  ...
+p.22  B129
+p.22  Os itens 88 e 89 exigem que a entidade faça a escolha da política contábil quanto a se deve
+p.22  desagregar receitas ou despesas financeiras de seguro para o período entre o resultado e
+p.22  o resultado abrangente. A entidade deve aplicar sua escolha de política contábil a carteiras
+p.22  de contratos de seguro. Ao avaliar a política contábil apropriada para a carteira de contratos
+p.22  de seguro, aplicando o item 13 do CPC 23 – {+Base de Preparação das Demonstrações+}
+p.23  ContábeisPolíticas [-Contábeis, Mudança de Estimativa e Retificação de-] Erro, a entidade
+p.23  deve considerar para cada carteira os ativos que a entidade mantém e como contabiliza
+p.23  esses ativos.
+p.23  ...
+p.23  Apêndice C
+p.23  Data de vigência e transição
+p.23  Data de vigência
+p.23  ...
+p.23  {+C2B+}
+p.23  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.23  {+alterou os itens 91, 96, 103 e B129. A entidade aplicará essas alterações quando aplicar+} o
+p.23  {+CPC 51.+}
+p.23  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.23  Retificação de Erro” no item C3(a). O novo texto está sublinhado.
+p.23  *
+p.23  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.23  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.23  15.
+p.23  Altera o item 39 e inclui o item 40H no CPC 16 (R1) - Estoques, que passam a vigorar
+p.23  com as seguintes redações:
+p.23  Divulgação
+p.23  ...
+p.23  39
+p.23  Algumas entidades {+classificam despesas por natureza na categoria operacional da+}
+p.23  {+demonstração do+} [-adotam um formato para-] resultado {+de uma forma+} que resulta em valores
+p.23  que estão sendo {+apresentados+} [-divulgados-] que não são o custo de estoques reconhecido
+p.23  como despesa durante o período. [-De acordo com esse formato, a entidade apresenta uma-]
+p.23  [-análise de despesas utilizando uma classificação baseada na natureza das despesas.-]
+p.23  Nesse caso, a entidade deve {+apresentar+} [-divulgar-] os custos reconhecidos como despesas
+p.23  item a item, por natureza: matérias-primas e outros materiais, {+benefícios aos empregados+}
+p.23  [-custos de mão-de-obra-] e outros custos, juntamente com o valor da diferença líquida entre
+p.23  estoques iniciais e finais do período.
+p.23  Data de vigência
+p.23  ...
+p.23  {+40H+}
+p.23  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.23  {+alterou o item 39. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.24  16.
+p.24  Altera os itens 6, 10, 12, 14, 16, 17, 18, 20, 20A, 31, 32, 34A, 35, 46 e 47, inclui os itens
+p.24  33A, 34B, 34C, 34D e 64 e exclui os itens 33 e 34 no CPC 03 (R2) - Demonstração dos
+p.24  Fluxos de Caixa, que passam a vigorar com as seguintes redações:
+p.24  Definições
+p.24  6
+p.24  Os seguintes termos são usados neste Pronunciamento Técnico, com os significados
+p.24  abaixo especificados:
+p.24  ...
+p.24  Atividades de investimento são as referentes à aquisição e à venda de ativos de longo prazo
+p.24  e de outros investimentos não incluídos nos equivalentes de caixa {+e o recebimento de juros+}
+p.24  {+e dividendos conforme descrito nos itens 34A a+} 34D.
+p.24  ...
+p.24  Apresentação da demonstração dos fluxos de caixa
+p.24  10
+p.24  A demonstração dos fluxos de caixa deve apresentar os fluxos de caixa do período
+p.24  classificados por atividades operacionais, de investimento e de financiamento. {+Ao elaborar+}
+p.24  {+a demonstração dos fluxos de caixa, uma entidade aplicará este Pronunciamento e também+}
+p.24  {+aplicará os requisitos gerais para demonstrações contábeis nos itens de 9 a 43, 113 e 114+}
+p.24  {+do CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis.+}
+p.24  ...
+p.24  12
+p.24  Uma única transação pode incluir fluxos de caixa classificados em mais de uma atividade.
+p.24  [-Por exemplo, quando o pagamento à vista de um empréstimo inclui principal e juros,-] o
+p.24  [-elemento de juros pode ser classificado como uma atividade operacional e o elemento de-]
+p.24  [-principal é classificado como uma atividade de financiamento.-]
+p.24  Atividades operacionais
+p.24  ...
+p.24  14
+p.24  Os fluxos de caixa advindos das atividades operacionais são basicamente derivados das
+p.24  principais atividades geradoras de receita da entidade. Portanto, eles geralmente resultam
+p.24  de transações e de outros eventos que entram na apuração do lucro líquido ou prejuízo.
+p.24  Exemplos de fluxos de caixa que decorrem das atividades operacionais são:
+p.24  (a)
+p.24  recebimentos à vista pela venda de bens e prestação de serviços;
+p.24  (b)
+p.24  recebimentos à vista provenientes de royalties, honorários, comissões e outras
+p.24  receitas;
+p.24  (c)
+p.24  pagamentos à vista a fornecedores por bens e serviços;
+p.24  (d)
+p.24  pagamentos à vista a empregados e em seu nome;
+p.24  (e)
+p.24  [excluído]
+p.24  (f)
+p.24  pagamentos ou restituições à vista referentes a impostos sobre a renda, a menos
+p.24  que possam ser especificamente associados a atividades de financiamento e de
+p.24  investimento; e
+p.24  (g)
+p.24  recebimentos e pagamentos de caixa de contratos mantidos para negociação
+p.24  imediata ou disponíveis para venda futura.
+p.24  {+(h)+}
+p.24  {+recebimentos de caixa de dividendos e recebimentos e pagamentos de caixa de+}
+p.24  {+juros conforme descrito nos itens 34B a 34D.+}
+p.24  Algumas transações, como a venda de item do imobilizado, podem resultar em ganho ou
+p.24  perda, que é incluído na apuração do lucro líquido ou prejuízo. Os fluxos de caixa relativos
+p.24  a tais transações são fluxos de caixa provenientes de atividades de investimento.
+p.25  Entretanto, pagamentos em caixa para a produção ou a aquisição de ativos mantidos para
+p.25  aluguel a terceiros que, em sequência, são vendidos, conforme descrito no item 68A do
+p.25  Pronunciamento Técnico CPC 27 - Ativo Imobilizado, são fluxos de caixa advindos das
+p.25  atividades operacionais. Os recebimentos de aluguéis e das vendas subsequentes de tais
+p.25  ativos são também fluxos de caixa das atividades operacionais.
+p.25  ...
+p.25  Atividades de investimento
+p.25  16
+p.25  A {+apresentação+} [-divulgação-] em separado dos fluxos de caixa advindos das atividades de
+p.25  investimento é importante em função de tais fluxos de caixa representarem a extensão em
+p.25  que os dispêndios de recursos são feitos pela entidade com a finalidade de gerar lucros e
+p.25  fluxos de caixa no futuro. Somente desembolsos que resultam em ativo reconhecido nas
+p.25  demonstrações contábeis são passíveis de classificação como atividades de investimento.
+p.25  Exemplos de fluxos de caixa advindos das atividades de investimento são:
+p.25  (a)
+p.25  pagamentos em caixa para aquisição de ativo imobilizado, intangíveis e outros
+p.25  ativos de longo prazo. Esses pagamentos incluem aqueles relacionados aos custos
+p.25  de desenvolvimento ativados e aos ativos imobilizados de construção própria.;
+p.25  (b)
+p.25  recebimentos de caixa resultantes da venda de ativo imobilizado, intangíveis e
+p.25  outros ativos de longo prazo.;
+p.25  (c)
+p.25  pagamentos em caixa para aquisição de instrumentos patrimoniais ou instrumentos
+p.25  de dívida de outras entidades {+incluindo+} e participações societárias em {+coligadas+} e
+p.25  joint ventures (exceto aqueles pagamentos referentes a títulos considerados como
+p.25  equivalentes de caixa ou aqueles mantidos para negociação imediata ou futura).;
+p.25  (d)
+p.25  recebimentos de caixa provenientes da venda de instrumentos patrimoniais ou
+p.25  instrumentos de dívida de outras entidades {+incluindo+} e participações societárias em
+p.25  {+coligadas e+} empreendimentos em conjunto (exceto aqueles recebimentos
+p.25  referentes aos títulos considerados como equivalentes de caixa e aqueles mantidos
+p.25  para negociação imediata ou futura).;
+p.25  (e)
+p.25  adiantamentos em caixa e empréstimos feitos a terceiros (exceto aqueles
+p.25  adiantamentos e empréstimos feitos por instituição financeira).;
+p.25  (f)
+p.25  recebimentos de caixa pela liquidação de adiantamentos ou amortização de
+p.25  empréstimos concedidos a terceiros (exceto aqueles adiantamentos e empréstimos
+p.25  de instituição financeira).;
+p.25  (g)
+p.25  pagamentos à vista referentes a contratos de futuros, contratos a termo, contratos
+p.25  de opções e contratos de swap, exceto quando esses contratos sejam mantidos
+p.25  para fins de negociação ou comercialização ou quando os pagamentos sejam
+p.25  classificados como atividades de financiamento.; e
+p.25  (h)
+p.25  recebimentos de caixa por contratos futuros, a termo, de opção e swap, exceto
+p.25  quando tais contratos forem mantidos para negociação imediata ou venda futura,
+p.25  ou os recebimentos forem classificados como atividades de financiamento.
+p.25  {+(i)+}
+p.25  {+recebimentos de caixa de juros e dividendos conforme descrito nos itens 34A a 34D.+}
+p.25  Quando um contrato for contabilizado como proteção (hedge) de posição identificável, os
+p.25  fluxos de caixa do contrato devem ser classificados do mesmo modo como foram
+p.25  classificados os fluxos de caixa da posição que estiver sendo protegida.
+p.25  Atividades de financiamento
+p.25  17
+p.25  A {+apresentação+} [-divulgação-] separada dos fluxos de caixa advindos das atividades de
+p.25  financiamento é importante por ser útil na predição de exigências de fluxos futuros de caixa
+p.25  por parte de fornecedores de capital à entidade. Exemplos de fluxos de caixa advindos das
+p.25  atividades de financiamento são:
+p.25  (a)
+p.25  caixa recebido pela emissão de ações ou outros instrumentos de patrimônio;
+p.26  (b)
+p.26  pagamentos em caixa a investidores para adquirir ou resgatar ações da entidade;
+p.26  (c)
+p.26  caixa recebido pela emissão de debêntures, empréstimos, notas promissórias,
+p.26  outros títulos de dívida, hipotecas e outros empréstimos de curto e longo prazos;
+p.26  (d)
+p.26  amortização de empréstimos e financiamentos; e
+p.26  (e)
+p.26  pagamentos em caixa pelo arrendatário para redução do passivo relativo a
+p.26  arrendamento;.
+p.26  {+(f)+}
+p.26  {+pagamentos em caixa de dividendos conforme descrito no item 33A;+} e
+p.26  {+(g)+}
+p.26  {+pagamentos em caixa de juros conforme descrito nos itens 34A a 34D.+}
+p.26  Apresentação dos fluxos de caixa de atividades operacionais
+p.26  18
+p.26  A entidade deve apresentar os fluxos de caixa das atividades operacionais, usando
+p.26  alternativamente:
+p.26  (a)
+p.26  o método direto, segundo o qual as principais classes de recebimentos brutos e
+p.26  pagamentos brutos são divulgadas; ou
+p.26  (b)
+p.26  o método indireto, pelo qual o lucro líquido ou o prejuízo {+operacional+} é ajustado
+p.26  [-pelos-] {+para:+}
+p.26  {+(i)+}
+p.26  efeitos de transações que não envolvem caixa;,
+p.26  {+(ii)+}
+p.26  [-pelos-] efeitos de quaisquer diferimentos ou apropriações por competência
+p.26  sobre recebimentos de caixa ou pagamentos em caixa operacionais
+p.26  passados ou futuros;,
+p.26  {+(iii)+}
+p.26  {+receitas ou despesas classificadas na categoria operacional na+}
+p.26  {+demonstração do resultado para as quais os fluxos de caixa associados são+}
+p.26  {+classificados como fluxos de caixa de atividades de investimento ou de+}
+p.26  {+financiamento;+} e
+p.26  {+(iv)+}
+p.26  {+fluxos de caixa de atividades operacionais para os quais as receitas ou+}
+p.26  {+despesas associadas não são classificadas na categoria operacional da+}
+p.26  {+demonstração do resultado+} [-e pelos efeitos de itens de receita ou despesa-]
+p.26  [-associados com fluxos de caixa das atividades de investimento ou de-]
+p.26  [-financiamento.-]
+p.26  ...
+p.26  20
+p.26  De acordo com o método indireto, o fluxo de caixa líquido advindo das atividades
+p.26  operacionais é determinado ajustando o lucro líquido ou prejuízo {+operacional+} quanto aos
+p.26  efeitos de:
+p.26  (a)
+p.26  variações ocorridas no período nos estoques e nas contas operacionais a receber
+p.26  e a pagar;
+p.26  (b)
+p.26  itens que não afetam o caixa, como depreciação, provisões e, [-impostos diferidos,-]
+p.26  ganhos e perdas cambiais não realizados {+classificados na categoria operacional+} e
+p.26  [-resultado de equivalência patrimonial quando aplicável;-] e
+p.26  (c)
+p.26  {+receitas ou despesas classificadas na categoria operacional na demonstração do+}
+p.26  {+resultado+} [-todos os outros itens tratados-] {+tratadas+} como fluxos de caixa [-advindos-]
+p.26  {+advindas+} das atividades de investimento e de financiamento; e.
+p.26  {+(d)+}
+p.26  {+fluxos de caixa operacionais, tais como tributos sobre o lucro (de acordo com o item+}
+p.26  {+35), para os quais as receitas ou despesas correspondentes não são classificadas+}
+p.26  {+na categoria operacional na demonstração do resultado.+}
+p.26  Alternativamente, o fluxo de caixa líquido advindo das atividades operacionais pode ser
+p.26  apresentado pelo método indireto, mostrando-se as receitas e despesas {+classificadas+}
+p.26  [-divulgadas-] na demonstração do resultado, [-ou resultado abrangente-] e as variações
+p.26  ocorridas no período nos estoques e nas contas operacionais a receber e a pagar e
+p.27  {+quaisquer outros fluxos de caixa operacionais para os quais as correspondentes receitas+}
+p.27  {+ou despesas não são classificadas na categoria operacional.+}
+p.27  20A
+p.27  A conciliação entre o lucro {+ou prejuízo operacional+} [-líquido-] e o fluxo de caixa líquido das
+p.27  atividades operacionais deve ser fornecida, obrigatoriamente, caso a entidade use o método
+p.27  direto para apurar o fluxo líquido das atividades operacionais. A conciliação deve
+p.27  apresentar, separadamente, por categoria, os principais itens a serem conciliados, à
+p.27  semelhança do que deve fazer a entidade que usa o método indireto em relação aos ajustes
+p.27  ao lucro [-líquido-] ou prejuízo {+operacional+} para apurar o fluxo de caixa líquido das atividades
+p.27  operacionais.
+p.27  ...
+p.27  Juros e dividendos
+p.27  31
+p.27  Os fluxos de caixa referentes a juros, dividendos e juros sobre capital próprio recebidos e
+p.27  pagos devem ser apresentados separadamente. Cada um deles deve ser classificado de
+p.27  maneira consistente, de período a período, {+aplicando os itens 32, 33A e 34A a+} 34Dcomo
+p.27  [-decorrentes de atividades operacionais, de investimento ou de financiamento.-]
+p.27  32
+p.27  O montante total dos juros pagos durante o período é {+incluído+} [-divulgado-] na demonstração
+p.27  dos fluxos de caixa, quer tenha sido reconhecido como despesa na demonstração do
+p.27  resultado, quer tenha sido capitalizado, conforme o Pronunciamento Técnico CPC 20 –
+p.27  Custos de Empréstimos.
+p.27  33
+p.27  [Excluído]Os [-juros pagos e recebidos e os dividendos e os juros sobre o capital próprio-]
+p.27  [-recebidos são comumente classificados como fluxos de caixa operacionais em instituições-]
+p.27  [-financeiras. Todavia, não há consenso sobre a classificação desses fluxos de caixa para-]
+p.27  [-outras entidades. Os juros pagos e recebidos e os dividendos e os juros sobre o capital-]
+p.27  [-próprio recebidos podem ser classificados como fluxos de caixa operacionais, porque eles-]
+p.27  [-entram na determinação do lucro líquido ou prejuízo. Alternativamente, os juros pagos e os-]
+p.27  [-juros, os dividendos e os juros sobre o capital próprio recebidos podem ser classificados,-]
+p.27  [-respectivamente, como fluxos de caixa de financiamento e fluxos de caixa de investimento,-]
+p.27  [-porque são custos de obtenção de recursos financeiros ou retornos sobre investimentos.-]
+p.27  {+33A+}
+p.27  {+A entidade deve classificar os dividendos pagos como fluxos de caixa das atividades de+}
+p.27  {+financiamento.+}
+p.27  34
+p.27  [Excluído]Os [-dividendos e os juros sobre o capital próprio pagos podem ser classificados-]
+p.27  [-como fluxo de caixa de financiamento porque são custos da obtenção de recursos-]
+p.27  [-financeiros. Alternativamente, os dividendos e os juros sobre o capital próprio pagos podem-]
+p.27  [-ser classificados como componente dos fluxos de caixa das atividades operacionais, a fim-]
+p.27  [-de auxiliar os usuários a determinar a capacidade de a entidade pagar dividendos e juros-]
+p.27  [-sobre o capital próprio utilizando os fluxos de caixa operacionais.-]
+p.27  {+34A+}
+p.27  [-Este Pronunciamento encoraja fortemente as entidades a classificarem os juros, recebidos-]
+p.27  [-ou pagos, e os dividendos e juros sobre o capital próprio recebidos como fluxos de caixa-]
+p.27  [-das atividades operacionais, e os dividendos e juros sobre o capital próprio pagos como-]
+p.27  [-fluxos de caixa das atividades de financiamento. Alternativa diferente deve ser seguida de-]
+p.27  [-nota evidenciando esse fato.-] {+A entidade, que não as entidades descritas no item 34B, deve+}
+p.27  {+classificar:+}
+p.27  {+34B+}
+p.27  {+(a)+}
+p.27  {+juros pagos (conforme descrito no item 32) como fluxos de caixa das atividades de+}
+p.27  {+financiamento.+}
+p.27  {+(b)+}
+p.27  {+juros e dividendos recebidos como fluxos de caixa das atividades de investimento.+}
+p.27  {+A entidade que investe em ativos ou concede financiamento a clientes como atividade de+}
+p.27  {+negócios principal (conforme determinado pela aplicação dos itens B30 a B41 do CPC 51)+}
+p.28  {+determinará como classificar os dividendos recebidos, os juros recebidos e os juros pagos+}
+p.28  {+na demonstração dos fluxos de caixa, referindo-se sobre como – aplicando o CPC 51+} –
+p.28  {+classifica a receita de dividendos, a receita de juros e as despesas com juros na+}
+p.28  {+demonstração do resultado. A entidade classificará o total de cada um destes fluxos de+}
+p.28  {+caixa em uma única categoria na demonstração dos fluxos de caixa (ou seja, como+}
+p.28  {+atividades operacionais, de investimento ou de financiamento).+}
+p.28  {+34C+}
+p.28  {+Ao aplicar o item 34B, se a entidade classificar o total de cada uma das receitas de+}
+p.28  {+dividendos, receitas de juros e despesas de juros em uma única categoria da demonstração+}
+p.28  {+do resultado, a entidade classificará o total de cada um dos dividendos recebidos, juros+}
+p.28  {+recebidos e juros pagos como fluxos de caixa decorrentes da atividade associada na+}
+p.28  {+demonstração dos fluxos de caixa. Por exemplo, se uma entidade classificar todas as suas+}
+p.28  {+despesas de juros na categoria de financiamento da demonstração do resultado, a entidade+}
+p.28  {+classificaria todos os seus juros pagos como fluxos de caixa das atividades+} de
+p.28  {+financiamento.+}
+p.28  {+34D+}
+p.28  {+Ao aplicar o CPC 51, a entidade pode ser obrigada a classificar cada uma das receitas de+}
+p.28  {+dividendos, receitas de juros e despesas de juros em mais de uma categoria da+}
+p.28  {+demonstração do resultado. Nesse caso, ao aplicar o item 34B, a entidade fará uma escolha+}
+p.28  {+de política contábil para classificar os fluxos de caixa correspondentes em uma das+}
+p.28  {+atividades associadas na demonstração dos fluxos de caixa. Por exemplo, se uma entidade+}
+p.28  {+classificar despesas com juros na categoria operacional e na categoria de financiamento da+}
+p.28  {+demonstração do resultado, a entidade classificará todos os seus juros pagos de acordo+}
+p.28  {+com a sua política contábil como fluxos de caixa das atividades operacionais ou fluxos de+}
+p.28  {+caixa das atividades de financiamento.+}
+p.28  Impostos sobre a renda e contribuição social sobre o lucro líquido
+p.28  35
+p.28  Fluxos de caixa referentes a tributos sobre o lucro devem ser {+apresentados+} [-divulgados-]
+p.28  separadamente e devem ser classificados como fluxos de caixa das atividades
+p.28  operacionais, a menos que possam ser identificados especificamente como atividades de
+p.28  financiamento e de investimento.
+p.28  ...
+p.28  Componentes de caixa e equivalentes de caixa
+p.28  ...
+p.28  46
+p.28  Em função da variedade de práticas de gestão de caixa e de produtos bancários ao redor
+p.28  do mundo, e com vistas a atentar para o Pronunciamento Técnico CPC 23 {+– Base de+}
+p.28  {+Preparação das Demonstrações Contábeis+} [-CPC 26 – Apresentação das Demonstrações-]
+p.28  [-Contábeis,-] a entidade deve divulgar a política que adota na determinação da composição
+p.28  do caixa e equivalentes de caixa.
+p.28  47
+p.28  O efeito de qualquer mudança na política para determinar os componentes de caixa e
+p.28  equivalentes de caixa, como, por exemplo, a mudança na classificação dos instrumentos
+p.28  financeiros previamente considerados como parte da carteira de investimentos da entidade,
+p.28  deve ser apresentado de acordo com o Pronunciamento Técnico CPC 23 [-– Políticas-]
+p.28  [-Contábeis, Mudança de Estimativa e Retificação de-] Erro.
+p.28  ...
+p.28  Data de vigência e transição
+p.28  ...
+p.28  {+64+}
+p.28  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.28  {+alterou os itens 6, 10, 12, 14, 16, 17, 18, 20, 20A, 31, 32, 35, 46 e 47, acrescentou os itens+}
+p.29  {+33A e de 34B a 34D, e excluiu os itens 33 e 34. A entidade aplicará essas alterações quando+}
+p.29  {+aplicar o CPC 51.+}
+p.29  17.
+p.29  Altera o título do pronunciamento e do item 28 e os itens 1, 3, 5 e 11. Exclui o item 2.
+p.29  Inclui os itens 3A, 6A, 6B, 6C, 6D, 6E, 6F, 6G, 6H, 6J, 6K, 6L, 6M, 6N, 27A, 27B, 27C, 27D,
+p.29  27E, 27F, 27G, 27H, 27I, 31A, 31B, 31C, 31D, 31E, 31F, 31G, 31H, 31I e 54J no CPC 23 -
+p.29  Políticas Contábeis, Mudança de Estimativa e Retificação De Erro, que passam a vigorar
+p.29  com as seguintes redações:
+p.29  PRONUNCIAMENTO TÉCNICO CPC 23
+p.29  {+Base de Preparação das Demonstrações Contábeis+} [-Políticas Contábeis,-]
+p.29  [-Mudança de Estimativa e Retificação de Erro-]
+p.29  Objetivo
+p.29  1
+p.29  2
+p.29  O objetivo deste Pronunciamento é [-definir critérios para a seleção e a mudança de políticas-]
+p.29  [-contábeis, juntamente com o tratamento contábil e divulgação de mudança nas políticas-]
+p.29  [-contábeis, a mudança nas estimativas contábeis e a retificação de erro. O Pronunciamento-]
+p.29  [-tem como objetivo melhorar a relevância e a confiabilidade das demonstrações contábeis-]
+p.29  [-da entidade, bem como permitir sua comparabilidade ao longo do tempo com as-]
+p.29  [-demonstrações contábeis de outras entidades.-] {+melhorar a relevância e confiabilidade das+}
+p.29  {+demonstrações contábeis da entidade, e a comparabilidade dessas demonstrações+}
+p.29  {+contábeis ao longo do tempo e com demonstrações contábeis de outras entidades,+}
+p.29  {+prescrevendo a base de elaboração das demonstrações contábeis que inclui:+}
+p.29  {+(a)+}
+p.29  {+assuntos gerais;+}
+p.29  (b)
+p.29  {+os critérios para seleção, mudança e divulgação das políticas contábeis;+} e
+p.29  {+(c)+}
+p.29  {+o tratamento contábil e divulgação de mudanças nas políticas contábeis, mudanças+}
+p.29  {+nas estimativas contábeis e a retificação de erro.+}
+p.29  [Excluído]Os [-requisitos de divulgação relativos a políticas contábeis, exceto aqueles que-]
+p.29  [-digam respeito a mudança nas políticas contábeis, são estabelecidos no Pronunciamento-]
+p.29  [-Técnico CPC 26 – Apresentação das Demonstrações Contábeis.-]
+p.29  Alcance
+p.29  3
+p.29  Este Pronunciamento deve ser aplicado na {+determinação da base de preparação das+}
+p.29  {+demonstrações Contábeis, incluindo+} seleção e na aplicação de políticas contábeis, bem
+p.29  como na contabilização de mudança nas políticas contábeis, de mudança nas estimativas
+p.29  contábeis e de retificação de erros de períodos anteriores.
+p.29  {+3A+}
+p.29  {+O CPC 21 – Demonstração Intermediária estabelece os requisitos para a apresentação+} e
+p.29  {+divulgação das demonstrações contábeis intermediárias condensadas. Os itens de 6A a 6N+}
+p.29  {+deste Pronunciamento também se aplicam a essas demonstrações contábeis+}
+p.29  {+intermediárias.+}
+p.29  ...
+p.30  Definições
+p.30  5
+p.30  Os termos que se seguem são usados neste Pronunciamento com os seguintes
+p.30  significados:
+p.30  ...
+p.30  {+Informação+} Material é {+definida+} [-definido-] no {+Apêndice A do CPC 51 – Apresentação+} e
+p.30  {+Divulgação nas Demonstrações Contábeis+} [-item 7 do CPC 26 e-] {+. Material+} é utilizado neste
+p.30  Pronunciamento com o mesmo significado.
+p.30  ...
+p.30  {+Base de preparação – assuntos gerais+}
+p.30  {+Apresentação apropriada e conformidade com os Pronunciamentos, Interpretações+}
+p.30  {+e Orientações do CPC+}
+p.30  {+6A+}
+p.30  {+As demonstrações contábeis devem apresentar adequadamente a posição financeira+} e
+p.30  {+patrimonial, o desempenho e os fluxos de caixa da entidade. Para apresentação adequada,+}
+p.30  {+é necessária a representação fidedigna dos efeitos das transações, outros eventos+} e
+p.30  {+condições de acordo com as definições e critérios de reconhecimento para ativos, passivos,+}
+p.30  {+receitas e despesas como estabelecidos no CPC 00 – Estrutura Conceitual para Relatório+}
+p.30  {+Financeiro. Presume-se que a aplicação dos pronunciamentos técnicos, interpretações+} e
+p.30  {+orientações do CPC, com divulgação adicional quando necessária, resulta em+}
+p.30  {+demonstrações contábeis que se enquadram como representação apropriada.+}
+p.30  {+6B+}
+p.30  {+A entidade cujas demonstrações contábeis estão em conformidade com os+}
+p.30  {+Pronunciamentos Técnicos, Interpretações e Orientações do CPC deve declarar de forma+}
+p.30  {+explícita e sem reservas essa conformidade nas notas explicativas. A entidade não deve+}
+p.30  {+afirmar que suas demonstrações contábeis estão de acordo com esses Pronunciamentos+}
+p.30  {+Técnicos, Interpretações e Orientações a menos que cumpra todos os seus requisitos.+}
+p.30  {+6C+}
+p.30  {+Em praticamente todas as circunstâncias, a representação apropriada é obtida pela+}
+p.30  {+conformidade com os Pronunciamentos Técnicos, Interpretações e Orientações do CPC+}
+p.30  {+aplicáveis. A representação apropriada também exige que a entidade:+}
+p.30  {+(a)+}
+p.30  {+escolha e aplique políticas contábeis de acordo com este Pronunciamento. Este+}
+p.30  {+Pronunciamento estabelece uma hierarquia na orientação que a administração+}
+p.30  {+deve seguir na ausência de Pronunciamento Técnico, Interpretação e Orientação+}
+p.30  {+que se aplique especificamente a um item.+}
+p.30  {+(b)+}
+p.30  {+apresente informação, incluindo suas políticas contábeis, de forma que proporcione+}
+p.30  {+informação relevante, confiável, comparável e compreensível.+}
+p.30  {+(c)+}
+p.30  {+proporcione divulgações adicionais quando o cumprimento dos requisitos+}
+p.30  {+específicos contidos nos Pronunciamentos Técnicos, Interpretações e Orientações+}
+p.30  {+do CPC for insuficiente para permitir que os usuários compreendam o impacto de+}
+p.30  {+determinadas transações, outros eventos e condições sobre a posição financeira+} e
+p.30  {+patrimonial e o desempenho da entidade.+}
+p.30  {+6D+}
+p.30  {+A entidade não pode retificar políticas contábeis inadequadas por meio da divulgação das+}
+p.30  {+políticas contábeis utilizadas ou por meio de notas explicativas ou qualquer outra divulgação+}
+p.30  {+explicativa.+}
+p.30  {+6E+}
+p.30  {+Em circunstâncias extremamente raras, nas quais a administração vier a concluir que+} a
+p.30  {+conformidade com um requisito de pronunciamento técnico, interpretação ou orientação do+}
+p.31  {+CPC conduziria a uma apresentação tão enganosa que entraria em conflito com o objetivo+}
+p.31  {+das demonstrações contábeis estabelecido no CPC 00, a entidade não deve aplicar esse+}
+p.31  {+requisito e deve seguir o disposto no item 6F, a não ser que esse procedimento seja+}
+p.31  {+terminantemente vedado do ponto de vista legal e regulatório.+}
+p.31  {+6F+}
+p.31  {+Quando a entidade não aplicar um requisito de pronunciamento técnico, interpretação ou+}
+p.31  {+orientação do CPC de acordo com o item 6E, deve divulgar:+}
+p.31  {+(a)+}
+p.31  {+que a administração concluiu que as demonstrações contábeis apresentam de+}
+p.31  {+forma apropriada a posição financeira e patrimonial, o desempenho e os fluxos de+}
+p.31  {+caixa da entidade;+}
+p.31  {+(b)+}
+p.31  {+que aplicou os pronunciamentos técnicos, interpretações e orientações do CPC,+}
+p.31  {+exceto pela não aplicação de um requisito específico com o propósito de obter+}
+p.31  {+representação adequada;+}
+p.31  {+(c)+}
+p.31  {+o título do pronunciamento técnico, interpretação ou orientação do CPC que+} a
+p.31  {+entidade não aplicou, a natureza dessa exceção, incluindo o tratamento que+} o
+p.31  {+Pronunciamento Técnico, Interpretação e Orientação do CPC exigiria, a razão pela+}
+p.31  {+qual esse tratamento seria tão enganoso que entraria em conflito com o objetivo+}
+p.31  {+das demonstrações Contábeis, estabelecido no CPC 00, e o tratamento+}
+p.31  {+efetivamente adotado;+} e
+p.31  {+(d)+}
+p.31  {+para cada período apresentado, o impacto financeiro da não aplicação do+}
+p.31  {+pronunciamento técnico, interpretação ou orientação do CPC vigente em cada item+}
+p.31  {+nas demonstrações contábeis que teria sido informado, caso tivesse sido cumprido+}
+p.31  {+o requisito não aplicado.+}
+p.31  {+6G+}
+p.31  {+Quando a entidade não aplicar um requisito de um Pronunciamento Técnico, Interpretação+}
+p.31  {+ou Orientação do CPC em período anterior, e esse procedimento afetar os montantes+}
+p.31  {+reconhecidos nas demonstrações contábeis do período corrente, ela deve proceder+} à
+p.31  {+divulgação estabelecida nos itens 6F(c) e 6F(d).+}
+p.31  {+6H+}
+p.31  {+O item 6G se aplica, por exemplo, quando a entidade deixa de adotar em um período+}
+p.31  {+anterior determinado requisito para a mensuração de ativos ou passivos, contido em um+}
+p.31  {+Pronunciamento Técnico, Interpretação ou Orientação do CPC, e esse procedimento tem+}
+p.31  {+impactos na mensuração de alterações de ativos e passivos reconhecidos nas+}
+p.31  {+demonstrações contábeis do período corrente.+}
+p.31  {+6I+}
+p.31  {+Em circunstâncias extremamente raras, nas quais a administração vier a concluir que+} a
+p.31  {+conformidade com requisito de pronunciamento técnico, interpretação ou orientação do+}
+p.31  {+CPC conduziria a uma apresentação tão enganosa que entraria em conflito com o objetivo+}
+p.31  {+das demonstrações contábeis estabelecido no CPC 00, mas a estrutura regulatória vigente+}
+p.31  {+proibir a não aplicação do requisito, a entidade deve, na maior extensão possível, reduzir+}
+p.31  {+os aspectos inadequados identificados no cumprimento estrito do pronunciamento técnico,+}
+p.31  {+interpretação ou orientação do CPC divulgando:+}
+p.31  {+(a)+}
+p.31  {+o título do pronunciamento técnico, interpretação ou orientação do CPC em+}
+p.31  {+questão, a natureza do requisito e as razões que levaram a administração a concluir+}
+p.31  {+que o cumprimento desse requisito tornaria as demonstrações contábeis tão+}
+p.31  {+enganosas que entraria em conflito com o objetivo das demonstrações contábeis+}
+p.31  {+estabelecido no CPC 00;+} e
+p.31  {+(b)+}
+p.31  {+para cada período apresentado, os ajustes de cada item nas demonstrações+}
+p.31  {+contábeis que a administração concluiu serem necessários para se obter uma+}
+p.31  {+representação apropriada.+}
+p.32  {+6J+}
+p.32  {+Para a finalidade dos itens de 6E a 6I, um item de informação entra em conflito com+} o
+p.32  {+objetivo das demonstrações contábeis quando não representa fidedignamente as+}
+p.32  {+transações, outros eventos e condições a que se propõe representar, ou que se poderia+}
+p.32  {+esperar razoavelmente que representasse e, consequentemente, seria provável que+}
+p.32  {+influenciasse as decisões econômicas tomadas pelos usuários das demonstrações+}
+p.32  {+contábeis. Ao avaliar se o cumprimento de requisito específico de pronunciamento técnico,+}
+p.32  {+interpretação ou orientação do CPC resultaria em divulgação tão distorcida a ponto de+}
+p.32  {+entrar em conflito com o objetivo das demonstrações contábeis, estabelecido no CPC 00,+} a
+p.32  {+administração deve considerar:+}
+p.32  {+(a)+}
+p.32  {+a razão pela qual o objetivo das demonstrações contábeis não é alcançado nessa+}
+p.32  {+circunstância particular;+} e
+p.32  {+(b)+}
+p.32  {+como as circunstâncias da entidade diferem das circunstâncias de outras entidades+}
+p.32  {+que cumprem o requisito. Se outras entidades em circunstâncias similares+}
+p.32  {+cumprem o requisito, há um pressuposto refutável de que o cumprimento do+}
+p.32  {+requisito por parte da entidade não resultaria em divulgação tão enganosa e,+}
+p.32  {+portanto, não entraria em conflito com o objetivo das demonstrações contábeis,+}
+p.32  {+estabelecido no CPC 00.+}
+p.32  {+Continuidade+}
+p.32  {+6K+}
+p.32  {+Quando da elaboração das demonstrações contábeis, a administração deve fazer+} a
+p.32  {+avaliação da capacidade da entidade continuar em operação no futuro previsível. As+}
+p.32  {+demonstrações contábeis devem ser elaboradas no pressuposto da continuidade, a menos+}
+p.32  {+que a administração tenha intenção de liquidar a entidade ou cessar seus negócios, ou+}
+p.32  {+ainda não possua uma alternativa realista senão a descontinuidade de suas atividades.+}
+p.32  {+Quando a administração tiver ciência, ao fazer a sua avaliação, de incertezas relevantes+}
+p.32  {+relacionadas com eventos ou condições que possam lançar dúvidas significativas acerca+}
+p.32  {+da capacidade da entidade continuar em operação no futuro previsível, essas incertezas+}
+p.32  {+devem ser divulgadas. Quando as demonstrações contábeis não forem elaboradas no+}
+p.32  {+pressuposto da continuidade, esse fato deve ser divulgado, juntamente com as bases sobre+}
+p.32  {+as quais as demonstrações contábeis foram elaboradas e a razão pela qual não se+}
+p.32  {+pressupõe a continuidade da entidade.+}
+p.32  {+6L+}
+p.32  {+Ao avaliar se o pressuposto de continuidade é apropriado, a administração deve levar em+}
+p.32  {+consideração toda a informação disponível sobre o futuro, que é o período mínimo (mas+}
+p.32  {+não limitado a esse período) de doze meses a partir da data do balanço. O grau de+}
+p.32  {+consideração depende dos fatos de cada caso. Quando a entidade tiver histórico de+}
+p.32  {+operações lucrativas e pronto acesso a recursos financeiros, a conclusão acerca da+}
+p.32  {+adequação do pressuposto da continuidade pode ser atingida sem análise pormenorizada.+}
+p.32  {+Em outros casos, a administração pode necessitar da análise de vasto conjunto de fatores+}
+p.32  {+relacionados com a rentabilidade corrente e esperada, cronogramas de liquidação de+}
+p.32  {+dívidas e potenciais fontes alternativas de financiamentos para que possa suportar sua+}
+p.32  {+conclusão de que o pressuposto de continuidade no futuro previsível é adequado para essa+}
+p.32  {+entidade.+}
+p.32  {+Regime de competência+}
+p.32  {+6M+}
+p.32  {+A entidade deve elaborar as suas demonstrações contábeis, exceto para as informações+}
+p.32  {+de fluxos de caixa, utilizando-se do regime de competência.+}
+p.32  {+6N+}
+p.32  {+Quando o regime de competência é utilizado, os itens devem ser reconhecidos como ativos,+}
+p.32  {+passivos, patrimônio líquido, receitas e despesas (elementos das demonstrações+}
+p.32  {+contábeis) quando satisfazem às definições e aos critérios de reconhecimento para esses+}
+p.32  {+elementos contidos no CPC 00.+}
+p.33  Políticas contábeis
+p.33  Seleção e aplicação de políticas contábeis
+p.33  ...
+p.33  11
+p.33  Ao exercer os julgamentos descritos no item 10, a administração deve consultar e
+p.33  considerar a aplicabilidade das seguintes fontes por ordem decrescente:
+p.33  ...
+p.33  (b)
+p.33  as definições, os critérios de reconhecimento e os conceitos de mensuração para
+p.33  ativos, passivos, receitas e despesas contidos {+na+} [-no CPC 00-] – Estrutura Conceitual
+p.33  [-para Relatório Financeiro.-]
+p.33  ...
+p.33  Divulgação
+p.33  {+Divulgação de seleção e aplicação de política contábil+}
+p.33  {+27A+}
+p.33  {+A entidade deve divulgar informações materiais da política contábil (ver item 7). As+}
+p.33  {+informações de política contábil são materiais se, quando consideradas em conjunto com+}
+p.33  {+outras informações incluídas nas demonstrações contábeis da entidade, pode-se+}
+p.33  {+razoavelmente esperar que influenciem as decisões que os principais usuários das+}
+p.33  {+demonstrações contábeis para fins gerais tomam com base nessas demonstrações+}
+p.33  {+contábeis.+}
+p.33  {+27B+}
+p.33  {+As informações de política contábil que se relacionam com transações, outros eventos ou+}
+p.33  {+condições imateriais e não precisam ser divulgadas. As informações de política contábil+}
+p.33  {+podem, no entanto, ser materiais devido à natureza das transações relacionadas, outros+}
+p.33  {+eventos ou condições, mesmo que os valores sejam imateriais. No entanto, nem todas as+}
+p.33  {+informações de política contábil relacionadas a transações materiais, outros eventos ou+}
+p.33  {+condições são em si materiais.+}
+p.33  {+27C+}
+p.33  {+Espera-se que as informações de política contábil sejam materiais se os usuários das+}
+p.33  {+demonstrações contábeis da entidade precisarem delas para compreender outras+}
+p.33  {+informações relevantes nas demonstrações contábeis. Por exemplo, é provável que+} a
+p.33  {+entidade considere as informações da política contábil como materiais para suas+}
+p.33  {+demonstrações contábeis se essas informações se relacionarem as transações, outros+}
+p.33  {+eventos ou condições materiais e:+}
+p.33  {+(a)+}
+p.33  {+a entidade alterou a sua política contábil durante o período das demonstrações+}
+p.33  {+contábeis e esta mudança resultou numa alteração material da informação nas+}
+p.33  {+demonstrações contábeis;+}
+p.33  {+(b)+}
+p.33  {+a entidade escolheu a política contábil de uma ou mais opções permitidas pelos+}
+p.33  {+Pronunciamentos, Interpretações e Orientações do CPC – tal situação poderia+}
+p.33  {+surgir se a entidade optasse por mensurar a propriedade para investimento pelo+}
+p.33  {+custo histórico em vez do valor justo;+}
+p.33  {+(c)+}
+p.33  {+a política contábil foi desenvolvida de acordo com este Pronunciamento na+}
+p.33  {+ausência de Pronunciamento, Interpretação ou Orientação do CPC que se aplique+}
+p.33  {+especificamente;+}
+p.33  {+(d)+}
+p.33  {+a política contábil refere-se a uma área para a qual a entidade deve fazer+}
+p.33  {+julgamentos ou pressupostos significativos ao aplicar uma política contábil, e+} a
+p.33  {+entidade divulga esses julgamentos ou pressupostos de acordo com os itens 27G+}
+p.33  {+e 31A; ou+}
+p.34  {+(e)+}
+p.34  a {+o reconhecimento contábil requerido para eles é complexo e os usuários das+}
+p.34  {+demonstrações contábeis da entidade não entenderiam essas transações+}
+p.34  {+materiais, outros eventos ou condições - tal situação poderia surgir se a entidade+}
+p.34  {+aplicar mais de um CPC a uma classe de transações materiais.+}
+p.34  {+27D+}
+p.34  {+As informações de política contábil que se concentram em como a entidade aplicou os+}
+p.34  {+requisitos de outros Pronunciamentos Técnicos do CPC às suas próprias circunstâncias+}
+p.34  {+fornecem informações específicas da entidade que são mais úteis para os usuários das+}
+p.34  {+demonstrações contábeis do que as informações padronizadas, ou informações que+}
+p.34  {+apenas duplicam ou resumem os requisitos dos Pronunciamentos Técnicos do CPC.+}
+p.34  {+27E+}
+p.34  {+Se a entidade divulgar informações de política contábil imateriais, tais informações não+}
+p.34  {+devem obscurecer informações de política contábil materiais.+}
+p.34  {+27F+}
+p.34  {+A conclusão da entidade de que as informações de política contábil são imateriais não afeta+}
+p.34  {+os requisitos de divulgação relacionados estabelecidos em outros pronunciamentos,+}
+p.34  {+interpretações e orientações do CPC.+}
+p.34  {+27G+}
+p.34  {+A entidade deve divulgar, juntamente com sua informação de política contábil material ou+}
+p.34  {+em outras notas explicativas, os julgamentos realizados, com a exceção dos que envolvem+}
+p.34  {+estimativas (ver item 31A), que a administração fez no processo de aplicação das políticas+}
+p.34  {+contábeis da entidade e que têm efeito mais significativo nos montantes reconhecidos nas+}
+p.34  {+demonstrações contábeis.+}
+p.34  {+27H+}
+p.34  {+No processo de aplicação das políticas contábeis da entidade, a administração exerce+}
+p.34  {+diversos julgamentos, além dos que envolvem estimativas, que podem afetar,+}
+p.34  {+significativamente, os montantes reconhecidos nas demonstrações contábeis. Por exemplo,+}
+p.34  {+a administração exerce julgamento ao definir:+}
+p.34  {+27I+}
+p.34  {+(a)+}
+p.34  {+quando substancialmente todos os riscos e benefícios significativos da propriedade+}
+p.34  {+de ativos financeiros e, para arrendadores, os ativos sujeitos a arrendamento são+}
+p.34  {+transferidos para outras entidades;+}
+p.34  {+(b)+}
+p.34  {+se, em essência, determinadas vendas de bens decorrem de acordos de+}
+p.34  {+financiamento e, portanto, não dão origem a receitas de venda;+} e
+p.34  {+(c)+}
+p.34  {+se os termos contratuais de ativo financeiro derem origem, em datas especificadas,+}
+p.34  {+a fluxos de caixa que constituam exclusivamente pagamentos de principal e juros+}
+p.34  {+sobre o valor do principal em aberto.+}
+p.34  {+Algumas divulgações feitas de acordo com o item 27G são requeridas por outros+}
+p.34  {+Pronunciamentos, Interpretações ou Orientações emitidas pelo CPC. Por exemplo,+} o
+p.34  {+Pronunciamento Técnico CPC 45 – Divulgação de Participações em Outras Entidades+}
+p.34  {+requer que a entidade divulgue os julgamentos que foram feitos ao determinar se a entidade+}
+p.34  {+controla outra entidade. O Pronunciamento Técnico CPC 28 – Propriedade para+}
+p.34  {+Investimento requer a divulgação dos critérios utilizados pela entidade para distinguir+} a
+p.34  {+propriedade de investimento da propriedade ocupada pelo proprietário e da propriedade+}
+p.34  {+mantida para venda no curso ordinário dos negócios, nas situações em que a classificação+}
+p.34  {+das propriedades é difícil.+}
+p.35  Divulgação {+de mudanças na política contábil+}
+p.35  28
+p.35  Quando a adoção inicial de Pronunciamento, Interpretação ou Orientação tiver efeitos no
+p.35  período corrente ou em qualquer período anterior, exceto se for impraticável determinar o
+p.35  montante a ser ajustado, ou puder ter efeitos em períodos futuros, a entidade deve divulgar:
+p.35  ...
+p.35  {+Divulgação de fontes de incerteza na estimativa+}
+p.35  {+31A+}
+p.35  {+A entidade deve divulgar, nas notas explicativas, informação acerca dos pressupostos+}
+p.35  {+relativos ao futuro e outras fontes principais de incerteza nas estimativas ao término do+}
+p.35  {+período de reporte que possuam risco significativo de provocar ajuste material nos valores+}
+p.35  {+contábeis de ativos e passivos ao longo do próximo exercício social. Com respeito a esses+}
+p.35  {+ativos e passivos, as notas explicativas devem incluir detalhes elucidativos acerca:+}
+p.35  {+(a)+}
+p.35  {+da sua natureza;+} e
+p.35  {+(b)+}
+p.35  {+do seu valor contábil ao término do período de reporte.+}
+p.35  {+31B+}
+p.35  {+Definir os montantes de alguns ativos e passivos exige a estimativa dos efeitos de eventos+}
+p.35  {+futuros incertos sobre esses ativos e passivos ao término do período de reporte. Por+}
+p.35  {+exemplo, na ausência de preços de mercado recentemente observados, passam a ser+}
+p.35  {+necessárias estimativas orientadas para o futuro para mensurar o valor recuperável de+}
+p.35  {+ativos do imobilizado, o efeito da obsolescência tecnológica nos estoques, provisões+}
+p.35  {+sujeitas ao futuro resultado de litígio em curso e passivos de longo prazo de benefícios+} a
+p.35  {+empregados, tais como obrigações de pensão. Essas estimativas envolvem pressupostos+}
+p.35  {+sobre esses assuntos, como o risco associado aos fluxos de caixa ou taxas de desconto,+}
+p.35  {+futuras alterações em salários e futuras alterações nos preços que afetam outros custos.+}
+p.35  {+31C+}
+p.35  {+Os pressupostos e outras fontes da incerteza das estimativas divulgados de acordo com+} o
+p.35  {+item 31A relacionam-se com as estimativas que exigem os julgamentos mais difíceis,+}
+p.35  {+subjetivos ou complexos da administração. À medida em que o número de variáveis+} e
+p.35  {+pressupostos que afetam a possível futura solução das incertezas aumenta, esses+}
+p.35  {+julgamentos tornam-se mais subjetivos e complexos, aumentando, por consequência,+} a
+p.35  {+probabilidade de ajuste material nos valores contábeis de ativos e passivos.+}
+p.35  {+31D+}
+p.35  {+As divulgações descritas no item 31A não são requeridas para ativos e passivos que tenham+}
+p.35  {+risco significativo de que seus valores contábeis possam sofrer alteração significativa ao+}
+p.35  {+longo do próximo exercício social se, ao término do período das demonstrações contábeis,+}
+p.35  {+forem mensurados pelo valor justo com base em preço cotado em mercado ativo para ativo+}
+p.35  {+ou passivo idêntico. Nesse caso, os valores justos podem alterar-se materialmente ao longo+}
+p.35  {+do próximo exercício social, mas essas alterações não serão fruto de pressupostos ou de+}
+p.35  {+outras fontes da incerteza das estimativas ao término do período das demonstrações+}
+p.35  {+contábeis.+}
+p.35  {+31E+}
+p.35  {+As divulgações descritas no item 31A devem ser apresentadas de forma a ajudar os+}
+p.35  {+usuários das demonstrações contábeis a compreender os julgamentos que a administração+}
+p.35  {+fez acerca do futuro e sobre outras principais fontes de incerteza das estimativas.+} A
+p.35  {+natureza e a extensão da informação a ser divulgada variam de acordo com a natureza dos+}
+p.35  {+pressupostos e outras circunstâncias. Exemplos desses tipos de divulgação são os que+}
+p.35  {+seguem:+}
+p.35  {+(a)+}
+p.35  {+a natureza dos pressupostos ou de outras incertezas nas estimativas;+}
+p.35  {+(b)+}
+p.35  {+a sensibilidade dos valores contábeis aos métodos, pressupostos e estimativas+}
+p.35  {+subjacentes ao respectivo cálculo, incluindo as razões para essa sensibilidade;+}
+p.36  {+(c)+}
+p.36  {+a solução esperada de incerteza e a variedade de desfechos razoavelmente+}
+p.36  {+possíveis ao longo do próximo exercício social em relação aos valores contábeis+}
+p.36  {+dos ativos e passivos impactados;+} e
+p.36  {+(d)+}
+p.36  {+uma explicação de alterações feitas nos pressupostos adotados no passado no+}
+p.36  {+tocante a esses ativos e passivos, caso a incerteza permaneça sem solução.+}
+p.36  {+31F+}
+p.36  {+Este Pronunciamento não requer a divulgação de projeções ou orçamentos ao fazer as+}
+p.36  {+divulgações descritas no item 31A.+}
+p.36  {+31G+}
+p.36  {+Por vezes, é impraticável divulgar a extensão dos possíveis efeitos de um pressuposto ou+}
+p.36  {+de outra fonte principal de incerteza das estimativas ao término do período de reporte.+}
+p.36  {+Nessas circunstâncias, a entidade deve divulgar que é razoavelmente possível, com base+}
+p.36  {+no conhecimento existente, que os valores dos respectivos ativos ou passivos ao longo do+}
+p.36  {+próximo exercício social tenham que sofrer ajustes materiais em função da observação de+}
+p.36  {+uma realidade distinta em relação àqueles pressupostos assumidos. Em todos os casos,+} a
+p.36  {+entidade deve divulgar a natureza e o valor contábil do ativo ou passivo específico (ou+}
+p.36  {+classe de ativos ou passivos) afetado por esses pressupostos.+}
+p.36  {+31H+}
+p.36  {+As divulgações descritas no item 27G acerca de julgamentos específicos feitos pela+}
+p.36  {+administração no processo de aplicação das políticas contábeis da entidade não se+}
+p.36  {+relacionam com as divulgações das principais fontes da incerteza das estimativas descritas+}
+p.36  {+no item 31A.+}
+p.36  {+31I+}
+p.36  {+A divulgação de alguns dos pressupostos do item 31A é requerida por outros+}
+p.36  {+Pronunciamentos Técnicos, Interpretações ou Orientações Técnicas emitidos pelo CPC.+}
+p.36  {+Por exemplo, o Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes+} e
+p.36  {+Ativos Contingentes requer a divulgação, em circunstâncias específicas, de pressupostos+}
+p.36  {+importantes relativos a futuros eventos que afetem determinadas provisões. O+}
+p.36  {+Pronunciamento Técnico CPC 46 – Mensuração do Valor Justo requer a divulgação de+}
+p.36  {+pressupostos significativos (incluindo as técnicas de avaliação e as informações) que+} a
+p.36  {+entidade aplica na mensuração do valor justo de ativos e de passivos que sejam avaliados+}
+p.36  {+pelo valor justo.+}
+p.36  Data de vigência e transição
+p.36  ...
+p.36  {+54J+}
+p.36  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.36  {+alterou os itens 1, 3, 5 e 11, acrescentou os itens 3A, 6A–6N, 27A–27I e 31A–31I e títulos+}
+p.36  {+e subtítulos relacionados, acrescentou um subtítulo acima do item 28 e excluiu o item 2.+} A
+p.36  {+entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.36  18.
+p.36  Altera os itens 13 e 16 e inclui o item 23D no CPC 24 - Evento Subsequente, que passam
+p.36  a vigorar com as seguintes redações:
+p.36  Reconhecimento e mensuração
+p.36  ...
+p.37  Dividendos
+p.37  ...
+p.37  13
+p.37  Se forem declarados dividendos após o período contábil a que se referem as
+p.37  demonstrações contábeis, mas antes da data da autorização de emissão dessas
+p.37  demonstrações esses dividendos não devem ser reconhecidos como passivo ao final
+p.37  daquele período, em virtude de não atenderem aos critérios de obrigação presente na data
+p.37  das demonstrações contábeis como definido no Pronunciamento Técnico CPC 25 –
+p.37  Provisões, Passivos Contingentes e Ativos Contingentes. Tais dividendos devem ser
+p.37  divulgados nas notas explicativas em conformidade com o Pronunciamento Técnico CPC
+p.37  51 {+– Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26 – Apresentação-]
+p.37  [-das Demonstrações Contábeis.-]
+p.37  Continuidade
+p.37  ...
+p.37  16
+p.37  O {+CPC 23 – Base de Preparação das Demonstrações Contábeis+} [-Pronunciamento Técnico-]
+p.37  [-CPC 26 – Apresentação das Demonstrações Contábeis-] especifica as divulgações exigidas
+p.37  se:
+p.37  (a)
+p.37  as demonstrações contábeis não forem elaboradas com base no pressuposto de
+p.37  continuidade; ou
+p.37  (b)
+p.37  a administração estiver ciente de incertezas relacionadas a eventos ou condições
+p.37  que possam gerar dúvidas significativas sobre a capacidade de a sociedade
+p.37  continuar em operação. Os eventos e as condições que requerem divulgação
+p.37  podem surgir após o período contábil a que se referem as demonstrações
+p.37  contábeis.
+p.37  ...
+p.37  Data de vigência
+p.37  ...
+p.37  {+23D+}
+p.37  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.37  {+alterou os itens 13 e 16. A entidade aplicará essas alterações quando aplicar o CPC+} 51.
+p.37  19.
+p.37  Altera o texto do subtítulo “objetivo”, os itens 62A, 77, 78 e 81 e inclui o item 98N no
+p.37  CPC 32 - Tributos Sobre o Lucro, que passam a vigorar com as seguintes redações:
+p.37  Objetivo
+p.37  ...
+p.37  Este Pronunciamento exige que a entidade contabilize os efeitos fiscais das transações e
+p.37  de outros eventos da mesma maneira que ela contabiliza as próprias transações e os outros
+p.37  eventos. Assim, para transações e outros eventos reconhecidos no resultado, quaisquer
+p.37  efeitos fiscais relacionados também são reconhecidos no resultado. Para transações e
+p.37  outros eventos reconhecidos fora do resultado (tratados como outros resultados
+p.37  abrangentes dentro do patrimônio líquido – ver Pronunciamento Técnico CPC {+51+} –
+p.37  {+Apresentação e Divulgação nas Demonstrações Contábeis+} [-26 – Apresentação das-]
+p.37  [-Demonstrações Contábeis-] sobre a demonstração do resultado abrangente), quaisquer
+p.37  efeitos fiscais relacionados também devem ser reconhecidos fora do resultado (em outros
+p.37  resultados abrangentes ou diretamente no patrimônio líquido, respectivamente).
+p.37  Similarmente, o reconhecimento de ativos e passivos fiscais diferidos em combinação de
+p.38  negócios afeta o valor do ágio derivado da expectativa de rentabilidade futura (goodwill)
+p.38  advindo daquela combinação de negócios ou o valor do ganho de compra vantajosa
+p.38  (barganha) reconhecida.
+p.38  ...
+p.38  Reconhecimento de tributo diferido e corrente
+p.38  ...
+p.38  Itens reconhecidos fora da demonstração do resultado
+p.38  ...
+p.38  62A
+p.38  Os Pronunciamentos, Interpretações e Orientações do Comitê de Pronunciamentos
+p.38  Contábeis exigem ou permitem que itens específicos sejam creditados ou debitados
+p.38  diretamente no patrimônio líquido. Exemplos desses itens são:
+p.38  (a)
+p.38  ajuste no balanço de abertura de lucros retidos resultantes tanto de mudança na
+p.38  política contábil que é aplicada retrospectivamente ou da correção de erro (ver o
+p.38  Pronunciamento Técnico CPC 23 – {+Base de Preparação das Demonstrações+}
+p.38  {+Contábeis+} [-Políticas Contábeis, Mudança de Estimativa e Retificação de-] Erro); e
+p.38  (b)
+p.38  valores advindos de reconhecimento inicial do componente de patrimônio de
+p.38  instrumento financeiro híbrido (ver item 23).
+p.38  ...
+p.38  Apresentação
+p.38  ...
+p.38  Despesa Tributária
+p.38  Despesa (receita) tributária relacionada a {+itens reconhecidos+} no resultado [-de-]
+p.38  [-atividades ordinárias (operacionais)-]
+p.38  77
+p.38  A despesa (receita) tributária relacionada a {+itens reconhecidos em+} resultado de {+operações+}
+p.38  {+em continuidade+} [-atividades ordinárias (operacionais)-] deve ser apresentada {+na categoria+} de
+p.38  {+tributos sobre o lucro+} na demonstração do resultado.
+p.38  ...
+p.38  Diferenças de câmbio sobre {+ativos e passivos denominados em moeda estrangeira+}
+p.38  {+e passivos decorrentes de tributos sobre o lucro+} [-ativo ou passivo diferido-] no
+p.38  [-exterior-]
+p.38  78
+p.38  [-O Pronunciamento Técnico CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio-] e
+p.38  [-Conversão de Demonstrações Contábeis exige que determinadas diferenças de câmbio-]
+p.38  [-sejam reconhecidas como receita ou despesa, mas não especifica onde tais diferenças-]
+p.38  [-devem ser apresentadas na demonstração do resultado abrangente. Consequentemente,-]
+p.38  [-onde-] {+Se+} as diferenças de câmbio sobre {+ativos e passivos denominados em moeda+}
+p.38  {+estrangeira decorrentes de tributos sobre o lucro+} [-ativos ou passivos de tributo estrangeiro-]
+p.38  [-diferidos-] forem reconhecidas na [-demonstração-] do resultado [-abrangente-] {+de acordo com+} o
+p.38  {+CPC+} 02, tais diferenças [-podem também-] {+devem+} ser classificadas {+aplicando os requisitos do+}
+p.38  {+item 67 do CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis+} [-como-]
+p.38  [-despesa (receita) de tributo diferido, se aquela apresentação for considerada como sendo-]
+p.38  [-a mais útil para os usuários das demonstrações-] contábeis.
+p.39  Divulgação
+p.39  ...
+p.39  81
+p.39  O que está descrito a seguir também deve ser divulgado separadamente:
+p.39  ...
+p.39  (ab)
+p.39  valor do tributo sobre o lucro relacionado a cada componente de outros resultados
+p.39  abrangentes (ver o item 62 e o {+item 93 do CPC 51+} [-do Pronunciamento Técnico CPC-]
+p.39  [-26 – Apresentação das Demonstrações Contábeis);-]
+p.39  ...
+p.39  (h)
+p.39  com relação a operações descontinuadas, a despesa tributária relacionada a:
+p.39  (i)
+p.39  ganho ou perda com a descontinuidade; e
+p.39  (ii)
+p.39  resultado [-das atividades normais (operacionais)-] da operação
+p.39  descontinuada para o período, juntamente com os valores correspondentes
+p.39  a cada período anterior apresentado;
+p.39  ...
+p.39  Data de vigência
+p.39  ...
+p.39  {+98N+}
+p.39  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.39  {+alterou o texto do subtítulo “objetivo”, os itens 62A, 77 (e seu respectivo subtítulo) e 78 (e+}
+p.39  {+seu respectivo subtítulo) e o item 81. A entidade aplicará essas alterações quando aplicar+}
+p.39  {+o CPC 51.+}
+p.39  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.39  Retificação de Erro” no item 98H. O novo texto está sublinhado.
+p.39  *
+p.39  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28, o CPC alterou o título do+}
+p.39  {+CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.39  20.
+p.39  Altera o item 51 e inclui o item 81O no CPC 27 – Ativo Imobilizado, que passam a vigorar
+p.39  com as seguintes redações:
+p.39  Mensuração após o reconhecimento
+p.39  ...
+p.39  Depreciação
+p.39  ...
+p.39  Valor depreciável e período de depreciação
+p.39  ...
+p.39  51
+p.39  O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício
+p.39  e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser
+p.39  contabilizada como mudança de estimativa contábil, segundo o Pronunciamento Técnico
+p.40  23 – {+Base de Preparação das Demonstrações Contábeis+} [-políticas Contábeis, Mudança de-]
+p.40  [-Estimativa e Retificação de-] Erro.
+p.40  ...
+p.40  Data de vigência
+p.40  ...
+p.40  {+81O+}
+p.40  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.40  {+alterou o item 51. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.40  21.
+p.40  Altera os itens 25, 134, 158 e 171 e inclui o item 180 no CPC 33 (R1) - Benefícios a
+p.40  Empregados, que passam a vigorar com as seguintes redações:
+p.40  Benefícios de curto prazo aos empregados
+p.40  ...
+p.40  Divulgação
+p.40  25
+p.40  Embora este Pronunciamento não exija divulgações específicas acerca de benefícios de
+p.40  curto prazo a empregados, outros pronunciamentos podem exigi-las. Por exemplo, o
+p.40  Pronunciamento Técnico CPC 05 - Divulgação sobre Partes Relacionadas exige divulgação
+p.40  acerca de benefícios concedidos aos administradores da entidade. O Pronunciamento
+p.40  Técnico CPC 51 {+– Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26–-]
+p.40  [-Apresentação das Demonstrações Contábeis-] exige a divulgação de despesas com
+p.40  benefícios a empregados.
+p.40  ...
+p.40  Benefícios pós-emprego: planos de benefício definido
+p.40  ...
+p.40  Apresentação
+p.40  ...
+p.40  Componente financeiro de custo de benefício definido
+p.40  134
+p.40  O item 120 exige que a entidade reconheça o custo do serviço e os juros líquidos sobre o
+p.40  valor líquido de passivo (ativo) de benefício definido em resultado. Este Pronunciamento
+p.40  não especifica como a entidade deve apresentar o custo do serviço e os juros líquidos sobre
+p.40  o valor líquido de passivo (ativo) de benefício definido. A entidade deve apresentar esses
+p.40  componentes de acordo com o estabelecido no [-Pronunciamento-] CPC 51 [-CPC-] 26.
+p.40  ...
+p.40  Outros benefícios de longo prazo a empregados
+p.40  ...
+p.40  Divulgação
+p.40  158
+p.40  Embora este Pronunciamento não exija divulgações específicas sobre outros benefícios de
+p.40  longo prazo aos empregados, outros Pronunciamentos do Comitê de Pronunciamentos
+p.41  Contábeis podem requerer tais divulgações. Por exemplo, o Pronunciamento CPC 05 –
+p.41  Divulgação sobre Partes Relacionadas requer divulgações sobre benefícios a empregados
+p.41  para os administradores da entidade. O [-Pronunciamento-] {+CPC 51+} [-CPC 26 – Apresentação-]
+p.41  [-das Demonstrações Contábeis-] requer a divulgação das despesas de benefícios aos
+p.41  empregados.
+p.41  Benefícios rescisórios
+p.41  ...
+p.41  Divulgação
+p.41  171
+p.41  Embora este Pronunciamento não exija divulgações específicas sobre benefícios
+p.41  rescisórios, outros Pronunciamentos emitidos pelo CPC podem exigir tais divulgações. Por
+p.41  exemplo, o Pronunciamento CPC 05 – Divulgação sobre Partes Relacionadas exige
+p.41  divulgações sobre os benefícios rescisórios de administradores da entidade. O
+p.41  [-Pronunciamento-] {+CPC 51+} [-CPC 26 – Apresentação das Demonstrações Contábeis-] exige a
+p.41  divulgação das despesas de benefícios aos empregados.
+p.41  Transição e data de vigência
+p.41  ...
+p.41  {+180+}
+p.41  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.41  {+alterou os itens 25, 134, 158 e 171. A entidade aplicará essas alterações quando aplicar+} o
+p.41  {+CPC 51.+}
+p.41  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.41  Retificação de Erro” no item 173. O novo texto está sublinhado.
+p.41  *
+p.41  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.41  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.41  22.
+p.41  Altera os itens 16, 29 e 32 e inclui o item 49 no CPC 07 (R1) – Subvenção e Assistência
+p.41  Governamentais, que passam a vigorar com as seguintes redações:
+p.41  Subvenção governamental
+p.41  ...
+p.41  16
+p.41  {+É fundamental pelo regime de competência que as subvenções governamentais sejam+}
+p.41  {+reconhecidas no resultado de forma sistemática, ao longo dos períodos nos quais+} a
+p.41  {+entidade reconhece como despesas os respectivos custos que as subvenções pretendem+}
+p.41  {+compensar. O reconhecimento de subvenções governamentais no resultado com base no+}
+p.41  {+seu recebimento não está de acordo com a premissa do regime de competência (ver CPC+}
+p.41  {+23 – Base de Preparação das Demonstrações Contábeis) e somente seria aceitável se não+}
+p.41  {+existisse outra base para alocar uma subvenção a períodos que não fossem aqueles em+}
+p.41  {+que ela foi recebida.+} [-É fundamental, pelo regime de competência, que a receita de-]
+p.41  [-subvenção governamental seja reconhecida em bases sistemáticas e racionais, ao longo-]
+p.41  [-do período necessário e confrontada com as despesas correspondentes. Assim,-] o
+p.41  reconhecimento da receita de subvenção governamental no resultado [-no momento de seu-]
+p.42  [-recebimento somente é admitido nos casos em que não há base de alocação da subvenção-]
+p.42  [-ao longo dos períodos beneficiados.-]
+p.42  ...
+p.42  Apresentação da subvenção {+relacionada+} a [-na demonstração do-] resultado
+p.42  29
+p.42  {+A subvenção relacionada a resultado é classificada e apresentada na demonstração do+}
+p.42  {+resultado de acordo com o Pronunciamento Técnico CPC 51 – Apresentação e Divulgação+}
+p.42  {+nas Demonstrações Contábeis, quer separadamente sob um título geral tal como receita,+}
+p.42  {+quer, alternativamente, como dedução da despesa relacionada.+} [-A subvenção é algumas-]
+p.42  [-vezes apresentada como crédito na demonstração do resultado, quer separadamente sob-]
+p.42  [-um título geral tal como “outras receitas”, quer, alternativamente, como dedução da despesa-]
+p.42  [-relacionada. A subvenção, seja por acréscimo de rendimento proporcionado ao-]
+p.42  [-empreendimento, ou por meio de redução de tributos ou outras despesas, deve ser-]
+p.42  [-registrada na demonstração do resultado no grupo de contas de acordo com a sua natureza.-]
+p.42  ...
+p.42  Perda da subvenção governamental
+p.42  32
+p.42  {+Uma subvenção governamental que tenha que ser devolvida deve ser contabilizada como+}
+p.42  {+revisão de estimativa contábil (ver Pronunciamento Técnico CPC 23 – Base de Preparação+}
+p.42  {+das Demonstrações Contábeis). O reembolso deve ser aplicado em primeiro lugar contra+}
+p.42  {+qualquer crédito diferido não amortizado relacionado à subvenção. Na medida em que+} o
+p.42  {+reembolso exceda tal crédito diferido, ou quando não exista crédito diferido, o reembolso+}
+p.42  {+deve ser reconhecido imediatamente como despesa. O reembolso de subvenção+}
+p.42  {+relacionada a ativo deve ser registrado aumentando o valor escriturado do ativo ou+}
+p.42  {+reduzindo o saldo da receita diferida pelo montante reembolsável. A depreciação adicional+}
+p.42  {+acumulada que deveria ter sido reconhecida até a data como despesa na ausência da+}
+p.42  {+subvenção deve ser imediatamente reconhecida como despesa.+} [-Uma subvenção-]
+p.42  [-governamental que tenha que ser devolvida deve ser contabilizada como revisão de-]
+p.42  [-estimativa contábil (ver Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança-]
+p.42  [-de Estimativa e Retificação de Erro). O reembolso deve ser aplicado em primeiro lugar-]
+p.42  [-contra qualquer crédito diferido não amortizado relacionado à subvenção. Na medida em-]
+p.42  [-que o reembolso exceda tal crédito diferido, ou quando não exista crédito diferido,-] o
+p.42  [-reembolso deve ser reconhecido imediatamente como despesa. O reembolso de subvenção-]
+p.42  [-relacionada a ativo deve ser registrado aumentando o valor escriturado do ativo ou-]
+p.42  [-reduzindo o saldo da receita diferida pelo montante reembolsável. A depreciação adicional-]
+p.42  [-acumulada que deveria ter sido reconhecida até a data como despesa na ausência da-]
+p.42  [-subvenção deve ser imediatamente reconhecida como despesa.-]
+p.42  ...
+p.42  Data de vigência
+p.42  ...
+p.42  {+49+}
+p.42  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.42  {+alterou os itens 16, 29 e 32. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.42  23.
+p.42  Altera o item 48 e inclui o item 60N no CPC 02 (R2) - Efeitos das Mudanças nas Taxas
+p.42  de Câmbio e Conversão de Demonstrações Contábeis, que passam a vigorar com as
+p.42  seguintes redações:
+p.43  Uso de moeda de apresentação diferente da moeda funcional
+p.43  ...
+p.43  Baixa total ou parcial de entidade no exterior
+p.43  48
+p.43  Na baixa de entidade no exterior, o montante acumulado de variações cambiais
+p.43  relacionadas a essa entidade no exterior, reconhecido em outros resultados abrangentes e
+p.43  registrado em conta específica do patrimônio líquido, deve ser transferido do patrimônio
+p.43  líquido para a demonstração do resultado (como ajuste de reclassificação) quando o ganho
+p.43  ou a perda na baixa for reconhecido (a esse respeito ver o Pronunciamento Técnico {+CPC+}
+p.43  {+51 – Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26– Apresentação-]
+p.43  [-das Demonstrações-] Contábeis).
+p.43  ...
+p.43  Disposições transitórias
+p.43  ...
+p.43  {+60N+}
+p.43  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.43  {+alterou o item 48. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.43  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.43  Retificação de Erro” no item 60. O novo texto está sublinhado.
+p.43  *
+p.43  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.43  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.43  24.
+p.43  Altera o item 20 e inclui o item 28D no CPC 05 (R1) - Divulgação sobre Partes
+p.43  Relacionadas, que passam a vigorar com as seguintes redações:
+p.43  Divulgações
+p.43  Todas as entidades
+p.43  ...
+p.43  20
+p.43  A classificação de montantes a pagar e a receber de partes relacionadas em diferentes
+p.43  categorias conforme requerido no item 19 é uma extensão dos requerimentos de divulgação
+p.43  do Pronunciamento Técnico {+CPC 51 – Apresentação e Divulgação nas Demonstrações+}
+p.43  {+Contábeis+} [-CPC 26 – Apresentação das Demonstrações contábeis,-] para informações a
+p.43  serem apresentadas no balanço patrimonial ou {+divulgadas+} nas notas explicativas que o
+p.43  acompanham. As categorias de partes relacionadas são ampliadas para proporcionar uma
+p.43  análise mais abrangente dos saldos entre partes relacionadas, aplicando-a a transações
+p.43  com essas partes.
+p.43  ...
+p.43  Disposições transitórias
+p.43  ...
+p.43  {+28D+}
+p.43  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.43  {+alterou o item 20. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.44  25.
+p.44  Inclui uma nota de rodapé ao item 18G no CPC 35 (R2) - Demonstrações Separadas, que
+p.44  passa a vigorar com a seguinte redação:
+p.44  Uma nota de rodapé é acrescentada à “(conforme definido no CPC 23 – Políticas Contábeis,
+p.44  Mudança de Estimativa e Retificação de Erro” no item 18G. O novo texto está sublinhado.
+p.44  *
+p.44  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.44  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.44  26.
+p.44  Altera o item 10 e inclui o item 45L no CPC 18 (R3) - Investimentos em Coligada e em
+p.44  Empreendimento Controlado em Conjunto, que passam a vigorar com as seguintes
+p.44  redações:
+p.44  Método de equivalência patrimonial
+p.44  10
+p.44  Pelo método da equivalência patrimonial, o investimento em coligada ou em
+p.44  empreendimento controlado em conjunto deve ser inicialmente reconhecido pelo custo e o
+p.44  seu valor contábil será aumentado ou diminuído pelo reconhecimento da participação do
+p.44  investidor nos lucros ou prejuízos do período, gerados pela investida após a aquisição. A
+p.44  participação do investidor no lucro ou prejuízo do período da investida deve ser reconhecida
+p.44  no resultado do investidor. As distribuições recebidas da investida reduzem o valor contábil
+p.44  do investimento. Ajustes no valor contábil do investimento também são necessários pelo
+p.44  reconhecimento da participação proporcional do investidor nas variações de saldo dos
+p.44  componentes dos outros resultados abrangentes da investida. Tais variações incluem
+p.44  aquelas decorrentes da reavaliação de ativos imobilizados, e das diferenças de conversão
+p.44  em moeda estrangeira, quando aplicável. A participação do investidor nessas mudanças
+p.44  deve ser reconhecida em outros resultados abrangentes do investidor (ver Pronunciamento
+p.44  Técnico {+CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26-] –
+p.44  [-Apresentação das Demonstrações-] Contábeis).
+p.44  ...
+p.44  Disposições transitórias
+p.44  ...
+p.44  {+45L+}
+p.44  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.44  {+alterou o item 10. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.44  27.
+p.44  Altera os itens 8 e 25 e inclui o item 42 no CPC 42 - Contabilidade em Economia
+p.44  Hiperinflacionária, que passam a vigorar com as seguintes redações:
+p.44  Atualização monetária das demonstrações contábeis
+p.44  ...
+p.45  8
+p.45  As demonstrações contábeis da entidade cuja moeda funcional é a moeda de uma
+p.45  economia hiperinflacionária, sejam elas baseadas na abordagem de custo histórico ou na
+p.45  abordagem de custo corrente, serão atualizadas em termos de unidade de mensuração
+p.45  corrente no final do período de relatório. Os valores correspondentes para o período anterior
+p.45  exigidos pelo CPC 51 {+– Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC-]
+p.45  [-26– Apresentação das Demonstrações Contábeis-] e quaisquer informações referentes aos
+p.45  períodos anteriores também devem ser apresentados em termos da unidade de
+p.45  mensuração corrente no final do período de relatório. Para fins de apresentação de valores
+p.45  comparativos em moeda de apresentação diferente, os itens 42(b) e 43 do CPC 02 – Efeitos
+p.45  das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis são
+p.45  aplicáveis.
+p.45  ...
+p.45  Demonstrações contábeis pelo custo histórico
+p.45  Balanço patrimonial
+p.45  ...
+p.45  25
+p.45  No final do primeiro período e em períodos subsequentes, todos os componentes do
+p.45  patrimônio líquido devem ser atualizados monetariamente pela aplicação do Índice Geral
+p.45  de Preços, desde o início do período ou da data de contribuição, se posterior. As mutações
+p.45  do patrimônio líquido durante o período devem ser divulgadas de acordo com o CPC 51
+p.45  [-CPC-] 26.
+p.45  ...
+p.45  Vigência
+p.45  ...
+p.45  {+42+}
+p.45  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.45  {+alterou os itens 8 e 25. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.45  28.
+p.45  Altera os itens 34, 39, 40, 41 e AG29 e inclui o item 97U no CPC 39 - Instrumentos
+p.45  Financeiros: Apresentação, que passam a vigorar com as seguintes redações:
+p.45  Apresentação
+p.45  ...
+p.45  Ações em tesouraria (ver também item AG36)
+p.45  ...
+p.45  34
+p.45  O montante de ações em tesouraria mantidas deve ser {+apresentado+} [-divulgado-]
+p.45  separadamente no balanço {+ou na demonstração das mutações do patrimônio líquido+} ou
+p.45  {+divulgado+} nas notas explicativas, de acordo com o Pronunciamento Técnico CPC 51 –
+p.45  {+Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26 – Apresentação das-]
+p.45  [-Demonstrações Contábeis.-] A entidade deve divulgar informação, de acordo com o
+p.45  Pronunciamento Técnico CPC 05 – Divulgação sobre Partes Relacionadas, se readquirir
+p.45  seus próprios instrumentos patrimoniais das partes relacionadas
+p.46  Juros, dividendos, perdas e ganhos (ver também item AG37)
+p.46  ...
+p.46  39
+p.46  O montante dos custos de transação contabilizado como dedução do patrimônio líquido no
+p.46  período deve ser {+apresentado na demonstração das mutações do patrimônio líquido ou+}
+p.46  divulgado {+nas notas explicativas+} [-separadamente-] de acordo com o Pronunciamento Técnico
+p.46  CPC 51 [-CPC 26 – Apresentação das Demonstrações Contábeis.-] O montante relacionado
+p.46  aos tributos incidentes sobre o lucro, reconhecido diretamente no patrimônio líquido, deve
+p.46  ser incluído no montante total de imposto de renda, diferido ou corrente, ou contabilizado
+p.46  no patrimônio líquido e divulgado de acordo com o Pronunciamento Técnico CPC 32 –
+p.46  Tributos sobre o Lucro.
+p.46  40.
+p.46  Dividendos classificados como despesa podem ser apresentados na demonstração dos
+p.46  resultados abrangentes ou na demonstração do resultado em separado (se apresentada)
+p.46  {+ou divulgados nas notas explicativas,+} quer em conjunto com juros sobre outros passivos ou
+p.46  em uma linha separada. Além dos requisitos deste Pronunciamento, a apresentação e
+p.46  {+divulgação+} de juros e dividendos está sujeita aos requisitos do CPC 51 [-26 – Apresentação-]
+p.46  [-das Demonstrações Contábeis-] e do CPC 40 [-– Instrumentos Financeiros: Evidenciação.-] Em
+p.46  algumas circunstâncias, devido à diferença entre juros e dividendos, em relação a questões
+p.46  como a dedutibilidade fiscal, {+a entidade pode determinar que apresentará as despesas com+}
+p.46  {+juros separadamente das despesas de dividendos na demonstração do resultado e na+}
+p.46  {+demonstração do resultado abrangente+} [-é desejável a divulgação separada deles na-]
+p.46  [-demonstração do-] resultado. A divulgação dos efeitos fiscais deve ser feita de acordo com
+p.46  o Pronunciamento Técnico CPC 32 – Tributos sobre o Lucro.
+p.46  41
+p.46  Ganhos e perdas relacionados a alterações no valor contábil de passivo financeiro devem
+p.46  ser reconhecidos como receita ou despesa no resultado, mesmo quando se relacionarem a
+p.46  um instrumento que inclua direito residual nos ativos da entidade em troca de caixa ou outro
+p.46  ativo financeiro (ver item 18(b)). De acordo com o CPC 51 [-Pronunciamento Técnico CPC-]
+p.46  [-26 – Apresentação das Demonstrações Contábeis,-] a entidade deve apresentar qualquer
+p.46  ganho ou perda decorrente de nova mensuração de tal instrumento separadamente na
+p.46  demonstração do resultado {+se essa apresentação for necessária para fornecer um resumo+}
+p.46  {+estruturado útil das receitas e despesas da entidade+} [-quando for relevante para a explicação-]
+p.46  [-do desempenho da entidade.-]
+p.46  ...
+p.46  Data de vigência e transição
+p.46  ...
+p.46  {+97U+}
+p.46  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.46  {+alterou os itens 34, 39, 40, 41 e AG29. A entidade aplicará essas alterações quando aplicar+}
+p.46  {+o CPC 51.+}
+p.46  ...
+p.46  Apêndice
+p.46  Guia de Aplicação
+p.46  CPC 39 – Instrumentos Financeiros: Apresentação
+p.46  ...
+p.47  Apresentação
+p.47  Passivo e patrimônio líquido (itens 15 a 27)
+p.47  ...
+p.47  Tratamento nas demonstrações contábeis consolidadas
+p.47  AG29 Nas demonstrações contábeis consolidadas, a entidade deve apresentar a participação dos
+p.47  não controladores – interesses de outras partes no patrimônio e resultado de suas
+p.47  controladas – de acordo com os Pronunciamentos Técnicos CPC 51 [-CPC 26-] –
+p.47  [-Apresentação das Demonstrações Contábeis-] e CPC 36 – Demonstrações Consolidadas.
+p.47  Ao classificar um instrumento financeiro (ou um componente dele) nas demonstrações
+p.47  contábeis consolidadas, a entidade deve considerar todos os termos e condições acordadas
+p.47  entre os membros do grupo e dos detentores dos instrumentos para determinar se o grupo
+p.47  como um todo possui a obrigação de entregar caixa ou outro ativo financeiro relacionado
+p.47  com o instrumento ou liquidá-lo de forma diversa que irá resultar em uma classificação no
+p.47  passivo. Quando uma controlada emite um instrumento financeiro e a empresa controladora
+p.47  ou outra empresa do grupo contrata termos adicionais diretamente com os detentores do
+p.47  título (garantia, por exemplo), o grupo pode não ter autonomia sobre distribuições ou
+p.47  resgates. Apesar do fato de que a controlada pode classificar de forma apropriada os
+p.47  instrumentos sem consideração desses termos adicionais em seus balanços individuais, o
+p.47  efeito de outros acordos entre os membros do grupo e os detentores dos instrumentos
+p.47  financeiros deve ser considerado para garantir que as demonstrações consolidadas reflitam
+p.47  os contratos e as transações nas quais o grupo participa como um todo. Na medida em que
+p.47  houver uma obrigação para liquidação ou uma provisão para tal, o instrumento (ou o
+p.47  componente que está sujeito à obrigação) deve ser classificado como instrumento
+p.47  financeiro passivo nas demonstrações contábeis consolidadas.
+p.47  29.
+p.47  Altera os itens 4A, 13, 67A, 68 e 68A. Exclui 73 e 73A e inclui os itens 73B, 73C e 74F no
+p.47  CPC 41 - Resultado por Ação, que passam a vigorar com as seguintes redações:
+p.47  Alcance
+p.47  ...
+p.47  4A
+p.47  {+Se a entidade apresentar os itens de resultado em uma demonstração de resultado+}
+p.47  {+separada de uma demonstração do resultado abrangente, conforme o item 12(b) do+}
+p.47  {+Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações+}
+p.47  {+Contábeis, ela deve apresentar o resultado por ação somente na demonstração de+}
+p.47  {+resultado+} [-Como a companhia apresenta, conforme os itens 81 e 82 do Pronunciamento-]
+p.47  [-Técnico CPC 26 – Apresentação das Demonstrações Contábeis, os componentes do lucro-]
+p.47  [-ou prejuízo na demonstração do resultado em separado, ela deve apresentar o resultado-]
+p.47  [-por ação somente na demonstração do resultado do-] período.
+p.47  ...
+p.47  Mensuração
+p.47  Resultado básico por ação
+p.47  ...
+p.47  Resultado
+p.47  ...
+p.48  13
+p.48  Todos os itens de receitas e despesas atribuíveis aos titulares de ações ordinárias da
+p.48  {+entidade+} [-companhia-] que forem reconhecidos no período, incluindo despesas com tributos
+p.48  e dividendos de ações preferenciais classificadas como passivos, devem ser incluídos na
+p.48  determinação de lucro ou prejuízo para o período atribuível aos titulares de ações ordinárias
+p.48  (ver {+CPC 51+} [-Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações-]
+p.48  Contábeis).
+p.48  ...
+p.48  Apresentação
+p.48  ...
+p.48  67A
+p.48  {+Se a entidade apresentar itens de resultado em uma demonstração do resultado separada+}
+p.48  {+de uma demonstração do resultado abrangente, conforme descrito no item 12(b) do CPC+}
+p.48  {+51, ela apresentará o lucro básico e o diluído por ação, conforme exigido nos itens 66 e 67,+}
+p.48  {+na demonstração do resultado+} [-Como a companhia apresenta os componentes do lucro ou-]
+p.48  [-prejuízo na demonstração à parte (itens 81 e 82 do Pronunciamento Técnico CPC 26-] –
+p.48  [-Apresentação das Demonstrações Contábeis), ela deve apresentar resultados por ação-]
+p.48  [-básicos e diluídos, como requerido nos itens 66 e 67 naquela demonstração separada.-]
+p.48  68
+p.48  A {+entidade+} [-companhia-] que reportar operação descontinuada deve {+apresentar+} [-divulgar-] os
+p.48  resultados por ação básicos e diluídos relativamente à operação descontinuada, [-seja na-]
+p.48  [-própria-] demonstração do resultado ou deve {+divulgar essas informações+} em notas
+p.48  explicativas.
+p.48  68A
+p.48  {+Se a entidade apresentar itens de resultado em uma demonstração do resultado separada+}
+p.48  {+de uma demonstração do resultado abrangente, conforme descrito no item 12(b) do CPC+}
+p.48  {+51, ela apresentará o lucro básico e o diluído por ação para a operação descontinuada,+}
+p.48  {+conforme exigido no item 68, na demonstração do resultado ou divulgar essas informações+}
+p.48  {+nas notas explicativas+} [-Como a companhia apresenta os componentes do lucro ou prejuízo-]
+p.48  [-na demonstração à parte (itens 81 e 82 do Pronunciamento Técnico CPC 26-] –
+p.48  [-Apresentação das Demonstrações Contábeis), ela deve apresentar os resultados por ação-]
+p.48  [-básicos e diluídos para a operação descontinuada, como requerido no item 68, naquela-]
+p.48  [-demonstração separada ou em notas explicativas.-]
+p.48  ...
+p.48  Divulgação
+p.48  ...
+p.48  73
+p.48  [Excluído]Se [-Se a companhia divulgar, além dos resultados por ação básico e diluído,-]
+p.48  [-valores por ação usando um componente relatado na demonstração do resultado diferente-]
+p.48  [-do exigido por este Pronunciamento, tais valores devem ser calculados usando o número-]
+p.48  [-médio ponderado de ações ordinárias determinado de acordo com este Pronunciamento.-]
+p.48  [-Os valores básico e diluído por ação relativamente a esse componente devem ser-]
+p.48  [-divulgados com igual destaque e apresentados em notas explicativas. A companhia deve-]
+p.48  [-indicar a base segundo a qual o numerador é determinado, incluindo se os valores por ação-]
+p.48  [-são antes ou depois dos tributos. Se um componente da demonstração do resultado for-]
+p.48  [-usado e esse não for apresentado como item de linha na demonstração do resultado, deve-]
+p.48  [-ser fornecida conciliação entre o componente usado e o item de linha que esteja constando-]
+p.48  [-da demonstração do resultado.-]
+p.48  73A
+p.48  [Excluído]O [-item 73 também se aplica a companhias que divulgam, além do resultado por-]
+p.48  [-ação básico e diluído, valores por ação usando um componente apresentado na-]
+p.48  [-demonstração do resultado (como descrito nos itens 81 e 82 do Pronunciamento Técnico-]
+p.49  [-CPC 26 – Apresentação das Demonstrações Contábeis), que não o requerido por este-]
+p.49  [-Pronunciamento.-]
+p.49  {+73B+}
+p.49  {+73C+}
+p.49  {+Além de apresentar o lucro básico por ação e o lucro diluído por ação exigidos por este+}
+p.49  {+Pronunciamento, a entidade está autorizada a divulgar nas notas explicativas os valores+}
+p.49  {+adicionais por ação usando uma medida de desempenho como numerador diferente+}
+p.49  {+daquele exigido pelos itens 12 a 18 e 33 a 35. Contudo, esse(s) numerador(es) será(ão)+}
+p.49  {+o(s) valor(es) atribuível(s) aos titulares de ações ordinárias da controladora de:+}
+p.49  {+(a)+}
+p.49  {+um total ou subtotal nos itens 69, 86 e 118 do CPC 51; ou+}
+p.49  {+(b)+}
+p.49  {+uma medida de desempenho definida pela administração, conforme definido no+}
+p.49  {+item 117 do CPC 51.+}
+p.49  {+Se, ao aplicar o item 73B, uma entidade divulga um valor adicional por ação, a entidade:+}
+p.49  {+(a)+}
+p.49  {+divulgará os valores básicos e diluídos adicionais por ação com igual destaque.+}
+p.49  {+(b)+}
+p.49  {+calculará o valor adicional por ação utilizando o número médio ponderado de ações+}
+p.49  {+ordinárias determinado de acordo com este Pronunciamento.+}
+p.49  {+(c)+}
+p.49  {+divulgará o valor adicional por ação nas notas explicativas. Essas informações não+}
+p.49  {+podem ser apresentadas nas demonstrações contábeis primárias.+}
+p.49  {+(d)+}
+p.49  {+divulgará as informações exigidas pelos itens 121 a 125 do CPC 51 para os+}
+p.49  {+numeradores que são medidas de desempenho definidas pela administração.+}
+p.49  Data de vigência
+p.49  ...
+p.49  {+74F+}
+p.49  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.49  {+alterou os itens 4A, 13, 67A, 68, 68A, acrescentou os itens 73B e 73C e excluiu os itens 73+}
+p.49  {+e 73A. A entidade deve aplicar essas alterações quando aplicar o CPC 51.+}
+p.49  30.
+p.49  Altera os itens 4, 5, 7, 8, 9, 10, 11A, 12, 20, 24 e 43 e inclui os itens 16A(m) e 61 no CPC
+p.49  21 (R1) - Demonstração Intermediária, que passam a vigorar com as seguintes
+p.49  redações:
+p.49  Definições
+p.49  4
+p.49  Os termos a seguir são usados neste Pronunciamento com os significados especificados:
+p.49  …
+p.49  Demonstração contábil intermediária significa uma demonstração contábil contendo um
+p.49  conjunto completo de demonstrações contábeis (assim como descrito no Pronunciamento
+p.49  Técnico CPC 51 {+– Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26-] –
+p.49  [-Apresentação das Demonstrações Contábeis-] ou um conjunto de demonstrações contábeis
+p.49  condensadas (assim como descrito neste Pronunciamento) de período intermediário.
+p.49  Conteúdo da demonstração contábil intermediária
+p.49  5
+p.49  O {+CPC 51+} [-Pronunciamento Técnico CPC 26-] define um conjunto completo de
+p.49  demonstrações contábeis como incluindo os seguintes componentes:
+p.49  (a)
+p.49  {+demonstração (ou demonstrações) de desempenho financeiro do período+} [-balanço-]
+p.49  [-patrimonial ao final do-] período;
+p.49  (b)
+p.49  {+balanço patrimonial ao final do período;+}
+p.50  [-demonstrações do resultado:-]
+p.50  [-(i) do período;-]
+p.50  [-(ii) abrangente do período;-]
+p.50  (c)
+p.50  demonstração das mutações do patrimônio líquido do período;
+p.50  (d)
+p.50  demonstração dos fluxos de caixa do período;
+p.50  (e)
+p.50  notas explicativas {+referentes ao período de+} reporte, [-informação de política contábil-]
+p.50  [-material e outras informações explicativas;-]
+p.50  (ea)
+p.50  informações comparativas {+relativas ao+} [-com-] o período anterior, conforme
+p.50  especificado nos itens {+31 e 32 do CPC+} 5138 [-e 38A do Pronunciamento Técnico-]
+p.50  [-CPC-] 26;
+p.50  (f)
+p.50  balanço patrimonial no início do período anterior, se exigido pelo item 37 {+do CPC+}
+p.50  51; e
+p.50  (g)
+p.50  demonstração do valor adicionado do período, conforme Pronunciamento Técnico
+p.50  CPC 09 {+– Demonstração do Valor Adicionado,+} se exigido legalmente ou por algum
+p.50  órgão regulador ou mesmo se apresentada voluntariamente.
+p.50  ...
+p.50  {+A entidade pode usar títulos para as demonstrações diferentes daqueles usados neste+}
+p.50  {+Pronunciamento. Por exemplo, uma entidade pode utilizar o título “demonstração da+}
+p.50  {+posição financeira” em vez de “balanço patrimonial”.+}
+p.50  7
+p.50  Este Pronunciamento não proíbe ou desencoraja as entidades de divulgarem ou publicarem
+p.50  o conjunto completo de demonstrações contábeis (como descrito no CPC 51
+p.50  [-Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis)-] nos seus
+p.50  relatórios intermediários, em vez das demonstrações contábeis condensadas e das notas
+p.50  explicativas selecionadas. Este Pronunciamento também não proíbe ou desencoraja as
+p.50  entidades de incluírem nas demonstrações contábeis condensadas mais do que os itens
+p.50  mínimos ou notas explicativas selecionadas de acordo com este Pronunciamento. As
+p.50  orientações de reconhecimento e mensuração deste Pronunciamento também se aplicam
+p.50  às demonstrações contábeis completas que sejam apresentadas para os períodos
+p.50  intermediários, e tais demonstrações devem incluir todas as divulgações requeridas por
+p.50  este Pronunciamento (particularmente as notas explicativas selecionadas do item 16A),
+p.50  assim como também aquelas requeridas por outros pronunciamentos.
+p.50  Componentes mínimos da demonstração contábil intermediária
+p.50  8
+p.50  8A
+p.50  A demonstração contábil intermediária deve incluir, pelo menos, os seguintes componentes:
+p.50  (a)
+p.50  {+demonstração condensada (ou demonstrações condensadas) de desempenho+}
+p.50  {+financeiro+} [-balanço patrimonial condensado;-]
+p.50  (b)
+p.50  balanço patrimonial condensado [-(b1) demonstração condensada do resultado do-]
+p.50  [-exercício; (b2) demonstração condensada do resultado abrangente;-]
+p.50  (c)
+p.50  demonstração condensada das mutações do patrimônio líquido;
+p.50  (d)
+p.50  demonstração condensada dos fluxos de caixa; e
+p.50  (e)
+p.50  notas explicativas selecionadas.
+p.50  {+Se a entidade apresentar itens de resultado em uma demonstração do resultado separada+}
+p.50  {+de uma demonstração do resultado abrangente, conforme descrito no item 12(b) do CPC+}
+p.50  {+51, ela deve apresentar as informações condensadas intermediárias a partir da+}
+p.50  {+demonstração do resultado.+} [-A demonstração do resultado abrangente pode ser-]
+p.50  [-apresentada como parte da demonstração das mutações do patrimônio líquido. Ver-] o
+p.50  [-Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis.-]
+p.51  Forma e conteúdo da demonstração contábil intermediária
+p.51  9
+p.51  Caso a entidade divulgue ou publique o conjunto completo de demonstrações contábeis no
+p.51  seu relatório intermediário, a forma e o conteúdo dessas demonstrações devem estar em
+p.51  conformidade com os requisitos do {+CPC 51+} [-Pronunciamento Técnico CPC 26-] –
+p.51  [-Apresentação das Demonstrações Contábeis,-] para o conjunto completo de demonstrações
+p.51  contábeis.
+p.51  10
+p.51  Se a entidade divulga ou publica o conjunto de demonstrações contábeis condensadas nos
+p.51  seus relatórios intermediários, tais demonstrações condensadas devem incluir, no mínimo,
+p.51  cada um dos grupos ou subgrupos de contas e seus totais que foram apresentados nas
+p.51  demonstrações contábeis anuais mais recentes e as notas explicativas selecionadas como
+p.51  requeridas por este Pronunciamento. {+Ao elaborar demonstrações contábeis condensadas,+}
+p.51  {+a entidade deverá aplicar este Pronunciamento e também os requisitos dos itens 41 a 45+}
+p.51  {+do CPC 51 e dos itens 6A a 6N do CPC 23 – Base de Preparação das Demonstrações+}
+p.51  {+Contábeis.+} Linhas de itens adicionais devem ser incluídas caso suas omissões façam com
+p.51  que a demonstração contábil intermediária fique enganosa.
+p.51  ...
+p.51  11A
+p.51  {+Se a entidade apresentar itens de resultado em uma demonstração do resultado separada+}
+p.51  {+de uma demonstração do resultado abrangente, conforme descrito no item 12(b) do CPC+}
+p.51  {+51, ela apresentará o lucro básico por ação e o lucro diluído por ação na demonstração do+}
+p.51  {+resultado.+}
+p.51  12
+p.51  O CPC 51 [-Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis-]
+p.51  proporciona orientação para a estrutura das demonstrações contábeis. [-O Guia de-]
+p.51  [-Implementação do Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações-]
+p.51  [-Contábeis ilustra modos pelos quais o balanço patrimonial, a demonstração do resultado-]
+p.51  [-abrangente e a demonstração das mutações do patrimônio líquido devem ser apresentadas.-]
+p.51  ...
+p.51  Outras divulgações
+p.51  16A
+p.51  Adicionalmente à divulgação de eventos e transações significativos, de acordo com os itens
+p.51  15 a 15C, a entidade deve incluir as seguintes informações nas notas explicativas das
+p.51  demonstrações contábeis intermediárias ou em qualquer outro lugar dessas
+p.51  demonstrações. As seguintes divulgações devem ser feitas tanto nas demonstrações
+p.51  contábeis intermediárias ou incorporadas por referência cruzada a partir das
+p.51  demonstrações contábeis intermediárias para outras demonstrações (como comentário da
+p.51  administração ou relatório de risco), que estejam disponíveis para os usuários das
+p.51  demonstrações contábeis nas mesmas condições das demonstrações contábeis
+p.51  intermediárias e ao mesmo tempo. Se os usuários das demonstrações contábeis não têm
+p.51  acesso às informações incorporadas por referência cruzada, nas mesmas condições e ao
+p.51  mesmo tempo, o relatório financeiro intermediário está incompleto. Elas devem ser
+p.51  normalmente divulgadas com base no valor acumulado do ano até a data (year-to-date
+p.51  basis):
+p.51  …
+p.51  {+(m)+}
+p.51  {+as divulgações sobre as medidas de desempenho definidas pela administração+}
+p.51  {+exigidas pelos itens 121 a 125 do CPC 51.+}
+p.51  ...
+p.51  Períodos para os quais demonstrações contábeis intermediárias devem ser
+p.51  apresentadas
+p.51  20
+p.51  Demonstrações contábeis intermediárias devem incluir as demonstrações contábeis
+p.51  (condensadas ou completas) para os seguintes períodos:
+p.51  …
+p.52  (b)
+p.52  {+demonstração (ou demonstrações) de desempenho financeiro+} [-demonstração do-]
+p.52  [-resultado e demonstração do resultado abrangente-] do período intermediário corrente
+p.52  e acumulado no exercício social corrente, comparadas com as dos períodos
+p.52  intermediários do exercício social anterior (corrente e acumulado no ano). Conforme
+p.52  permitido no CPC 51 [-Pronunciamento Técnico CPC 26 – Apresentação das-]
+p.52  [-Demonstrações-] Contábeis, o relatório intermediário pode apresentar para cada
+p.52  período a demonstração (ou demonstrações) de desempenho financeiro a
+p.52  [-demonstração do resultado abrangente pode ser apresentada em quadro-]
+p.52  [-demonstrativo próprio ou incluída dentro das mutações do patrimônio-] líquido;
+p.52  ...
+p.52  Materialidade
+p.52  ...
+p.52  24
+p.52  O Pronunciamento Técnico CPC 51 [-CPC 26-] define informações materiais e exige
+p.52  divulgação separada de itens materiais, inclusive (por exemplo) operações descontinuadas,
+p.52  e o CPC 23 [-– Políticas Contábeis, Mudança de Estimativa e Retificação de Erro-] requer
+p.52  divulgações separadas de itens materiais, erros e alterações de políticas contábeis. Os dois
+p.52  Pronunciamentos não contêm orientações quantitativas com relação à materialidade.
+p.52  24.
+p.52  O {+CPC 51+} [-Pronunciamento Técnico CPC 26 – Apresentação das Demonstrações Contábeis-]
+p.52  {+define informações materiais e exige divulgação separada de itens materiais, inclusive (por+}
+p.52  {+exemplo) operações descontinuadas,+} e o Pronunciamento Técnico CPC 23 – {+Base de+}
+p.52  {+Apresentação das Demonstrações Contábeis+} [-Políticas Contábeis, Mudança de Estimativa-]
+p.52  [-e Retificação de Erro-] requer divulgações separadas de itens materiais, erros e alterações
+p.52  de políticas contábeis. Os dois Pronunciamentos não contêm orientações quantitativas com
+p.52  relação à materialidade. [-definem como material um item se a sua omissão ou incorreção-]
+p.52  [-puder influenciar decisões econômicas dos usuários das demonstrações contábeis. O-]
+p.52  [-Pronunciamento Técnico CPC 26 requer divulgações separadas de itens materiais,-]
+p.52  [-incluindo (por exemplo) operações descontinuadas, e o Pronunciamento Técnico CPC 23-]
+p.52  [-requer divulgação de alterações de estimativas contábeis, erros e alterações de políticas-]
+p.52  [-contábeis. Os dois Pronunciamentos não contêm orientações quantitativas com relação-] à
+p.52  [-materialidade.-]
+p.52  ...
+p.52  Reapresentação de demonstrações de períodos intermediários anteriores
+p.52  43
+p.52  A alteração de política contábil, que não seja por especificação de novo Pronunciamento
+p.52  Técnico do CPC, deve ser refletida:
+p.52  (a)
+p.52  por reapresentação das demonstrações contábeis de períodos intermediários
+p.52  anteriores do exercício social corrente e das demonstrações contábeis comparáveis
+p.52  de períodos intermediários de qualquer exercício social anterior que serão
+p.52  reapresentadas nas demonstrações contábeis anuais de acordo com o
+p.52  Pronunciamento Técnico CPC 23 [-– Políticas Contábeis, Mudança de Estimativa-] e
+p.52  [-Retificação de-] Erro; ou
+p.52  (b)
+p.52  quando for impraticável determinar os efeitos cumulativos no início do exercício
+p.52  social da aplicação da nova política contábil a todos os períodos anteriores,
+p.52  mediante ajuste das demonstrações contábeis de períodos intermediários
+p.52  anteriores do exercício social corrente e das demonstrações intermediárias
+p.52  comparáveis dos exercícios sociais anteriores, por aplicação da nova política
+p.52  contábil prospectivamente a partir da data mais antiga que for praticável.
+p.52  Data de vigência
+p.52  ...
+p.53  {+61+}
+p.53  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.53  {+alterou os itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 20, 24 e 43 e acrescentou o item 16A(m).+} A
+p.53  {+entidade aplicará essas alterações quando aplicar o CPC 51. Nas demonstrações contábeis+}
+p.53  {+intermediárias no primeiro ano de aplicação do CPC 51, uma entidade aplicará os itens C4+}
+p.53  {+a C6 do Apêndice C do CPC 51.+}
+p.53  31.
+p.53  Altera o item 102, inclui o item 130N e altera as referências e o item 5 da Interpretação
+p.53  Técnica no CPC 04 (R1) - Ativo Intangível, que passam a vigorar com as seguintes
+p.53  redações:
+p.53  Ativo intangível com vida útil definida
+p.53  ...
+p.53  Valor residual
+p.53  ...
+p.53  102
+p.53  A estimativa do valor residual baseia-se no valor recuperável pela alienação, utilizando os
+p.53  preços em vigor na data da estimativa para a venda de ativo similar que tenha atingido o
+p.53  final de sua vida útil e que tenha sido operado em condições semelhantes àquelas em que
+p.53  o ativo será utilizado. O valor residual deve ser revisado pelo menos ao final de cada
+p.53  exercício. Uma alteração no valor residual deve ser contabilizada como mudança na
+p.53  estimativa contábil, de acordo com o Pronunciamento Técnico CPC 23 – {+Base+} de
+p.53  {+Preparação das Demonstrações Contábeis+} [-Políticas Contábeis, Mudança de Estimativa-] e
+p.53  [-Retificação de-] Erro.
+p.53  ...
+p.53  Disposições transitórias
+p.53  ...
+p.53  {+130N A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.53  {+alterou o item 102 e o item 5 da Interpretação Técnica. A entidade aplicará essas alterações quando+}
+p.53  {+aplicar o CPC 51.+}
+p.53  INTERPRETAÇÃO TÉCNICA DO CPC 04
+p.53  Ativo Intangível – Custo com Sítio para Internet (Website Costs)
+p.53  Referências
+p.53  •
+p.53  {+CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26-] –
+p.53  [-Apresentação das Demonstrações Contábeis-]
+p.53  •
+p.53  CPC 16 – Estoques
+p.53  •
+p.53  CPC 27 – Ativo Imobilizado
+p.53  •
+p.53  CPC 06 – Arrendamentos
+p.53  •
+p.53  CPC 01 – Redução ao Valor Recuperável de Ativos
+p.53  •
+p.53  CPC 04 – Ativo Intangível
+p.54  •
+p.54  CPC 15 – Combinação de Negócios
+p.54  •
+p.54  CPC 47 – Receita de Contrato com Cliente
+p.54  Questão
+p.54  ...
+p.54  6
+p.54  Se Esta Interpretação não se aplica aos gastos com a aquisição, desenvolvimento e
+p.54  operação de hardware (por exemplo, servidores de sítio na internet, servidores de teste,
+p.54  servidores de produção e conexões à internet) de sítio na internet. Gastos dessa natureza
+p.54  devem ser contabilizados, de acordo com o Pronunciamento Técnico CPC 27 – Ativo
+p.54  Imobilizado. Além disso, quando a entidade incorre em gastos com o fornecedor de serviços
+p.54  da internet, o qual realiza a hospedagem do sítio da entidade, o gasto deve ser reconhecido
+p.54  como despesa, de acordo com o item 46 do Pronunciamento Técnico CPC 51 –
+p.54  Apresentação e Divulgação nas Demonstrações Contábeis [-CPC 26 – Apresentação das-]
+p.54  [-Demonstrações Contábeis, item 88,-] e com o CPC 00 – Estrutura Conceitual para Relatório
+p.54  Financeiro do CPC, quando os serviços são recebidos.
+p.54  32.
+p.54  Altera o item 31 e inclui o item 85l no CPC 28 - Propriedade para Investimento, que
+p.54  passam a vigorar com as seguintes redações:
+p.54  Mensuração após reconhecimento
+p.54  Política contábil
+p.54  ...
+p.54  31
+p.54  O Pronunciamento Técnico CPC 23 – {+Base de Preparação das Demonstrações Contábeis+}
+p.54  [-Políticas Contábeis, Mudança de Estimativa e Retificação de Erro-] afirma que uma alteração
+p.54  voluntária na política contábil deve ser feita apenas se a alteração resultar numa
+p.54  apresentação mais apropriada das operações, de outros acontecimentos ou de condições
+p.54  nas demonstrações contábeis da entidade. É altamente improvável que uma alteração do
+p.54  método do valor justo para o método do custo resulte numa apresentação mais apropriada.
+p.54  ...
+p.54  Data de vigência
+p.54  ...
+p.54  {+85I+}
+p.54  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.54  {+alterou o item 31. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.54  33.
+p.54  Altera os itens 50 e 53 e inclui o item 66 no CPC 29 - Ativo Biológico e Produto Agrícola,
+p.54  que passam a vigorar com as seguintes redações:
+p.55  Divulgação
+p.55  Geral
+p.55  ...
+p.55  50
+p.55  A entidade deve {+divulgar+} [-apresentar-] a conciliação das mudanças no valor contábil de ativos
+p.55  biológicos entre o início e o fim do período corrente. A conciliação inclui:
+p.55  ...
+p.55  53
+p.55  A atividade agrícola é, frequentemente, exposta aos riscos climáticos, de doenças e outros
+p.55  riscos naturais. Se um evento ocorre e dá origem a um item material de receita ou despesa,
+p.55  a natureza e o total devem ser divulgados de acordo com o Pronunciamento Técnico CPC
+p.55  51 {+– Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26– Apresentação-]
+p.55  [-das Demonstrações Contábeis.-] Exemplos de tais eventos incluem surtos de viroses,
+p.55  inundações, seca, geada e praga de insetos.
+p.55  ...
+p.55  Data de vigência e transição
+p.55  ...
+p.55  {+66+}
+p.55  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.55  {+alterou os itens 50 e 53. A entidade aplicará essas alterações quando aplicar o CPC+} 51.
+p.55  34.
+p.55  Altera os itens 6 e 8 e inclui as referências e o item 9C no ICPC 12 - Mudanças em
+p.55  Passivos por Desativação, Restauração e Outros Passivos Similares, que passam a
+p.55  vigorar com as seguintes redações:
+p.55  {+Referências+}
+p.55  {+•+}
+p.55  {+CPC 06 – Arrendamentos+}
+p.55  {+•+}
+p.55  {+CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis+}
+p.55  {+•+}
+p.55  {+CPC 23 – Base de Preparação das Demonstrações Contábeis+}
+p.55  {+•+}
+p.55  {+CPC 27 – Ativo Imobilizado+}
+p.55  {+•+}
+p.55  {+CPC 20 – Custos de Empréstimos+}
+p.55  {+•+}
+p.55  {+CPC 01 – Redução ao Valor Recuperável de Ativos+}
+p.55  {+•+}
+p.55  {+CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes+}
+p.55  ...
+p.55  Consenso
+p.55  ...
+p.55  6
+p.55  Se o respectivo ativo tiver sido mensurado utilizando o método de reavaliação (quando
+p.55  legalmente possível):
+p.55  …
+p.55  (d)
+p.55  O Pronunciamento Técnico {+CPC 51 – Apresentação e Divulgação nas+}
+p.55  {+Demonstrações Contábeis+} [-CPC 26 – Apresentação das Demonstrações Contábeis-]
+p.55  exige {+que itens de outros resultados abrangentes sejam apresentados como+}
+p.55  {+rubricas na demonstração do resultado abrangente+} [-a divulgação na demonstração-]
+p.56  [-do resultado abrangente de cada componente de outra receita ou despesa-]
+p.56  [-abrangente.-] Ao cumprir esse requisito, a mudança na reserva de reavaliação
+p.56  resultante de mudança no passivo será identificada e {+apresentada+} [-divulgada-]
+p.56  separadamente como tal.
+p.56  ...
+p.56  8
+p.56  A reversão periódica do desconto deverá ser reconhecida no resultado como {+despesa de+}
+p.56  {+juros de passivos que surjam de transações que não envolvam apenas a obtenção de+}
+p.56  {+financiamento+} [-custo de financiamento-] à medida que ocorrer {+e classificada – aplicando+} o
+p.56  {+item 61 do Pronunciamento Técnico CPC 51 – na categoria de financiamento da+}
+p.56  {+demonstração do resultado.+} A capitalização prevista no Pronunciamento Técnico CPC 20 –
+p.56  Custos dos Empréstimos não é permitida.
+p.56  Data de vigência
+p.56  ...
+p.56  {+9C+}
+p.56  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.56  {+alterou os itens 6 e 8 e adicionou as referências. A entidade aplicará essas alterações+}
+p.56  {+quando aplicar o CPC 51.+}
+p.56  …
+p.56  35.
+p.56  Altera as referências no ICPC 13 - Direitos a Participações Decorrentes de Fundos de
+p.56  Desativação, Restauração e Reabilitação Ambiental, que passam a vigorar com as
+p.56  seguintes redações:
+p.56  Referências
+p.56  •
+p.56  CPC 48 – Instrumentos Financeiros
+p.56  •
+p.56  CPC 36 – Demonstrações Consolidadas
+p.56  •
+p.56  CPC 19 – Negócios em Conjunto
+p.56  •
+p.56  CPC 23 – {+Base de Preparação das Demonstrações+} ContábeisPolíticas [-Contábeis, Mudança-]
+p.56  [-de Estimativa e Retificação de Erro-]
+p.56  •
+p.56  CPC 18 – Investimento em Coligada, [-em Controlada-] e em Empreendimento em Conjunto
+p.56  •
+p.56  CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes
+p.56  36.
+p.56  Altera as referências no ICPC 15 - Passivo Decorrente da Participação em um Mercado
+p.56  Específico – Resíduos de Equipamentos Eletroeletrônicos, que passam a vigorar com
+p.56  as seguintes redações:
+p.56  Referências
+p.56  •
+p.56  Pronunciamento Técnico CPC 23 – {+Base de Preparação das Demonstrações Contábeis+}
+p.56  [-Políticas Contábeis, Mudança de Estimativa e Retificação de Erro-]
+p.56  •
+p.56  Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos
+p.56  Contingentes
+p.57  37.
+p.57  Altera as referências no ICPC 01 (R1) - Contratos de Concessão, que passam a vigorar
+p.57  com as seguintes redações:
+p.57  Referências
+p.57  •
+p.57  CPC 00 – Estrutura Conceitual para Relatório Financeiro
+p.57  •
+p.57  CPC 37 – Adoção pela Primeira Vez das Normas Internacionais de Contabilidade
+p.57  •
+p.57  CPC 40 – Instrumentos Financeiros: Divulgações
+p.57  •
+p.57  CPC 48 – Instrumentos Financeiros
+p.57  •
+p.57  CPC 47 – Receita de Contratos com Clientes
+p.57  •
+p.57  CPC 06 – Arrendamentos
+p.57  •
+p.57  CPC 23 – {+Base de Preparação das Demonstrações Contábeis+} [-Políticas Contábeis,-]
+p.57  [-Mudança de Estimativa e Retificação de Erro-]
+p.57  •
+p.57  CPC 27 – Ativo Imobilizado
+p.57  •
+p.57  CPC 07 – Subvenção e Assistência Governamentais
+p.57  •
+p.57  CPC 20 – Custos de Empréstimos
+p.57  •
+p.57  CPC 39 – Instrumentos Financeiros: Apresentação
+p.57  •
+p.57  CPC 01 – Redução ao Valor Recuperável de Ativos
+p.57  •
+p.57  CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes
+p.57  •
+p.57  CPC 04 – Ativo Intangível
+p.57  {+•+}
+p.57  {+ICPC 17 – Contratos de Concessão: Evidenciação+}
+p.57  38.
+p.57  Altera os itens 10 e as referências e inclui o item 27D no ICPC 20 - Limite de Ativo de
+p.57  Benefício Definido, Requisitos de Custeio (Funding) Mínimo e sua Interação, que
+p.57  passam a vigorar com as seguintes redações:
+p.57  Referências
+p.57  •
+p.57  {+CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26-] –
+p.57  [-Apresentação das Demonstrações Contábeis-]
+p.57  •
+p.57  CPC 23 – {+Base de Preparação das Demonstrações Contábeis+} [-Políticas Contábeis,-]
+p.57  [-Mudança de Estimativa e Retificação de Erro-]
+p.57  •
+p.57  CPC 33 – Benefícios a Empregados
+p.57  •
+p.57  CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes
+p.57  ...
+p.57  Consenso
+p.57  Disponibilidade de uma restituição ou redução nas contribuições futuras
+p.57  ...
+p.58  10
+p.58  De acordo com o {+CPC 23+} [-Pronunciamento Técnico CPC 26 – Apresentação das-]
+p.58  [-Demonstrações Contábeis,-] a entidade deve divulgar informações sobre as principais fontes
+p.58  de incerteza na estimativa ao final do período das demonstrações contábeis que tenham
+p.58  risco significativo de causar ajuste relevante no valor contábil do ativo ou passivo líquido
+p.58  reconhecido no balanço patrimonial. Isso poderia incluir a divulgação de quaisquer
+p.58  restrições sobre a atual capacidade de realização do superávit ou a divulgação da base
+p.58  utilizada para determinar o valor do benefício econômico disponível.
+p.58  ...
+p.58  Data de vigência
+p.58  ...
+p.58  {+27D+}
+p.58  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.58  {+alterou o item 10. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.58  39.
+p.58  Altera o item 2 e as referências e inclui o item 21 no ICPC 07 - Distribuição de Lucros In
+p.58  Natura, que passam a vigorar com as seguintes redações:
+p.58  Referências
+p.58  •
+p.58  Pronunciamento Técnico CPC 15 – Combinação de Negócios
+p.58  •
+p.58  Pronunciamento Técnico CPC 31 – Ativo Não Circulante Mantido para Venda e Operação
+p.58  Descontinuada
+p.58  •
+p.58  Pronunciamento Técnico CPC 40 – Instrumentos Financeiros: Evidenciação
+p.58  •
+p.58  Pronunciamento Técnico {+CPC 51 – Apresentação e Divulgação nas Demonstrações+}
+p.58  {+Contábeis+} [-CPC 26 – Apresentação das Demonstrações Contábeis-]
+p.58  •
+p.58  Pronunciamento Técnico CPC 24 – Evento Subsequente
+p.58  •
+p.58  Pronunciamento Técnico CPC 35 – Demonstrações Separadas
+p.58  •
+p.58  Pronunciamento Técnico CPC 36 – Demonstrações Consolidadas
+p.58  •
+p.58  Pronunciamento Técnico CPC 46 – Mensuração do Valor Justo
+p.58  ...
+p.58  Contexto
+p.58  ...
+p.58  2.
+p.58  O Comitê de Pronunciamentos Contábeis (CPC) não oferece orientação acerca de como a
+p.58  entidade deve mensurar distribuições de seus lucros àqueles que façam jus a elas
+p.58  (comumente, e aqui, denominados dividendos). O Pronunciamento Técnico {+CPC 51+} –
+p.58  {+Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26 – Apresentação das-]
+p.58  [-Demonstrações Contábeis-] requer que a entidade apresente os detalhes dos dividendos
+p.58  (entenda-se, para fins deste Pronunciamento, como representativos de distribuições de
+p.58  lucros para as sociedades que não sejam por ações) reconhecidos como distribuições para
+p.58  seus acionistas e demais beneficiados na demonstração das mutações do patrimônio
+p.58  líquido ou {+divulgue+} nas notas explicativas [-que acompanham as demonstrações contábeis.-]
+p.58  ...
+p.58  Data efetiva
+p.58  ...
+p.59  21
+p.59  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de+} 2025,
+p.59  {+alterou o item 2. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.59  40.
+p.59  Altera os itens 23(b), 26, 34(b) e 69 no ICPC 09 (R3) – Demonstrações Contábeis
+p.59  Individuais, Demonstrações Separadas, Demonstrações Consolidadas e Aplicação do
+p.59  Método da Equivalência Patrimonial, que passam a vigorar com as seguintes redações:
+p.59  23 (b) o ágio por expectativa de rentabilidade futura (goodwill) do investimento em controlada,
+p.59  representado pela diferença positiva entre (i) a soma do montante dado em troca do controle
+p.59  (valor pago ou a pagar relativo à compra de participação que conferiu o controle) com o
+p.59  valor justo de alguma participação pré-existente, se houver; e (ii) a parte da adquirente no
+p.59  valor justo dos ativos e passivos da entidade adquirida já líquidos do passivo fiscal diferido
+p.59  (ou acrescido do ativo fiscal diferido). Notar que esse goodwill só deve ser classificado no
+p.59  [-subgrupo de intangíveis-] {+separadamente+} no balanço consolidado, nunca no balanço
+p.59  individual, onde deve permanecer integrando o saldo contábil do investimento, o qual é
+p.59  apresentado no subgrupo de investimentos como ágio por expectativa de rentabilidade
+p.59  futura; afinal, o goodwill assim calculado é pertinente à adquirida, pago pela adquirente (nos
+p.59  casos em que houve compra, por exemplo) e para esta, individualmente, representa parte
+p.59  do custo de seu investimento, mesmo que sujeito a impairment.
+p.59  26
+p.59  No balanço consolidado, o goodwill da combinação deve ficar registrado [-no subgrupo-] do
+p.59  [-ativo intangível-] {+separadamente+} por se referir à expectativa de rentabilidade futura da
+p.59  controlada adquirida, cujos ativos e passivos estão consolidados nos da controladora. Já
+p.59  no balanço individual da controladora, a parte desse ágio atribuível à controladora deve
+p.59  integrar o saldo contábil do investimento e, portanto, ficar no subgrupo de investimentos do
+p.59  grupo de ativos não circulantes, porque, para a investidora, faz parte do seu investimento
+p.59  na aquisição da controlada, não sendo um ativo que seja parte de sua posição financeira e
+p.59  patrimonial (como dito atrás, essa parte da expectativa de rentabilidade futura é da
+p.59  controlada). O processo de reconhecimento de impairment, por outro lado, deve ser
+p.59  aplicado tanto à conta de goodwill no balanço consolidado (ver Pronunciamento Técnico
+p.59  CPC 01 – Redução ao Valor Recuperável de Ativos), como à subconta também de ágio por
+p.59  expectativa de rentabilidade futura (goodwill) no balanço individual.
+p.59  34 (b) a diferença mencionada no item 23(b), representada pelo goodwill deve continuar sendo
+p.59  classificada [-no grupo do intangível-] {+separadamente+} nas demonstrações consolidadas,
+p.59  ajustado pelo goodwill atribuível aos não controladores somente se essa participação dos
+p.59  não controladores for avaliada ao valor justo.
+p.59  Exemplo do ajuste do valor justo dos ativos e passivos na consolidação da data da aquisição
+p.59  do controle: (...)
+p.59  Balanço Consolidado da Cia. A na data da aquisição do controle da Cia. B
+p.59  Ativos diversos
+p.59  $ 2.700(*)
+p.59  Passivos
+p.59  $ 1.000 (**)
+p.59  [-Intangível (g-] Goodwill)
+p.59  $ 254
+p.59  Passivo fiscal diferido
+p.59  $ 90
+p.59  Capital
+p.59  $ 1.300
+p.59  Part. não controladores
+p.59  {+$ 564 (***)+}
+p.59  Totais
+p.59  [...]
+p.59  $ 2.954
+p.59  $ 2.954
+p.60  Balanço Consolidado da Cia. A na data da aquisição do controle da Cia. B (com a
+p.60  participação de não controladores a valor justo)
+p.60  Ativos diversos
+p.60  $ 2.700
+p.60  Passivos
+p.60  $ 1.000
+p.60  [-Intangível (g-] Goodwill)
+p.60  $ 360
+p.60  Passivo fiscal diferido
+p.60  $ 90
+p.60  Capital
+p.60  $ 1.300
+p.60  Part. não controladores
+p.60  {+$ 670+} (*)
+p.60  Totais
+p.60  $ 3.060
+p.60  $ 3.060
+p.60  [...]
+p.60  69.
+p.60  Nas demonstrações separadas da controladora, se forem apresentadas, as transações de
+p.60  capital mencionadas no item 66 devem ser consideradas como alterações dos seus
+p.60  investimentos, quer quando avaliados pelo valor justo quer quando pelo custo.
+p.60  [...]
+p.60  Balanço Consolidado 1 da Cia. A
+p.60  Ativos diversos
+p.60  $ 2.250
+p.60  Goodwill (*)
+p.60  $ 300
+p.60  $ 2.550
+p.60  Capital
+p.60  $ 1.500
+p.60  Reservas
+p.60  $ 800
+p.60  Participação não controladores
+p.60  {+$ 250+}
+p.60  $ 2.550
+p.60  (*) Note-se que o ágio (goodwill) está registrado {+separadamente,+} no balanço consolidado, [-no-]
+p.60  [-ativo intangível,-] em nível de conta, e não de subconta como no balanço individual. (...)
+p.60  [...]
+p.60  Segundo a determinação do Pronunciamento Técnico CPC 36, a contabilização desses $ 25
+p.60  deve ser como redução do patrimônio líquido consolidado. Como coerência, e para que o
+p.60  balanço individual tenha o mesmo patrimônio líquido que o consolidado, também terá que
+p.60  haver uma redução do patrimônio líquido do balanço individual da Cia. A. No caso em questão,
+p.60  essa redução, explicada após se ver, à frente, o balanço consolidado, será a relativa ao ágio
+p.60  (goodwill) adicional nessa aquisição, que não será tratada como acréscimo ao {+seu+} ativo
+p.60  [-intangível.-] Entretanto, na prática essas transações ocorrem em datas posteriores à data da
+p.60  combinação, de forma que o valor pago pela compra de parte a mais do capital da controlada
+p.60  poderá conter não apenas goodwill, como também mais valia (a preços correntes). Apesar
+p.60  disso, o que pode ser registrado na conta de investimento pela compra adicional de
+p.60  participação é somente o valor patrimonial da participação adicional comprada, desde que a
+p.60  controladora tenha mensurado a participação dos não controladores a valor justo na data da
+p.60  combinação, pois se tiver sido utilizado o critério alternativo, então nas demonstrações
+p.60  consolidadas o goodwill existente deve ser totalmente atribuível apenas à controladora.
+p.61  41.
+p.61  Altera os itens 11 e as referências e inclui o item 18 no ICPC 16 - Extinção de Passivos
+p.61  Financeiros com Instrumentos Patrimoniais, que passam a vigorar com as seguintes
+p.61  redações:
+p.61  Referências
+p.61  •
+p.61  CPC 00 – Estrutura Conceitual para Relatório Financeiro
+p.61  •
+p.61  CPC 10 – Pagamento Baseado em Ações
+p.61  •
+p.61  CPC 15 – Combinação de Negócios
+p.61  •
+p.61  CPC 23 – {+Base de Preparação das Demonstrações Contábeis+} [-Políticas Contábeis,-]
+p.61  [-Mudança de Estimativa e Retificação de Erro-]
+p.61  •
+p.61  {+CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26-] –
+p.61  [-Apresentação das Demonstrações Contábeis-]
+p.61  •
+p.61  CPC 48 – Instrumentos Financeiros
+p.61  •
+p.61  CPC 39 – Instrumentos Financeiros: Apresentação
+p.61  •
+p.61  CPC 46 – Mensuração do Valor Justo
+p.61  ...
+p.61  Consenso
+p.61  ...
+p.61  11
+p.61  A entidade deve {+apresentar+} [-divulgar-] o ganho ou a perda reconhecido de acordo com os
+p.61  itens 9 e 10 como item separado na demonstração do resultado ou deve {+divulgar+} em nota
+p.61  explicativa.
+p.61  Data de transição
+p.61  ...
+p.61  {+18+}
+p.61  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.61  {+alterou o item 11. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.61  42.
+p.61  Altera as referências no ICPC 18 – Custos de Remoção de Estéril (Stripping) de Mina de
+p.61  Superfície na Fase de Produção, que passam a vigorar com as seguintes redações:
+p.61  Referências
+p.61  •
+p.61  CPC 00 – Estrutura Conceitual para Relatório Financeiro
+p.61  •
+p.61  CPC 04 – Ativo Intangível
+p.61  •
+p.61  CPC 16 – Estoques
+p.61  •
+p.61  {+CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26-] –
+p.61  [-Apresentação das Demonstrações Contábeis-]
+p.61  •
+p.61  CPC 27 – Ativo Imobilizado
+p.61  43.
+p.61  Altera as referências no ICPC 19 – Tributos, que passam a vigorar com as seguintes
+p.61  redações:
+p.62  Referências
+p.62  •
+p.62  {+CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26-] –
+p.62  [-Apresentação das Demonstrações Contábeis-]
+p.62  •
+p.62  CPC 23 – {+Base de Preparação das Demonstrações Contábeis+} [-Políticas Contábeis,-]
+p.62  [-Mudança de Estimativas e Retificação de Erro-]
+p.62  •
+p.62  CPC 32 – Tributos sobre o Lucro
+p.62  •
+p.62  CPC 07 – Subvenção e Assistência Governamentais
+p.62  •
+p.62  CPC 05 – Divulgação sobre Partes Relacionadas
+p.62  •
+p.62  CPC 21 – Demonstração Intermediária
+p.62  •
+p.62  CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes
+p.62  •
+p.62  ICPC 15 – Passivo Decorrente da Participação em Mercado Específico – Resíduos de
+p.62  Equipamentos Eletroeletrônicos
+p.62  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.62  Retificação de Erro” no item A2. O novo texto está sublinhado.
+p.62  *
+p.62  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.62  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.62  44.
+p.62  Altera as referências no ICPC 21 - Transação em Moeda Estrangeira e Adiantamento,
+p.62  que passam a vigorar com as seguintes redações:
+p.62  Referências
+p.62  •
+p.62  CPC 00 – Estrutura Conceitual para Relatório Financeiro
+p.62  •
+p.62  CPC 23 – {+Base de Preparação das Demonstrações Contábeis+} [-Políticas Contábeis,-]
+p.62  [-Mudança de Estimativa e Retificação de Erro-]
+p.62  •
+p.62  CPC 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações
+p.62  Contábeis
+p.62  Uma nota de rodapé é acrescentada à “CPC 23 – Políticas Contábeis, Mudança de Estimativa e
+p.62  Retificação de Erro” no item A2. O novo texto está sublinhado.
+p.62  *
+p.62  {+Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28 em xxxxx de 2025, o CPC+}
+p.62  {+alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis.+}
+p.62  45.
+p.62  Altera os itens 14 e A4 e as referências e inclui o item B1A no ICPC 22 - Incerteza sobre
+p.62  Tratamento de Tributos sobre o Lucro, que passam a vigorar com as seguintes
+p.62  redações:
+p.62  Referências
+p.62  •
+p.62  [-CPC 26 – Apresentação das Demonstrações Contábeis-]
+p.63  •
+p.63  CPC 23 – {+Base de Preparação das Demonstrações Contábeis+} [-Políticas Contábeis,-]
+p.63  [-Mudança de Estimativa e Retificação de Erro-]
+p.63  •
+p.63  CPC 24 – Evento Subsequente
+p.63  •
+p.63  CPC 32 – Tributos sobre o Lucro
+p.63  ...
+p.63  Consenso
+p.63  ...
+p.63  Mudanças em fatos e circunstâncias
+p.63  ...
+p.63  14
+p.63  A entidade deve refletir o efeito da mudança em fatos e circunstâncias ou de novas
+p.63  informações como uma mudança na estimativa contábil, aplicando o CPC 23 – {+Base de+}
+p.63  {+Preparação das Demonstrações Contábeis+} [-Políticas Contábeis, Mudança de Estimativa-] e
+p.63  [-Retificação de-] Erro. A entidade deve aplicar o CPC 24 – Evento Subsequente para
+p.63  determinar se a mudança ocorrida após o encerramento do período contábil é evento que
+p.63  requer ajustes ou não.
+p.63  ...
+p.63  Apêndice A – Orientação de Aplicação
+p.63  Divulgação
+p.63  A4
+p.63  Quando há incerteza sobre tratamentos de tributos sobre o lucro, a entidade deve
+p.63  determinar se deve divulgar:
+p.63  (a)
+p.63  julgamentos feitos ao determinar lucro tributável (prejuízo fiscal), base fiscal, prejuízos
+p.63  fiscais não utilizados, créditos fiscais não utilizados e alíquotas fiscais, aplicando o item
+p.63  {+27G do CPC 23+} [-122 do CPC-] 26; e
+p.63  (b)
+p.63  informações sobre as premissas e informações feitas ao determinar lucro tributável
+p.63  (prejuízo fiscal), base fiscal, prejuízos fiscais não utilizados, créditos fiscais não utilizados
+p.63  e alíquotas fiscais, aplicando o os itens de {+31A a 31E do CPC+} 23125 [-a 129 do CPC-] 26.
+p.63  ...
+p.63  Apêndice B
+p.63  Data de vigência e transição
+p.63  Data de vigência
+p.63  ...
+p.63  {+B1A+}
+p.63  {+A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em XXXXX de 2025,+}
+p.63  {+alterou os itens 14 e A4. A entidade aplicará essas alterações quando aplicar o CPC 51.+}
+p.63  46.
+p.63  Altera as referências no ICPC 17 - Contratos de Concessão: Evidenciação, que passam
+p.63  a vigorar com as seguintes redações:
+p.64  Referências
+p.64  •
+p.64  {+CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis+} [-CPC 26-] –
+p.64  [-Apresentação das Demonstrações Contábeis-]
+p.64  •
+p.64  CPC 27 – Ativo Imobilizado
+p.64  •
+p.64  CPC 06 – Arrendamentos
+p.64  •
+p.64  CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes
+p.64  •
+p.64  CPC 04 – Ativo Intangível
+p.64  •
+p.64  ICPC 01 – Contratos de Concessão
+
+1191 linha(s) com marca. [-tachado-] sai, {+sublinhado+} entra.

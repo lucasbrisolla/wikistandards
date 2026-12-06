@@ -2,7 +2,7 @@ import js from '@eslint/js';
 import globals from 'globals';
 
 export default [
-  { ignores: ['node_modules/**', 'normas/**'] },
+  { ignores: ['node_modules/**', 'normas/**', 'tools/**'] },
   js.configs.recommended,
   // Script do site (navegador; Docsify expõe window.$docsify)
   {

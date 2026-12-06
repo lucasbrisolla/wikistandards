@@ -1,0 +1,536 @@
+{
+  "pasta": "../..",
+  "comando": [
+    "node",
+    "--test",
+    "scripts/lib/normas.test.mjs",
+    "scripts/lib/estado.test.mjs",
+    "scripts/estado.test.mjs",
+    "scripts/lib/itens.test.mjs",
+    "scripts/lib/alineas.test.mjs"
+  ],
+  "mutacoes": [
+    {
+      "nome": "parágrafo cortado: notas no meio interrompem",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "l === '' || l.startsWith('<sup>') ||",
+      "para": "l === '' ||"
+    },
+    {
+      "nome": "parágrafo cortado: título conta",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "!/^(#|\\||<(?!sup>)|```)/.test(l)",
+      "para": "!/^(\\||<(?!sup>)|```)/.test(l)"
+    },
+    {
+      "nome": "lint: revisada sem proveniência não é cobrada",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "if (registro === undefined) {",
+      "para": "if (false) {"
+    },
+    {
+      "nome": "lint: divergência conta como fiel",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "&& registro.sem_explicacao === 0",
+      "para": ""
+    },
+    {
+      "nome": "sumário só com o nome Sumário",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "(Sum[aá]rio|[ÍI]ndice)",
+      "para": "(Sum[aá]rio)"
+    },
+    {
+      "nome": "número truncado sem exigir milhar na tabela",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "if (!linhas.slice(a, b).some((l) => /\\b\\d{1,3}\\.\\d{3}\\b/.test(l))) continue;",
+      "para": ""
+    },
+    {
+      "nome": "número truncado aceita milhar completo",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "const truncado = /^\\(?\\$?\\s?\\d{1,3}\\.\\d{1,2}\\)?$/;",
+      "para": "const truncado = /^\\(?\\$?\\s?\\d{1,3}\\.\\d{1,3}\\)?$/;"
+    },
+    {
+      "nome": "célula repetida com 2 colunas",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "cheias.length >= 3 && new Set(cheias).size === 1",
+      "para": "cheias.length >= 2 && new Set(cheias).size === 1"
+    },
+    {
+      "nome": "célula repetida conta \"$\"",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": ".filter((c) => /[\\p{L}\\d]/u.test(c));",
+      "para": ".filter(Boolean);"
+    },
+    {
+      "nome": "defeito não vira erro em revisada",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "for (const x of p) if (DEFEITOS.has(x.regra)) x.nivel = 'erro';",
+      "para": ""
+    },
+    {
+      "nome": "aviso de calibração vira erro",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "if (DEFEITOS.has(x.regra)) x.nivel = 'erro';",
+      "para": "if (x.nivel === 'aviso') x.nivel = 'erro';"
+    },
+    {
+      "nome": "proveniência sem tachados é válida",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "  if (!Number.isInteger(registro.tachados_a_conferir) || registro.tachados_a_conferir < 0)\n    p.push",
+      "para": "  if (false)\n    p.push"
+    },
+    {
+      "nome": "cortado em maiúscula: linha curta conta",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "l.length >= 80",
+      "para": "l.length >= 0"
+    },
+    {
+      "nome": "cortado em maiúscula: termina em qualquer caractere",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "/[a-zà-ú,]$/.test(l)",
+      "para": "true"
+    },
+    {
+      "nome": "cortado em maiúscula: rótulo de item conta como continuação",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "&& !ROTULO.test(l)",
+      "para": ""
+    },
+    {
+      "nome": "cortado em maiúscula: notas no meio interrompem",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "while (j < linhas.length && ENTREMEIO(linhas[j])) j++;\n    if (j < linhas.length && CONTINUACAO_MAIUSCULA",
+      "para": "while (j < linhas.length && linhas[j] === '') j++;\n    if (j < linhas.length && CONTINUACAO_MAIUSCULA"
+    },
+    {
+      "nome": "cortado em maiúscula: não vira erro em norma revisada",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "'paragrafo-cortado', 'paragrafo-cortado-maiuscula', ",
+      "para": "'paragrafo-cortado', "
+    },
+    {
+      "nome": "item-em-lista: fora de DEFEITOS",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "'item-colado', 'item-em-lista',",
+      "para": "'item-colado',"
+    },
+    {
+      "nome": "estado: revisados repete a norma",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "out.revisados = [...new Set(e.revisados)].sort(ordemDasNormas);",
+      "para": "out.revisados = [...e.revisados].sort(ordemDasNormas);"
+    },
+    {
+      "nome": "estado: ordem alfabética, não numérica",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "a.localeCompare(b, 'pt', { numeric: true })",
+      "para": "a.localeCompare(b, 'pt')"
+    },
+    {
+      "nome": "estado: mapas sem ordenar",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "for (const s of SECOES.slice(1)) out[s] = porChave(e[s]);",
+      "para": "for (const s of SECOES.slice(1)) out[s] = e[s];"
+    },
+    {
+      "nome": "estado: perde seção desconhecida",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "if (!(k in out)) out[k] = e[k];",
+      "para": "if (false) out[k] = e[k];"
+    },
+    {
+      "nome": "estado: perde _leia",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "if ('_leia' in e) out._leia = e._leia;",
+      "para": ""
+    },
+    {
+      "nome": "estado: sem quebra de linha final",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "`${JSON.stringify(c, null, 2)}\\n`",
+      "para": "JSON.stringify(c, null, 2)"
+    },
+    {
+      "nome": "estado: temporário não renomeado",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "    renameSync(tmp, caminho);\n",
+      "para": "    writeFileSync(caminho, readFileSync(tmp));\n"
+    },
+    {
+      "nome": "estado: validação não recusa",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "    if (problemas.length) throw new Error(`${contexto}: ${problemas.join('; ')}`);\n",
+      "para": ""
+    },
+    {
+      "nome": "estado: norma inexistente passa",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "!existsSync(join(raiz, norma))",
+      "para": "false"
+    },
+    {
+      "nome": "estado: tachados 0 fica no mapa",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "    else delete e.tachados[norma];\n",
+      "para": ""
+    },
+    {
+      "nome": "estado: aceitas substituem as antigas",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "[...(e.divergencias_aceitas[norma] ?? []), ...lista]",
+      "para": "[...lista]"
+    },
+    {
+      "nome": "estado: ler sem Revisões do CPC",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "e[s]])), revisoes_cpc: lerRevisoes() };",
+      "para": "e[s]])), revisoes_cpc: [] };"
+    },
+    {
+      "nome": "conferência velha fora de DEFEITOS",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "'conferencia-velha', 'conferencia-sem-impressao',",
+      "para": "'conferencia-sem-impressao',"
+    },
+    {
+      "nome": "conferência velha nunca acusa",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "    else if (situacao === 'velha')",
+      "para": "    else if (false)"
+    },
+    {
+      "nome": "sem impressão não avisa",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "    if (situacao === 'sem-impressao')",
+      "para": "    if (false)"
+    },
+    {
+      "nome": "conferência velha só para revisadas",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "if (estado.proveniencia?.[path] !== undefined) {\n    const situacao",
+      "para": "if (estado.proveniencia?.[path] !== undefined && (estado.revisados ?? []).includes(path)) {\n    const situacao"
+    },
+    {
+      "nome": "registrar não guarda impressão",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "      e.texto_conferido[norma] = impressao;\n",
+      "para": ""
+    },
+    {
+      "nome": "impressão de outro texto",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "impressaoDoTexto(readFileSync(join(raiz, norma), 'utf8'))",
+      "para": "impressaoDoTexto(norma)"
+    },
+    {
+      "nome": "sem impressão fora de DEFEITOS",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "'conferencia-velha', 'conferencia-sem-impressao',",
+      "para": "'conferencia-velha',"
+    },
+    {
+      "nome": "estado: aceitar ignora a conferência",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "        conferir?.(e);\n",
+      "para": ""
+    },
+    {
+      "nome": "estado: aceitar valida a conferência depois de gravar",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "const conferir = conferencia === undefined ? null : prepararConferencia(norma, conferencia);",
+      "para": "const conferir = null;"
+    },
+    {
+      "nome": "incorporar: ignora conferência velha",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "      if (velha) throw new Error(`${velha}; confira de novo antes de incorporar a Revisão ${numero}`);\n",
+      "para": ""
+    },
+    {
+      "nome": "incorporar: aceita norma que a Revisão não altera",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "if (!(norma in (revisao.normas ?? {}))) throw",
+      "para": "if (false) throw"
+    },
+    {
+      "nome": "conferenciaVelha: sem impressão passa",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "if (s === 'sem-impressao') return",
+      "para": "if (false) return"
+    },
+    {
+      "nome": "conferenciaVelha: nunca velha",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "if (s === 'velha') return",
+      "para": "if (false) return"
+    },
+    {
+      "nome": "incorporar: marca pendente",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "revisao.normas[norma] = 'incorporada';",
+      "para": "revisao.normas[norma] = 'pendente';"
+    },
+    {
+      "nome": "cli: conferência velha sai com 0",
+      "arquivo": "scripts/estado.mjs",
+      "de": "if (velhas.length) throw new Error(",
+      "para": "if (false) throw new Error("
+    },
+    {
+      "nome": "cli: registrar-tachados ignora o número",
+      "arquivo": "scripts/estado.mjs",
+      "de": "n === undefined ? (readFileSync(join(raiz, norma), 'utf8').match(/<del>/g) ?? []).length : Number(n)",
+      "para": "(readFileSync(join(raiz, norma), 'utf8').match(/<del>/g) ?? []).length"
+    },
+    {
+      "nome": "cli: erro sai com 0",
+      "arquivo": "scripts/estado.mjs",
+      "de": "    console.error(e.message);\n    return 1;",
+      "para": "    console.error(e.message);\n    return 0;"
+    },
+    {
+      "nome": "itens: rótulo só de letra",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "(?:[A-Z]{1,3}\\d+[A-Z]{0,2}\\.|\\d+[A-Z]+\\.?|\\d+\\.)`;",
+      "para": "(?:[A-Z]{1,3}\\d+[A-Z]{0,2}\\.)`;"
+    },
+    {
+      "nome": "itens: lista com número puro também",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "(?:[A-Z]{1,3}\\d+[A-Z]{0,2}\\.|\\d+[A-Z]+\\.?) .*)$/;",
+      "para": "(?:[A-Z]{1,3}\\d+[A-Z]{0,2}\\.|\\d+[A-Z]*\\.?) .*)$/;"
+    },
+    {
+      "nome": "itens: título só até nível 4",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "const TITULO = /^#{2,6} (.*)$/;",
+      "para": "const TITULO = /^#{2,4} (.*)$/;"
+    },
+    {
+      "nome": "itens: qualquer título numerado",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "/^\\d+[A-Z]*\\. .*:$/.test(resto)",
+      "para": "/^\\d+[A-Z]*\\. /.test(resto)"
+    },
+    {
+      "nome": "itens: título nunca é item",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "    return Boolean(t && tituloDeItem(t[1]));",
+      "para": "    return false;"
+    },
+    {
+      "nome": "itens: consertar não tira o título",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "    return t && tituloDeItem(t[1]) ? t[1] : linha;",
+      "para": "    return linha;"
+    },
+    {
+      "nome": "itens: sem <del> no rótulo",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "const ITEM = new RegExp(String.raw`^(?:<del>)?${ROTULO} `);",
+      "para": "const ITEM = new RegExp(String.raw`^${ROTULO} `);"
+    },
+    {
+      "nome": "situação: sem impressão vira em dia",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "if (registrada === undefined) return 'sem-impressao';",
+      "para": "if (registrada === undefined) return 'em-dia';"
+    },
+    {
+      "nome": "situação: nunca velha",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "return registrada === impressaoDoTexto(texto) ? 'em-dia' : 'velha';",
+      "para": "return 'em-dia';"
+    },
+    {
+      "nome": "estado.concluir: grava mesmo com problema",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "      if (problemas.length) return { ok: false, problemas };\n      return { ok: true, estado: gravar(e) };",
+      "para": "      gravar(e);\n      if (problemas.length) return { ok: false, problemas };\n      return { ok: true, estado: e };"
+    },
+    {
+      "nome": "estado.concluir: valida sem a norma em revisados",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "      e.revisados.push(norma);\n      const problemas",
+      "para": "      const problemas"
+    },
+    {
+      "nome": "estado.concluir: não guarda impressão",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "      conferir(e);\n      aplicarTachados",
+      "para": "      aplicarTachados"
+    },
+    {
+      "nome": "estado.concluir: validador sem Revisões",
+      "arquivo": "scripts/lib/estado.mjs",
+      "de": "revisoes_cpc: lerRevisoes() });\n      if (problemas",
+      "para": "revisoes_cpc: [] });\n      if (problemas"
+    },
+    {
+      "nome": "colado: título de cima também cola",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "  !/^(#|\\||<\\/?t)/.test(cima) &&\n",
+      "para": "  !/^(\\||<\\/?t)/.test(cima) &&\n"
+    },
+    {
+      "nome": "colado: linha em branco cola",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "  cima.trim() !== '' &&\n",
+      "para": ""
+    },
+    {
+      "nome": "colado: '6.' abaixo de '5.' cola",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "  !(SO_NUMERO.test(linha) && /^(\\d+\\. |\\s*- )/.test(cima)) &&\n",
+      "para": ""
+    },
+    {
+      "nome": "colado: alínea acima nunca cola",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "  !/^(#|\\||<\\/?t)/.test(cima) &&\n",
+      "para": "  !/^(#|\\||<\\/?t|\\s*- )/.test(cima) &&\n"
+    },
+    {
+      "nome": "colado: alínea acima só com número puro",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "  !(SO_NUMERO.test(linha) &&",
+      "para": "  !(true &&"
+    },
+    {
+      "nome": "colado: consertar não separa",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "      if (out.length && cola(out[out.length - 1], l)) out.push('');\n",
+      "para": ""
+    },
+    {
+      "nome": "colado: achar olha a própria linha",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "(i > 0 && cola(linhas[i - 1], l) ? [i] : [])",
+      "para": "(i > 0 && cola(l, l) ? [i] : [])"
+    },
+    {
+      "nome": "alíneas: (i) depois de (h) é romana",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "(letra === 'i' && ultima === 'h') || ",
+      "para": ""
+    },
+    {
+      "nome": "alíneas: título não recomeça a contagem",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "const recomeca = (l) => /^(#|\\|)/.test(l) ||",
+      "para": "const recomeca = (l) => /^(\\|)/.test(l) ||"
+    },
+    {
+      "nome": "alíneas: item não recomeça a contagem",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "|| /^\\d+[A-Z]*\\. (?!\\()/.test(l) ||",
+      "para": "||"
+    },
+    {
+      "nome": "alíneas: (b1) vira romana",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "const romana = !digitos && ROMANO",
+      "para": "const romana = ROMANO"
+    },
+    {
+      "nome": "alínea numerada: romana não recua",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "`${c.romana ? '  - ' : '- '}",
+      "para": "`${'- '}"
+    },
+    {
+      "nome": "alínea numerada: conserta também alínea em lista",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "(NUMERADA.test(l) && c[i] ? comoAlinea(c[i]) : l)",
+      "para": "(c[i] ? comoAlinea(c[i]) : l)"
+    },
+    {
+      "nome": "alínea numerada: (b1) não é acusada",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "const NUMERADA = /^\\d+\\.\\s+\\([a-z]+\\d*\\) /;",
+      "para": "const NUMERADA = /^\\d+\\.\\s+\\([a-z]+\\) /;"
+    },
+    {
+      "nome": "romana sem recuo: acusa romana já recuada",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "(c?.romana && c.prefixo === '- ' ? [i] : [])",
+      "para": "(c?.romana ? [i] : [])"
+    },
+    {
+      "nome": "emendada: qualquer letra",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "(\\\\(${seguinte}\\\\)\\\\s)",
+      "para": "(\\\\([a-z]\\\\)\\\\s)"
+    },
+    {
+      "nome": "emendada: consertar sem cadeia",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "return [l.slice(0, corte).trimEnd(), ...separar(`- ${l.slice(corte)}`)];",
+      "para": "return [l.slice(0, corte).trimEnd(), `- ${l.slice(corte)}`];"
+    },
+    {
+      "nome": "emendada: corta antes do '; e'",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "const corte = m.index + m[0].length - m[2].length;",
+      "para": "const corte = m.index;"
+    },
+    {
+      "nome": "tachado: '1.' também cola",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "&& !/^1\\. /.test(linha))",
+      "para": "&& true)"
+    },
+    {
+      "nome": "tachado: alínea antes do tachado não cola",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "|| (/^- /.test(cima) && /^<del>\\d/.test(linha))",
+      "para": ""
+    },
+    {
+      "nome": "tachado: alínea tachada em lista cola",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "/^<del>\\d/.test(linha)",
+      "para": "/^<del>/.test(linha)"
+    },
+    {
+      "nome": "tachado: consertar não separa",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "      if (out.length && colaNoTachado(out[out.length - 1], l)) out.push('');\n",
+      "para": ""
+    },
+    {
+      "nome": "romana sem recuo fora de DEFEITOS",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "'alinea-emendada', 'romana-sem-recuo',",
+      "para": "'alinea-emendada',"
+    },
+    {
+      "nome": "romana sem recuo não acusa",
+      "arquivo": "scripts/lib/normas.mjs",
+      "de": "  if (semRecuo.length)\n    p.push({ regra: 'romana-sem-recuo'",
+      "para": "  if (false)\n    p.push({ regra: 'romana-sem-recuo'"
+    },
+    {
+      "nome": "colado: <del> conta como lista",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "const SO_NUMERO = /^\\d+\\. /;",
+      "para": "const SO_NUMERO = /^(?:<del>)?\\d+\\. /;"
+    },
+    {
+      "nome": "colado: duplica o tachado colado",
+      "arquivo": "scripts/lib/itens.mjs",
+      "de": "  !colaNoTachado(cima, linha); // esse caso é do defeito tachado-colado",
+      "para": "  true;"
+    },
+    {
+      "nome": "alíneas: romana já recuada depois de (h) não é a letra seguinte",
+      "arquivo": "scripts/lib/alineas.mjs",
+      "de": "(recuada || !(",
+      "para": "(!("
+    }
+  ]
+}

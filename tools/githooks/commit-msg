@@ -1,0 +1,9 @@
+#!/bin/sh
+# Recusa mensagem que é código colado por engano (já aconteceu: um script Python virou a mensagem de um
+# commit). Mensagem livre ("Revisa o CPC 03") passa; o hook só olha a cara de código na primeira linha.
+primeira=$(sed -n '1p' "$1")
+if [ -z "$(printf '%s' "$primeira" | tr -d ' ')" ] || printf '%s' "$primeira" | grep -Eq '^(import |from [A-Za-z_.]+ import |def |class [A-Za-z_]+[:(]|#!|const |let |[A-Za-z_][A-Za-z0-9_]* ?= ?[^ ])'; then
+  echo "Mensagem de commit parece código (hook local): \"$primeira\"" >&2
+  echo "Escreva a mensagem num arquivo e use git commit -F arquivo." >&2
+  exit 1
+fi

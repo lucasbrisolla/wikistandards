@@ -1,0 +1,411 @@
+{
+  "pasta": "..",
+  "comando": [
+    "node",
+    "--test",
+    "aceitar.test.mjs",
+    "cabecalho.test.mjs",
+    "proveniencia.test.mjs",
+    "base.test.mjs",
+    "tabelas.test.mjs",
+    "estruturar.test.mjs",
+    "marcas-revisao.test.mjs",
+    "tachados.test.mjs",
+    "concluir.test.mjs",
+    "paginas.test.mjs",
+    "fonte.test.mjs",
+    "escalada.test.mjs"
+  ],
+  "mutacoes": [
+    {
+      "nome": "aceitar ignora a página",
+      "arquivo": "aceitar.mjs",
+      "de": "(pagina === undefined || d.pagina === pagina)",
+      "para": "true"
+    },
+    {
+      "nome": "aceitar procura só no lado do PDF",
+      "arquivo": "aceitar.mjs",
+      "de": "[...d.antes, ...d.depois]",
+      "para": "[...d.antes]"
+    },
+    {
+      "nome": "aceitar sem motivo",
+      "arquivo": "aceitar.mjs",
+      "de": "if (!motivo?.trim()) throw new Error('falta o motivo');",
+      "para": ""
+    },
+    {
+      "nome": "aceita sem a página no motivo",
+      "arquivo": "aceitar.mjs",
+      "de": "${motivo.trim()} (p.${d.pagina})",
+      "para": "${motivo.trim()}"
+    },
+    {
+      "nome": "cabeçalho lê depois dos Termos de uso",
+      "arquivo": "cabecalho.mjs",
+      "de": "if (/^\\*?\\s*Termos de uso|^Sum[aá]rio\\b|^[ÍI]ndice\\b/i.test(l)) break;",
+      "para": ""
+    },
+    {
+      "nome": "cabeçalho troca todo hífen",
+      "arquivo": "cabecalho.mjs",
+      "de": ".replace(/(Contabilidade) [-−—] /, '$1 – ')",
+      "para": ".replace(/ [-−—] /g, ' – ')"
+    },
+    {
+      "nome": "cabeçalho sem negrito",
+      "arquivo": "cabecalho.mjs",
+      "de": "'<strong>$1</strong>'",
+      "para": "'$1'"
+    },
+    {
+      "nome": "cabeçalho não junta linhas quebradas",
+      "arquivo": "cabecalho.mjs",
+      "de": "linhas.join(' ').match(",
+      "para": "linhas.join('\\n').match("
+    },
+    {
+      "nome": "cabeçalho sem código de revisão",
+      "arquivo": "cabecalho.mjs",
+      "de": "(?:\\s+\\(R\\d+\\))?",
+      "para": ""
+    },
+    {
+      "nome": "registro sem os tachados",
+      "arquivo": "proveniencia.mjs",
+      "de": "    tachados_a_conferir: tachados,",
+      "para": ""
+    },
+    {
+      "nome": "base não reprova piora",
+      "arquivo": "base.mjs",
+      "de": "reprova: pioraram.length > 0 ||",
+      "para": "reprova:"
+    },
+    {
+      "nome": "base aceita truncada limpa",
+      "arquivo": "base.mjs",
+      "de": "if (a.truncada && a.sem === 0) truncadasLimpas.push(nome);",
+      "para": ""
+    },
+    {
+      "nome": "diagnóstico sem folga",
+      "arquivo": "tabelas.mjs",
+      "de": "d.posicaoDepois >= f.inicio - FOLGA_DA_TABELA && d.posicaoDepois <= f.fim + FOLGA_DA_TABELA,\n    );",
+      "para": "true,\n    );"
+    },
+    {
+      "nome": "diagnóstico inclui as grandes",
+      "arquivo": "tabelas.mjs",
+      "de": "      (d) => d.antes.length + d.depois.length <= MAXIMO_NA_FOLGA && ",
+      "para": "      (d) => "
+    },
+    {
+      "nome": "cortados: notas ficam no meio",
+      "arquivo": "estruturar.mjs",
+      "de": "juntado, ...notas.flatMap((x) => ['', x])",
+      "para": "juntado"
+    },
+    {
+      "nome": "cortados: hífen com espaço",
+      "arquivo": "estruturar.mjs",
+      "de": "/[a-zà-ú]-$/.test(out[i]) ?",
+      "para": "false ?"
+    },
+    {
+      "nome": "notas: qualquer número",
+      "arquivo": "estruturar.mjs",
+      "de": "m && set.has(m[1]) &&",
+      "para": "m &&"
+    },
+    {
+      "nome": "sumário não junta",
+      "arquivo": "estruturar.mjs",
+      "de": "out.splice(k, 1), out.splice(k + 1, 1);",
+      "para": "0;"
+    },
+    {
+      "nome": "emendar: de cima para baixo",
+      "arquivo": "estruturar.mjs",
+      "de": ".sort((a, b) => b - a)",
+      "para": ".sort((a, b) => a - b)"
+    },
+    {
+      "nome": "emendar: aceita linha vazia",
+      "arquivo": "estruturar.mjs",
+      "de": "if (!out[n - 1]?.trim()) throw",
+      "para": "if (false) throw"
+    },
+    {
+      "nome": "auditar: <del> conta como em vigor",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "markdown.replace(/<del>[\\s\\S]*?<\\/del>/g, ' ')",
+      "para": "markdown"
+    },
+    {
+      "nome": "auditar: nota de Revisão conta como em vigor",
+      "arquivo": "marcas-revisao.mjs",
+      "de": ".replace(NOTA, ' ')",
+      "para": ""
+    },
+    {
+      "nome": "auditar: XXXXX não vira data",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "(w === 'xxxxx' ? dataP : [w])",
+      "para": "[w]"
+    },
+    {
+      "nome": "auditar: tachado sem contexto",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "a - 3), b + 4)",
+      "para": "a), b + 1)"
+    },
+    {
+      "nome": "faltantes: pedaço mínimo de 1 palavra",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "if (j - i >= Math.min(MIN, seq.length))",
+      "para": "if (j - i >= 1)"
+    },
+    {
+      "nome": "faltantes: sobra curta nunca conta",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "if (j - i >= MIN || !(tem(i, j) || soltas)) fora.push",
+      "para": "if (j - i >= MIN) fora.push"
+    },
+    {
+      "nome": "faltantes: rótulos seguidos contam como soltos",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "const soltas = j - i < MIN && seq.slice(i, j).every((w) => v.includes(` ${w} `));",
+      "para": "const soltas = false;"
+    },
+    {
+      "nome": "secoes: só 3 linhas de cabeçalho",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "linhas.slice(i + 1, i + 7)",
+      "para": "linhas.slice(i + 1, i + 4)"
+    },
+    {
+      "nome": "secoes: não corta em passam a vigorar",
+      "arquivo": "marcas-revisao.mjs",
+      "de": ".split(/que passa(?:m)? a vigorar/)[0]",
+      "para": ""
+    },
+    {
+      "nome": "trechos: não junta marcas iguais",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "ultimo.marca === p.marca && ultimo.fim === i",
+      "para": "false"
+    },
+    {
+      "nome": "aceitar grava só as aceitas",
+      "arquivo": "aceitar.mjs",
+      "de": "ESTADO.aceitarDivergencias(caminho, novas, conferencia)",
+      "para": "ESTADO.aceitarDivergencias(caminho, novas)"
+    },
+    {
+      "nome": "aceitar recalcula sem as novas",
+      "arquivo": "aceitar.mjs",
+      "de": "aceitas: [...aceitasDe(estado, caminho), ...novas]",
+      "para": "aceitas: aceitasDe(estado, caminho)"
+    },
+    {
+      "nome": "tachados: --gravar não registra",
+      "arquivo": "conferir-tachados.mjs",
+      "de": "  estado.registrarTachados(norma, total);\n",
+      "para": ""
+    },
+    {
+      "nome": "tachados: registra só as linhas novas",
+      "arquivo": "conferir-tachados.mjs",
+      "de": "estado.registrarTachados(norma, total);",
+      "para": "estado.registrarTachados(norma, aGravar.length);"
+    },
+    {
+      "nome": "tachados: grava sem mudança",
+      "arquivo": "conferir-tachados.mjs",
+      "de": "  if (aGravar.length) writeFileSync(arquivo, texto);",
+      "para": "  writeFileSync(arquivo, texto + ' ');"
+    },
+    {
+      "nome": "itens: não conserta item em lista",
+      "arquivo": "estruturar.mjs",
+      "de": "    l = itemEmLista.consertar(l);",
+      "para": ""
+    },
+    {
+      "nome": "concluir: ignora divergência",
+      "arquivo": "concluir.mjs",
+      "de": "    ...(registro !== SEM_FONTE && registro.sem_explicacao\n",
+      "para": "    ...(false\n"
+    },
+    {
+      "nome": "concluir: ignora erro de lint",
+      "arquivo": "concluir.mjs",
+      "de": "      .filter((p) => p.nivel === 'erro')",
+      "para": "      .filter(() => false)"
+    },
+    {
+      "nome": "concluir: ok mesmo recusado",
+      "arquivo": "concluir.mjs",
+      "de": "  return r.ok ? { ok: true, registro, dels } : r;",
+      "para": "  return { ok: true, registro, dels };"
+    },
+    {
+      "nome": "itens: não separa item colado",
+      "arquivo": "estruturar.mjs",
+      "de": "  return itemColado.consertar(linhas);",
+      "para": "  return linhas;"
+    },
+    {
+      "nome": "passo alineas: não recua romana em lista",
+      "arquivo": "estruturar.mjs",
+      "de": "return romanaSemRecuo.consertar(alineaNumerada.consertar(L));",
+      "para": "return alineaNumerada.consertar(L);"
+    },
+    {
+      "nome": "passo tachados: não conserta",
+      "arquivo": "estruturar.mjs",
+      "de": "  return tachadoColado.consertar(L);",
+      "para": "  return L;"
+    },
+    {
+      "nome": "passo emendadas: não separa",
+      "arquivo": "estruturar.mjs",
+      "de": "export const emendadas = (L) => alineaEmendada.consertar(L);",
+      "para": "export const emendadas = (L) => L;"
+    },
+    {
+      "nome": "auditoria com tokenizador próprio",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "const palavras = palavrasDe;",
+      "para": "const palavras = (s) => (s.toLowerCase().match(/[\\p{L}\\p{N}]+/gu) ?? []);"
+    },
+    {
+      "nome": "pdf: caixas em pontos, não em pixels",
+      "arquivo": "poppler.mjs",
+      "de": "const escala = dpi / 72;",
+      "para": "const escala = 1;"
+    },
+    {
+      "nome": "pdf: imagem da primeira página sempre",
+      "arquivo": "poppler.mjs",
+      "de": "'-f', String(numero), '-l', String(numero), caminhoPdf",
+      "para": "'-f', String(de), '-l', String(de), caminhoPdf"
+    },
+    {
+      "nome": "pdf: sem poppler, erro cru",
+      "arquivo": "poppler.mjs",
+      "de": "  if (r.error?.code === 'ENOENT')\n    throw new Error(`O poppler",
+      "para": "  if (false)\n    throw new Error(`O poppler"
+    },
+    {
+      "nome": "pdf: numeração das páginas a partir de 0",
+      "arquivo": "poppler.mjs",
+      "de": "const numero = de + k;",
+      "para": "const numero = k;"
+    },
+    {
+      "nome": "tachados: imagem pedida para página sem palavra",
+      "arquivo": "tachados.mjs",
+      "de": "    if (!linhas.some((l) => l.length)) continue;\n",
+      "para": ""
+    },
+    {
+      "nome": "palavras: nunca tachada",
+      "arquivo": "tachados.mjs",
+      "de": "        const tachada = estaTachada(img, caixaDe(w));",
+      "para": "        const tachada = false;"
+    },
+    {
+      "nome": "tachados: conta palavras não tachadas",
+      "arquivo": "tachados.mjs",
+      "de": "const n = marcas.filter(Boolean).length;",
+      "para": "const n = marcas.length;"
+    },
+    {
+      "nome": "marcas: sublinhado vence o tachado",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "(estaTachada(img, caixa(w)) ? 'tachada' : estaSublinhada(img, caixa(w), vizinhas) ? 'sublinhada' : null)",
+      "para": "(estaSublinhada(img, caixa(w), vizinhas) ? 'sublinhada' : estaTachada(img, caixa(w)) ? 'tachada' : null)"
+    },
+    {
+      "nome": "marcas: sem vizinhas, borda vira sublinhado",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "const vizinhas = daPagina.map(caixa);",
+      "para": "const vizinhas = [{ x0: 0, x1: 1e9, y0: 0, y1: 1e9 }];"
+    },
+    {
+      "nome": "marcas: sem tudo, mostra todas",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "if (tudo || marcas.some(Boolean))",
+      "para": "if (true)"
+    },
+    {
+      "nome": "marcas: numeração da página",
+      "arquivo": "marcas-revisao.mjs",
+      "de": "saida.push({ pagina: numero,",
+      "para": "saida.push({ pagina: 1,"
+    },
+    {
+      "nome": "texto: ignora a faixa de páginas",
+      "arquivo": "poppler.mjs",
+      "de": "const faixa = [...(de ? ['-f', String(de)] : []), ...(ate ? ['-l', String(ate)] : [])];",
+      "para": "const faixa = [];"
+    },
+    {
+      "nome": "fonte: PDF_DIR vence --pdfs",
+      "arquivo": "fonte.mjs",
+      "de": "valorDe(argv, '--pdfs') ?? env.PDF_DIR ?? PDF_DIR_PADRAO",
+      "para": "env.PDF_DIR ?? valorDe(argv, '--pdfs') ?? PDF_DIR_PADRAO"
+    },
+    {
+      "nome": "fonte: pasta vence --pdf",
+      "arquivo": "fonte.mjs",
+      "de": "const pdf = valorDe(argv, '--pdf') ?? localizarPdf(md, pdfDir);",
+      "para": "const pdf = localizarPdf(md, pdfDir) ?? valorDe(argv, '--pdf');"
+    },
+    {
+      "nome": "fonte: só o nome com espaço",
+      "arquivo": "fonte.mjs",
+      "de": "[join(pdfDir, familia, `${nome.replaceAll('_', ' ')}.pdf`), join(pdfDir, familia, `${nome}.pdf`)]",
+      "para": "[join(pdfDir, familia, `${nome.replaceAll('_', ' ')}.pdf`)]"
+    },
+    {
+      "nome": "fonte: PDF inexistente vira fonte",
+      "arquivo": "fonte.mjs",
+      "de": "    pdf: pdf && existsSync(pdf) ? pdf : null,",
+      "para": "    pdf: pdf ?? null,"
+    },
+    {
+      "nome": "fonte: PDF fora da pasta com caminho relativo",
+      "arquivo": "fonte.mjs",
+      "de": "return r.startsWith('..') || isAbsolute(r) ? basename(pdf) : r.split('\\\\').join('/');",
+      "para": "return r.split('\\\\').join('/');"
+    },
+    {
+      "nome": "escalada: só o primeiro limite",
+      "arquivo": "repo.mjs",
+      "de": "[4000, 16000, 64000]",
+      "para": "[4000]"
+    },
+    {
+      "nome": "escalada: não para quando alinha",
+      "arquivo": "repo.mjs",
+      "de": "if (!r.truncado) break;",
+      "para": ""
+    },
+    {
+      "nome": "escalada: maxD explícito não vale sozinho",
+      "arquivo": "repo.mjs",
+      "de": "const limites = fixo ? [fixo] : LIMITES_DE_DIFERENCAS;",
+      "para": "const limites = LIMITES_DE_DIFERENCAS;"
+    },
+    {
+      "nome": "escalada: verificador não usa a escalada",
+      "arquivo": "fidelidade.mjs",
+      "de": "const r = compararPalavrasEscalando(textoPdf, md, { contexto, maxD });",
+      "para": "const r = compararPalavrasEscalando(textoPdf, md, { contexto, maxD: 4000 });"
+    }
+  ]
+}

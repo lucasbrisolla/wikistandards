@@ -1,0 +1,16 @@
+{
+  "name": "wikistandards-tools",
+  "private": true,
+  "type": "module",
+  "description": "Ferramentas locais para o wikistandards (fora do repositório).",
+  "scripts": {
+    "smoke": "node smoke.mjs",
+    "test": "node --test --test-timeout=120000",
+    "fidelidade": "node verificar-fidelidade.mjs",
+    "foto": "node foto.mjs",
+    "mutar": "node mutar.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1"
+  }
+}

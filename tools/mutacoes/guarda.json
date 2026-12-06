@@ -1,0 +1,8 @@
+{
+  "pasta": "../..",
+  "comando": ["node", "--test", "scripts/lib/guarda.test.mjs"],
+  "mutacoes": [
+    { "nome": "guarda lê nomes com aspas (sem -z)", "arquivo": "scripts/guardar-palavras.mjs", "de": "['diff', '-z', '--name-only'", "para": "['diff', '--name-only'" },
+    { "nome": "guarda separa por quebra de linha com -z", "arquivo": "scripts/guardar-palavras.mjs", "de": "alterados.saida.split('\\0')", "para": "alterados.saida.split('\\n')" }
+  ]
+}

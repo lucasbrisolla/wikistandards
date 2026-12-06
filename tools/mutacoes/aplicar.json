@@ -1,0 +1,48 @@
+{
+  "pasta": "../revisoes",
+  "comando": [
+    "python3",
+    "-m",
+    "unittest",
+    "-q",
+    "test_aplicar"
+  ],
+  "mutacoes": [
+    {
+      "nome": "aplicar: gravar não registra tachados",
+      "arquivo": "aplicar.py",
+      "de": "                    print(estado(self.repo, 'registrar-tachados', f'normas/{arq}'))\n",
+      "para": "                    pass\n"
+    },
+    {
+      "nome": "aplicar: erro do comando passa calado",
+      "arquivo": "aplicar.py",
+      "de": "        raise RuntimeError((r.stderr or r.stdout).strip())",
+      "para": "        pass"
+    },
+    {
+      "nome": "aplicar: incorporar não chama o comando",
+      "arquivo": "aplicar.py",
+      "de": "        print(estado(self.repo, 'incorporar-revisao', numero, f'normas/{arq}'))",
+      "para": "        pass"
+    },
+    {
+      "nome": "aplicar: palavras pela regra própria",
+      "arquivo": "aplicar.py",
+      "de": "    return palavras_de([s])[0]",
+      "para": "    return re.findall(r'[\\wÀ-ú]+', s.lower())"
+    },
+    {
+      "nome": "aplicar: dif pela regra própria",
+      "arquivo": "aplicar.py",
+      "de": "    a, b = palavras_de([a, b])",
+      "para": "    a, b = [re.findall(r'[\\wÀ-ú]+', x.lower()) for x in (a, b)]"
+    },
+    {
+      "nome": "aplicar: ignora SITE_DIR",
+      "arquivo": "aplicar.py",
+      "de": "REPO = Path(os.environ['SITE_DIR']).resolve() if os.environ.get('SITE_DIR') else",
+      "para": "REPO = Path(os.environ['SITE_DIR']).resolve() if False else"
+    }
+  ]
+}
