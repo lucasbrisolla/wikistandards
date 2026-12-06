@@ -104,7 +104,7 @@
     "normas/CPCs/CPC_28.md": 72,
     "normas/CPCs/CPC_29.md": 63,
     "normas/CPCs/CPC_31.md": 15,
-    "normas/CPCs/CPC_32.md": 48,
+    "normas/CPCs/CPC_32.md": 54,
     "normas/CPCs/CPC_33.md": 17,
     "normas/CPCs/CPC_35.md": 36,
     "normas/CPCs/CPC_36.md": 34,
@@ -431,10 +431,10 @@
     "normas/CPCs/CPC_32.md": {
       "arquivo": "CPCs/CPC 32.pdf",
       "sha256": "35d38f77f5f1be468939f3d02d3599c44dbfd8d9d22bcb39d0b2243ca8f8910c",
-      "conferido_em": "2026-12-04",
+      "conferido_em": "2026-12-06",
       "revisao": "CPC_32_rev_24",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 3
+      "tachados_a_conferir": 9
     },
     "normas/CPCs/CPC_33.md": {
       "arquivo": "CPCs/CPC 33.pdf",
@@ -2929,6 +2929,116 @@
         "pdf": "40.000 40.000 por opção 5 8 13 17",
         "markdown": "",
         "motivo": "Tabela refeita a partir do texto em layout das páginas: mesmas palavras e números do PDF, em outra ordem de leitura (a tabela do Exemplo 5 atravessa as páginas 44 e 45; valores conferidos contra esse texto) (p.45)"
+      },
+      {
+        "pdf": "",
+        "markdown": "itens reconhecidos no",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "77 77a diferenças",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.2)"
+      },
+      {
+        "pdf": "atividades ordinárias operacionais diferença de",
+        "markdown": "",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.2)"
+      },
+      {
+        "pdf": "ativo ou passivo diferido no exterior 77 77a",
+        "markdown": "ativos e passivos denominados em moeda estrangeira e passivos decorrentes de tributos sobre o lucro",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "exige que a entidade contabilize os efeitos fiscais das transações e de outros eventos da mesma maneira que ela contabiliza as próprias transações e os outros eventos assim para transações e outros eventos reconhecidos no resultado quaisquer efeitos fiscais relacionados",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "são reconhecidos no resultado para transações e outros eventos reconhecidos fora do resultado tratados como outros resultados abrangentes dentro do patrimônio líquido ver pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis sobre a demonstração do resultado abrangente quaisquer efeitos fiscais relacionados também devem ser reconhecidos fora do resultado em outros resultados abrangentes ou diretamente no patrimônio líquido respectivamente similarmente o reconhecimento de ativos e passivos fiscais diferidos em combinação de negócios afeta o valor do ágio derivado da expectativa de rentabilidade futura goodwill advindo daquela combinação de negócios ou o valor do ganho de compra vantajosa barganha reconhecida alterado pela revisão de pronunciamentos técnicos no 28 este pronunciamento também",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a ajuste no balanço de abertura de lucros retidos resultantes tanto de mudança na política contábil que é aplicada retrospectivamente ou da correção de erro ver o pronunciamento técnico cpc 23 base de preparação das demonstrações contábeis e alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.24)"
+      },
+      {
+        "pdf": "",
+        "markdown": "itens reconhecidos no",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.27)"
+      },
+      {
+        "pdf": "",
+        "markdown": "77 a despesa receita tributária relacionada a resultado",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.27)"
+      },
+      {
+        "pdf": "",
+        "markdown": "deve ser apresentada na demonstração do resultado",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.27)"
+      },
+      {
+        "pdf": "",
+        "markdown": "itens reconhecidos em",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.27)"
+      },
+      {
+        "pdf": "atividades ordinárias operacionais",
+        "markdown": "operações em continuidade",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.27)"
+      },
+      {
+        "pdf": "",
+        "markdown": "categoria de tributos sobre o lucro na",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.27)"
+      },
+      {
+        "pdf": "",
+        "markdown": "alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.27)"
+      },
+      {
+        "pdf": "diferença",
+        "markdown": "diferenças",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.27)"
+      },
+      {
+        "pdf": "ativo ou passivo diferido no exterior",
+        "markdown": "ativos e passivos denominados em moeda estrangeira e passivos decorrentes de tributos sobre o lucro",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.27)"
+      },
+      {
+        "pdf": "",
+        "markdown": "78 se as diferenças de câmbio sobre ativos e passivos denominados em moeda estrangeira decorrentes de tributos sobre o lucro forem reconhecidas no resultado de acordo com o cpc 02 tais diferenças devem ser classificadas aplicando os requisitos do item 67 do cpc 51 apresentação e",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.27)"
+      },
+      {
+        "pdf": "",
+        "markdown": "nas demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28 divulgação",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.28)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ab valor do tributo sobre o lucro relacionado a cada componente de outros resultados abrangentes ver o item 62 e o item 93 do cpc 51 alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.28)"
+      },
+      {
+        "pdf": "divulgados",
+        "markdown": "ii resultado da operação descontinuada para o período juntamente com os valores correspondentes a cada período anterior apresentado alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: texto do Sumário, objetivo, itens 62A, 77, 78, 81 e 98N e subtítulos, que o PDF compilado não tem (p.28)"
+      },
+      {
+        "pdf": "",
+        "markdown": "quando emitiu a revisão de pronunciamentos técnicos no 28 o cpc alterou o título do cpc 23 para base de preparação das demonstrações contábeis incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: nota de rodapé em 98H e item 98N, que o PDF compilado não tem (p.32)"
+      },
+      {
+        "pdf": "",
+        "markdown": "98n a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou o texto do subtítulo objetivo os itens 62a 77 e seu respectivo subtítulo e 78 e seu respectivo subtítulo e o item 81 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: nota de rodapé em 98H e item 98N, que o PDF compilado não tem (p.32)"
       }
     ],
     "normas/CPCs/CPC_33.md": [
@@ -5151,7 +5261,7 @@
     "normas/CPCs/CPC_29.md": "18ee40253576ead5b9c27989f5dfe87422e53565a6f270cf2372520492259a49",
     "normas/CPCs/CPC_30.md": "37b5df3f8a8cf51f22ebdea67f781c495617eea66f4a74f4b883522e15e6955f",
     "normas/CPCs/CPC_31.md": "4ecf3bf03b46b59fbdc24253f4fc9a1466ef45ca12377636167a49a33e5eb497",
-    "normas/CPCs/CPC_32.md": "094e8101966f28a202836975af0856bc9dc27404a253b6fdfa69cfa04f3cf540",
+    "normas/CPCs/CPC_32.md": "3452570368a7fa0afe0a85147981293959a7792c0a149393427f660d37b6f839",
     "normas/CPCs/CPC_33.md": "a7011172e89a3de525f22254653134383a06989fa1e48f4d89daef976b74e68e",
     "normas/CPCs/CPC_35.md": "5b1d2827645be69d889dfbe2854209fa9237f49c6bc26af37d8b2378ca56c8dd",
     "normas/CPCs/CPC_36.md": "c2acfb7de641d7a39b066d945bfb6eb552d9f821480c65b9409fb3bff937dbbe",

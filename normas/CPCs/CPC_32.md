@@ -32,8 +32,8 @@
 | Ativos e passivos fiscais                                                                    | 69 - 76   |
 | Compensação de saldos                                                                        | 71 - 76   |
 | Despesa tributária                                                                           | 77 - 78   |
-| Despesa (receita) tributária relacionada a resultado de atividades ordinárias (operacionais) | 77 - 77A  |
-| Diferença de câmbio sobre ativo ou passivo diferido no exterior                              | 78        |
+| Despesa (receita) tributária relacionada a itens reconhecidos no resultado                   | 77 - 77A  |
+| Diferenças de câmbio sobre ativos e passivos denominados em moeda estrangeira e passivos decorrentes de tributos sobre o lucro | 78        |
 | DIVULGAÇÃO                                                                                   | 79 - 94   |
 | Apêndice A - Exemplos de diferença temporária                                                |           |
 | Apêndice B - Exemplos ilustrativos                                                           |           |
@@ -49,7 +49,9 @@ O objetivo deste Pronunciamento é estabelecer o tratamento contábil para os tr
 
 É inerente ao reconhecimento de ativo ou passivo que a entidade espera recuperar ou liquidar o valor contábil daquele ativo ou passivo. Se for provável que a recuperação ou a liquidação desse valor contábil tornará futuros pagamentos de tributos maiores (menores) do que eles seriam se tal recuperação ou liquidação não tivessem efeitos fiscais, este Pronunciamento exige que a entidade reconheça um passivo fiscal diferido (ativo fiscal diferido), com certas limitadas exceções.
 
-Este Pronunciamento exige que a entidade contabilize os efeitos fiscais das transações e de outros eventos da mesma maneira que ela contabiliza as próprias transações e os outros eventos. Assim, para transações e outros eventos reconhecidos no resultado, quaisquer efeitos fiscais relacionados também são reconhecidos no resultado. Para transações e outros eventos reconhecidos fora do resultado (tratados como outros resultados abrangentes dentro do patrimônio líquido - ver Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis sobre a demonstração do resultado abrangente), quaisquer efeitos fiscais relacionados também devem ser reconhecidos fora do resultado (em outros resultados abrangentes ou diretamente no patrimônio líquido, respectivamente). Similarmente, o reconhecimento de ativos e passivos fiscais diferidos em combinação de negócios afeta o valor do ágio derivado da expectativa de rentabilidade futura ( goodwill ) advindo daquela combinação de negócios ou o valor do ganho de compra vantajosa (barganha) reconhecida.
+<del>Este Pronunciamento exige que a entidade contabilize os efeitos fiscais das transações e de outros eventos da mesma maneira que ela contabiliza as próprias transações e os outros eventos. Assim, para transações e outros eventos reconhecidos no resultado, quaisquer efeitos fiscais relacionados também são reconhecidos no resultado. Para transações e outros eventos reconhecidos fora do resultado (tratados como outros resultados abrangentes dentro do patrimônio líquido - ver Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis sobre a demonstração do resultado abrangente), quaisquer efeitos fiscais relacionados também devem ser reconhecidos fora do resultado (em outros resultados abrangentes ou diretamente no patrimônio líquido, respectivamente). Similarmente, o reconhecimento de ativos e passivos fiscais diferidos em combinação de negócios afeta o valor do ágio derivado da expectativa de rentabilidade futura ( goodwill ) advindo daquela combinação de negócios ou o valor do ganho de compra vantajosa (barganha) reconhecida.</del>
+
+Este Pronunciamento exige que a entidade contabilize os efeitos fiscais das transações e de outros eventos da mesma maneira que ela contabiliza as próprias transações e os outros eventos. Assim, para transações e outros eventos reconhecidos no resultado, quaisquer efeitos fiscais relacionados também são reconhecidos no resultado. Para transações e outros eventos reconhecidos fora do resultado (tratados como outros resultados abrangentes dentro do patrimônio líquido - ver Pronunciamento Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis sobre a demonstração do resultado abrangente), quaisquer efeitos fiscais relacionados também devem ser reconhecidos fora do resultado (em outros resultados abrangentes ou diretamente no patrimônio líquido, respectivamente). Similarmente, o reconhecimento de ativos e passivos fiscais diferidos em combinação de negócios afeta o valor do ágio derivado da expectativa de rentabilidade futura ( goodwill ) advindo daquela combinação de negócios ou o valor do ganho de compra vantajosa (barganha) reconhecida. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 Este Pronunciamento também trata do reconhecimento de ativos fiscais diferidos advindos de prejuízos fiscais não utilizados ou créditos fiscais não utilizados, da apresentação dos tributos sobre o lucro nas demonstrações contábeis e da divulgação das informações relacionadas aos tributos sobre o lucro.
 
@@ -526,7 +528,8 @@ O tributo diferido resultante é reconhecido no resultado, exceto quando ele est
 - (d) (eliminada).
 
 62A. Os Pronunciamentos, Interpretações e Orientações do Comitê de Pronunciamentos Contábeis exigem ou permitem que itens específicos sejam creditados ou debitados diretamente no patrimônio líquido. Exemplos desses itens são:
-- (a) ajuste no balanço de abertura de lucros retidos resultantes tanto de mudança na política contábil que é aplicada retrospectivamente ou da correção de erro (ver o Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro); e
+- <del>(a) ajuste no balanço de abertura de lucros retidos resultantes tanto de mudança na política contábil que é aplicada retrospectivamente ou da correção de erro (ver o Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro); e</del>
+- (a) ajuste no balanço de abertura de lucros retidos resultantes tanto de mudança na política contábil que é aplicada retrospectivamente ou da correção de erro (ver o Pronunciamento Técnico CPC 23 – Base de Preparação das Demonstrações Contábeis); e (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - (b) valores advindos de reconhecimento inicial do componente de patrimônio de instrumento financeiro híbrido (ver item 23).
 63. Em circunstâncias excepcionais, pode ser difícil determinar o valor do tributo corrente e diferido que se relaciona com os itens reconhecidos fora do resultado (em outros resultados abrangentes ou diretamente no patrimônio líquido). Isso pode ser o caso, por exemplo, quando:
 - (a) existem alíquotas progressivas de tributo sobre o lucro e é impossível determinar a alíquota na qual um componente específico de lucro tributável (prejuízo fiscal) foi tributado;
@@ -583,15 +586,19 @@ Nesses casos, o tributo corrente e o tributo diferido relacionados aos itens que
 
 ### Despesa tributária
 
-#### Despesa (receita) tributária relacionada a resultado de atividades ordinárias (operacionais)
+#### Despesa (receita) tributária relacionada a itens reconhecidos no resultado
 
-77. A despesa (receita) tributária relacionada a resultado de atividades ordinárias (operacionais) deve ser apresentada na demonstração do resultado.
+<del>77. A despesa (receita) tributária relacionada a resultado de atividades ordinárias (operacionais) deve ser apresentada na demonstração do resultado.</del>
+
+77. A despesa (receita) tributária relacionada a itens reconhecidos em resultado de operações em continuidade deve ser apresentada na categoria de tributos sobre o lucro na demonstração do resultado. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 77A. (Eliminado).
 
-#### Diferença de câmbio sobre ativo ou passivo diferido no exterior
+#### Diferenças de câmbio sobre ativos e passivos denominados em moeda estrangeira e passivos decorrentes de tributos sobre o lucro
 
-78. O Pronunciamento Técnico CPC 02 - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis exige que determinadas diferenças de câmbio sejam reconhecidas como receita ou despesa, mas não especifica onde tais diferenças devem ser apresentadas na demonstração do resultado abrangente. Consequentemente, onde as diferenças de câmbio sobre ativos ou passivos de tributo estrangeiro diferidos forem reconhecidas na demonstração do resultado abrangente, tais diferenças podem também ser classificadas como despesa (receita) de tributo diferido, se aquela apresentação for considerada como sendo a mais útil para os usuários das demonstrações contábeis.
+<del>78. O Pronunciamento Técnico CPC 02 - Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis exige que determinadas diferenças de câmbio sejam reconhecidas como receita ou despesa, mas não especifica onde tais diferenças devem ser apresentadas na demonstração do resultado abrangente. Consequentemente, onde as diferenças de câmbio sobre ativos ou passivos de tributo estrangeiro diferidos forem reconhecidas na demonstração do resultado abrangente, tais diferenças podem também ser classificadas como despesa (receita) de tributo diferido, se aquela apresentação for considerada como sendo a mais útil para os usuários das demonstrações contábeis.</del>
+
+78. Se as diferenças de câmbio sobre ativos e passivos denominados em moeda estrangeira decorrentes de tributos sobre o lucro forem reconhecidas no resultado de acordo com o CPC 02, tais diferenças devem ser classificadas aplicando os requisitos do item 67 do CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Divulgação
 
@@ -607,7 +614,8 @@ Nesses casos, o tributo corrente e o tributo diferido relacionados aos itens que
 - (h) valor da despesa (receita) tributária relacionada àquelas alterações nas políticas e aos erros contábeis que estão incluídos em lucros ou prejuízos de acordo com Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, porque tais valores não podem ser contabilizadas retrospectivamente.
 81. O que está descrito a seguir também deve ser divulgado separadamente:
 - (a) tributos diferido e corrente somados relacionados com os itens que são debitados ou creditados diretamente no patrimônio líquido (ver item 62A);
-- (ab) valor do tributo sobre o lucro relacionado a cada componente de outros resultados abrangentes (ver o item 62 e o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis);
+- <del>(ab) valor do tributo sobre o lucro relacionado a cada componente de outros resultados abrangentes (ver o item 62 e o Pronunciamento Técnico CPC 26 - Apresentação das Demonstrações Contábeis);</del>
+- (ab) valor do tributo sobre o lucro relacionado a cada componente de outros resultados abrangentes (ver o item 62 e o item 93 do CPC 51); (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 - (b) (eliminada);
 - (c) explicação do relacionamento entre a despesa (receita) tributária e o lucro contábil em uma ou em ambas as seguintes formas:
   - (i) conciliação numérica entre despesa (receita) tributária e o produto do lucro contábil multiplicado pelas alíquotas aplicáveis de tributos, evidenciando também as bases sobre as quais as alíquotas aplicáveis de tributos estão sendo computadas; ou
@@ -620,7 +628,8 @@ Nesses casos, o tributo corrente e o tributo diferido relacionados aos itens que
   - (ii) valor da receita ou despesa fiscal diferida reconhecida no resultado, se esta não é evidente a partir das alterações nos valores reconhecidos no balanço;
 - (h) com relação a operações descontinuadas, a despesa tributária relacionada a:
 - (i) ganho ou perda com a descontinuidade; e
-  - (ii) resultado das atividades ordinárias (operacionais) da operação descontinuada para o período, juntamente com os valores correspondentes a cada período anterior apresentado;
+  - <del>(ii) resultado das atividades ordinárias (operacionais) da operação descontinuada para o período, juntamente com os valores correspondentes a cada período anterior apresentado;</del>
+  - (ii) resultado da operação descontinuada para o período, juntamente com os valores correspondentes a cada período anterior apresentado; (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
   - (i) valor dos efeitos tributários de dividendos aos sócios da entidade que foram propostos ou declarados antes das demonstrações contábeis terem sido autorizadas para emissão, mas não estão reconhecidos como passivo nas demonstrações contábeis;
 - (j) se a combinação de negócios na qual a entidade é a adquirente causa alteração no valor reconhecido do seu ativo fiscal diferido pré-aquisição (ver item 67), o valor daquela alteração; e
@@ -699,7 +708,9 @@ Exemplos de informações que a entidade pode divulgar para atender ao objetivo 
 
 95 a 98G. (Eliminados).
 
-98H. A entidade deve aplicar essas alterações retrospectivamente, de acordo com o CPC 23 Políticas Contábeis, Mudança de Estimativa e Retificação de Erro. No entanto, na aplicação inicial das alterações (itens 27A, 29 e 29A), a alteração no patrimônio líquido de abertura do período comparativo mais antigo pode ser reconhecida em lucros acumulados de abertura (ou em outro componente do patrimônio líquido, conforme o caso), sem atribuir a mudança entre a abertura de lucros acumulados e de outros componentes do patrimônio líquido. Se a entidade aplicar esse dispositivo, ela deve divulgar esse fato. (Incluído pela Revisão CPC 10)
+98H. A entidade deve aplicar essas alterações retrospectivamente, de acordo com o CPC 23 Políticas Contábeis, Mudança de Estimativa e Retificação de Erro<sup>*</sup>. No entanto, na aplicação inicial das alterações (itens 27A, 29 e 29A), a alteração no patrimônio líquido de abertura do período comparativo mais antigo pode ser reconhecida em lucros acumulados de abertura (ou em outro componente do patrimônio líquido, conforme o caso), sem atribuir a mudança entre a abertura de lucros acumulados e de outros componentes do patrimônio líquido. Se a entidade aplicar esse dispositivo, ela deve divulgar esse fato. (Incluído pela Revisão CPC 10)
+
+<sup>*</sup> Quando emitiu a Revisão de Pronunciamentos Técnicos nº 28, o CPC alterou o título do CPC 23 para Base de Preparação das Demonstrações Contábeis. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 98J. A Revisão de Pronunciamentos Técnicos n.º 20, aprovada pelo CPC em 11 de março de 2022, alterou os incisos (i) e (ii) da letra b do item 15, as letras b e c do item 22 e as letras a e b do item 24 e incluiu o inciso (iii) da letra b do item 15, o item 22A, a letra c do item 24, os itens 98K e 98L e o exemplo 8 do Apêndice B. A vigência desta Revisão será estabelecida pelos órgãos reguladores que a aprovarem, sendo que para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar esta revisão para períodos anuais com início em ou após 1º de janeiro de 2023. (Incluído pela Revisão de Pronunciamentos Técnicos n.º 20)
 
@@ -718,6 +729,8 @@ Exemplos de informações que a entidade pode divulgar para atender ao objetivo 
 
 - (a) aplicar os itens 4A e 88A imediatamente após a emissão dessas alterações e retrospectivamente, de acordo com o CPC 23; e
 - (b) aplicar os itens 88B e 88D para períodos de reporte anuais iniciados em ou após 1º de janeiro de 2023. A entidade não precisa divulgar as informações exigidas por esses itens para qualquer período intermediário que termine em ou antes de 31 de dezembro de 2023. (Incluído pela Revisão de Pronunciamentos Técnicos nº 24)
+
+98N A Revisão de Pronunciamentos Técnicos nº 28, aprovada pelo CPC em 10 de outubro de 2025, alterou o texto do subtítulo “objetivo”, os itens 62A, 77 (e seu respectivo subtítulo) e 78 (e seu respectivo subtítulo) e o item 81. A entidade aplicará essas alterações quando aplicar o CPC 51. (Incluído pela Revisão de Pronunciamentos Técnicos nº 28)
 
 ## Apêndice A - Exemplos de diferença temporária
 
