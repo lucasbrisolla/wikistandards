@@ -259,3 +259,6 @@ class Normas:
         """Marca a Revisão como incorporada na norma. Recusa (RuntimeError) se a conferência estiver velha:
         depois de gravar o texto da Revisão numa norma concluída, confira de novo antes de incorporar."""
         print(estado(self.repo, 'incorporar-revisao', numero, f'normas/{arq}'))
+        gerador = self.repo / 'scripts' / 'gerar-indice.mjs'
+        if gerador.exists():  # o índice de consulta (normas/INDEX.json) lista as Revisões incorporadas
+            subprocess.run(['node', str(gerador)], cwd=self.repo, check=True, capture_output=True)

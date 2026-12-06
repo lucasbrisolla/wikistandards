@@ -11,7 +11,7 @@ O texto de cada norma foi extraído de PDF. Só as **concluídas** foram conferi
 | CPC, ICPC | `normas/CPCs/`, `normas/ICPCs/` | todas concluídas |
 | NBC TA/CTA, NBC TG/ITG/CTG/OTG, NBC TI | `normas/NBC_TA_CTA/`, `normas/NBC_TG_ITG_CTG_OTG/`, `normas/NBC_TI/` | **extração bruta, sem revisão** |
 
-O estado atual de cada arquivo (`[x]` = concluído) está em [`LISTA-MESTRA-ESCOPO-EDITORIAL.md`](../LISTA-MESTRA-ESCOPO-EDITORIAL.md); o resumo por família sai de `node scripts/lint-normas.mjs --summary`. Para uma NBC TG que tem CPC equivalente, prefira o CPC (veja `catalogo/equivalencias-cpc-nbc-ifrs.md`): o conteúdo técnico costuma ser o mesmo e o do CPC é o revisado.
+**Comece por [`normas/INDEX.json`](../normas/INDEX.json):** uma entrada por norma, com `arquivo`, `codigo`, `titulo`, `estado` (`concluida`, `revisada-com-pendencia` ou `bruta`), `trechos_revogados` e as `revisoes_do_cpc` incorporadas, cada uma com a vigência. Para as normas brutas o `titulo` é `null`; use o catálogo. A lista legível está em [`LISTA-MESTRA-ESCOPO-EDITORIAL.md`](../LISTA-MESTRA-ESCOPO-EDITORIAL.md). Para uma NBC TG que tem CPC equivalente, prefira o CPC (veja `catalogo/equivalencias-cpc-nbc-ifrs.md`): o conteúdo técnico costuma ser o mesmo e o do CPC é o revisado.
 
 ## 2. Como ler o texto
 
@@ -23,7 +23,7 @@ O estado atual de cada arquivo (`[x]` = concluído) está em [`LISTA-MESTRA-ESCO
 
 ## 3. Onde achar
 
-- Por código: `normas/CPCs/CPC_NN.md`, `normas/ICPCs/ICPC_NN.md`; as NBC têm o nome da própria norma, por exemplo `NBCTG47.md`, `ITG10.md`, `NBCCTA02.md`.
+- Por código ou título: filtre `normas/INDEX.json`, ou abra `normas/CPCs/CPC_NN.md`, `normas/ICPCs/ICPC_NN.md`; as NBC têm o nome da própria norma, por exemplo `NBCTG47.md`, `ITG10.md`, `NBCCTA02.md`.
 - Por assunto ou equivalência: [`catalogo/`](../catalogo/): `cpc-map.md`, `icpc-map.md`, `nbc-tg-itg-ctg-map.md`, `nbc-ta-cta-map.md` e `equivalencias-cpc-nbc-ifrs.md` (CPC ↔ NBC TG ↔ IFRS).
 - Visão geral do acervo: `catalogo/standards-index.md`.
 

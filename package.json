@@ -7,6 +7,7 @@
     "pendente": "node scripts/lint-normas.mjs --pending",
     "resumo": "node scripts/lint-normas.mjs --summary",
     "lista": "node scripts/gerar-lista-mestra.mjs",
+    "indice": "node scripts/gerar-indice.mjs",
     "contraste": "node scripts/verificar-contraste.mjs",
     "lint:html": "html-validate index.html",
     "lint:js": "eslint .",
@@ -15,7 +16,7 @@
     "serve": "python3 -m http.server 8765 --bind 127.0.0.1",
     "normalizar": "node scripts/normalizar.mjs",
     "guardar": "node scripts/guardar-palavras.mjs",
-    "check": "npm run -s lint:html && npm run -s lint:js && npm run -s lint:site && npm run -s contraste && npm run -s test && node scripts/lint-normas.mjs --erros && node scripts/gerar-lista-mestra.mjs --check"
+    "check": "npm run -s lint:html && npm run -s lint:js && npm run -s lint:site && npm run -s contraste && npm run -s test && node scripts/lint-normas.mjs --erros && node scripts/gerar-lista-mestra.mjs --check && node scripts/gerar-indice.mjs --check"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
