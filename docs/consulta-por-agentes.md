@@ -1,6 +1,6 @@
 # Consultar as normas (para agentes)
 
-Leia isto antes de citar ou aplicar uma norma deste repositório. As regras de edição estão no `AGENTS.md`; aqui só vale a leitura.
+Leia isto antes de usar uma norma deste repositório. As regras de edição estão no `AGENTS.md`; aqui só vale a leitura.
 
 ## 1. Confira se a norma foi revisada
 
@@ -26,7 +26,3 @@ O texto de cada norma foi extraído de PDF. Só as **concluídas** foram conferi
 - Por código ou título: filtre `normas/INDEX.json`, ou abra `normas/CPCs/CPC_NN.md`, `normas/ICPCs/ICPC_NN.md`; as NBC têm o nome da própria norma, por exemplo `NBCTG47.md`, `ITG10.md`, `NBCCTA02.md`.
 - Por assunto ou equivalência: [`catalogo/`](../catalogo/): `cpc-map.md`, `icpc-map.md`, `nbc-tg-itg-ctg-map.md`, `nbc-ta-cta-map.md` e `equivalencias-cpc-nbc-ifrs.md` (CPC ↔ NBC TG ↔ IFRS).
 - Visão geral do acervo: `catalogo/standards-index.md`.
-
-## 4. Como citar
-
-Cite família, número da norma e número do item (por exemplo, "CPC 48, item 5.7.2"). O texto aqui reproduz o oficial, mas **não é a fonte oficial**: para qualquer resposta que alguém vá usar, indique também o PDF do CPC ou do CFC. Os textos normativos têm direitos de terceiros; leia o [`NOTICE.md`](../NOTICE.md) antes de redistribuí-los.
