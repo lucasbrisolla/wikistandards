@@ -627,11 +627,10 @@ Nesses casos, o tributo corrente e o tributo diferido relacionados aos itens que
   - (i) valor dos ativos e passivos fiscais diferidos reconhecidos no balanço patrimonial para cada período apresentado;
   - (ii) valor da receita ou despesa fiscal diferida reconhecida no resultado, se esta não é evidente a partir das alterações nos valores reconhecidos no balanço;
 - (h) com relação a operações descontinuadas, a despesa tributária relacionada a:
-- (i) ganho ou perda com a descontinuidade; e
+  - (i) ganho ou perda com a descontinuidade; e
   - <del>(ii) resultado das atividades ordinárias (operacionais) da operação descontinuada para o período, juntamente com os valores correspondentes a cada período anterior apresentado;</del>
   - (ii) resultado da operação descontinuada para o período, juntamente com os valores correspondentes a cada período anterior apresentado; (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
-
-  - (i) valor dos efeitos tributários de dividendos aos sócios da entidade que foram propostos ou declarados antes das demonstrações contábeis terem sido autorizadas para emissão, mas não estão reconhecidos como passivo nas demonstrações contábeis;
+- (i) valor dos efeitos tributários de dividendos aos sócios da entidade que foram propostos ou declarados antes das demonstrações contábeis terem sido autorizadas para emissão, mas não estão reconhecidos como passivo nas demonstrações contábeis;
 - (j) se a combinação de negócios na qual a entidade é a adquirente causa alteração no valor reconhecido do seu ativo fiscal diferido pré-aquisição (ver item 67), o valor daquela alteração; e
 - (k) se os benefícios do tributo diferido adquiridos em combinação de negócios não são reconhecidos na data da aquisição, mas são reconhecidos após a data da aquisição (ver o item 68), uma descrição do evento ou alteração nas circunstâncias que causaram o reconhecimento dos benefícios do tributo diferido.
 82. A entidade deve divulgar o valor do ativo fiscal diferido e a natureza da evidência que comprova o seu reconhecimento, quando:
