@@ -2317,6 +2317,11 @@
         "pdf": "",
         "markdown": "c do cpc 51 incluído pela revisão de pronunciamentos técnicos no 28 apêndice",
         "motivo": "Revisão nº 28: itens 4, 5, 7, 8, 8A, 9, 10, 11A, 12, 16A(m), 20(b), 24, 43(a) e 61, que o PDF compilado não tem (p.12)"
+      },
+      {
+        "pdf": "",
+        "markdown": "24 o cpc 51 define informações materiais e exige divulgação separada de itens materiais inclusive por exemplo operações descontinuadas e o pronunciamento técnico cpc 23 base de preparação das demonstrações contábeis requer divulgações separadas de itens materiais erros e alterações de políticas contábeis os dois pronunciamentos não contêm orientações quantitativas com relação à materialidade alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: item 24 alterado (CPC 51; CPC 23 – Base de Preparação das Demonstrações Contábeis), que o PDF compilado não tem (p.8)"
       }
     ],
     "normas/CPCs/CPC_22.md": [
@@ -5835,7 +5840,7 @@
     "normas/CPCs/CPC_18.md": "8cbb5a7b54fcf24d33ce2e4c7248502c1a5505f26e9a7e156e7b6f801594454f",
     "normas/CPCs/CPC_19.md": "3c28d45149a7921846a756f29137c7f01d090f2075320f51493d58a571cec9da",
     "normas/CPCs/CPC_20.md": "fa5e4100b26c8f0c2822c9042eedb66b5410b4309435bf3b875c33097b339c7e",
-    "normas/CPCs/CPC_21.md": "5c48a2ec0e97d9d816859d87281941bd063deaf9dbcdf85ad7d3ffcfb547c7e4",
+    "normas/CPCs/CPC_21.md": "4a8dab849bc8d3d3e7ba8f282eecd8720a6a7bba3d4e9388446f5659cd6f56fd",
     "normas/CPCs/CPC_22.md": "880505870430a8c80c89e37e0f235c76334824019b912a3a04fbe660af9ee973",
     "normas/CPCs/CPC_23.md": "221e4c09a0554ab345da28c0c226d7e7d4469df4c4b1bb63b1de2811881918bc",
     "normas/CPCs/CPC_24.md": "1c4eb22a679b17267d2389edf3f36fb6253f8462e90783c74379403e44714c7f",
