@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/tmp/claude-1000/-home-lucas-Dropbox-Obsidian-Vault/c113b8f2-059d-4877-95b1-4f5547f7bbd5/scratchpad')
+import sys; sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from tb import *
 L=load('CPC_32')
 def idx(pred,ini=0): return next(k for k in range(ini,len(L)) if pred(L[k]))

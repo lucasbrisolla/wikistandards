@@ -52,7 +52,7 @@ npx playwright install chromium     # uma vez
 
 Variáveis: `SITE_DIR` (repositório; padrão a pasta acima de `tools/`),
 `PDF_DIR` (PDFs; padrão a pasta do Vault), `CHROMIUM_PATH` (Chromium já instalado).
-Specs e tickets: `specs/` e `.scratch/`.
+Specs: `specs/`.
 
 ## MAX_D (norma grande)
 

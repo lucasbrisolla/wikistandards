@@ -21,17 +21,17 @@ Escrito em 2026-11-24 e atualizado em 2026-12-04, fim do dia (CPC 38, 31, 25, 39
 - Commits em português, no estilo `feat(ui): ...` / `feat: ...`, com o trailer de coautoria que a sessão indicar.
 - O verificador de segurança do ambiente já barrou comandos inofensivos (regex com barra invertida, heredocs longos) por parecerem remoções. A saída que funcionou: escrever o script com a ferramenta Write e rodar `node arquivo.mjs` num comando simples. Não contornar o bloqueio.
 
-## 3. Mapa de pastas (todas em `/mnt/9618ecad-f1b2-4372-998c-efd159046c22/home/lucas/`)
+## 3. Mapa de pastas (a do repositório e a dos PDFs do mantenedor)
 
 | Pasta | O que é | Estado |
 | --- | --- | --- |
 | `wikistandards/` | repositório principal, **na `main`** | confira com `git status`; commits sem push: `git rev-list --count origin/main..main` (nada empurrado desde 27/11); branches abertas: `editorial/cpc-pme` (trabalho parcial, ver seção 4), `editorial/cpc-14` (parcial, antiga, precisa de rebase) e as de ticket já mescladas |
 | `tools/` | ferramentas locais, **sem git** | ver `README.md` ali (tabela de comandos); tem `package.json` e `node_modules` próprios (`npm install` dentro de `tools/`), com Playwright 1.65.1; `acervo-base.json` é a base do acervo para mudanças no verificador |
-| `/home/lucas/Dropbox/Obsidian Vault/3. Arquivos/Wiki Standards/PDF/<família>/` | os PDFs originais (192) | `<NORMA com espaço>.pdf`, ex.: `CPCs/CPC 02.pdf` (o da liquidação é `CPC LIQUIDAÇAO.pdf`, sem til no A). **Não existe pasta de PDFs para ICPCs** (23 normas sem fonte). |
-| `/home/lucas/Dropbox/Obsidian Vault/3. Arquivos/Wiki Standards/PDF/Revisoes/` | os PDFs das 30 Revisões do CPC (90 arquivos: documento, termo de aprovação, relatório de audiência; errata da 28) | uma subpasta por Revisão + `indice.json`; baixados com `node scripts/baixar-revisoes-cpc.mjs <pasta>` do repositório (rodar de novo só baixa as que faltam) |
+| `<PDF_DIR>/<família>/` (padrão: `~/Dropbox/Obsidian Vault/3. Arquivos/Wiki Standards/PDF`) | os PDFs originais (192) | `<NORMA com espaço>.pdf`, ex.: `CPCs/CPC 02.pdf` (o da liquidação é `CPC LIQUIDAÇAO.pdf`, sem til no A). **Não existe pasta de PDFs para ICPCs** (23 normas sem fonte). |
+| `<PDF_DIR>/Revisoes/` | os PDFs das 30 Revisões do CPC (90 arquivos: documento, termo de aprovação, relatório de audiência; errata da 28) | uma subpasta por Revisão + `indice.json`; baixados com `node scripts/baixar-revisoes-cpc.mjs <pasta>` do repositório (rodar de novo só baixa as que faltam) |
 | `tools/revisoes/` | leituras das Revisões 28 e 29 pela ferramenta (`r28-tudo.txt`, `r29-tudo.txt`) e os scripts que aplicaram cada lote | `r28.py` (texto `NOVO`/`ANTIGO` da Revisão 28, `trecho()`, `dif()`), `secoes.py` (seção de cada norma: `SEC['CPC 04']`), `lote2.py` e `bloco1-3.py` como modelo |
 
-Outros arquivos relevantes: `tools/specs/fidelidade-e-normalizacao-de-normas.md` (a spec), `tools/.scratch/fidelidade-e-normalizacao/issues/01..11-*.md` (os tickets, um por arquivo, com status e critérios marcados), `wikistandards/DESIGN.md` (sistema visual), memória em `/home/lucas/.claude/projects/-home-lucas-Dropbox-Obsidian-Vault/memory/`.
+Outros arquivos relevantes: `tools/specs/fidelidade-e-normalizacao-de-normas.md` (a spec; os 11 tickets dela ficaram só na cópia local antiga, fora do repositório) e `DESIGN.md` (sistema visual).
 
 Há também uma branch `codex-add-cpc-nbc-ifrs-crosswalk` (existe no GitHub, não é nossa): deixe em paz.
 

@@ -1,5 +1,5 @@
 import re, sys
-REPO='/mnt/9618ecad-f1b2-4372-998c-efd159046c22/home/lucas/wikistandards/'
+REPO=__import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..')) + '/'
 TUDO=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), 'r29-tudo.txt')
 GRAVAR='--gravar' in sys.argv
 R29='Revisão de Pronunciamentos Técnicos nº 29'
