@@ -112,7 +112,7 @@
     "normas/CPCs/CPC_38.md": 72,
     "normas/CPCs/CPC_39.md": 48,
     "normas/CPCs/CPC_40.md": 172,
-    "normas/CPCs/CPC_41.md": 9,
+    "normas/CPCs/CPC_41.md": 16,
     "normas/CPCs/CPC_42.md": 2,
     "normas/CPCs/CPC_45.md": 6,
     "normas/CPCs/CPC_46.md": 4,
@@ -495,10 +495,10 @@
     "normas/CPCs/CPC_41.md": {
       "arquivo": "CPCs/CPC 41.pdf",
       "sha256": "224ff3d12ac9ba4c907955e72502e00cf5236ac01d64cb71cc6eaea72f0255bb",
-      "conferido_em": "2026-12-04",
+      "conferido_em": "2026-12-06",
       "revisao": "CPC_41_rev 22",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 0
+      "tachados_a_conferir": 7
     },
     "normas/CPCs/CPC_42.md": {
       "arquivo": "CPCs/CPC 42.pdf",
@@ -4510,6 +4510,46 @@
         "pdf": "4,272 $",
         "markdown": "",
         "motivo": "Tabelas das notas explicativas (resultado básico e diluído): mesmas palavras e números do PDF, em outra ordem de leitura; valores conferidos à vista na página 60 (p.60)"
+      },
+      {
+        "pdf": "73a",
+        "markdown": "73c data de vigência 74f",
+        "motivo": "Revisão nº 28: itens 4A, 13, 67A, 68, 68A, 73 e 73A (excluídos), 73B, 73C e 74F, que o PDF compilado não tem (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "4a se a entidade apresentar os itens de resultado em uma demonstração de resultado separada de uma demonstração do resultado abrangente conforme o item 12 b do pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis ela deve apresentar o resultado por ação somente na demonstração de resultado alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4A, 13, 67A, 68, 68A, 73 e 73A (excluídos), 73B, 73C e 74F, que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "13 todos os itens de receitas e despesas atribuíveis aos titulares de ações ordinárias da entidade que forem reconhecidos no período incluindo despesas com tributos e dividendos de ações preferenciais classificadas como passivos devem ser incluídos na determinação de lucro ou prejuízo para o período atribuível aos titulares de ações ordinárias ver cpc 51 alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4A, 13, 67A, 68, 68A, 73 e 73A (excluídos), 73B, 73C e 74F, que o PDF compilado não tem (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "67a se a entidade apresentar itens de resultado em uma demonstração do resultado separada de uma demonstração do resultado abrangente conforme descrito no item 12 b do cpc 51 ela apresentará o lucro básico e o diluído por ação conforme exigido nos itens 66 e 67 na demonstração do resultado alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4A, 13, 67A, 68, 68A, 73 e 73A (excluídos), 73B, 73C e 74F, que o PDF compilado não tem (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "68 a entidade que reportar operação descontinuada deve apresentar os resultados por ação básicos e diluídos relativamente à operação descontinuada demonstração do resultado ou deve divulgar essas informações em notas explicativas alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4A, 13, 67A, 68, 68A, 73 e 73A (excluídos), 73B, 73C e 74F, que o PDF compilado não tem (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "68a se a entidade apresentar itens de resultado em uma demonstração do resultado separada de uma demonstração do resultado abrangente conforme descrito no item 12 b do cpc 51 ela apresentará o lucro básico e o diluído por ação para a operação descontinuada conforme exigido no item 68 na demonstração do resultado ou divulgar essas informações nas notas explicativas alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4A, 13, 67A, 68, 68A, 73 e 73A (excluídos), 73B, 73C e 74F, que o PDF compilado não tem (p.16)"
+      },
+      {
+        "pdf": "",
+        "markdown": "eliminado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4A, 13, 67A, 68, 68A, 73 e 73A (excluídos), 73B, 73C e 74F, que o PDF compilado não tem (p.17)"
+      },
+      {
+        "pdf": "",
+        "markdown": "eliminado pela revisão de pronunciamentos técnicos no 28 73b além de apresentar o lucro básico por ação e o lucro diluído por ação exigidos por este pronunciamento a entidade está autorizada a divulgar nas notas explicativas os valores adicionais por ação usando uma medida de desempenho como numerador diferente daquele exigido pelos itens 12 a 18 e 33 a 35 contudo esse s numerador es será ão o s valor es atribuível s aos titulares de ações ordinárias da controladora de incluído pela revisão de pronunciamentos técnicos no 28 a um total ou subtotal nos itens 69 86 e 118 do cpc 51 ou b uma medida de desempenho definida pela administração conforme definido no item 117 do cpc 51 73c se ao aplicar o item 73b uma entidade divulga um valor adicional por ação a entidade incluído pela revisão de pronunciamentos técnicos no 28 a divulgará os valores básicos e diluídos adicionais por ação com igual destaque b calculará o valor adicional por ação utilizando o número médio ponderado de ações ordinárias determinado de acordo com este pronunciamento c divulgará o valor adicional por ação nas notas explicativas essas informações não podem ser apresentadas nas demonstrações contábeis primárias d divulgará as informações exigidas pelos itens 121 a 125 do cpc 51 para os numeradores que são medidas de desempenho definidas pela administração data de vigência 74f a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 4a 13 67a 68 68a acrescentou os itens 73b e 73c e excluiu os itens 73 e 73a a entidade deve aplicar essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 4A, 13, 67A, 68, 68A, 73 e 73A (excluídos), 73B, 73C e 74F, que o PDF compilado não tem (p.18)"
       }
     ],
     "normas/CPCs/CPC_42.md": [
@@ -5689,7 +5729,7 @@
     "normas/CPCs/CPC_38.md": "17cd5a599236bc86548a92f0bf381d421577d514ae73f528a7386bfdde9ea5e1",
     "normas/CPCs/CPC_39.md": "9d57f2b4e7131498b7ef60948d524dadfc1b9d79f711b8dd8990c177c25b9d88",
     "normas/CPCs/CPC_40.md": "a98810b36c16c487dc6dd1c50a2c5bd39ab4c3d0f7e1d51cfdeb66c6e95684fd",
-    "normas/CPCs/CPC_41.md": "627677934d7a4f5308383e01ec520f6abba413d82a057c1dd4495dd34ddd733d",
+    "normas/CPCs/CPC_41.md": "aa0e4497231f294b3f43c2e797f2834fc48b1ab376ac7e7410ed9851486ef2ff",
     "normas/CPCs/CPC_42.md": "31469d1c555da688eb4d876700d7d8164335fceb87ab64a41d1e865efbc433a8",
     "normas/CPCs/CPC_43.md": "1c3e94ce54cd47563bfa4d4b143948404438dd14088d40cde264336e353ac1ec",
     "normas/CPCs/CPC_44.md": "57526b1462a7f8b173aa9447e8c89babfdf1a98906228dc515506a34c678edab",
