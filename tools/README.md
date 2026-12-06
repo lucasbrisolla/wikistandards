@@ -10,6 +10,7 @@ Leia primeiro o [`HANDOFF.md`](HANDOFF.md): estado atual, decisões pendentes e 
 
 | Comando | O que faz | Escreve em arquivos? |
 | --- | --- | --- |
+| `npm run revisoes` | Lista o que falta de cada Revisão do CPC (lê `controle/revisoes-do-cpc.json`) | não |
 | `npm run smoke` | Abre o site num navegador (Playwright), nos dois temas: sem erro de console/404, item ativo da sidebar, botão de revogados, busca por teclado, contraste real, celular e tabelas (bordas na coluna de texto, cabeçalho à esquerda, célula curta numa linha) | não |
 | `fonte.mjs` (módulo) | De onde vem cada norma: caminho no site, família e PDF. Precedência única em todas as ferramentas: `--pdf` > PDF achado na pasta; pasta = `--pdfs` > `PDF_DIR` > pasta padrão do Vault. | — |
 | `node verificar-fidelidade.mjs <norma.md>` | Compara o PDF com o Markdown da norma, página a página, e classifica as divergências | não |

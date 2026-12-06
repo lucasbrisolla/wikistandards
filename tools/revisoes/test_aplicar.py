@@ -37,6 +37,22 @@ class TestRevisao(Base):
         self.assertEqual(self.r.novo('39 Algumas', '40H'), '39 Algumas entidades classificam despesas por natureza.')
         self.assertEqual(self.r.antigo('39 Algumas', None), '39 Algumas entidades classificam despesas por função.')
 
+    def test_novo_recusa_inicio_repetido_sem_depois(self):
+        # o mesmo início em duas normas: sem recorte nem depois=, falha em vez de pegar a primeira
+        leitura = Path(self.tmp.name) / 'dupla.txt'
+        leitura.write_text('p.1  17. Altera o item 3 do CPC 23.\np.1  3 Este Pronunciamento {+vale+} aqui.\n'
+                           'p.1  18. Altera o item 3 do CPC 99.\np.1  3 Este Pronunciamento {+vale+} ali.\n', encoding='utf-8')
+        r = Revisao(28, leitura)
+        with self.assertRaises(AssertionError):
+            r.novo('3 Este Pronunciamento', None)
+        self.assertEqual(r.secao('17. Altera').novo('3 Este Pronunciamento', None), '3 Este Pronunciamento vale aqui.')
+        self.assertEqual(r.secao('18. Altera').novo('3 Este Pronunciamento', None), '3 Este Pronunciamento vale ali.')
+
+    def test_reticencias_sozinhas_nao_viram_pontos_colados(self):
+        leitura = Path(self.tmp.name) / 'ret.txt'
+        leitura.write_text('p.1  3A Texto novo.\np.1  ...\np.1  Definições\n', encoding='utf-8')
+        self.assertEqual(Revisao(28, leitura).novo('3A', 'Definições'), '3A Texto novo.')
+
     def test_data_preenchida_sem_repetir_o_ano(self):
         self.assertIn('em 10 de outubro de 2025, alterou', self.r.novo('40H', '20B'))
 
@@ -180,3 +196,13 @@ class TestEstado(Base):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class TestPendentes(Base):
+    def test_lista_o_que_falta_por_revisao(self):
+        import json
+        from pendentes import pendentes
+        raiz = Path(self.tmp.name)
+        (raiz / 'controle' / 'revisoes-do-cpc.json').write_text(json.dumps({'revisoes': [{'numero': 28, 'normas': {
+            'normas/CPCs/CPC_16.md': 'incorporada', 'normas/CPCs/CPC_23.md': 'pendente'}}]}), encoding='utf-8')
+        self.assertEqual(pendentes(raiz), {28: {'incorporadas': 1, 'pendentes': ['normas/CPCs/CPC_23.md']}})
