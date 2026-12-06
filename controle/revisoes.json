@@ -103,7 +103,7 @@
     "normas/CPCs/CPC_27.md": 26,
     "normas/CPCs/CPC_28.md": 72,
     "normas/CPCs/CPC_29.md": 63,
-    "normas/CPCs/CPC_31.md": 15,
+    "normas/CPCs/CPC_31.md": 34,
     "normas/CPCs/CPC_32.md": 54,
     "normas/CPCs/CPC_33.md": 17,
     "normas/CPCs/CPC_35.md": 36,
@@ -423,10 +423,10 @@
     "normas/CPCs/CPC_31.md": {
       "arquivo": "CPCs/CPC 31.pdf",
       "sha256": "51d9d63af5bb4b186a8d75a196f242960753b09e0546539568d96e02f0de19fc",
-      "conferido_em": "2026-12-04",
+      "conferido_em": "2026-12-06",
       "revisao": "CPC_31",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 2
+      "tachados_a_conferir": 21
     },
     "normas/CPCs/CPC_32.md": {
       "arquivo": "CPCs/CPC 32.pdf",
@@ -2492,6 +2492,206 @@
         "pdf": "",
         "markdown": "$ $",
         "motivo": "Tabela do Exemplo 10 atravessa a página: a linha de $ está na p.18 do PDF (p.19)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ou grupos de ativos",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ou mantido para distribuição a sócios",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ou grupos de ativos",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "mantido",
+        "markdown": "mantidos",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "mantido para venda",
+        "markdown": "ou grupos de ativos",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "apresentação de",
+        "markdown": "",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "apresentação de",
+        "markdown": "",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ou grupo de ativos",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.1)"
+      },
+      {
+        "pdf": "",
+        "markdown": "2 os requisitos de classificação apresentação e divulgação deste pronunciamento técnico aplicam se a todos os ativos não circulantes reconhecidos e a todos os grupos de ativos mantidos para venda da entidade os requisitos de mensuração deste pronunciamento aplicam se a todos os ativos não circulantes reconhecidos e aos grupos de ativos mantidos para venda tal como definido no item 4 com exceção dos ativos listados no item 5 que devem continuar a ser mensurados de acordo com os pronunciamentos específicos aplicáveis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3 os ativos classificados como não circulantes de acordo com o pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis não devem ser reclassificados para ativos circulantes enquanto não satisfizerem aos critérios de classificação como mantidos para venda de acordo com este pronunciamento os ativos de uma classe que a entidade normalmente consideraria como não circulante e que sejam adquiridos para revenda não devem ser classificados como circulantes a não ser que satisfaçam aos critérios de classificação como mantidos para venda de acordo com este pronunciamento técnico alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.2)"
+      },
+      {
+        "pdf": "",
+        "markdown": "5a a classificação apresentação mensuração e divulgação requeridas neste pronunciamento técnico aplicáveis a ativo não circulante ou grupo de ativos classificado como mantido para venda também se aplicam a ativo não circulante ou grupo de ativos que seja classificado como destinado a ser distribuído aos sócios na sua condição de proprietários mantido para distribuição aos proprietários alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "divulgações adicionais sobre ativos não circulantes ou grupos de ativos classificados como mantidos para venda ou operações descontinuadas podem ser necessárias para o atendimento aos requisitos de divulgação do cpc 51 e os requisitos do cpc 23 base de preparação das demonstrações contábeis em particular os itens 6a e 31a do cpc 23 alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ou grupos de ativos",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ou mantido para distribuição a sócios",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "13 a entidade não deve classificar como mantido para venda o ativo não circulante ou o grupo de ativos destinado a ser baixado isso se deve ao fato de o seu valor contábil ser recuperado principalmente por meio do uso contínuo contudo se o grupo de ativos classificado como mantido para venda que será baixado satisfizer aos critérios do item 32 a a c a entidade deve apresentar ou divulgar os resultados e os fluxos de caixa do ativo mantido para venda como operações descontinuadas de acordo com os itens 33 e 34 na data na qual ele deixar de ser usado os ativos não circulantes a serem baixados incluem ativos que devem ser usados até o final da sua vida econômica e ativos não circulantes que devem ser fechados em vez de vendidos alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ou grupos de ativos",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.5)"
+      },
+      {
+        "pdf": "mantido",
+        "markdown": "mantidos",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.5)"
+      },
+      {
+        "pdf": "mantido para venda",
+        "markdown": "ou grupos de ativos",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "17 quando se espera que a venda ocorra após um ano a entidade deve mensurar as despesas de venda pelo valor presente qualquer aumento no valor presente das despesas de venda que resulte da passagem do tempo deve ser classificado nos resultados aplicando os requisitos do cpc 51 relativos a receitas e despesas decorrentes da remensuração de um ativo não circulante ou grupo de ativos classificado como mantido para venda alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.6)"
+      },
+      {
+        "pdf": "",
+        "markdown": "não deve seguir a orientação dos itens 27 a 29 para contabilizar essa mudança a entidade deve aplicar os requisitos de classificação apresentação mensuração e divulgação deste pronunciamento aplicáveis ao novo método de alienação alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.7)"
+      },
+      {
+        "pdf": "apresentação de",
+        "markdown": "",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.9)"
+      },
+      {
+        "pdf": "",
+        "markdown": "33",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "entidade deve apresentar ou evidenciar alterado pela revisão de pronunciamentos técnicos no 28 a",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "iv as despesas de tributos sobre o lucro relacionadas conforme exigido pelo item 81 h do pronunciamento técnico cpc 32 alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a análise pode ser apresentada na demonstração do resultado ou divulgada nas notas explicativas se for apresentada na demonstração do resultado deve ser classificada na categoria de operações descontinuadas isto é separadamente das operações em continuidade a análise não é exigida para grupos de ativos mantidos para venda que sejam controladas recém adquiridas que satisfaçam aos critérios de classificação como destinadas à venda no momento da aquisição ver item 11 alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c os fluxos de caixa líquidos atribuíveis às atividades operacionais de investimento e de financiamento de operações descontinuadas essas informações podem ser apresentadas na demonstração dos fluxos de caixa ou divulgadas nas notas explicativas essas evidenciações não são exigidas para grupos de alienação que sejam subsidiárias recém adquiridas que atendam aos critérios para serem classificadas como mantidas para venda na aquisição ver item 11 alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "d o montante do resultado das operações continuadas e o das operações descontinuadas atribuível aos acionistas controladores essas informações podem ser apresentadas na demonstração do resultado ou divulgadas nas notas explicativas alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 2, 3, 5A, 5B, 13, 17, 26A, 33 a 36A, 38, 39, 44N e títulos (Sumário e corpo), que o PDF compilado não tem (p.10)"
+      },
+      {
+        "pdf": "",
+        "markdown": "33a se a entidade apresentar a demonstração do resultado como uma demonstração separada conforme descrito no item 12 b do cpc 51 uma categoria identificada como relacionada às operações descontinuadas deve ser apresentada na demonstração do resultado alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "34 a entidade deve reapresentar as apresentações e divulgações do item 33 para períodos anteriores apresentados nas demonstrações contábeis de forma que as apresentações e divulgações se relacionem com todas as operações que tenham sido descontinuadas à data do balanço do último período apresentado alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "35 os ajustes efetuados no período corrente nos montantes anteriormente classificados na categoria de operações descontinuadas que estejam diretamente relacionados com",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "baixa de operação descontinuada em período anterior também devem ser classificados separadamente na categoria de operações descontinuadas",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "natureza e o montante desses ajustes devem ser divulgados exemplos de circunstâncias em que esses ajustes podem ocorrer incluem o seguinte alterado pela revisão de pronunciamentos técnicos no 28 a a",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "36 se a entidade deixar de classificar um componente como mantido para venda os resultados das operações do componente anteriormente classificado na categoria de operações descontinuadas de acordo com os itens 33 a 35 devem ser reclassificados e incluídos no resultado das operações em continuidade em todos os períodos apresentados os montantes relativos a períodos anteriores devem ser descritos como tendo sido novamente apresentados alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "36a a entidade que esteja compromissada com plano de venda do controle de uma controlada deve apresentar ou divulgar as informações requeridas nos itens 33 a 36 quando a controlada for um grupo de ativos e passivos mantidos para venda dentro da definição de operação descontinuada conforme o item 32 alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "apresentação de",
+        "markdown": "",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ou grupo de ativos",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "38 a entidade deve apresentar o ativo não circulante classificado como mantido para venda separadamente dos outros ativos no balanço patrimonial os passivos de grupo de ativos classificado como mantido para venda devem ser apresentados separadamente dos outros passivos no balanço patrimonial esses ativos e passivos não devem ser compensados nem apresentados em um único montante as principais classes de ativos e passivos classificados como mantidos para venda devem ser apresentadas separadamente no balanço patrimonial ou divulgadas nas notas explicativas exceto conforme permitido pelo item",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.12)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a entidade deve apresentar separadamente qualquer receita ou despesa acumulada reconhecida diretamente no patrimônio líquido outros resultados abrangentes relacionada a um ativo não circulante ou a um grupo de ativos classificado como mantido para venda alterado pela revisão de pronunciamentos técnicos no 28 39",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.12)"
+      },
+      {
+        "pdf": "",
+        "markdown": "39 se o grupo de ativos mantido para venda for controlada recém adquirida que satisfaça aos critérios de classificação como destinada à venda no momento da aquisição ver item 11 não é exigida a apresentação ou divulgação das principais classes de ativos e passivos alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.12)"
+      },
+      {
+        "pdf": "",
+        "markdown": "44n a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 2 3 5a 5b 13 17 26a 33 36a 38 e 39 e os títulos antes dos itens 31 e 38 a entidade deverá aplicar essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 33A a 39, 44N e títulos, que o PDF compilado não tem (p.13)"
       }
     ],
     "normas/CPCs/CPC_32.md": [
@@ -5375,7 +5575,7 @@
     "normas/CPCs/CPC_28.md": "186cd997dd27a15c8a619cf5cb89c093a1e09fea62a85e0d91e95d048c075aff",
     "normas/CPCs/CPC_29.md": "18ee40253576ead5b9c27989f5dfe87422e53565a6f270cf2372520492259a49",
     "normas/CPCs/CPC_30.md": "37b5df3f8a8cf51f22ebdea67f781c495617eea66f4a74f4b883522e15e6955f",
-    "normas/CPCs/CPC_31.md": "4ecf3bf03b46b59fbdc24253f4fc9a1466ef45ca12377636167a49a33e5eb497",
+    "normas/CPCs/CPC_31.md": "0846536807d068ed53147c90c1daefe1a8a4ba40bb8a5e70babd566ac8c3eb07",
     "normas/CPCs/CPC_32.md": "f72dd5dd7aa050374f9f823b30f0a442ab6f0c2b0a0c29da3c10aaa7883019e2",
     "normas/CPCs/CPC_33.md": "a7011172e89a3de525f22254653134383a06989fa1e48f4d89daef976b74e68e",
     "normas/CPCs/CPC_35.md": "5b1d2827645be69d889dfbe2854209fa9237f49c6bc26af37d8b2378ca56c8dd",
