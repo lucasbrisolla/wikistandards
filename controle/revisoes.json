@@ -108,7 +108,7 @@
     "normas/CPCs/CPC_33.md": 17,
     "normas/CPCs/CPC_35.md": 36,
     "normas/CPCs/CPC_36.md": 34,
-    "normas/CPCs/CPC_37.md": 54,
+    "normas/CPCs/CPC_37.md": 70,
     "normas/CPCs/CPC_38.md": 72,
     "normas/CPCs/CPC_39.md": 48,
     "normas/CPCs/CPC_40.md": 160,
@@ -463,10 +463,10 @@
     "normas/CPCs/CPC_37.md": {
       "arquivo": "CPCs/CPC 37.pdf",
       "sha256": "7b3899d5265c43f7e63d912a96e694c9656607ddc55dc70c24565d9ac68df5f4",
-      "conferido_em": "2026-12-05",
+      "conferido_em": "2026-12-06",
       "revisao": "CPC_37(R1)_rev 27",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 17
+      "tachados_a_conferir": 33
     },
     "normas/CPCs/CPC_38.md": {
       "arquivo": "CPCs/CPC 38.pdf",
@@ -3392,6 +3392,121 @@
         "pdf": "práticas contábeis anteriores $ efeito da transição para as ifrss $ ifrss $",
         "markdown": "",
         "motivo": "Cabeçalho da tabela do resultado abrangente: mesmas palavras do cabeçalho presente no Markdown, em outra ordem de leitura do PDF (p.57)"
+      },
+      {
+        "pdf": "",
+        "markdown": "in9 finalmente este comitê relembra o conteúdo do pronunciamento conceitual básico estrutura conceitual para a elaboração e apresentação das demonstrações contábeis e do pronunciamento técnico cpc 23 base de preparação das demonstrações contábeis eles correspondem ao contido nos documentos do iasb framework for the preparation and presentation of financial statements e ias 8 basis of preparation of financial statements onde é expressa e repetidamente exigida a contínua obediência da prevalência da essência sobre a forma e isso a ponto de caso a adoção de qualquer pronunciamento interpretação ou orientação provoque deformação das demonstrações contábeis de tal maneira que a efetiva realidade não seja devidamente apresentada a entidade não deve aplicar esse documento no seu todo ou em parte substituindo o pelo procedimento julgado mais apropriado à situação para que as demonstrações contábeis atinjam seu",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "os procedimentos inclusive de fundamentação e evidenciação relativos a essa situação que se espera seja extremamente rara devem ser devidamente divulgados como citado no item 6e do cpc 23 alterado pela revisão de pronunciamentos técnicos no 28 objetivo",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b proporcionem um ponto de partida adequado para as contabilizações de acordo com as normas de contabilidade ifrs e alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.3)"
+      },
+      {
+        "pdf": "",
+        "markdown": "3 as primeiras demonstrações contábeis de uma entidade em ifrss são as primeiras demonstrações anuais em que",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "entidade adota as ifrss declarando de forma explícita e sem ressalvas que essas demonstrações estão em conformidade com tais normas de contabilidade ifrs as demonstrações contábeis de acordo com as ifrss são as primeiras demonstrações contábeis da entidade em ifrss quando por exemplo a entidade alterado pela revisão de pronunciamentos técnicos no 28 a",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ii em conformidade com as ifrss em todos os aspectos exceto pelo fato de que nessas demonstrações não está contida uma declaração explícita e sem ressalvas de que elas estão de acordo com as normas de contabilidade ifrs alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "iii contenham uma declaração explícita de cumprimento de algumas porém não com todas as normas de contabilidade ifrs alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c tiver elaborado um conjunto de demonstrações contábeis de acordo com as ifrss para fins de consolidação mas que não é o conjunto completo de demonstrações contábeis elaboradas de acordo com a ifrs 18 pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a tenha interrompido a apresentação de demonstrações contábeis de acordo com requisitos societários tendo antes apresentado as bem como outro conjunto de demonstrações contábeis que continha uma declaração explícita e sem ressalvas de conformidade com as normas de contabilidade ifrs alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "b tenha apresentado demonstrações contábeis em anos anteriores de acordo com os requerimentos societários nas quais estava contida uma declaração explícita e sem ressalvas de conformidade com as normas de contabilidade ifrs ou alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "c tenha apresentado demonstrações contábeis em anos anteriores nas quais estava contida uma declaração explícita e sem ressalvas de conformidade com as normas de contabilidade ifrs independentemente de os auditores terem ressalvado as demonstrações auditadas alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.4)"
+      },
+      {
+        "pdf": "",
+        "markdown": "4a independente dos requerimentos dos itens 2 e 3 a entidade que tenha aplicado as ifrss em suas demonstrações contábeis anteriores mas que a sua mais recente demonstração contábil não contém declaração explícita e sem ressalvas de que essas demonstrações estão em conformidade com as normas de contabilidade ifrs deve aplicar este pronunciamento técnico ou ainda aplicar as ifrss retrospectivamente de acordo com ias 8 accounting policies changes in accounting estimates and errors pronunciamento técnico cpc 23 base de preparação das demonstrações contábeis alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "a exigências relativas às mudanças nas políticas contábeis conforme ias 8 pronunciamento técnico cpc 23 e alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.5)"
+      },
+      {
+        "pdf": "",
+        "markdown": "22 algumas entidades apresentam resumos históricos de dados específicos para períodos anteriores àquele em que pela primeira vez apresentaram informação comparativa integral de acordo com as ifrss este pronunciamento não exige tais resumos para cumprir as exigências de reconhecimento e mensuração das ifrss além disso algumas entidades apresentam informação comparativa de acordo com os critérios contábeis anteriores assim como",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.8)"
+      },
+      {
+        "pdf": "",
+        "markdown": "informação comparativa exigida pela ifrs 18 cpc 51 nas demonstrações contábeis que contiverem resumos históricos ou informações comparativas de acordo com os critérios contábeis anteriores a entidade deve alterado pela revisão de pronunciamentos técnicos no 28 a",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.8)"
+      },
+      {
+        "pdf": "",
+        "markdown": "32 para cumprir com o disposto no item 23 quando",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "entidade apresenta suas demonstrações contábeis intermediárias de acordo com a ias 34 interim financial reporting pronunciamento técnico cpc 21 demonstração intermediária para a parte do período coberto pelas suas primeiras demonstrações contábeis em ifrss a entidade deve atender aos requisitos da ias 34 pronunciamento técnico cpc 21 salvo",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "de outro modo declarado bem como os seguintes requisitos alterado pela revisão de pronunciamentos técnicos no 28 za",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "deve apresentar cada título que espera utilizar na aplicação da ifrs 18 cpc 51 e os subtotais exigidos pelos itens de 69 a 74 desta norma não obstante os requisitos do item 10 da ias 34 cpc 21 a entidade deve aplicar os requisitos do item 10 da ias 34 cpc 21 para títulos e subtotais nas demonstrações contábeis condensadas depois de ter emitido as suas primeiras demonstrações contábeis de acordo com a ifrs 18 cpc 51 incluído pela revisão de pronunciamentos técnicos no 28 a se a entidade",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.11)"
+      },
+      {
+        "pdf": "",
+        "markdown": "39aj a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens in9 1 3 4 4a 5 22 32 d30 e e2 alterou o apêndice a e incluiu a letra za ao item 32 a entidade deve aplicar essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28 39ak a revisão de pronunciamentos técnicos no 29 aprovada pelo cpc em 6 de fevereiro de 2026 alterou os itens b5 e b6 a entidade deve aplicar essas alterações para o período anual de reporte iniciado em ou após 1o de janeiro de 2026 incluído pela revisão de pronunciamentos técnicos no 29",
+        "motivo": "Revisão nº 28: itens IN9, 1(b), 3, 4, 4A, 5(a), 22, 32 (e (za)), 39AJ, glossário e D30 (IFRS passa a Normas de Contabilidade IFRS; CPC 26 passa ao CPC 51/IFRS 18), que o PDF compilado não tem (p.13)"
+      },
+      {
+        "pdf": "",
+        "markdown": "primeiras demonstrações contábeis em ifrss são as primeiras demonstrações contábeis anuais nas quais a entidade adota as normas de contabilidade ifrs por meio de declaração explícita e sem ressalvas de conformidade com as normas de contabilidade ifrs alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: glossário (Apêndice A) e item D30, que o PDF compilado não tem (p.14)"
+      },
+      {
+        "pdf": "",
+        "markdown": "normas de contabilidade ifrs são normas contábeis adotadas pelo iasb international accounting standards board e elas compreendem as international financial reporting standards ifrss emitidas pelo iasb as international accounting standards iass emitidas pelo seu antecessor o iasc international accounting standards committee e as interpretações desenvolvidas pelo ifric international financial reporting interpretations committee e pelo seu antecessor o sic standing interpretations committee as normas de contabilidade ifrs eram anteriormente conhecidas como normas internacionais de relatório financeiro ifrs ifrss e normas ifrs alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: glossário (Apêndice A) e item D30, que o PDF compilado não tem (p.14)"
+      },
+      {
+        "pdf": "",
+        "markdown": "d30 quando a data de normalização da moeda funcional se encontrar dentro do período comparativo de 12 meses o período comparativo pode ser inferior a 12 meses desde que um conjunto completo de demonstrações contábeis conforme requerido pelo item 10 da ifrs 18 cpc 51 seja fornecido para esse período mais curto alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: glossário (Apêndice A) e item D30, que o PDF compilado não tem (p.35)"
       }
     ],
     "normas/CPCs/CPC_38.md": [
@@ -5265,7 +5380,7 @@
     "normas/CPCs/CPC_33.md": "a7011172e89a3de525f22254653134383a06989fa1e48f4d89daef976b74e68e",
     "normas/CPCs/CPC_35.md": "5b1d2827645be69d889dfbe2854209fa9237f49c6bc26af37d8b2378ca56c8dd",
     "normas/CPCs/CPC_36.md": "c2acfb7de641d7a39b066d945bfb6eb552d9f821480c65b9409fb3bff937dbbe",
-    "normas/CPCs/CPC_37.md": "72805252050c6ea652b7d3f4d62e81ff35a0bc2781d876becb9352d15d20bccb",
+    "normas/CPCs/CPC_37.md": "035ccefc22df0878f1b6008a28c79b66a30cb97588d88dace3dbd0895373738e",
     "normas/CPCs/CPC_38.md": "17cd5a599236bc86548a92f0bf381d421577d514ae73f528a7386bfdde9ea5e1",
     "normas/CPCs/CPC_39.md": "9d57f2b4e7131498b7ef60948d524dadfc1b9d79f711b8dd8990c177c25b9d88",
     "normas/CPCs/CPC_40.md": "1ea243285f60934ffaec83ed734e09f39c547a7870d51edf750b2a26ddba36b4",
