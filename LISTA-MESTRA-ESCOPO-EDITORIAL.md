@@ -92,7 +92,7 @@ As contagens de palavras são estimativas (palavras separadas por espaço) e ser
 - [x] `normas/ICPCs/ICPC_06.md` — `4.729` palavras
 - [x] `normas/ICPCs/ICPC_07.md` — `2.071` palavras
 - [x] `normas/ICPCs/ICPC_08.md` — `2.274` palavras
-- [x] `normas/ICPCs/ICPC_09.md` — `15.525` palavras
+- [x] `normas/ICPCs/ICPC_09.md` — `16.148` palavras
 - [x] `normas/ICPCs/ICPC_10.md` — `5.385` palavras
 - [x] `normas/ICPCs/ICPC_11.md` — `2.837` palavras
 - [x] `normas/ICPCs/ICPC_12.md` — `3.109` palavras
