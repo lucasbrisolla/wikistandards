@@ -256,7 +256,7 @@ Contudo, o exercício ou a conversão não deve ser presumido para fins de cálc
 
 <del>68. A companhia que reportar operação descontinuada deve divulgar os resultados por ação básicos e diluídos relativamente à operação descontinuada, seja na própria demonstração do resultado ou em notas explicativas.</del>
 
-68. A entidade que reportar operação descontinuada deve apresentar os resultados por ação básicos e diluídos relativamente à operação descontinuada, demonstração do resultado ou deve divulgar essas informações em notas explicativas. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
+68. A entidade que reportar operação descontinuada deve apresentar os resultados por ação básicos e diluídos relativamente à operação descontinuada, na demonstração do resultado ou deve divulgar essas informações em notas explicativas. (Alterado pela Revisão de Pronunciamentos Técnicos nº 28)
 
 <del>68A. Como a companhia apresenta os componentes do lucro ou prejuízo na demonstração à parte (itens 81 e 82 do Pronunciamento Técnico CPC 26 -Apresentação das Demonstrações Contábeis), ela deve apresentar os resultados por ação básicos e diluídos para a operação descontinuada, como requerido no item 68, naquela demonstração separada ou em notas explicativas.</del>
 
