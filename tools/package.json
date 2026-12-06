@@ -8,7 +8,8 @@
     "test": "node --test --test-timeout=120000",
     "fidelidade": "node verificar-fidelidade.mjs",
     "foto": "node foto.mjs",
-    "mutar": "node mutar.mjs"
+    "mutar": "node mutar.mjs",
+    "revisoes": "python3 revisoes/pendentes.py"
   },
   "dependencies": {
     "playwright": "^1.65.1"

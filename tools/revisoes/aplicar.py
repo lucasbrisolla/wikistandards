@@ -19,6 +19,7 @@ esperado tem de aparecer exatamente uma vez.
 O texto da Revisão vem da leitura do marcas-revisao.mjs gravada em arquivo (linhas "p.N  texto" com {+entra+}
 e [-sai-]). Para ver só a seção de uma norma: node ../marcas-revisao.mjs <pdf> --secao "CPC 04".
 """
+import copy
 import difflib
 import os
 import re
@@ -107,6 +108,7 @@ class Revisao:
 
     def _limpa(self, s):
         s = s.replace('[...]', ' ').replace('[…]', ' ')
+        s = re.sub(r'(?<!\S)(?:\.\.\.|…)(?!\S)', ' ', s)  # "..." sozinho marca trecho omitido; colado no ponto do item viraria "...."
         s = sp(s).replace(' ,', ',').replace(' .', '.').replace('( ', '(').replace(' )', ')').replace(' ;', ';')
         if self.data:
             dia_mes = self.data.rsplit(' de ', 1)[0]
@@ -115,6 +117,8 @@ class Revisao:
 
     def _trecho(self, texto, ini, fim, depois=None, fix=()):
         k = texto.index(depois) if depois else 0
+        n = texto.count(ini, k)
+        assert n == 1 or (depois and n > 1), (f'"{ini[:50]}" aparece {n}x no texto da Revisão: recorte com secao("…") ou aponte depois=' if n else f'"{ini[:50]}" não aparece')
         i = texto.index(ini, k)
         j = texto.index(fim, i + len(ini)) if fim else len(texto)
         t = sp(texto[i:j])
@@ -122,6 +126,18 @@ class Revisao:
             assert a in t, (ini, a)
             t = t.replace(a, b)
         return t
+
+    def secao(self, inicio):
+        """Cópia só com a seção da norma: do texto `inicio` (único no documento) até o próximo cabeçalho
+        "NN. Altera/Inclui/Exclui…". Com ela, `novo`/`antigo` não casam com texto de outra norma."""
+        c = copy.copy(self)
+        for attr in ('bruto', 'NOVO', 'ANTIGO'):
+            t = getattr(self, attr)
+            assert t.count(inicio) == 1, (attr, inicio, t.count(inicio))
+            i = t.index(inicio) + len(inicio)
+            m = re.search(r'(?<!\S)\d{1,2}\. (?:Altera|Inclui|Exclui|Revoga|Acrescenta)\b', t[i:])
+            setattr(c, attr, t[t.index(inicio):i + m.start() if m else len(t)])
+        return c
 
     def novo(self, ini, fim, depois=None, fix=()):
         """Texto como fica depois da Revisão, de `ini` até antes de `fim` (None: até o fim; busca a partir de `depois`)."""

@@ -1,11 +1,10 @@
 import sys, re
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from aplicar import Revisao, Normas, sp
-r = Revisao(28, 'r28-tudo.txt', data='10 de outubro de 2025')
+r = Revisao(28, 'r28-tudo.txt', data='10 de outubro de 2025').secao('PRONUNCIAMENTO TÉCNICO CPC 23')
 n = Normas(r)
 A = 'CPCs/CPC_23.md'
-def N(ini, fim, **kw):
-    return re.sub(r'(\.\.\.)+$', '', r.novo(ini, fim, depois='PRONUNCIAMENTO TÉCNICO CPC 23', **kw)).strip()
+N = r.novo
 
 
 def bloco(rotulo, texto, nota):
@@ -92,7 +91,7 @@ n.depois(A, '- (e) da avaliação do impacto que se espera', '\n\n'.join(corpo))
 
 # ---- 54J e título da seção de vigência
 v54 = n.linha(A, '54I. A Revisão de Pronunciamentos Técnicos n.º 20')
-n.trocar(A, v54, '## Data de vigência e transição\n\n' + v54 + '\n\n' + r.item('54J', N('54J A Revisão de Pronunciamentos Técnicos nº 28', ' 18. Altera os itens 13')) + ' ' + r.INC + '\n')
+n.trocar(A, v54, '## Data de vigência e transição\n\n' + v54 + '\n\n' + r.item('54J', N('54J A Revisão de Pronunciamentos Técnicos nº 28', None)) + ' ' + r.INC + '\n')
 
 # ---- Sumário
 L = lambda a, b: f'| {a:<65} | {b:<7} |'

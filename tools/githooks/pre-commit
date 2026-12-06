@@ -4,10 +4,18 @@
 # Desfazer: git config core.hooksPath .githooks
 # 1) commit comum na main é recusado (trabalho vai num branch e entra com merge --no-ff, que não passa por aqui);
 #    para passar mesmo assim: PERMITIR_MAIN=1 git commit …
-# 2) depois, o pre-commit do repositório (npm run check).
+# 2) se o commit mexe em tools/, os testes das ferramentas (node e python; a CI da raiz não os roda);
+# 3) depois, o pre-commit do repositório (npm run check).
 ramo=$(git symbolic-ref --short HEAD 2>/dev/null)
 if [ "$ramo" = "main" ] && [ -z "$PERMITIR_MAIN" ]; then
   echo "Commit direto na main recusado (hook local). Crie um branch: git switch -c <nome>. Para forçar: PERMITIR_MAIN=1 git commit …" >&2
   exit 1
 fi
-exec "$(git rev-parse --show-toplevel)/.githooks/pre-commit"
+raiz=$(git rev-parse --show-toplevel)
+if git diff --cached --name-only | grep -q '^tools/'; then
+  (cd "$raiz/tools" && npm test --silent >/dev/null 2>&1 && python3 -m unittest discover -s revisoes >/dev/null 2>&1) || {
+    echo "Testes de tools/ falharam. Rode: cd tools && npm test && python3 -m unittest discover -s revisoes" >&2
+    exit 1
+  }
+fi
+exec "$raiz/.githooks/pre-commit"
