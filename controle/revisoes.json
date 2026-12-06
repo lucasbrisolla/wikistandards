@@ -110,7 +110,7 @@
     "normas/CPCs/CPC_36.md": 34,
     "normas/CPCs/CPC_37.md": 54,
     "normas/CPCs/CPC_38.md": 72,
-    "normas/CPCs/CPC_39.md": 43,
+    "normas/CPCs/CPC_39.md": 48,
     "normas/CPCs/CPC_40.md": 160,
     "normas/CPCs/CPC_41.md": 9,
     "normas/CPCs/CPC_42.md": 2,
@@ -479,10 +479,10 @@
     "normas/CPCs/CPC_39.md": {
       "arquivo": "CPCs/CPC 39.pdf",
       "sha256": "0c257e2596020fd9c64245a891171ed509810b6883ec0b2657d4d1dc2fcc1733",
-      "conferido_em": "2026-12-04",
+      "conferido_em": "2026-12-06",
       "revisao": "CPC_39_rev 21",
       "sem_explicacao": 0,
-      "tachados_a_conferir": 7
+      "tachados_a_conferir": 12
     },
     "normas/CPCs/CPC_40.md": {
       "arquivo": "CPCs/CPC 40.pdf",
@@ -3311,6 +3311,38 @@
         "motivo": "Aprovado: o PDF tem o erro de digitação \"porterior\" no título; corrigido para \"posterior\" (p.21)"
       }
     ],
+    "normas/CPCs/CPC_39.md": [
+      {
+        "pdf": "",
+        "markdown": "34 o montante de ações em tesouraria mantidas deve ser apresentado separadamente no balanço ou na demonstração das mutações do patrimônio líquido ou divulgado nas notas explicativas de acordo com o pronunciamento técnico cpc 51 apresentação e divulgação nas demonstrações contábeis a entidade deve divulgar informação de acordo com o pronunciamento técnico cpc 05 divulgação sobre partes relacionadas se readquirir seus próprios instrumentos patrimoniais das partes relacionadas alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 34, 39, 40, 41, AG29 e 97U, que o PDF compilado não tem (p.21)"
+      },
+      {
+        "pdf": "",
+        "markdown": "39 o montante dos custos de transação contabilizado como dedução do patrimônio líquido no período deve ser apresentado na demonstração das mutações do patrimônio líquido ou divulgado nas notas explicativas de acordo com o pronunciamento técnico cpc 51 o montante relacionado aos tributos incidentes sobre o lucro reconhecido diretamente no patrimônio líquido deve ser incluído no montante total de imposto de renda diferido ou corrente ou contabilizado no patrimônio líquido e divulgado de acordo com o pronunciamento técnico cpc 32 tributos sobre o lucro alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 34, 39, 40, 41, AG29 e 97U, que o PDF compilado não tem (p.22)"
+      },
+      {
+        "pdf": "",
+        "markdown": "40 dividendos classificados como despesa podem ser apresentados na demonstração dos resultados abrangentes ou na demonstração do resultado em separado se apresentada ou divulgados nas notas explicativas quer em conjunto com juros sobre outros passivos ou em uma linha separada além dos requisitos deste pronunciamento a apresentação e divulgação de juros e dividendos está sujeita aos requisitos do cpc 51 e do cpc 40 em algumas circunstâncias devido à diferença entre juros e dividendos em relação a questões como a dedutibilidade fiscal a entidade pode determinar que apresentará as despesas com juros separadamente das despesas de dividendos na demonstração do resultado e na demonstração do resultado abrangente a divulgação dos efeitos fiscais deve ser feita de acordo com o pronunciamento técnico cpc 32 tributos sobre o lucro alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 34, 39, 40, 41, AG29 e 97U, que o PDF compilado não tem (p.22)"
+      },
+      {
+        "pdf": "",
+        "markdown": "41 ganhos e perdas relacionados a alterações no valor contábil de passivo financeiro devem ser reconhecidos como receita ou despesa no resultado mesmo quando se relacionarem a um instrumento que inclua direito residual nos ativos da entidade em troca de caixa ou outro ativo financeiro ver item 18 b de acordo com o cpc 51 a entidade deve apresentar qualquer ganho ou perda decorrente de nova mensuração de tal instrumento separadamente na demonstração do resultado se essa apresentação for necessária para fornecer um resumo estruturado útil das receitas e despesas da entidade alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 34, 39, 40, 41, AG29 e 97U, que o PDF compilado não tem (p.22)"
+      },
+      {
+        "pdf": "",
+        "markdown": "97u a revisão de pronunciamentos técnicos no 28 aprovada pelo cpc em 10 de outubro de 2025 alterou os itens 34 39 40 41 e ag29 a entidade aplicará essas alterações quando aplicar o cpc 51 incluído pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 34, 39, 40, 41, AG29 e 97U, que o PDF compilado não tem (p.25)"
+      },
+      {
+        "pdf": "",
+        "markdown": "ag29 nas demonstrações contábeis consolidadas a entidade deve apresentar a participação dos não controladores interesses de outras partes no patrimônio e resultado de suas controladas de acordo com os pronunciamentos técnicos cpc 51 e cpc 36 demonstrações consolidadas ao classificar um instrumento financeiro ou um componente dele nas demonstrações contábeis consolidadas a entidade deve considerar todos os termos e condições acordadas entre os membros do grupo e dos detentores dos instrumentos para determinar se o grupo como um todo possui a obrigação de entregar caixa ou outro ativo financeiro relacionado com o instrumento ou liquidá lo de forma diversa que irá resultar em uma classificação no passivo quando uma controlada emite um instrumento financeiro e a empresa controladora ou outra empresa do grupo contrata termos adicionais diretamente com os detentores do título garantia por exemplo o grupo pode não ter autonomia sobre distribuições ou resgates apesar do fato de que a controlada pode classificar de forma apropriada os instrumentos sem consideração desses termos adicionais em seus balanços individuais o efeito de outros acordos entre os membros do grupo e os detentores dos instrumentos financeiros deve ser considerado para garantir que as demonstrações consolidadas reflitam os contratos e as transações nas quais o grupo participa como um todo na medida em que houver uma obrigação para liquidação ou uma provisão para tal o instrumento ou o componente que está sujeito à obrigação deve ser classificado como instrumento financeiro passivo nas demonstrações contábeis consolidadas alterado pela revisão de pronunciamentos técnicos no 28",
+        "motivo": "Revisão nº 28: itens 34, 39, 40, 41, AG29 e 97U, que o PDF compilado não tem (p.36)"
+      }
+    ],
     "normas/CPCs/CPC_40.md": [
       {
         "pdf": "embutid os",
@@ -5125,7 +5157,7 @@
     "normas/CPCs/CPC_36.md": "c2acfb7de641d7a39b066d945bfb6eb552d9f821480c65b9409fb3bff937dbbe",
     "normas/CPCs/CPC_37.md": "72805252050c6ea652b7d3f4d62e81ff35a0bc2781d876becb9352d15d20bccb",
     "normas/CPCs/CPC_38.md": "17cd5a599236bc86548a92f0bf381d421577d514ae73f528a7386bfdde9ea5e1",
-    "normas/CPCs/CPC_39.md": "46299c59dac3889fa122917ff398e46c5eb2ab53e0ddf413c49b0f0bf6d38d78",
+    "normas/CPCs/CPC_39.md": "9d57f2b4e7131498b7ef60948d524dadfc1b9d79f711b8dd8990c177c25b9d88",
     "normas/CPCs/CPC_40.md": "1ea243285f60934ffaec83ed734e09f39c547a7870d51edf750b2a26ddba36b4",
     "normas/CPCs/CPC_41.md": "627677934d7a4f5308383e01ec520f6abba413d82a057c1dd4495dd34ddd733d",
     "normas/CPCs/CPC_42.md": "31469d1c555da688eb4d876700d7d8164335fceb87ab64a41d1e865efbc433a8",
