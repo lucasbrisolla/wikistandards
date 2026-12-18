@@ -5,7 +5,6 @@
 # 1) commit comum na main é recusado (trabalho vai num branch e entra com merge --no-ff, que não passa por aqui);
 #    para passar mesmo assim: PERMITIR_MAIN=1 git commit …
 # 2) se o commit mexe em tools/, os testes das ferramentas (node e python; a CI da raiz não os roda);
-# 3) depois, o pre-commit do repositório (npm run check).
 ramo=$(git symbolic-ref --short HEAD 2>/dev/null)
 if [ "$ramo" = "main" ] && [ -z "$PERMITIR_MAIN" ]; then
   echo "Commit direto na main recusado (hook local). Crie um branch: git switch -c <nome>. Para forçar: PERMITIR_MAIN=1 git commit …" >&2
@@ -18,4 +17,7 @@ if git diff --cached --name-only | grep -q '^tools/'; then
     exit 1
   }
 fi
+# 3) tipos do Python (só nesta máquina; a CI não usa).
+"$raiz/tools/ty-teto.sh" || exit 1
+# 4) depois, o pre-commit do repositório (npm run check).
 exec "$raiz/.githooks/pre-commit"
